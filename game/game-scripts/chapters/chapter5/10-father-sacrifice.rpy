@@ -162,6 +162,7 @@
         БАМ.
     """
 
+    scene black with Dissolve(0.125)
     $ renpy.music.set_audio_filter("ambient", None, replace=True)
     stop ambient fadeout 0.1
     # play sound "sfx/vacuum_silence.opus"
