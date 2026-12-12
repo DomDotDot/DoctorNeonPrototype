@@ -17,8 +17,8 @@
 
 <!-- BADGES -->
 <!-- STATS_BADGES:START -->
-![Words](https://img.shields.io/badge/Words-133.0k-blue?style=flat-square&logo=gitbook&logoColor=white)
-![Lines](https://img.shields.io/badge/Lines-6%20085-4c1?style=flat-square)
+![Words](https://img.shields.io/badge/Words-134.6k-blue?style=flat-square&logo=gitbook&logoColor=white)
+![Lines](https://img.shields.io/badge/Lines-6%20132-4c1?style=flat-square)
 ![Chapters](https://img.shields.io/badge/Chapters-11%20-8a2be2?style=flat-square)
 ![Dialogue](https://img.shields.io/badge/Dialogue-33%25-informational?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -244,12 +244,12 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **132 965** | `100%` |
-| **Total Script Lines** | **6 085** | `100%` |
-| Narration / Description | 88 570 words / 3 183 lines | `66.6%` ███████░░░ |
-| Spoken Dialogue (Characters) | 44 395 words / 2 902 lines | `33.4%` ███░░░░░░░ |
-| Unique Speakers | 104 | — |
-| Script Files (.rpy) | 159 | — |
+| **Total Words** | **134 588** | `100%` |
+| **Total Script Lines** | **6 132** | `100%` |
+| Narration / Description | 89 742 words / 3 214 lines | `66.7%` ███████░░░ |
+| Spoken Dialogue (Characters) | 44 846 words / 2 918 lines | `33.3%` ███░░░░░░░ |
+| Unique Speakers | 105 | — |
+| Script Files (.rpy) | 160 | — |
 
 ### Chapter Breakdown
 
@@ -260,27 +260,27 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 3: Escapism** | 18 | 368 | 7 796 | `33.9%` ███░░░░░ |
 | **Chapter 4.0: Ark Aground** | 6 | 323 | 7 554 | `48.6%` ████░░░░ |
 | **Chapter 4.5: From Exile to Constellation** | 23 | 1 237 | 33 296 | `36.1%` ███░░░░░ |
-| **Chapter 5: An Offer You Can’t Refuse** | 37 | 959 | 15 612 | `37.7%` ███░░░░░ |
+| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 006 | 17 235 | `36.8%` ███░░░░░ |
 | **Chapter 6: First row. Fifth seat.** | 7 | 365 | 7 699 | `29.4%` ██░░░░░░ |
 | **Chapter 7: Fog of War** | 6 | 308 | 6 344 | `31.8%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 487 | 27 799 | `31.5%` ███░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 185 | 4 332 | `25.1%` ██░░░░░░ |
 | **Flashbacks & Memory Fragments** | 13 | 338 | 9 998 | `24.4%` ██░░░░░░ |
-| **TOTAL** | **159** | **6 085** | **132 965** | `33.4%` |
+| **TOTAL** | **160** | **6 132** | **134 588** | `33.3%` |
 
 ### Character Dialogue Distribution
 
 | Character | Lines | Words | Word Share (of dialogue) |
 | :--- | :---: | :---: | :--- |
-| **Neon** | 1 238 | 15 662 | `35.3%` ███░░░░░ |
+| **Neon** | 1 248 | 15 892 | `35.4%` ███░░░░░ |
 | **Argon** | 183 | 3 661 | `8.2%` █░░░░░░░ |
-| **Seraphina** | 181 | 3 648 | `8.2%` █░░░░░░░ |
-| **Oganesson (Guardian)** | 141 | 2 537 | `5.7%` ░░░░░░░░ |
-| **Lily** | 141 | 2 129 | `4.8%` ░░░░░░░░ |
+| **Seraphina** | 181 | 3 648 | `8.1%` █░░░░░░░ |
+| **Oganesson (Guardian)** | 141 | 2 540 | `5.7%` ░░░░░░░░ |
+| **Lily** | 141 | 2 129 | `4.7%` ░░░░░░░░ |
 | **Celeste** | 111 | 1 650 | `3.7%` ░░░░░░░░ |
 | **Alex** | 91 | 1 561 | `3.5%` ░░░░░░░░ |
 | **Meryl Kendrick** | 66 | 1 503 | `3.4%` ░░░░░░░░ |
-| **Sibyl** | 36 | 880 | `2.0%` ░░░░░░░░ |
+| **Sibyl** | 38 | 1 054 | `2.4%` ░░░░░░░░ |
 | **Marcus** | 48 | 831 | `1.9%` ░░░░░░░░ |
 | **Nari** | 56 | 728 | `1.6%` ░░░░░░░░ |
 | **Ayame** | 11 | 627 | `1.4%` ░░░░░░░░ |
@@ -288,11 +288,11 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Xenon** | 21 | 506 | `1.1%` ░░░░░░░░ |
 | **Akane (Mother)** | 30 | 478 | `1.1%` ░░░░░░░░ |
 | **Teacher Akari** | 18 | 315 | `0.7%` ░░░░░░░░ |
-| **Anna** | 16 | 201 | `0.5%` ░░░░░░░░ |
+| **Anna** | 16 | 201 | `0.4%` ░░░░░░░░ |
 | **Helium** | 1 | 1 | `0.0%` ░░░░░░░░ |
 
 <details>
-<summary><b>Additional and episodic characters (86)</b></summary>
+<summary><b>Additional and episodic characters (87)</b></summary>
 
 | Character | Lines | Words | Word Share |
 | :--- | :---: | :---: | :--- |
@@ -301,7 +301,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Young Oganesson** | 22 | 480 | `1.1%` ░░░░░░░░ |
 | **Hans** | 14 | 323 | `0.7%` ░░░░░░░░ |
 | **Guts** | 14 | 296 | `0.7%` ░░░░░░░░ |
-| **Young Alex** | 18 | 246 | `0.6%` ░░░░░░░░ |
+| **Young Alex** | 18 | 246 | `0.5%` ░░░░░░░░ |
 | **Entity / Illusion** | 10 | 225 | `0.5%` ░░░░░░░░ |
 | **Garden Staff** | 18 | 215 | `0.5%` ░░░░░░░░ |
 | **Student 2 (Carol)** | 18 | 207 | `0.5%` ░░░░░░░░ |
@@ -315,11 +315,11 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Студентка** | 8 | 146 | `0.3%` ░░░░░░░░ |
 | **Alex's Mom** | 9 | 129 | `0.3%` ░░░░░░░░ |
 | **P.E. Teacher** | 14 | 123 | `0.3%` ░░░░░░░░ |
+| **Old Man** | 11 | 106 | `0.2%` ░░░░░░░░ |
 | **ABSU / FCS** | 7 | 98 | `0.2%` ░░░░░░░░ |
 | **Bandit 1** | 5 | 97 | `0.2%` ░░░░░░░░ |
 | **Bartender** | 4 | 91 | `0.2%` ░░░░░░░░ |
 | **Часовой** | 14 | 90 | `0.2%` ░░░░░░░░ |
-| **Old Man** | 9 | 82 | `0.2%` ░░░░░░░░ |
 | **Dr. Grubenmann (CRO)** | 3 | 82 | `0.2%` ░░░░░░░░ |
 | **Headteacher** | 3 | 73 | `0.2%` ░░░░░░░░ |
 | **Automaton** | 9 | 72 | `0.2%` ░░░░░░░░ |
@@ -354,6 +354,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **CEO's Voice** | 1 | 21 | `0.0%` ░░░░░░░░ |
 | **Парень по телефону** | 1 | 21 | `0.0%` ░░░░░░░░ |
 | **Medrobot** | 3 | 20 | `0.0%` ░░░░░░░░ |
+| **Подвыпивший техник** | 2 | 20 | `0.0%` ░░░░░░░░ |
 | **Unknown Female** | 6 | 18 | `0.0%` ░░░░░░░░ |
 | **Security Officer** | 2 | 17 | `0.0%` ░░░░░░░░ |
 | **Student B** | 1 | 17 | `0.0%` ░░░░░░░░ |

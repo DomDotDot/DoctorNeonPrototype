@@ -44,13 +44,19 @@ label ch5_quest_init:
     $ ch5_bar_fight_agreed = False
     $ ch5_got_uniform = False
     
-    # Флаги Уровня 3 (монорельс + спутник)
+    # Флаги Уровня 3 (монорельс + спутник + морг)
     $ ch5_level3_examined = False
     $ ch5_yellow_alert_known = False
     $ ch5_monorail_access = False
     $ ch5_ai_core_complete = False
     $ ch5_server_unlocked = False
     $ store.ch5_entered_server_room = False
+    $ store.ch5_bar_uniform_harassed = False
+    $ store.ch5_morgue_unlocked = False
+    $ store.ch5_morgue_bodies_examined = False
+    $ store.ch5_morgue_bio_log_read = False
+    $ store.ch5_morgue_sibyl_log_read = False
+    $ store.ch5_ai_asked_morgue_exile = False
     
     # Флаги спутника
     $ ch5_satellite_reception_examined = False
