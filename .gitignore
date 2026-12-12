@@ -8,6 +8,9 @@ desktop.ini
 ORIGINAL_REQUEST.md
 PROJECT_AUDIT_REPORT.md
 PROJECT.md
+GEMINI.md
+*.txt
+*.lock
 
 # Логи и ошибки Ren'Py
 log.txt
