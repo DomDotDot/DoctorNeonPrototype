@@ -17,7 +17,7 @@
 
 <!-- BADGES -->
 <!-- STATS_BADGES:START -->
-![Words](https://img.shields.io/badge/Words-134.6k-blue?style=flat-square&logo=gitbook&logoColor=white)
+![Words](https://img.shields.io/badge/Words-134.5k-blue?style=flat-square&logo=gitbook&logoColor=white)
 ![Lines](https://img.shields.io/badge/Lines-6%20132-4c1?style=flat-square)
 ![Chapters](https://img.shields.io/badge/Chapters-11%20-8a2be2?style=flat-square)
 ![Dialogue](https://img.shields.io/badge/Dialogue-33%25-informational?style=flat-square)
@@ -244,10 +244,10 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **134 588** | `100%` |
+| **Total Words** | **134 533** | `100%` |
 | **Total Script Lines** | **6 132** | `100%` |
-| Narration / Description | 89 742 words / 3 214 lines | `66.7%` ███████░░░ |
-| Spoken Dialogue (Characters) | 44 846 words / 2 918 lines | `33.3%` ███░░░░░░░ |
+| Narration / Description | 89 708 words / 3 214 lines | `66.7%` ███████░░░ |
+| Spoken Dialogue (Characters) | 44 825 words / 2 918 lines | `33.3%` ███░░░░░░░ |
 | Unique Speakers | 105 | — |
 | Script Files (.rpy) | 160 | — |
 
@@ -260,19 +260,19 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 3: Escapism** | 18 | 368 | 7 796 | `33.9%` ███░░░░░ |
 | **Chapter 4.0: Ark Aground** | 6 | 323 | 7 554 | `48.6%` ████░░░░ |
 | **Chapter 4.5: From Exile to Constellation** | 23 | 1 237 | 33 296 | `36.1%` ███░░░░░ |
-| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 006 | 17 235 | `36.8%` ███░░░░░ |
+| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 006 | 17 180 | `36.8%` ███░░░░░ |
 | **Chapter 6: First row. Fifth seat.** | 7 | 365 | 7 699 | `29.4%` ██░░░░░░ |
 | **Chapter 7: Fog of War** | 6 | 308 | 6 344 | `31.8%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 487 | 27 799 | `31.5%` ███░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 185 | 4 332 | `25.1%` ██░░░░░░ |
 | **Flashbacks & Memory Fragments** | 13 | 338 | 9 998 | `24.4%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 132** | **134 588** | `33.3%` |
+| **TOTAL** | **160** | **6 132** | **134 533** | `33.3%` |
 
 ### Character Dialogue Distribution
 
 | Character | Lines | Words | Word Share (of dialogue) |
 | :--- | :---: | :---: | :--- |
-| **Neon** | 1 248 | 15 892 | `35.4%` ███░░░░░ |
+| **Neon** | 1 248 | 15 871 | `35.4%` ███░░░░░ |
 | **Argon** | 183 | 3 661 | `8.2%` █░░░░░░░ |
 | **Seraphina** | 181 | 3 648 | `8.1%` █░░░░░░░ |
 | **Oganesson (Guardian)** | 141 | 2 540 | `5.7%` ░░░░░░░░ |
