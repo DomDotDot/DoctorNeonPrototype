@@ -17,8 +17,8 @@
 
 <!-- BADGES -->
 <!-- STATS_BADGES:START -->
-![Words](https://img.shields.io/badge/Words-133.7k-blue?style=flat-square&logo=gitbook&logoColor=white)
-![Lines](https://img.shields.io/badge/Lines-6%20107-4c1?style=flat-square)
+![Words](https://img.shields.io/badge/Words-135.0k-blue?style=flat-square&logo=gitbook&logoColor=white)
+![Lines](https://img.shields.io/badge/Lines-6%20143-4c1?style=flat-square)
 ![Chapters](https://img.shields.io/badge/Chapters-11%20-8a2be2?style=flat-square)
 ![Dialogue](https://img.shields.io/badge/Dialogue-33%25-informational?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -244,10 +244,10 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **133 687** | `100%` |
-| **Total Script Lines** | **6 107** | `100%` |
-| Narration / Description | 89 002 words / 3 203 lines | `66.6%` ███████░░░ |
-| Spoken Dialogue (Characters) | 44 685 words / 2 904 lines | `33.4%` ███░░░░░░░ |
+| **Total Words** | **134 958** | `100%` |
+| **Total Script Lines** | **6 143** | `100%` |
+| Narration / Description | 89 968 words / 3 237 lines | `66.7%` ███████░░░ |
+| Spoken Dialogue (Characters) | 44 990 words / 2 906 lines | `33.3%` ███░░░░░░░ |
 | Unique Speakers | 103 | — |
 | Script Files (.rpy) | 160 | — |
 
@@ -255,40 +255,40 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Chapter | Files | Lines | Words | Dialogue Share |
 | :--- | :---: | :---: | :---: | :--- |
-| **Chapter 1: The Blue Sheep** | 12 | 417 | 9 564 | `33.1%` ███░░░░░ |
-| **Chapter 2: In Search of A Friend** | 8 | 98 | 2 971 | `15.0%` █░░░░░░░ |
+| **Chapter 1: The Blue Sheep** | 12 | 419 | 9 733 | `32.7%` ███░░░░░ |
+| **Chapter 2: In Search of A Friend** | 8 | 98 | 3 035 | `14.7%` █░░░░░░░ |
 | **Chapter 3: Escapism** | 18 | 368 | 7 796 | `33.9%` ███░░░░░ |
-| **Chapter 4.0: Ark Aground** | 6 | 323 | 7 554 | `48.6%` ████░░░░ |
-| **Chapter 4.5: From Exile to Constellation** | 23 | 1 212 | 32 511 | `36.5%` ███░░░░░ |
-| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 006 | 17 176 | `36.8%` ███░░░░░ |
-| **Chapter 6: First row. Fifth seat.** | 7 | 365 | 7 628 | `29.6%` ██░░░░░░ |
-| **Chapter 7: Fog of War** | 6 | 308 | 6 344 | `31.8%` ███░░░░░ |
-| **Chapter 8: School Days...?** | 22 | 1 487 | 27 798 | `31.5%` ███░░░░░ |
-| **Chapter 9: Resonating Dissonance** | 7 | 185 | 4 332 | `25.1%` ██░░░░░░ |
-| **Flashbacks & Memory Fragments** | 13 | 338 | 10 013 | `24.5%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 107** | **133 687** | `33.4%` |
+| **Chapter 4.0: Ark Aground** | 6 | 323 | 7 655 | `49.2%` ████░░░░ |
+| **Chapter 4.5: From Exile to Constellation** | 23 | 1 213 | 32 534 | `36.6%` ███░░░░░ |
+| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 013 | 17 494 | `37.2%` ███░░░░░ |
+| **Chapter 6: First row. Fifth seat.** | 7 | 365 | 7 717 | `29.8%` ██░░░░░░ |
+| **Chapter 7: Fog of War** | 6 | 310 | 6 551 | `32.4%` ███░░░░░ |
+| **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
+| **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
+| **Flashbacks & Memory Fragments** | 13 | 338 | 9 999 | `24.5%` ██░░░░░░ |
+| **TOTAL** | **160** | **6 143** | **134 958** | `33.3%` |
 
 ### Character Dialogue Distribution
 
 | Character | Lines | Words | Word Share (of dialogue) |
 | :--- | :---: | :---: | :--- |
-| **Neon** | 1 248 | 15 894 | `35.6%` ███░░░░░ |
-| **Argon** | 184 | 3 669 | `8.2%` █░░░░░░░ |
-| **Seraphina** | 175 | 3 576 | `8.0%` █░░░░░░░ |
-| **Oganesson (Guardian)** | 141 | 2 533 | `5.7%` ░░░░░░░░ |
-| **Lily** | 141 | 2 129 | `4.8%` ░░░░░░░░ |
-| **Celeste** | 111 | 1 650 | `3.7%` ░░░░░░░░ |
-| **Alex** | 91 | 1 561 | `3.5%` ░░░░░░░░ |
-| **Meryl Kendrick** | 66 | 1 538 | `3.4%` ░░░░░░░░ |
-| **Sibyl** | 38 | 1 054 | `2.4%` ░░░░░░░░ |
-| **Marcus** | 48 | 831 | `1.9%` ░░░░░░░░ |
-| **Nari** | 56 | 750 | `1.7%` ░░░░░░░░ |
+| **Neon** | 1 248 | 15 877 | `35.3%` ███░░░░░ |
+| **Argon** | 184 | 3 765 | `8.4%` █░░░░░░░ |
+| **Seraphina** | 175 | 3 576 | `7.9%` █░░░░░░░ |
+| **Oganesson (Guardian)** | 141 | 2 550 | `5.7%` ░░░░░░░░ |
+| **Lily** | 141 | 2 122 | `4.7%` ░░░░░░░░ |
+| **Celeste** | 112 | 1 625 | `3.6%` ░░░░░░░░ |
+| **Alex** | 91 | 1 560 | `3.5%` ░░░░░░░░ |
+| **Meryl Kendrick** | 66 | 1 547 | `3.4%` ░░░░░░░░ |
+| **Sibyl** | 39 | 1 194 | `2.7%` ░░░░░░░░ |
+| **Marcus** | 48 | 831 | `1.8%` ░░░░░░░░ |
+| **Nari** | 56 | 749 | `1.7%` ░░░░░░░░ |
 | **Ayame** | 11 | 627 | `1.4%` ░░░░░░░░ |
-| **Sophie** | 41 | 539 | `1.2%` ░░░░░░░░ |
-| **Xenon** | 21 | 506 | `1.1%` ░░░░░░░░ |
+| **Xenon** | 21 | 575 | `1.3%` ░░░░░░░░ |
+| **Sophie** | 41 | 538 | `1.2%` ░░░░░░░░ |
 | **Akane (Mother)** | 30 | 478 | `1.1%` ░░░░░░░░ |
 | **Teacher Akari** | 18 | 315 | `0.7%` ░░░░░░░░ |
-| **Anna** | 16 | 214 | `0.5%` ░░░░░░░░ |
+| **Anna** | 16 | 211 | `0.5%` ░░░░░░░░ |
 | **Helium** | 1 | 1 | `0.0%` ░░░░░░░░ |
 
 <details>
@@ -297,20 +297,20 @@ To package a standalone release for players (Windows, Linux, macOS):
 | Character | Lines | Words | Word Share |
 | :--- | :---: | :---: | :--- |
 | **???** | 47 | 663 | `1.5%` ░░░░░░░░ |
-| **Priest** | 22 | 492 | `1.1%` ░░░░░░░░ |
+| **Priest** | 22 | 506 | `1.1%` ░░░░░░░░ |
 | **Young Oganesson** | 22 | 480 | `1.1%` ░░░░░░░░ |
 | **Hans** | 14 | 323 | `0.7%` ░░░░░░░░ |
 | **Guts** | 14 | 296 | `0.7%` ░░░░░░░░ |
-| **Young Alex** | 18 | 246 | `0.6%` ░░░░░░░░ |
+| **Young Alex** | 18 | 245 | `0.5%` ░░░░░░░░ |
 | **Entity / Illusion** | 10 | 225 | `0.5%` ░░░░░░░░ |
+| **Mr. Baumann (CEO)** | 11 | 219 | `0.5%` ░░░░░░░░ |
+| **Student 1 (Amy)** | 8 | 219 | `0.5%` ░░░░░░░░ |
 | **Garden Staff** | 18 | 215 | `0.5%` ░░░░░░░░ |
 | **Student 2 (Carol)** | 18 | 212 | `0.5%` ░░░░░░░░ |
-| **Mr. Baumann (CEO)** | 11 | 207 | `0.5%` ░░░░░░░░ |
-| **Student 1 (Amy)** | 8 | 203 | `0.5%` ░░░░░░░░ |
-| **Carol** | 13 | 192 | `0.4%` ░░░░░░░░ |
 | **Boss** | 8 | 191 | `0.4%` ░░░░░░░░ |
-| **Oda** | 9 | 165 | `0.4%` ░░░░░░░░ |
+| **Carol** | 11 | 188 | `0.4%` ░░░░░░░░ |
 | **News Anchor** | 3 | 158 | `0.4%` ░░░░░░░░ |
+| **Oda** | 9 | 157 | `0.3%` ░░░░░░░░ |
 | **Amy** | 11 | 155 | `0.3%` ░░░░░░░░ |
 | **Alex's Mom** | 9 | 129 | `0.3%` ░░░░░░░░ |
 | **P.E. Teacher** | 14 | 123 | `0.3%` ░░░░░░░░ |
@@ -334,8 +334,8 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Worker 1** | 2 | 47 | `0.1%` ░░░░░░░░ |
 | **Academy Director** | 2 | 43 | `0.1%` ░░░░░░░░ |
 | **Woman** | 5 | 41 | `0.1%` ░░░░░░░░ |
-| **Ishikawa-sensei** | 2 | 36 | `0.1%` ░░░░░░░░ |
 | **Security Captain** | 3 | 33 | `0.1%` ░░░░░░░░ |
+| **Ishikawa-sensei** | 2 | 32 | `0.1%` ░░░░░░░░ |
 | **Мать** | 1 | 32 | `0.1%` ░░░░░░░░ |
 | **Fan 1** | 4 | 30 | `0.1%` ░░░░░░░░ |
 | **Student A** | 2 | 30 | `0.1%` ░░░░░░░░ |
@@ -368,6 +368,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Father** | 1 | 9 | `0.0%` ░░░░░░░░ |
 | **Security Commander** | 1 | 9 | `0.0%` ░░░░░░░░ |
 | **Shareholder 1's Voice** | 1 | 9 | `0.0%` ░░░░░░░░ |
+| **Clara** | 5 | 8 | `0.0%` ░░░░░░░░ |
 | **Celeste (Phantom)** | 1 | 8 | `0.0%` ░░░░░░░░ |
 | **Fan 5** | 1 | 8 | `0.0%` ░░░░░░░░ |
 | **Shareholder 1** | 1 | 8 | `0.0%` ░░░░░░░░ |
@@ -376,7 +377,6 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Guard's Voice** | 1 | 6 | `0.0%` ░░░░░░░░ |
 | **Bodyguard** | 2 | 5 | `0.0%` ░░░░░░░░ |
 | **Passerby** | 1 | 5 | `0.0%` ░░░░░░░░ |
-| **Clara** | 3 | 4 | `0.0%` ░░░░░░░░ |
 | **Students** | 1 | 4 | `0.0%` ░░░░░░░░ |
 | **Courier** | 1 | 3 | `0.0%` ░░░░░░░░ |
 | **Desk Neighbor** | 1 | 3 | `0.0%` ░░░░░░░░ |

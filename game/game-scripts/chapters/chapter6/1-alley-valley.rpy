@@ -247,7 +247,7 @@ label chapter6_alley_valley:
         Я поспешила за ней, стараясь не наступать на красную дымку.
     """
 
-    oganesson "{=whisper}Кто-то еще играет на моей доске."
+    oganesson "{=whisper}Кто-то еще играет на моей доске.{/whisper}"
 
     # Конец Сцены 1
 return

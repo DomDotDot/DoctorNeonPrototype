@@ -63,7 +63,7 @@ label ch5_station_bar_menu:
                     # Экран ввода кода
                     $ code_attempt = renpy.input(_("Введите четырёхзначный код:"), length=4, allow="0123456789")
                     
-                    if code_attempt == "2041":
+                    if code_attempt == "2039":
                         narrator "Дверь пискнула и открылась."
                         $ ch5_bar_unlocked = True
                         jump ch5_station_bar_menu
