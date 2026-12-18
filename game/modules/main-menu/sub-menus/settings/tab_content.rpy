@@ -61,6 +61,16 @@ screen settings_tab_content():
                                 tooltip_text=_("Отключите на слабых системах для снижения нагрузки на GPU.")
                             )
 
+                            $ is_seasonal_on = bool(getattr(persistent, "seasonal_events_enabled", True))
+                            use ui_toggle_row(
+                                _("Ивентовые оформления"),
+                                is_seasonal_on,
+                                [ToggleField(persistent, "seasonal_events_enabled"), Function(renpy.save_persistent)],
+                                desc_text=_("Сезонные зимние и новогодние фоны, логотип и атмосферные эффекты в меню."),
+                                tooltip_text=_("Отключите, чтобы всегда видеть стандартное сюжетное оформление главного меню."),
+                                active_tone="ice"
+                            )
+
                             $ is_large_font = bool(getattr(persistent, "font_size_large", False))
                             use ui_toggle_row(
                                 _("Крупный шрифт диалогов"),

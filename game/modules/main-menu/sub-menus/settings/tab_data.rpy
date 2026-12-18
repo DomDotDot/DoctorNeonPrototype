@@ -167,3 +167,154 @@ screen settings_tab_data():
                             style "safe_button"
                             text_style "twilight_button_ok_text"
                             action Confirm(_("Разблокировать все достижения?"), yes=Function(unlock_all_achievements))
+
+            # --- СЕКЦИЯ: ОТЛАДКА СЕЗОННЫХ ИВЕНТОВ (ТОЛЬКО DEVELOPER) ---
+            if config.developer:
+                null height 6
+                text _("Отладка сезонных ивентов (Developer)") font UI_FONT_BOLD size 20 color UI_ACCENT_ICE
+
+                $ _dev_season_override = getattr(persistent, "_dev_seasonal_override", None)
+                $ _cur_season_active = get_active_seasonal_event()
+                frame:
+                    style "twilight_card"
+                    vbox:
+                        spacing 12
+                        xfill True
+
+                        hbox:
+                            xfill True
+                            yalign 0.5
+                            vbox:
+                                yalign 0.5
+                                spacing 3
+                                text _("Предпросмотр сезонного оформления") style "danger_title_text"
+                                text _("Переопределяет календарную дату для проверки зимней и новогодней тем в любой месяц.") style "danger_desc_text"
+
+                            frame:
+                                xalign 1.0
+                                yalign 0.5
+                                background Solid(UI_STATUS_INFO_BG)
+                                padding (14, 6)
+                                if _cur_season_active == "newyear":
+                                    text _("Активно: Новый год") font UI_FONT_BOLD size 17 color UI_STATUS_WARN
+                                elif _cur_season_active == "winter":
+                                    text _("Активно: Зима") font UI_FONT_BOLD size 17 color UI_ACCENT_ICE
+                                else:
+                                    text _("Активно: Обычный") font UI_FONT_BOLD size 17 color UI_TEXT_MUTED
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 220
+                                ysize 46
+                                style "twilight_chip_btn"
+                                selected (_dev_season_override is None)
+                                action Function(set_dev_seasonal_override, None)
+                                text _("Авто (календарь)") style "twilight_chip_text"
+
+                            button:
+                                xsize 200
+                                ysize 46
+                                style "twilight_chip_btn"
+                                selected (_dev_season_override == "off")
+                                action Function(set_dev_seasonal_override, "off")
+                                text _("Обычный") style "twilight_chip_text"
+
+                            button:
+                                xsize 200
+                                ysize 46
+                                style "twilight_chip_btn"
+                                selected (_dev_season_override == "winter")
+                                action Function(set_dev_seasonal_override, "winter")
+                                text _("Зима") style "twilight_chip_text"
+
+                            button:
+                                xsize 220
+                                ysize 46
+                                style "twilight_chip_btn"
+                                selected (_dev_season_override == "newyear")
+                                action Function(set_dev_seasonal_override, "newyear")
+                                text _("Новый год") style "twilight_chip_text"
+
+                frame:
+                    style "twilight_card"
+                    vbox:
+                        spacing 12
+                        xfill True
+
+                        vbox:
+                            spacing 3
+                            text _("Тест экрана главы (chapter_screen)") style "danger_title_text"
+                            text _("Безопасный предпросмотр обновлённого титра главы и живой водной волны в разных цветовых темах.") style "danger_desc_text"
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 190
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show(
+                                    "chapter_screen",
+                                    chapter_text=_("Глава 4.5"),
+                                    title_text=_("Из Изгнанницы В Созвездие"),
+                                    subtitle_text=_("Акт I — Сумеречная гортензия"),
+                                    theme="twilight",
+                                    preview_mode=True
+                                )
+                                text _("Сумерки") style "twilight_chip_text"
+
+                            button:
+                                xsize 190
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show(
+                                    "chapter_screen",
+                                    chapter_text=_("Глава 7"),
+                                    title_text=_("Туман Войны"),
+                                    theme="crimson",
+                                    preview_mode=True
+                                )
+                                text _("Багровый") style "twilight_chip_text"
+
+                            button:
+                                xsize 190
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show(
+                                    "chapter_screen",
+                                    chapter_text=_("Конец Первого Тома"),
+                                    title_text=_("Спасибо за игру!"),
+                                    theme="amber",
+                                    preview_mode=True
+                                )
+                                text _("Янтарь") style "twilight_chip_text"
+
+                            button:
+                                xsize 190
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show(
+                                    "chapter_screen",
+                                    chapter_text=_("Глава 9"),
+                                    title_text=_("Резонирующий Диссонанс"),
+                                    theme="violet",
+                                    preview_mode=True
+                                )
+                                text _("Фиолет") style "twilight_chip_text"
+
+                            button:
+                                xsize 190
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show(
+                                    "chapter_screen",
+                                    chapter_text=_("Глава 5"),
+                                    title_text=_("Предложение, от которого нельзя отказаться"),
+                                    bg_color="#0e2624",
+                                    preview_mode=True
+                                )
+                                text _("Свой HEX") style "twilight_chip_text"
