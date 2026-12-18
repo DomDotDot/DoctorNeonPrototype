@@ -26,10 +26,13 @@ define main_menu_music_unlocked_3 = "audio/music/BGM/Sorrowless.opus"
 define main_menu_music_unlocked_4 = "audio/music/BGM/BuzzingGoodbye.opus"
 
 # --- ФОНЫ ---
+# background-6.jpeg (снежный двор) используется только в зимний сезон (level 1..5).
+# Вне зимы слот level == 5 безопасно откатывается на background-5.jpeg.
 image main_menu_bg_dynamic = ConditionSwitch(
+    "should_use_winter_menu_bg()", "gui/main_menu/background-6.jpeg",
     "persistent.disable_gpu_animations and persistent.main_menu_level >= 7", "gui/main_menu/background-8.jpeg",
     "persistent.disable_gpu_animations and persistent.main_menu_level == 6", "gui/main_menu/background-7.jpeg",
-    "persistent.disable_gpu_animations and persistent.main_menu_level == 5", "gui/main_menu/background-6.jpeg",
+    "persistent.disable_gpu_animations and persistent.main_menu_level == 5", "gui/main_menu/background-5.jpeg",
     "persistent.disable_gpu_animations and persistent.main_menu_level == 4", "gui/main_menu/background-5.jpeg",
     "persistent.disable_gpu_animations and persistent.main_menu_level == 3", "gui/main_menu/background-4.jpeg",
     "persistent.disable_gpu_animations and persistent.main_menu_level == 2", "gui/main_menu/background-3.jpeg",
@@ -37,7 +40,7 @@ image main_menu_bg_dynamic = ConditionSwitch(
     "persistent.disable_gpu_animations", "gui/main_menu/background-1.jpeg",
     "persistent.main_menu_level >= 7", "gui/main_menu/background-8.jpeg",
     "persistent.main_menu_level == 6", "bg_main_menu_7_animated",
-    "persistent.main_menu_level == 5", "gui/main_menu/background-6.jpeg",
+    "persistent.main_menu_level == 5", "gui/main_menu/background-5.jpeg",
     "persistent.main_menu_level == 4", "gui/main_menu/background-5.jpeg",
     "persistent.main_menu_level == 3", "gui/main_menu/background-4.jpeg",
     "persistent.main_menu_level == 2", "gui/main_menu/background-3.jpeg",
@@ -45,4 +48,7 @@ image main_menu_bg_dynamic = ConditionSwitch(
     "True", "bg_main_menu_1_animated"
 )
 
-image main_menu_logo = "gui/main_menu/logo3.png"
+image main_menu_logo = ConditionSwitch(
+    "is_newyear_event_active()", "gui/main_menu/logo3_newyear.png",
+    "True", "gui/main_menu/logo3.png"
+)

@@ -7,8 +7,11 @@ define config.end_splash_transition = Dissolve(1.2)
 # Логотип студии
 image studio_logo_img = "gui/studio-logo.png"
 
-# Логотип игры
-image game_title_logo = "gui/main_menu/logo3.png"
+# Логотип игры (синхронизирован с новогодним ивентом главного меню)
+image game_title_logo = ConditionSwitch(
+    "is_newyear_event_active()", "gui/main_menu/logo3_newyear.png",
+    "True", "gui/main_menu/logo3.png"
+)
 
 # Переменные для отслеживания запуска
 default persistent.firstlaunch = True

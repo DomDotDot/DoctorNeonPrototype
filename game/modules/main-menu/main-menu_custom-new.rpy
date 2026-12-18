@@ -1,5 +1,4 @@
 init python:
-    import datetime
     def play_main_menu_music():
         if not getattr(persistent, "main_menu_music_enabled", True):
             renpy.music.stop(channel="music", fadeout=0.5)
@@ -141,19 +140,20 @@ screen main_menu_background():
 
     # Динамическая анимация сакуры и атмосферные эффекты
     if not persistent.disable_gpu_animations:
-        if getattr(persistent, "main_menu_level", 0) in (1, 2, 3, 4):
-            use main_menu_solar_flare
+        if not should_use_winter_menu_bg():
+            if getattr(persistent, "main_menu_level", 0) in (1, 2, 3, 4):
+                use main_menu_solar_flare
 
-        if persistent.main_menu_level == 3:
-            use sakura_menu_breeze
-        elif persistent.main_menu_level == 4:
-            use sakura_menu_storm
+            if persistent.main_menu_level == 3:
+                use sakura_menu_breeze
+            elif persistent.main_menu_level == 4:
+                use sakura_menu_storm
 
         if persistent.main_menu_level == 6:
             add "fire_embers_particles"
 
-        if datetime.datetime.now().month in (12, 1, 2) and persistent.main_menu_level not in (3, 4, 6):
-            add SnowBlossom("gui/particle.png", count=120, border=50, xspeed=(20, 50), yspeed=(20, 50), start=10) id "main_menu_effect"
+        if should_show_winter_atmosphere():
+            use winter_menu_atmosphere
 
     # Мягкая кинематографичная виньетка
     add "gui/main_menu/vignette.png" alpha 0.38
