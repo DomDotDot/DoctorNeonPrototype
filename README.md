@@ -248,7 +248,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Total Script Lines** | **6 143** | `100%` |
 | Narration / Description | 89 979 words / 3 237 lines | `66.7%` ███████░░░ |
 | Spoken Dialogue (Characters) | 44 984 words / 2 906 lines | `33.3%` ███░░░░░░░ |
-| Unique Speakers | 103 | — |
+| Unique Speakers | 102 | — |
 | Script Files (.rpy) | 160 | — |
 
 ### Chapter Breakdown
@@ -292,7 +292,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Helium** | 1 | 1 | `0.0%` ░░░░░░░░ |
 
 <details>
-<summary><b>Additional and episodic characters (85)</b></summary>
+<summary><b>Additional and episodic characters (84)</b></summary>
 
 | Character | Lines | Words | Word Share |
 | :--- | :---: | :---: | :--- |
@@ -353,6 +353,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **CEO's Voice** | 1 | 21 | `0.0%` ░░░░░░░░ |
 | **Medrobot** | 3 | 20 | `0.0%` ░░░░░░░░ |
 | **Подвыпивший техник** | 2 | 20 | `0.0%` ░░░░░░░░ |
+| **Voice** | 4 | 19 | `0.0%` ░░░░░░░░ |
 | **Unknown Female** | 6 | 18 | `0.0%` ░░░░░░░░ |
 | **Security Officer** | 2 | 17 | `0.0%` ░░░░░░░░ |
 | **Student B** | 1 | 17 | `0.0%` ░░░░░░░░ |
@@ -363,13 +364,11 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Vendor** | 1 | 15 | `0.0%` ░░░░░░░░ |
 | **Student 1** | 1 | 13 | `0.0%` ░░░░░░░░ |
 | **Student 1 (Girl)** | 1 | 13 | `0.0%` ░░░░░░░░ |
-| **Voice** | 3 | 11 | `0.0%` ░░░░░░░░ |
 | **Passenger** | 1 | 11 | `0.0%` ░░░░░░░░ |
 | **Father** | 1 | 9 | `0.0%` ░░░░░░░░ |
 | **Security Commander** | 1 | 9 | `0.0%` ░░░░░░░░ |
 | **Shareholder 1's Voice** | 1 | 9 | `0.0%` ░░░░░░░░ |
 | **Clara** | 5 | 8 | `0.0%` ░░░░░░░░ |
-| **Celeste (Phantom)** | 1 | 8 | `0.0%` ░░░░░░░░ |
 | **Fan 5** | 1 | 8 | `0.0%` ░░░░░░░░ |
 | **Shareholder 1** | 1 | 8 | `0.0%` ░░░░░░░░ |
 | **Парень** | 1 | 8 | `0.0%` ░░░░░░░░ |
