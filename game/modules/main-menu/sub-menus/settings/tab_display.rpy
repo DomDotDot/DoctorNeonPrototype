@@ -1,5 +1,5 @@
 ################################################################################
-## Раздел 1: Текст и Графика (Display & Text) - Идеальная симметрия 2 колонок
+## Раздел 1: Экран и текст (Display & Text) — «Сумеречная гортензия»
 ################################################################################
 
 screen settings_tab_display():
@@ -12,275 +12,230 @@ screen settings_tab_display():
     $ afm_val = int(preferences.afm_time) if getattr(preferences, "afm_time", 0) > 0 else 0
     $ afm_text = f"{afm_val} сек" if afm_val > 0 else _("Выкл")
 
-    vbox:
-        spacing 10
+    viewport:
+        mousewheel True
+        draggable True
+        scrollbars "vertical"
         xfill True
+        yfill True
+        side_spacing 14
 
-        # Информационная плашка сверху
-        frame:
+        vbox:
+            spacing 16
             xfill True
-            padding (16, 10)
-            background Solid("#181824cc")
 
+            # Верхняя информационная строка
+            frame:
+                style "twilight_card"
+                padding (22, 14)
+
+                hbox:
+                    spacing 16
+                    yalign 0.5
+                    xfill True
+
+                    add "gui/icons/ic_display.png" at ui_icon_tf(28, UI_ACCENT_ICE)
+                    vbox:
+                        yalign 0.5
+                        spacing 2
+                        text _("Настройки экрана и вывода текста") style "twilight_card_title" size 22
+                        text _("Режим окна, скорость печати реплик и поведение быстрого пропуска.") style "twilight_card_desc"
+
+                    frame:
+                        xalign 1.0
+                        yalign 0.5
+                        background Solid(UI_STATUS_INFO_BG)
+                        padding (14, 6)
+                        if cur_disp_mode == "fullscreen":
+                            text _("Полный экран") font UI_FONT_BOLD size 17 color UI_ACCENT_ICE
+                        elif cur_disp_mode == "borderless":
+                            text _("Без рамок") font UI_FONT_BOLD size 17 color UI_STATUS_OK
+                        else:
+                            text _("Оконный режим") font UI_FONT_BOLD size 17 color UI_TEXT_PRIMARY
+
+            # Две сбалансированные колонки
             hbox:
-                spacing 14
-                yalign 0.5
+                spacing 20
                 xfill True
 
-                text "🖥️" size 24 yalign 0.5
+                # --------------------------------------------------------------
+                # ЛЕВАЯ КОЛОНКА: Режим экрана + Скорость текста
+                # --------------------------------------------------------------
                 vbox:
-                    yalign 0.5
-                    text _("Настройки экрана и вывода текста:") size 17 bold True color "#ffffff"
-                    text _("Регулировка режима окна, скорости вывода реплик и параметров пропуска.") size 13 color "#aaaaaa"
+                    xsize 636
+                    spacing 16
 
-                frame:
-                    xalign 1.0
-                    yalign 0.5
-                    background None
-                    if cur_disp_mode == "fullscreen":
-                        frame:
-                            background Solid("#0284c7")
-                            padding (10, 5)
-                            text _("🖥️ ПОЛНЫЙ ЭКРАН") size 12 bold True color "#ffffff"
-                    elif cur_disp_mode == "borderless":
-                        frame:
-                            background Solid("#059669")
-                            padding (10, 5)
-                            text _("🔲 БЕЗ РАМОК") size 12 bold True color "#ffffff"
-                    else:
-                        frame:
-                            background Solid("#1e293b")
-                            padding (10, 5)
-                            text _("🪟 ОКОННЫЙ РЕЖИМ") size 12 bold True color "#38bdf8"
-
-        # Две колонки по 535px
-        hbox:
-            spacing 20
-            xalign 0.5
-
-            # ==================================================================
-            # ЛЕВАЯ КОЛОНКА: Режим экрана + Скорость текста (535px)
-            # ==================================================================
-            vbox:
-                xsize 535
-                spacing 10
-
-                # Карточка 1: Режим отображения экрана (3 ровные кнопки в ряд)
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("РЕЖИМ ЭКРАНА") size 15 bold True color "#00d4ff"
-                            text _("Формат окна игры") size 12 color "#888888" yalign 0.5
-
-                        hbox:
-                            spacing 8
-                            xalign 0.5
-
-                            button:
-                                xsize 158
-                                ysize 44
-                                style "settings_chip_btn"
-                                selected (cur_disp_mode == "window")
-                                action Function(set_game_display_mode, "window")
-                                hbox:
-                                    align (0.5, 0.5)
-                                    spacing 6
-                                    text "🪟" size 15 yalign 0.5
-                                    text _("Оконный"):
-                                        style "settings_chip_text"
-                                        size 13
-                                        color ("#39ff14" if cur_disp_mode == "window" else "#cbd5e1")
-
-                            button:
-                                xsize 158
-                                ysize 44
-                                style "settings_chip_btn"
-                                selected (cur_disp_mode == "borderless")
-                                action Function(set_game_display_mode, "borderless")
-                                hbox:
-                                    align (0.5, 0.5)
-                                    spacing 6
-                                    text "🔲" size 15 yalign 0.5
-                                    text _("Без рамок"):
-                                        style "settings_chip_text"
-                                        size 13
-                                        color ("#39ff14" if cur_disp_mode == "borderless" else "#cbd5e1")
-
-                            button:
-                                xsize 158
-                                ysize 44
-                                style "settings_chip_btn"
-                                selected (cur_disp_mode == "fullscreen")
-                                action Function(set_game_display_mode, "fullscreen")
-                                hbox:
-                                    align (0.5, 0.5)
-                                    spacing 6
-                                    text "🖥️" size 15 yalign 0.5
-                                    text _("Полный"):
-                                        style "settings_chip_text"
-                                        size 13
-                                        color ("#39ff14" if cur_disp_mode == "fullscreen" else "#cbd5e1")
-
-                # Карточка 2: Скорость диалогов и авточтение
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("СКОРОСТЬ ВЫВОДА ТЕКСТА") size 15 bold True color "#00d4ff"
-                            text _("Динамика диалогов") size 12 color "#888888" yalign 0.5
-
-                        # Скорость печати
+                    # Карточка 1: Режим окна
+                    frame:
+                        style "twilight_card"
                         vbox:
-                            spacing 2
+                            spacing 12
                             xfill True
+
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                text _("Скорость печати:") size 13 color "#dddddd"
-                                hbox:
-                                    xalign 1.0
-                                    spacing 8
-                                    text cps_text size 13 bold True color ("#39ff14" if cps_val == 0 else "#00d4ff")
-                                    button:
-                                        style "settings_mini_btn"
-                                        action Preference("text speed", 25)
-                                        tooltip _("Сбросить скорость текста к значению по умолчанию")
-                                        text "↺" style "settings_mini_btn_text"
+                                text _("Режим экрана") style "twilight_section_title"
+                                text _("Формат окна игры") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                            bar value Preference("text speed") style "settings_slider_bar"
+                            hbox:
+                                spacing 10
+                                xfill True
 
-                        # Время авточтения
+                                button:
+                                    xsize 190
+                                    ysize 50
+                                    style "twilight_chip_btn"
+                                    selected (cur_disp_mode == "window")
+                                    action Function(set_game_display_mode, "window")
+                                    text _("Оконный") style "twilight_chip_text"
+
+                                button:
+                                    xsize 190
+                                    ysize 50
+                                    style "twilight_chip_btn"
+                                    selected (cur_disp_mode == "borderless")
+                                    action Function(set_game_display_mode, "borderless")
+                                    text _("Без рамок") style "twilight_chip_text"
+
+                                button:
+                                    xsize 190
+                                    ysize 50
+                                    style "twilight_chip_btn"
+                                    selected (cur_disp_mode == "fullscreen")
+                                    action Function(set_game_display_mode, "fullscreen")
+                                    text _("Полный") style "twilight_chip_text"
+
+                    # Карточка 2: Скорость диалогов и предпросмотр
+                    frame:
+                        style "twilight_card"
                         vbox:
-                            spacing 2
+                            spacing 14
                             xfill True
+
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                text _("Задержка авточтения:") size 13 color "#dddddd"
-                                hbox:
-                                    xalign 1.0
-                                    spacing 8
-                                    text afm_text size 13 bold True color ("#888888" if afm_val == 0 else "#00d4ff")
-                                    button:
-                                        style "settings_mini_btn"
-                                        action Preference("auto-forward time", 15)
-                                        tooltip _("Сбросить задержку авточтения к значению по умолчанию")
-                                        text "↺" style "settings_mini_btn_text"
+                                text _("Вывод текста") style "twilight_section_title"
+                                text _("Динамика диалогов") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                            bar value Preference("auto-forward time") style "settings_slider_bar"
-
-                        # Живой интерактивный предпросмотр вывода текста
-                        frame:
-                            xfill True
-                            background Solid("#0d0d16")
-                            padding (10, 8)
+                            # Скорость печати
                             vbox:
-                                spacing 4
+                                spacing 6
+                                xfill True
                                 hbox:
                                     xfill True
                                     yalign 0.5
-                                    text _("ПРЕДПРОСМОТР ВЫВОДА РЕПЛИК:") size 10 bold True color "#64748b" yalign 0.5
+                                    text _("Скорость печати") font UI_FONT_MEDIUM size 19 color UI_TEXT_PRIMARY yalign 0.5
                                     hbox:
                                         xalign 1.0
-                                        spacing 8
-                                        if cps_val == 0:
-                                            text _("МГНОВЕННО") size 10 bold True color "#39ff14" yalign 0.5
-                                        else:
-                                            text f"{cps_val} зн/с" size 10 bold True color "#00d4ff" yalign 0.5
+                                        yalign 0.5
+                                        spacing 10
+                                        text cps_text font UI_FONT_BOLD size 19 color (UI_STATUS_OK if cps_val == 0 else UI_ACCENT_ICE) yalign 0.5
                                         button:
-                                            style "settings_mini_btn"
-                                            action Function(restart_text_preview)
-                                            tooltip _("Перезапустить анимацию вывода текста")
-                                            text _("↻ Тест") style "settings_mini_btn_text"
+                                            style "twilight_mini_btn"
+                                            xsize 38
+                                            ysize 34
+                                            padding (0, 0)
+                                            action Preference("text speed", 25)
+                                            tooltip _("Сбросить скорость текста (25 зн/с)")
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
 
-                                fixed:
+                                bar value Preference("text speed") style "twilight_slider_bar"
+
+                            # Время авточтения
+                            vbox:
+                                spacing 6
+                                xfill True
+                                hbox:
                                     xfill True
-                                    ysize 32
-                                    add DynamicDisplayable(text_preview_dynamic)
+                                    yalign 0.5
+                                    text _("Задержка авточтения") font UI_FONT_MEDIUM size 19 color UI_TEXT_PRIMARY yalign 0.5
+                                    hbox:
+                                        xalign 1.0
+                                        yalign 0.5
+                                        spacing 10
+                                        text afm_text font UI_FONT_BOLD size 19 color (UI_TEXT_MUTED if afm_val == 0 else UI_ACCENT_ICE) yalign 0.5
+                                        button:
+                                            style "twilight_mini_btn"
+                                            xsize 38
+                                            ysize 34
+                                            padding (0, 0)
+                                            action Preference("auto-forward time", 15)
+                                            tooltip _("Сбросить задержку авточтения (15 сек)")
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
 
-            # ==================================================================
-            # ПРАВАЯ КОЛОНКА: Пропуск + Специальные опции (535px)
-            # ==================================================================
-            vbox:
-                xsize 535
-                spacing 10
+                                bar value Preference("auto-forward time") style "twilight_slider_bar"
 
-                # Карточка 3: Параметры пропуска
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 6
-                        xfill True
+                            # Живой предпросмотр вывода текста
+                            frame:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 8
+                                    hbox:
+                                        xfill True
+                                        yalign 0.5
+                                        text _("Предпросмотр реплики") font UI_FONT_SEMIBOLD size 17 color UI_TEXT_MUTED yalign 0.5
+                                        button:
+                                            style "twilight_mini_btn"
+                                            xalign 1.0
+                                            padding (12, 5)
+                                            action Function(restart_text_preview)
+                                            tooltip _("Перезапустить анимацию печати")
+                                            hbox:
+                                                spacing 6
+                                                yalign 0.5
+                                                add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                                text _("Тест") style "twilight_mini_btn_text" size 17
 
-                        hbox:
+                                    fixed:
+                                        xfill True
+                                        ysize 56
+                                        add DynamicDisplayable(text_preview_dynamic)
+
+                # --------------------------------------------------------------
+                # ПРАВАЯ КОЛОНКА: Параметры пропуска
+                # --------------------------------------------------------------
+                vbox:
+                    xsize 636
+                    spacing 16
+
+                    frame:
+                        style "twilight_card"
+                        vbox:
+                            spacing 12
                             xfill True
-                            yalign 0.5
-                            text _("ПАРАМЕТРЫ ПРОПУСКА") size 15 bold True color "#00d4ff"
-                            text _("Быстрая перемотка") size 12 color "#888888" yalign 0.5
 
-                        button:
-                            xfill True
-                            ysize 36
-                            style "settings_chip_btn"
-                            action Preference("skip", "toggle")
-                            tooltip _("Позволяет пропускать новый, ещё не прочитанный текст.")
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                text _("⏩ Непрочитанный текст") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_sk_unseen = bool(getattr(_preferences, "skip_unseen", False))
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if is_sk_unseen else Solid("#222230"))
-                                    padding (8, 2)
-                                    text (_("✓ ВКЛ") if is_sk_unseen else _("✕ ВЫКЛ")) size 11 bold True color ("#000000" if is_sk_unseen else "#888888")
+                                text _("Параметры пропуска") style "twilight_section_title"
+                                text _("Быстрая перемотка") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                        button:
-                            xfill True
-                            ysize 36
-                            style "settings_chip_btn"
-                            action Preference("after choices", "toggle")
-                            tooltip _("Продолжать перемотку после совершения сюжетного выбора.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("🔀 После сюжетных выборов") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_sk_choices = bool(getattr(_preferences, "skip_after_choices", False))
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if is_sk_choices else Solid("#222230"))
-                                    padding (8, 2)
-                                    text (_("✓ ВКЛ") if is_sk_choices else _("✕ ВЫКЛ")) size 11 bold True color ("#000000" if is_sk_choices else "#888888")
+                            $ is_sk_unseen = bool(getattr(_preferences, "skip_unseen", False))
+                            use ui_toggle_row(
+                                _("Непрочитанный текст"),
+                                is_sk_unseen,
+                                Preference("skip", "toggle"),
+                                desc_text=_("Разрешить перематывать новые, ещё не виденные реплики."),
+                                tooltip_text=_("Позволяет пропускать новый, ещё не прочитанный текст.")
+                            )
 
-                        button:
-                            xfill True
-                            ysize 36
-                            style "settings_chip_btn"
-                            action InvertSelected(Preference("transitions", "toggle"))
-                            tooltip _("Пропускать анимации и графические переходы между сценами.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("⚡ Пропуск переходов") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_sk_trans = bool(getattr(_preferences, "transitions", 2) == 0)
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if is_sk_trans else Solid("#222230"))
-                                    padding (8, 2)
-                                    text (_("✓ ВКЛ") if is_sk_trans else _("✕ ВЫКЛ")) size 11 bold True color ("#000000" if is_sk_trans else "#888888")
+                            $ is_sk_choices = bool(getattr(_preferences, "skip_after_choices", False))
+                            use ui_toggle_row(
+                                _("После сюжетных выборов"),
+                                is_sk_choices,
+                                Preference("after choices", "toggle"),
+                                desc_text=_("Продолжать пропуск автоматически после выбора ответа."),
+                                tooltip_text=_("Продолжать перемотку после совершения сюжетного выбора.")
+                            )
 
-
+                            $ is_sk_trans = bool(getattr(_preferences, "transitions", 2) == 0)
+                            use ui_toggle_row(
+                                _("Пропуск переходов"),
+                                is_sk_trans,
+                                InvertSelected(Preference("transitions", "toggle")),
+                                desc_text=_("Мгновенно переключать сцены без анимаций растворения."),
+                                tooltip_text=_("Пропускать анимации и графические переходы между сценами.")
+                            )

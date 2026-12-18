@@ -1,7 +1,6 @@
 init offset = 1 # Force this to load after standard screens
 
 # Переопределяем экран, вызываемый по ESC (game_menu)
-# Обычно это "save", но мы меняем на наше новое "pause_menu"
 define _game_menu_screen = "pause_menu"
 
 # =============================================================================
@@ -91,157 +90,129 @@ transform vhs_tape_glitch_tf:
     function vhs_tape_func()
 
 
-# =============================================================================
-# Анимации элементов экрана паузы
-# =============================================================================
-
 transform pause_backdrop_fade:
     alpha 0.0
-    easein 0.25 alpha 1.0
-
-transform pause_card_entrance:
-    alpha 0.0 zoom 0.95
-    easein 0.22 alpha 1.0 zoom 1.0
-
-transform pause_badge_pulse:
-    alpha 0.4
-    ease 0.8 alpha 1.0
-    ease 0.8 alpha 0.4
-    repeat
+    easein 0.22 alpha 1.0
 
 
 # =============================================================================
-# Стили элементов интерфейса паузы
-# =============================================================================
-
-style pause_frame is frame:
-    background Solid("#070d1cf2")
-    xalign 0.5
-    yalign 0.5
-    xsize 480
-    padding (32, 28)
-
-style pause_action_button is button:
-    xfill True
-    ysize 46
-    xalign 0.5
-    yalign 0.5
-    background Solid("#0f172a99")
-    hover_background Solid("#1e293bcc")
-    padding (20, 8)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style pause_action_button_text is button_text:
-    size 16
-    color "#cbd5e1"
-    hover_color "#38bdf8"
-    bold True
-    xalign 0.5
-    yalign 0.5
-
-
-# =============================================================================
-# Экран паузы (ESC во время игры)
+# Экран паузы (ESC во время игры) — Выезжающий левый сайдбар поверх VHS-глитча
 # =============================================================================
 
 screen pause_menu():
     tag menu
     modal True
 
-    # Воспроизведение звука колокола паузы и учёт достижения
     on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
     on "replace" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
 
-    # Горячая клавиша ESC для снятия паузы
     key "game_menu" action Return()
 
     # 1. Захваченный кадр игры со срывом кассетного видео (VHS Tape Glitch)
-    add FileCurrentScreenshot(empty=Solid("#070d1a")):
+    add FileCurrentScreenshot(empty=Solid("#071022")):
         xsize config.screen_width
         ysize config.screen_height
         if not getattr(persistent, "disable_gpu_animations", False):
             at vhs_tape_glitch_tf
 
-    # 2. Мягкое полупрозрачное затемнение поверх рвущегося кадра для читаемости меню
-    add Solid("#03071288") at pause_backdrop_fade
+    # 2. Мягкое сумеречное затемнение поверх VHS-кадра
+    add Solid("#060e1f88") at pause_backdrop_fade
 
-    # 3. Верхняя статусная панель HUD
-    frame:
-        align (0.5, 0.0)
-        xfill True
-        ysize 36
-        padding (30, 0)
-        background Solid("#020617ea")
-        hbox:
-            xfill True
+    # 3. Клик по свободной правой части экрана снимает паузу
+    button:
+        xpos 480
+        ypos 0
+        xsize 1440
+        ysize 1080
+        background None
+        hover_background None
+        action Return()
+
+    # 4. Выезжающая слева сумеречная панель (единая грамматика с Главным меню)
+    fixed:
+        xpos 0
+        ypos 0
+        xsize 680
+        ysize 1080
+        at (twilight_drawer_left_in if not getattr(persistent, "disable_gpu_animations", False) else None)
+
+        # Плавная сумеречная вуаль
+        add "gui/theme/sidebar_veil.png":
+            xsize 680
+            ysize 1080
+
+        # Угловые гортензии сверху слева
+        add "gui/theme/hydrangea_corner_tl.png":
+            xpos -18
+            ypos -18
+            xysize (200, 200)
+            fit "contain"
+            alpha 0.85
+
+        # Тонкая вертикальная ледяная линия
+        add "gui/theme/sidebar_vline.png":
+            xpos 468
             yalign 0.5
+            xsize 4
+            ysize 960
 
-    # 4. Нижняя информационная плашка
-    frame:
-        align (0.5, 1.0)
-        xfill True
-        ysize 34
-        padding (30, 0)
-        background Solid("#020617ea")
-        hbox:
-            xfill True
-            yalign 0.5
-            text _("SEMITONE RESONANCE") substitute False size 11 color "#64748b" yalign 0.5
-            hbox:
-                xalign 1.0
-                yalign 0.5
-                text _("") size 11 bold True color "#475569" yalign 0.5
-
-    # 5. Центральная модальная панель управления
-    frame:
-        style "pause_frame"
-        at (pause_card_entrance if not getattr(persistent, "disable_gpu_animations", False) else None)
-
+        # Заголовок паузы и декоративный цветочный разделитель
         vbox:
-            spacing 12
-            xfill True
+            xpos 56
+            ypos 128
+            xsize 370
+            spacing 8
 
-            # Заголовок с неоновой иконкой
-            vbox:
-                xalign 0.5
-                spacing 2
-                hbox:
-                    xalign 0.5
-                    spacing 10
-                    text "⏸" size 26 bold True color "#38bdf8" yalign 0.5
-                    text _("ПАУЗА") size 24 bold True color "#f8fafc" yalign 0.5
-                text _("[[ESC] - ВОЗОБНОВИТЬ ИГРУ") size 11 bold True color "#64748b" xalign 0.5
+            text _("ПАУЗА"):
+                font UI_FONT_DISPLAY_BOLD
+                size 46
+                color UI_TEXT_PRIMARY
+                outlines [ (2, "#050b18dd", 0, 2) ]
 
-            # Разделитель
-            frame:
-                xfill True
-                ysize 1
-                background Solid("#38bdf833")
+            text _("ESC — вернуться в игру"):
+                font UI_FONT_MEDIUM
+                size 18
+                color UI_TEXT_MUTED
 
-            null height 4
+            null height 8
 
-            # Меню действий
-            textbutton _("▶  Продолжить"):
-                action Return()
-                style "pause_action_button"
+            add "gui/theme/hydrangea_divider_crest.png":
+                xsize 260
+                fit "contain"
+                xalign 0.0
 
-            textbutton _("💾  Сохранить"):
-                action ShowMenu("save")
-                style "pause_action_button"
+        # Пункты меню паузы с крутящимся цветком гортензии (AoCF)
+        vbox:
+            xpos 36
+            ypos 330
+            xsize 404
+            spacing 10
 
-            textbutton _("📂  Загрузить"):
-                action ShowMenu("load")
-                style "pause_action_button"
+            use hydrangea_nav_item(_("Продолжить"), Return(), is_primary=True)
+            use hydrangea_nav_item(_("Сохранить"), ShowMenu("save"))
+            use hydrangea_nav_item(_("Загрузить"), ShowMenu("load"))
+            use hydrangea_nav_item(_("История"), ShowMenu("history"))
+            use hydrangea_nav_item(_("Настройки"), ShowMenu("settings_menu"))
+            use hydrangea_nav_item(_("Управление"), ShowMenu("help"))
 
-            textbutton _("⚙️  Настройки"):
-                action ShowMenu("settings_menu")
-                style "pause_action_button"
+            null height 10
 
-            textbutton _("🌸  Главное меню"):
-                action MainMenu()
-                style "pause_action_button"
+            add "gui/theme/divider_line.png":
+                xsize 280
+                ysize 2
+                xoffset 22
+                alpha 0.55
 
-            textbutton _("🚪  Выход"):
-                action Quit()
-                style "pause_action_button"
+            null height 8
+
+            use hydrangea_nav_item(_("Главное меню"), MainMenu())
+            use hydrangea_nav_item(_("Выход"), Quit(confirm=True))
+
+        # Подпись внизу сайдбара
+        text "SEMITONE RESONANCE":
+            substitute False
+            xpos 56
+            ypos 1030
+            font UI_FONT_MEDIUM
+            size 15
+            color "#8aa8ce99"

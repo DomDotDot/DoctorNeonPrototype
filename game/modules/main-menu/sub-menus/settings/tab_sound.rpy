@@ -1,5 +1,5 @@
 ################################################################################
-## Раздел 2: Звук (Audio Settings) - С Мастером, UI-звуками и музыкой меню
+## Раздел 2: Звук (Audio Settings) — «Сумеречная гортензия»
 ################################################################################
 
 screen settings_tab_sound():
@@ -20,425 +20,339 @@ screen settings_tab_sound():
         draggable True
         scrollbars "vertical"
         xfill True
-        ysize 570
+        yfill True
+        side_spacing 14
 
         vbox:
-            spacing 10
+            spacing 16
             xfill True
 
-            # Информационная плашка сверху
+            # Верхняя информационная плашка
             frame:
-                xfill True
-                padding (16, 10)
-                background Solid("#181824cc")
+                style "twilight_card"
+                padding (22, 14)
 
                 hbox:
-                    spacing 14
+                    spacing 16
                     yalign 0.5
                     xfill True
 
-                    text "🔊" size 24 yalign 0.5
+                    add "gui/icons/ic_sound.png" at ui_icon_tf(28, UI_ACCENT_ICE)
                     vbox:
                         yalign 0.5
-                        text _("Аудиосистема и баланс громкости:") size 17 bold True color "#ffffff"
-                        text _("Индивидуальная калибровка каналов музыки, спецэффектов, интерфейса, окружения и озвучки.") size 13 color "#aaaaaa"
+                        spacing 2
+                        text _("Аудиосистема и баланс громкости") style "twilight_card_title" size 22
+                        text _("Точная настройка музыки, эффектов, интерфейса, окружения и озвучки.") style "twilight_card_desc"
 
                     frame:
                         xalign 1.0
                         yalign 0.5
-                        background None
-                        if is_all_muted:
-                            frame:
-                                background Solid("#dc2626")
-                                padding (10, 5)
-                                text _("🔇 ЗВУК ОТКЛЮЧЕН") size 12 bold True color "#ffffff"
-                        else:
-                            frame:
-                                background Solid("#16a34a")
-                                padding (10, 5)
-                                text _("🔊 АУДИО АКТИВНО") size 12 bold True color "#ffffff"
+                        background (Solid(UI_STATUS_DANGER_BG) if is_all_muted else Solid(UI_STATUS_OK_BG))
+                        padding (14, 6)
+                        text (_("Звук отключён") if is_all_muted else _("Аудио активно")):
+                            font UI_FONT_BOLD
+                            size 17
+                            color (UI_STATUS_DANGER if is_all_muted else UI_STATUS_OK)
 
-            # Сетка микшера: 2 колонки по 535px
+            # Микшер: 2 ровные колонки
             hbox:
                 spacing 20
-                xalign 0.5
+                xfill True
 
                 # --------------------------------------------------------------
-                # ЛЕВАЯ КОЛОНКА (535px): Мастер, Музыка, SFX
+                # ЛЕВАЯ КОЛОНКА: Мастер, Музыка, SFX
                 # --------------------------------------------------------------
                 vbox:
-                    xsize 535
-                    spacing 10
+                    xsize 636
+                    spacing 14
 
-                    # Канал 0: Мастер-громкость
+                    # Мастер-громкость
                     frame:
-                        style "settings_card"
+                        style "twilight_card"
                         vbox:
-                            spacing 6
+                            spacing 10
                             xfill True
 
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                hbox:
-                                    spacing 8
-                                    yalign 0.5
-                                    text "🎛️" size 18 yalign 0.5
-                                    vbox:
-                                        text _("Мастер-громкость (Основная)") size 15 bold True color "#ffffff"
-                                        text _("Общий уровень всех аудиосистем") size 11 color "#888888"
+                                vbox:
+                                    text _("Общая громкость") style "twilight_card_title"
+                                    text _("Основной уровень всех каналов") style "twilight_hint_text"
+                                text f"{main_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                hbox:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    spacing 8
-                                    text f"{main_vol}%" size 15 bold True color "#38bdf8" yalign 0.5
-
-                            bar value Preference("main volume") style "settings_slider_bar"
+                            bar value Preference("main volume") style "twilight_slider_bar"
 
                             hbox:
                                 xalign 1.0
-                                spacing 8
+                                spacing 10
                                 button:
-                                    style "settings_mini_btn"
+                                    style "twilight_mini_btn"
                                     action Preference("main volume", 1.0)
                                     tooltip _("Вернуть общую громкость на 100%")
-                                    text _("↺ 100%") style "settings_mini_btn_text"
+                                    hbox:
+                                        spacing 6
+                                        yalign 0.5
+                                        add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                        text _("100%") style "twilight_mini_btn_text"
 
                                 button:
-                                    style "settings_mini_btn"
+                                    style "twilight_mini_btn"
                                     action Preference("all mute", "toggle")
-                                    tooltip _("Заглушить все звуки / Возобновить")
-                                    text (_("🔇 Без звука") if is_all_muted else _("🔊 Заглушить всё")) style "settings_mini_btn_text"
+                                    tooltip _("Заглушить или включить все звуки")
+                                    text (_("Включить звук") if is_all_muted else _("Заглушить всё")) style "twilight_mini_btn_text"
 
-                    # Канал 1: Музыка
+                    # Музыка
                     if config.has_music:
                         frame:
-                            style "settings_card"
+                            style "twilight_card"
                             vbox:
-                                spacing 6
+                                spacing 10
                                 xfill True
 
                                 hbox:
                                     xfill True
                                     yalign 0.5
-                                    hbox:
-                                        spacing 8
-                                        yalign 0.5
-                                        text "🎵" size 18 yalign 0.5
-                                        vbox:
-                                            text _("Музыка") size 15 bold True color "#ffffff"
-                                            text _("Саундтрек и фоновые композиции") size 11 color "#888888"
+                                    vbox:
+                                        text _("Музыка") style "twilight_card_title"
+                                        text _("Саундтрек и фоновые композиции") style "twilight_hint_text"
+                                    text f"{mus_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                    hbox:
-                                        xalign 1.0
-                                        yalign 0.5
-                                        spacing 8
-                                        text f"{mus_vol}%" size 15 bold True color "#00d4ff" yalign 0.5
-
-                                bar value Preference("music volume") style "settings_slider_bar"
+                                bar value Preference("music volume") style "twilight_slider_bar"
 
                                 hbox:
                                     xalign 1.0
-                                    spacing 8
+                                    spacing 10
                                     button:
-                                        style "settings_mini_btn"
+                                        style "twilight_mini_btn"
                                         action Preference("music volume", 1.0)
-                                        tooltip _("Вернуть громкость музыки на 100%")
-                                        text _("↺ Сброс") style "settings_mini_btn_text"
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                            text _("Сброс") style "twilight_mini_btn_text"
 
                                     $ cur_sample_music = get_music_sample()
                                     button:
-                                        style "settings_mini_btn"
+                                        style "twilight_mini_btn"
                                         action Play("music", cur_sample_music)
-                                        tooltip _("Воспроизвести образец музыки")
-                                        text _("▶ Тест") style "settings_mini_btn_text"
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                            text _("Тест") style "twilight_mini_btn_text"
 
                                     if cur_track_filename:
                                         button:
-                                            style "settings_mini_btn"
+                                            style "twilight_mini_btn"
                                             action Stop("music", fadeout=0.5)
-                                            tooltip _("Остановить воспроизведение музыки")
-                                            text _("⏹ Стоп") style "settings_mini_btn_text"
+                                            hbox:
+                                                spacing 6
+                                                yalign 0.5
+                                                add "gui/icons/ic_stop.png" at ui_icon_interactive(15)
+                                                text _("Стоп") style "twilight_mini_btn_text"
 
-                    # Канал 2: Звуковые эффекты (SFX)
+                    # Звуковые эффекты (SFX)
                     if config.has_sound:
                         frame:
-                            style "settings_card"
+                            style "twilight_card"
                             vbox:
-                                spacing 6
+                                spacing 10
                                 xfill True
 
                                 hbox:
                                     xfill True
                                     yalign 0.5
-                                    hbox:
-                                        spacing 8
-                                        yalign 0.5
-                                        text "💥" size 18 yalign 0.5
-                                        vbox:
-                                            text _("Звуковые эффекты (SFX)") size 15 bold True color "#ffffff"
-                                            text _("Шаги, выстрелы, окружение, удары") size 11 color "#888888"
+                                    vbox:
+                                        text _("Звуковые эффекты (SFX)") style "twilight_card_title"
+                                        text _("Шаги, взаимодействия и эффекты сцен") style "twilight_hint_text"
+                                    text f"{sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                    hbox:
-                                        xalign 1.0
-                                        yalign 0.5
-                                        spacing 8
-                                        text f"{sfx_vol}%" size 15 bold True color "#00d4ff" yalign 0.5
-
-                                bar value Preference("sound volume") style "settings_slider_bar"
+                                bar value Preference("sound volume") style "twilight_slider_bar"
 
                                 hbox:
                                     xalign 1.0
-                                    spacing 8
+                                    spacing 10
                                     button:
-                                        style "settings_mini_btn"
+                                        style "twilight_mini_btn"
                                         action Preference("sound volume", 1.0)
-                                        tooltip _("Вернуть громкость эффектов на 100%")
-                                        text _("↺ Сброс") style "settings_mini_btn_text"
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                            text _("Сброс") style "twilight_mini_btn_text"
 
                                     $ sfx_sample = get_sound_sample()
                                     button:
-                                        style "settings_mini_btn"
+                                        style "twilight_mini_btn"
                                         action Play("sound", sfx_sample)
-                                        tooltip _("Воспроизвести тестовый звуковой эффект")
-                                        text _("▶ Тест SFX") style "settings_mini_btn_text"
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                            text _("Тест") style "twilight_mini_btn_text"
 
                 # --------------------------------------------------------------
-                # ПРАВАЯ КОЛОНКА (535px): Звуки интерфейса, Эмбиент, Голос
+                # ПРАВАЯ КОЛОНКА: Интерфейс, Эмбиент, Голос
                 # --------------------------------------------------------------
                 vbox:
-                    xsize 535
-                    spacing 10
+                    xsize 636
+                    spacing 14
 
-                    # Канал 3: Звуки интерфейса (menu_sfx)
+                    # Звуки интерфейса
                     frame:
-                        style "settings_card"
+                        style "twilight_card"
                         vbox:
-                            spacing 6
+                            spacing 10
                             xfill True
 
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                hbox:
-                                    spacing 8
-                                    yalign 0.5
-                                    text "🔔" size 18 yalign 0.5
-                                    vbox:
-                                        text _("Звуки интерфейса (UI)") size 15 bold True color "#ffffff"
-                                        text _("Наведение курсора, клики, переходы") size 11 color "#888888"
+                                vbox:
+                                    text _("Звуки интерфейса (UI)") style "twilight_card_title"
+                                    text _("Наведение, клики и переходы меню") style "twilight_hint_text"
+                                text f"{menu_sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                hbox:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    spacing 8
-                                    text f"{menu_sfx_vol}%" size 15 bold True color "#00d4ff" yalign 0.5
-
-                            bar value Preference("menu_sfx volume") style "settings_slider_bar"
+                            bar value Preference("menu_sfx volume") style "twilight_slider_bar"
 
                             hbox:
                                 xalign 1.0
-                                spacing 8
+                                spacing 10
                                 button:
-                                    style "settings_mini_btn"
+                                    style "twilight_mini_btn"
                                     action Preference("menu_sfx volume", 1.0)
-                                    tooltip _("Вернуть громкость интерфейса на 100%")
-                                    text _("↺ Сброс") style "settings_mini_btn_text"
+                                    hbox:
+                                        spacing 6
+                                        yalign 0.5
+                                        add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                        text _("Сброс") style "twilight_mini_btn_text"
 
                                 button:
-                                    style "settings_mini_btn"
+                                    style "twilight_mini_btn"
                                     action Play("menu_sfx", "audio/sfx/button-click.opus")
-                                    tooltip _("Протестировать звук нажатия кнопки")
-                                    text _("▶ Тест клика") style "settings_mini_btn_text"
+                                    hbox:
+                                        spacing 6
+                                        yalign 0.5
+                                        add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                        text _("Тест клика") style "twilight_mini_btn_text"
 
-                    # Канал 4: Фоновый эмбиент
+                    # Фоновый эмбиент
                     frame:
-                        style "settings_card"
+                        style "twilight_card"
                         vbox:
-                            spacing 6
+                            spacing 10
                             xfill True
 
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                hbox:
-                                    spacing 8
-                                    yalign 0.5
-                                    text "🍃" size 18 yalign 0.5
-                                    vbox:
-                                        text _("Фоновый эмбиент") size 15 bold True color "#ffffff"
-                                        text _("Атмосфера города, дождь, ветер, гул") size 11 color "#888888"
+                                vbox:
+                                    text _("Фоновый эмбиент") style "twilight_card_title"
+                                    text _("Дождь, ветер, шум города и атмосфера") style "twilight_hint_text"
+                                text f"{amb_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                hbox:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    spacing 8
-                                    text f"{amb_vol}%" size 15 bold True color "#00d4ff" yalign 0.5
-
-                            bar value Preference("ambient volume") style "settings_slider_bar"
+                            bar value Preference("ambient volume") style "twilight_slider_bar"
 
                             hbox:
                                 xalign 1.0
-                                spacing 8
+                                spacing 10
                                 button:
-                                    style "settings_mini_btn"
+                                    style "twilight_mini_btn"
                                     action Preference("ambient volume", 1.0)
-                                    tooltip _("Вернуть громкость эмбиента на 100%")
-                                    text _("↺ Сброс") style "settings_mini_btn_text"
+                                    hbox:
+                                        spacing 6
+                                        yalign 0.5
+                                        add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                        text _("Сброс") style "twilight_mini_btn_text"
 
-                    # Канал 5: Голос и озвучка
+                    # Голос и озвучка
                     if config.has_voice:
                         frame:
-                            style "settings_card"
+                            style "twilight_card"
                             vbox:
-                                spacing 6
+                                spacing 10
                                 xfill True
 
                                 hbox:
                                     xfill True
                                     yalign 0.5
-                                    hbox:
-                                        spacing 8
-                                        yalign 0.5
-                                        text "🎙️" size 18 yalign 0.5
-                                        vbox:
-                                            text _("Голос и озвучка") size 15 bold True color "#ffffff"
-                                            text _("Реплики и озвучка персонажей") size 11 color "#888888"
+                                    vbox:
+                                        text _("Голос и озвучка") style "twilight_card_title"
+                                        text _("Реплики персонажей") style "twilight_hint_text"
+                                    text f"{voi_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                    hbox:
-                                        xalign 1.0
-                                        yalign 0.5
-                                        spacing 8
-                                        text f"{voi_vol}%" size 15 bold True color "#00d4ff" yalign 0.5
-
-                                bar value Preference("voice volume") style "settings_slider_bar"
+                                bar value Preference("voice volume") style "twilight_slider_bar"
 
                                 hbox:
                                     xalign 1.0
-                                    spacing 8
+                                    spacing 10
                                     button:
-                                        style "settings_mini_btn"
+                                        style "twilight_mini_btn"
                                         action Preference("voice volume", 1.0)
-                                        tooltip _("Вернуть громкость голоса на 100%")
-                                        text _("↺ Сброс") style "settings_mini_btn_text"
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                            text _("Сброс") style "twilight_mini_btn_text"
 
                                     $ cur_voice_sample = get_voice_sample()
                                     if cur_voice_sample:
                                         button:
-                                            style "settings_mini_btn"
+                                            style "twilight_mini_btn"
                                             action Play("voice", cur_voice_sample)
-                                            tooltip _("Воспроизвести образец голоса")
-                                            text _("▶ Тест") style "settings_mini_btn_text"
+                                            hbox:
+                                                spacing 6
+                                                yalign 0.5
+                                                add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                                text _("Тест") style "twilight_mini_btn_text"
 
-            # ------------------------------------------------------------------
-            # Нижний ряд: Музыка главного меню + Мастер сброс (535px x 2)
-            # ------------------------------------------------------------------
+            # Нижний ряд: Музыка главного меню + Общий сброс
             hbox:
                 spacing 20
-                xalign 0.5
+                xfill True
 
-                # Карточка 7: Музыка главного меню и текущий трек
                 frame:
-                    style "settings_card"
-                    xsize 535
+                    style "twilight_card"
+                    xsize 636
                     vbox:
-                        spacing 6
+                        spacing 12
                         xfill True
 
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("МУЗЫКА ГЛАВНОГО МЕНЮ") size 14 bold True color "#00d4ff"
-                            if menu_music_on:
-                                text _("● Музыка включена") size 11 bold True color "#39ff14" yalign 0.5
-                            else:
-                                text _("○ Музыка отключена") size 11 color "#ef4444" yalign 0.5
+                        text _("Музыка главного меню") style "twilight_section_title"
 
-                        button:
-                            xfill True
-                            ysize 36
-                            style "settings_chip_btn"
-                            selected menu_music_on
-                            action Function(toggle_main_menu_music)
-                            tooltip _("Включает или отключает воспроизведение музыки на экранах главного меню.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                hbox:
-                                    spacing 6
-                                    yalign 0.5
-                                    text "🏛️" size 14 yalign 0.5
-                                    text _("Музыка в главном меню:"):
-                                        style "settings_chip_text"
-                                        size 12
-                                        color ("#39ff14" if menu_music_on else "#cbd5e1")
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if menu_music_on else Solid("#222230"))
-                                    padding (8, 2)
-                                    text (_("✓ ВКЛЮЧЕНА") if menu_music_on else _("✕ ОТКЛЮЧЕНА")):
-                                        size 10
-                                        bold True
-                                        color ("#000000" if menu_music_on else "#94a3b8")
+                        use ui_toggle_row(
+                            _("Воспроизводить тему меню"),
+                            menu_music_on,
+                            Function(toggle_main_menu_music),
+                            tooltip_text=_("Включает или отключает музыку на экранах главного меню.")
+                        )
 
-                        # Текущий трек
                         frame:
+                            style "twilight_inset_frame"
                             xfill True
-                            background Solid("#0d0d16")
-                            padding (8, 6)
                             vbox:
-                                spacing 2
-                                hbox:
-                                    xfill True
-                                    yalign 0.5
-                                    text _("СЕЙЧАС ИГРАЕТ:") size 10 bold True color "#64748b" yalign 0.5
-                                    if cur_track_filename:
-                                        text _("МУЗЫКАЛЬНЫЙ ТРЕК") size 10 bold True color "#00d4ff" yalign 0.5
-                                    else:
-                                        text _("ТИШИНА") size 10 bold True color "#64748b" yalign 0.5
+                                spacing 4
+                                text _("Сейчас играет:") font UI_FONT_MEDIUM size 17 color UI_TEXT_MUTED
+                                if cur_track_filename:
+                                    text cur_track_filename font UI_FONT_SEMIBOLD size 19 color UI_ACCENT_ICE
+                                else:
+                                    text _("Фоновая музыка не воспроизводится") font UI_FONT_BODY size 18 color UI_TEXT_MUTED
 
-                                hbox:
-                                    spacing 6
-                                    yalign 0.5
-                                    text ("🎶" if cur_track_filename else "⏹️") size 12 yalign 0.5
-                                    if cur_track_filename:
-                                        text cur_track_filename:
-                                            size 11
-                                            bold True
-                                            color "#38bdf8"
-                                            yalign 0.5
-                                    else:
-                                        text _("Фоновая музыка не воспроизводится"):
-                                            size 11
-                                            color "#64748b"
-                                            yalign 0.5
-
-                                if cur_track_path:
-                                    text cur_track_path size 9 color "#475569"
-
-                # Карточка 8: Мастер-сброс всех каналов микшера
                 frame:
-                    style "settings_card"
-                    xsize 535
+                    style "twilight_card"
+                    xsize 636
                     vbox:
-                        spacing 8
+                        spacing 14
                         xfill True
 
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("ОБЩИЙ РЕЖИМ АУДИО") size 14 bold True color "#00d4ff"
-                            if is_all_muted:
-                                text _("● Без звука") size 11 bold True color "#ef4444" yalign 0.5
-                            else:
-                                text _("● Звук активен") size 11 bold True color "#39ff14" yalign 0.5
+                        text _("Сброс микшера") style "twilight_section_title"
+                        text _("Вернуть все 6 каналов (Мастер, Музыка, SFX, UI, Эмбиент, Голос) к 100%.") style "twilight_card_desc"
 
                         button:
                             xfill True
-                            ysize 36
-                            style "settings_mini_btn"
+                            ysize 48
+                            style "twilight_mini_btn"
                             action [
                                 Preference("main volume", 1.0),
                                 Preference("music volume", 1.0),
@@ -447,17 +361,8 @@ screen settings_tab_sound():
                                 Preference("voice volume", 1.0),
                                 Preference("menu_sfx volume", 1.0)
                             ]
-                            tooltip _("Сбросить все 6 каналов микшера на 100% громкости")
                             hbox:
                                 align (0.5, 0.5)
-                                spacing 8
-                                text "↺" style "settings_mini_btn_text" size 13 yalign 0.5
-                                text _("Сбросить все каналы микшера на 100%") style "settings_mini_btn_text" size 12 yalign 0.5
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("Статус звуковой подсистемы:") size 10 color "#64748b"
-                            text _("OK • 6 каналов (Мастер, Музыка, SFX, UI, Эмбиент, Голос)") size 10 bold True color "#39ff14" xalign 1.0
-
-
+                                spacing 10
+                                add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
+                                text _("Сбросить все каналы на 100%") style "twilight_mini_btn_text" size 19

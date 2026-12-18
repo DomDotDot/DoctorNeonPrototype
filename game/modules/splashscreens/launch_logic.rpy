@@ -33,14 +33,16 @@ transform splash_studio_fade:
 
 
 # ------------------------------------------------------------------------------
-# 2. Трансформация логотипа игры (Расширение по центру -> Скольжение наверх)
+# 2. Трансформация логотипа игры (Расширение по центру -> Скольжение в левый сайдбар)
 # ------------------------------------------------------------------------------
 transform splash_logo_full:
-    xalign 0.5
+    xpos 0.5
+    xanchor 0.5
     ypos 0.5
     yanchor 0.5
     alpha 0.0
     zoom 0.94
+    subpixel True
     # Фаза 1: Плавное проявление и медленное кинематографичное расширение
     parallel:
         easein 0.8 alpha 1.0
@@ -48,17 +50,19 @@ transform splash_logo_full:
         ease 2.2 zoom 1.0
     # Фаза 2: Пауза после завершения полосы загрузки
     pause 0.2
-    # Фаза 3: Плавное скольжение наверх к позиции логотипа в главном меню (ypos 25, yanchor 0.0)
-    easein_cubic 0.85 ypos 25 yanchor 0.0
+    # Фаза 3: Плавный перелёт ровно в позицию логотипа левого сайдбара (xpos 235, ypos 38, zoom 0.68)
+    easein_cubic 0.85 xpos 235 xanchor 0.5 ypos 38 yanchor 0.0 zoom 0.68
 
 
 # Фиксированное положение логотипа на позиции главного меню
 transform splash_logo_fixed_top:
-    xalign 0.5
-    ypos 25
+    xpos 235
+    xanchor 0.5
+    ypos 38
     yanchor 0.0
     alpha 1.0
-    zoom 1.0
+    zoom 0.68
+    subpixel True
 
 
 # ------------------------------------------------------------------------------
@@ -74,8 +78,8 @@ init python:
         elif t < 1.6:
             msg = "VERIFYING DLC INTEGRITY & SHADERS • 88%"
         else:
-            msg = "SYSTEM INITIALIZED // READY 100%"
-        return Text(msg, substitute=False, size=11, bold=True, color="#94a3b8", font=gui.text_font), 0.05
+            msg = "RESONANCE READY • 100%"
+        return Text(msg, substitute=False, size=18, font=UI_FONT_MEDIUM, color=UI_TEXT_SECONDARY), 0.05
 
 transform splash_loader_container:
     alpha 0.0
@@ -87,10 +91,10 @@ transform splash_loader_container:
 transform splash_bar_progress:
     xsize 0
     pause 0.2
-    easein 0.5 xsize 120
-    ease 0.6 xsize 270
-    ease 0.4 xsize 380
-    easeout 0.3 xsize 440
+    easein 0.5 xsize 140
+    ease 0.6 xsize 310
+    ease 0.4 xsize 440
+    easeout 0.3 xsize 500
 
 screen splash_loader():
     zorder 105
@@ -99,25 +103,24 @@ screen splash_loader():
         align (0.5, 0.88)
         vbox:
             align (0.5, 0.5)
-            spacing 6
+            spacing 10
 
-            # Кибер-строка статуса
             hbox:
                 align (0.5, 0.5)
                 spacing 10
-                text "SYS.INIT //" size 11 bold True color "#00d4ff" font gui.text_font
+                text "INIT //" size 18 font UI_FONT_BOLD color UI_ACCENT_ICE
                 add DynamicDisplayable(loader_status)
 
-            # Тонкая неоновая полоска прогресса
+            # Тонкая ледяно-голубая полоска прогресса
             frame:
-                background Solid("#111827")
-                xsize 440
-                ysize 3
+                background Solid("#0c1830")
+                xsize 500
+                ysize 4
                 padding (0, 0)
-                
+
                 frame at splash_bar_progress:
-                    background Solid("#00d4ff")
-                    ysize 3
+                    background Solid(UI_ACCENT_ICE)
+                    ysize 4
 
 
 # ------------------------------------------------------------------------------

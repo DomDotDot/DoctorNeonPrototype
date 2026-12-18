@@ -1,5 +1,5 @@
 # ==============================================================================
-# Экран дисклеймера об использовании нейросетей (Cyber-Glassmorphism Redesign)
+# Экран дисклеймера об использовании нейросетей — «Сумеречная гортензия»
 # ==============================================================================
 
 init python:
@@ -20,82 +20,73 @@ screen ai_disclaimer():
     modal True
     zorder 100
 
-    if main_menu:
-        use main_menu_background
-        add Solid("#000000cc")
-    else:
-        add Solid("#000000eb")
+    use ui_menu_backdrop(dim_alpha=0.72)
 
-    frame:
-        style "modern_panel_wide"
-        xsize 1240
-        padding (35, 20)
-        background Solid("#0e131ff2")
-        xalign 0.5
-        yalign 0.5
+    fixed:
+        align (0.5, 0.5)
+        xsize 1340
+        ysize 930
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            spacing 10
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 28)
 
-            # ------------------------------------------------------------------
-            # 1. Верхний информационный баннер со статусом ИИ
-            # ------------------------------------------------------------------
-            frame:
+            vbox:
+                spacing 14
                 xfill True
-                padding (16, 10)
-                background Solid("#181824cc")
+                yfill True
 
-                hbox:
-                    spacing 15
-                    yalign 0.5
-                    xfill True
+                # 1. Верхний баннер
+                frame:
+                    style "twilight_card"
+                    padding (22, 14)
 
-                    text "🤖" size 28 yalign 0.5
-                    vbox:
+                    hbox:
+                        spacing 16
                         yalign 0.5
-                        spacing 2
-                        text _("ИСПОЛЬЗОВАНИЕ НЕЙРОСЕТЕЙ И АВТОРСКИЙ КОНТЕНТ") size 18 bold True color "#00d4ff"
-                        text _("Информация об авторстве сценария, визуальных технологиях и лицензиях.") size 13 color "#94a3b8"
-
-                    frame:
-                        xalign 1.0
-                        yalign 0.5
-                        background None
-                        if persistent.ai_sensitive_mode:
-                            frame:
-                                background Solid("#39ff14")
-                                padding (12, 6)
-                                text _("🤖 ИИ-ЧУВСТВИТЕЛЬНОСТЬ: ВКЛ") size 12 bold True color "#000000"
-                        else:
-                            frame:
-                                background Solid("#0284c7")
-                                padding (12, 6)
-                                text _("🎨 ИИ-ГРАФИКА: АКТИВНА") size 12 bold True color "#ffffff"
-
-            # ------------------------------------------------------------------
-            # 2. Карточка с текстом обращения автора
-            # ------------------------------------------------------------------
-            frame:
-                style "settings_card"
-                background Solid("#141420cc")
-                padding (18, 12)
-                xfill True
-
-                viewport:
-                    scrollbars "vertical"
-                    mousewheel True
-                    draggable True
-                    xfill True
-                    ysize 190
-
-                    vbox:
-                        spacing 10
                         xfill True
 
-                        text _("Привет, дорогой игрок!") bold True size 17 color "#ffffff" xalign 0.5
+                        add "gui/icons/ic_info.png" at ui_icon_tf(30, UI_ACCENT_ICE)
+                        vbox:
+                            yalign 0.5
+                            spacing 2
+                            text _("Использование нейросетей и авторский контент") font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY
+                            text _("Информация об авторстве сценария, визуальных технологиях и лицензиях.") style "twilight_card_desc"
 
-                        text _("""Спасибо, что решили познакомиться с моей историей. Прежде чем вы окунётесь в этот мир, я хочу быть с вами полностью честным.
+                        frame:
+                            xalign 1.0
+                            yalign 0.5
+                            background (Solid(UI_STATUS_OK_BG) if persistent.ai_sensitive_mode else Solid(UI_STATUS_INFO_BG))
+                            padding (14, 7)
+                            text (_("ИИ-графика скрыта") if persistent.ai_sensitive_mode else _("ИИ-графика активна")):
+                                font UI_FONT_BOLD
+                                size 17
+                                color (UI_STATUS_OK if persistent.ai_sensitive_mode else UI_ACCENT_ICE)
+
+                # 2. Обращение автора
+                frame:
+                    style "twilight_card"
+                    padding (24, 16)
+                    xfill True
+
+                    viewport:
+                        scrollbars "vertical"
+                        mousewheel True
+                        draggable True
+                        xfill True
+                        ysize 280
+                        side_spacing 12
+
+                        vbox:
+                            spacing 12
+                            xfill True
+
+                            text _("Привет, дорогой игрок!") font UI_FONT_DISPLAY_BOLD size 26 color UI_ACCENT_ICE xalign 0.5
+
+                            text _("""Спасибо, что решили познакомиться с моей историей. Прежде чем вы окунётесь в этот мир, я хочу быть с вами полностью честным.
 
 Я не художник, а в первую очередь рассказчик. У меня в голове родилась история с персонажами, которых я полюбил, и мне безумно хотелось поделиться ею с кем-то ещё. Визуальная новелла показалась мне идеальным форматом для этого.
 
@@ -103,119 +94,88 @@ screen ai_disclaimer():
 
 При этом всё остальное — сюжет, диалоги, характеры персонажей и сама идея — это полностью авторская работа, в которую вложена душа.
 
-Музыка в игре распространяется по лицензии Royalty-Free, за что огромная благодарность её авторам. Эта новелла не является коммерческим проектом и создана исключительно из любви к историям.""") text_align 0.5 xalign 0.5 size 13 color "#cbd5e1" layout "subtitle"
+Музыка в игре распространяется по лицензии Royalty-Free, за что огромная благодарность её авторам. Эта новелла не является коммерческим проектом и создана исключительно из любви к историям."""):
+                                font UI_FONT_BODY
+                                size 19
+                                color UI_TEXT_PRIMARY
+                                line_spacing 4
+                                text_align 0.5
+                                xalign 0.5
+                                layout "subtitle"
 
-                        text _("Спасибо за ваше понимание! Надеюсь, вам понравится путешествие, которое вас ждёт.") bold True size 14 color "#38bdf8" xalign 0.5 text_align 0.5
+                            text _("Спасибо за ваше понимание! Надеюсь, вам понравится путешествие, которое вас ждёт."):
+                                font UI_FONT_SEMIBOLD
+                                size 19
+                                color UI_ACCENT_ICE
+                                xalign 0.5
+                                text_align 0.5
 
-            # Информационная плашка о сохранении в Центр Уведомлений
-            frame:
-                background Solid("#18182acc")
-                padding (14, 7)
-                xfill True
-                hbox:
-                    spacing 10
-                    yalign 0.5
-                    text "📧" size 16 yalign 0.5
-                    text _("Текст данного обращения автоматически сохранён в Центре Уведомлений главного меню.") size 12 color "#38bdf8" yalign 0.5
+                # Плашка про Центр Уведомлений
+                frame:
+                    style "twilight_inset_frame"
+                    xfill True
+                    hbox:
+                        spacing 12
+                        yalign 0.5
+                        add "gui/icons/ic_bell.png" at ui_icon_tf(20, UI_ACCENT_ICE)
+                        text _("Текст данного обращения автоматически сохранён в Центре уведомлений главного меню.") font UI_FONT_MEDIUM size 18 color UI_TEXT_SECONDARY yalign 0.5
 
-            # ------------------------------------------------------------------
-            # 3. Интерактивный блок настроек (Явные тумблеры как в меню настроек)
-            # ------------------------------------------------------------------
-            frame:
-                style "settings_card"
-                background Solid("#141420cc")
-                padding (16, 12)
-                xfill True
-
-                vbox:
-                    spacing 8
+                # 3. Параметры контента
+                frame:
+                    style "twilight_card"
+                    padding (20, 14)
                     xfill True
 
-                    hbox:
+                    vbox:
+                        spacing 10
                         xfill True
-                        yalign 0.5
-                        text _("ПАРАМЕТРЫ КОНТЕНТА (МОЖНО ИЗМЕНИТЬ В ЛЮБОЙ МОМЕНТ В НАСТРОЙКАХ)") size 14 bold True color "#00d4ff"
-                        text _("Управление режимами") size 12 color "#888888" yalign 0.5
 
-                    # Тумблер 1: ИИ-чувствительность
-                    button:
-                        xfill True
-                        ysize 46
-                        style "settings_chip_btn"
-                        action Function(toggle_ai_sensitive_with_check)
-                        tooltip _("Включает или выключает скрытие нейросетевых изображений (замена заглушкой).")
                         hbox:
                             xfill True
                             yalign 0.5
-                            spacing 12
-                            text "🤖" size 20 yalign 0.5
-                            vbox:
-                                yalign 0.5
-                                spacing 2
-                                text _("ИИ-чувствительность (AI Sensitive Mode)") size 13 bold True color "#e2e8f0"
-                                if persistent.ai_sensitive_mode:
-                                    text _("Изображения с участием нейросетей скрыты и заменены системными экранами") size 11 color "#86efac"
-                                else:
-                                    text _("Изображения и иллюстрации отображаются в штатном режиме") size 11 color "#94a3b8"
-                            frame:
-                                xalign 1.0
-                                yalign 0.5
-                                background (Solid("#39ff14") if persistent.ai_sensitive_mode else Solid("#222230"))
-                                padding (12, 5)
-                                text (_("✓ ВКЛ (СКРЫТО)") if persistent.ai_sensitive_mode else _("✕ ВЫКЛ (АКТИВНО)")) size 11 bold True color ("#000000" if persistent.ai_sensitive_mode else "#888888")
+                            text _("Параметры контента") style "twilight_section_title"
+                            text _("Можно изменить в любой момент в Настройках") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                    # Тумблер 2: Режим 18+
-                    button:
-                        xfill True
-                        ysize 46
-                        style "settings_chip_btn"
-                        action Function(toggle_sensitive_mode_with_check)
-                        tooltip _("Включает или выключает отображение откровенных и особо жестоких иллюстраций (CG).")
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            spacing 12
-                            text "🔞" size 20 yalign 0.5
-                            vbox:
-                                yalign 0.5
-                                spacing 2
-                                text _("Взрослый контент (Режим 18+)") size 13 bold True color "#e2e8f0"
-                                if persistent.sensitive_mode:
-                                    text _("Откровенные и жестокие иллюстрации (CG) отображаются без цензуры") size 11 color "#fca5a5"
-                                else:
-                                    text _("Откровенные иллюстрации заменены цензурными версиями (влияет только на CG)") size 11 color "#94a3b8"
-                            frame:
-                                xalign 1.0
-                                yalign 0.5
-                                background (Solid("#f43f5e") if persistent.sensitive_mode else Solid("#222230"))
-                                padding (12, 5)
-                                text (_("✓ ВКЛЮЧЕН") if persistent.sensitive_mode else _("✕ ВЫКЛ (ЦЕНЗУРА)")) size 11 bold True color ("#ffffff" if persistent.sensitive_mode else "#888888")
+                        use ui_toggle_row(
+                            _("ИИ-чувствительность (AI Sensitive Mode)"),
+                            bool(persistent.ai_sensitive_mode),
+                            Function(toggle_ai_sensitive_with_check),
+                            desc_text=(_("Изображения с участием нейросетей скрыты и заменены заглушками.") if persistent.ai_sensitive_mode else _("Иллюстрации отображаются в штатном режиме.")),
+                            on_label=_("СКРЫТО"),
+                            off_label=_("ВЫКЛ"),
+                            active_tone="ice"
+                        )
 
-            null height 4
+                        use ui_toggle_row(
+                            _("Взрослый контент (Режим 18+)"),
+                            bool(persistent.sensitive_mode),
+                            Function(toggle_sensitive_mode_with_check),
+                            desc_text=(_("Откровенные и жестокие иллюстрации (CG) отображаются без цензуры.") if persistent.sensitive_mode else _("Откровенные иллюстрации заменены цензурными версиями (влияет только на CG).")),
+                            on_label=_("ВКЛЮЧЁН"),
+                            off_label=_("ЦЕНЗУРА"),
+                            active_tone="danger"
+                        )
 
-            # ------------------------------------------------------------------
-            # 4. Навигация внизу
-            # ------------------------------------------------------------------
-            hbox:
-                spacing 30
-                xalign 0.5
+                null yfill True
+                use ui_section_divider()
 
-                textbutton _("⬅ Назад"):
-                    action Return("back")
-                    style "modern_button"
-                    xsize 260
-                    ysize 46
-                    text_size 15
-                    background Solid("#222230")
-                    hover_background Solid("#333348")
+                # 4. Навигация
+                hbox:
+                    spacing 24
+                    xalign 0.5
 
-                textbutton _("Начать игру ➔"):
-                    action Return("start")
-                    style "modern_button"
-                    xsize 260
-                    ysize 46
-                    text_size 15
-                    background Solid("#059669")
-                    hover_background Solid("#10b981")
+                    textbutton _("Назад"):
+                        action Return("back")
+                        style "twilight_button_secondary"
+                        xsize 260
+                        ysize 52
+
+                    textbutton _("Начать игру"):
+                        action Return("start")
+                        style "twilight_button_ok"
+                        xsize 260
+                        ysize 52
+
+        use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
     key "game_menu" action Return("back")

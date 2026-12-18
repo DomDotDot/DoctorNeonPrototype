@@ -1,5 +1,6 @@
 # ==============================================================================
-# Doctor Neon - Community Content & Mod Manager Screens
+# Semitone Resonance — Менеджер модификаций и коммьюнити-контента
+# Единый стиль «Сумеречная гортензия»
 # ==============================================================================
 
 screen mod_manager_screen():
@@ -7,753 +8,714 @@ screen mod_manager_screen():
     zorder 50
     modal True
 
-    if main_menu:
-        use main_menu_background
-    else:
-        add Solid("#000000b3")
-        
-    key "game_menu" action ShowMenu("settings_menu")
+    use ui_menu_backdrop(dim_alpha=0.66)
+    key "game_menu" action Return()
 
-    frame:
-        style "modern_panel"
-        xsize 1180
-        padding (35, 30)
+    fixed:
+        align (0.5, 0.5)
+        xsize 1380
+        ysize 920
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            spacing 12
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 28)
 
-            # Заголовок
-            label _("Коммьюнити Контент и Моды") style "modern_title_label"
-
-            # Мастер-тумблер включения/выключения
-            frame:
+            vbox:
+                spacing 14
                 xfill True
-                padding (18, 12)
-                background Solid("#181824cc")
+                yfill True
 
+                # Заголовок и мастер-переключатель
                 hbox:
-                    spacing 20
+                    xfill True
                     yalign 0.5
-                    xfill True
 
                     vbox:
-                        yalign 0.5
-                        text _("Поддержка коммьюнити контента:") size 19 bold True color "#ffffff"
-                        text _("Включает видимость и загрузку сторонних модификаций и переводов.") size 14 color "#aaaaaa"
+                        spacing 2
+                        text _("Коммьюнити-контент и моды") style "twilight_title_text" text_align 0.0
+                        text _("Сторонние модификации, модули и пользовательские переводы") style "twilight_hint_text"
 
+                    if persistent.community_content_enabled:
+                        textbutton _("Включено (Выключить)"):
+                            action Function(disable_community_content)
+                            style "twilight_button_ok"
+                            xsize 260
+                            ysize 46
+                            xalign 1.0
+                    else:
+                        textbutton _("Выключено (Включить)"):
+                            action Show("community_content_warning_modal")
+                            style "twilight_button_secondary"
+                            xsize 260
+                            ysize 46
+                            xalign 1.0
+
+                use ui_section_divider()
+
+                if not persistent.community_content_enabled:
                     frame:
-                        xalign 1.0
-                        yalign 0.5
-                        background None
-                        if persistent.community_content_enabled:
-                            textbutton _("🟢 ВКЛЮЧЕНО (Выключить)"):
-                                action Function(disable_community_content)
-                                text_size 17
-                                text_bold True
-                                text_color "#000000"
-                                background Solid("#39ff14")
-                                hover_background Solid("#55ff44")
-                                padding (18, 8)
-                        else:
-                            textbutton _("⚪ ВЫКЛЮЧЕНО (Включить)"):
-                                action Show("community_content_warning_modal")
-                                text_size 17
-                                text_bold True
-                                text_color "#ffffff"
-                                background Solid("#444455")
-                                hover_background Solid("#666677")
-                                padding (18, 8)
+                        style "twilight_card"
+                        xfill True
+                        yfill True
+                        padding (40, 40)
 
-            # Контентная область
-            if not persistent.community_content_enabled:
-                # Режим ВЫКЛЮЧЕН - моды скрыты, отображается информационный баннер
-                frame:
-                    xfill True
-                    ysize 400
-                    padding (30, 30)
-                    background Solid("#12121acc")
+                        vbox:
+                            align (0.5, 0.5)
+                            spacing 18
 
-                    vbox:
-                        xalign 0.5
-                        yalign 0.5
-                        spacing 18
+                            add "gui/icons/ic_lock.png" at ui_icon_tf(48, UI_STATUS_WARN)
+                            text _("Коммьюнити-контент отключён") font UI_FONT_DISPLAY_BOLD size 30 color UI_STATUS_WARN xalign 0.5
+                            text _("Сторонние модификации и пользовательские локализации скрыты и не загружаются в память игры.\nЧтобы просмотреть установленные дополнения и активировать их, включите поддержку ниже."):
+                                font UI_FONT_BODY
+                                size 20
+                                color UI_TEXT_SECONDARY
+                                text_align 0.5
+                                xalign 0.5
 
-                        text "🔒" size 44 xalign 0.5
-                        text _("КОММЬЮНИТИ КОНТЕНТ ОТКЛЮЧЕН") size 22 bold True color "#ffaa00" xalign 0.5
-                        text _("Сторонние модификации и пользовательские локализации скрыты и не загружаются в память игры.\nЧтобы просмотреть список установленных дополнений и активировать их, включите опцию выше.") size 16 color "#cccccc" text_align 0.5 xalign 0.5
+                            null height 8
 
-                        null height 10
+                            hbox:
+                                xalign 0.5
+                                spacing 18
+                                textbutton _("Включить коммьюнити-контент"):
+                                    action Show("community_content_warning_modal")
+                                    style "twilight_button_ok"
+                                    xsize 340
+                                    ysize 52
+
+                                button:
+                                    style "twilight_button_secondary"
+                                    xsize 260
+                                    ysize 52
+                                    action Function(open_mods_folder)
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 10
+                                        add "gui/icons/ic_folder.png" at ui_icon_interactive(20)
+                                        text _("Папка mods/") style "twilight_button_secondary_text"
+
+                else:
+                    $ all_mods = get_discovered_mods()
+                    $ filtered_mods = get_filtered_mods()
+                    $ enabled_count = len(getattr(persistent, "enabled_mods", []))
+
+                    # Поиск, фильтры и сортировка
+                    frame:
+                        style "twilight_card"
+                        padding (16, 12)
+                        xfill True
 
                         hbox:
-                            xalign 0.5
-                            spacing 20
-                            textbutton _("Включить коммьюнити контент"):
-                                action Show("community_content_warning_modal")
-                                text_size 19
-                                text_bold True
-                                text_color "#000000"
-                                background Solid("#39ff14")
-                                hover_background Solid("#55ff44")
-                                padding (22, 10)
+                            spacing 12
+                            yalign 0.5
+                            xfill True
 
-                            textbutton _("📁 Открыть папку mods/"):
-                                action Function(open_mods_folder)
-                                text_size 19
-                                text_color "#ffffff"
-                                background Solid("#2a2a3a")
-                                hover_background Solid("#3a3a4a")
-                                padding (22, 10)
+                            # Поиск
+                            hbox:
+                                spacing 6
+                                yalign 0.5
 
-            else:
-                # Режим ВКЛЮЧЕН - поиск, фильтрация, приоритеты и настройки
-                $ all_mods = get_discovered_mods()
-                $ filtered_mods = get_filtered_mods()
-                $ enabled_count = len(getattr(persistent, "enabled_mods", []))
+                                $ search_btn_text = mod_search_query if mod_search_query else _("Поиск...")
+                                button:
+                                    style "twilight_mini_btn"
+                                    padding (14, 8)
+                                    action Show("mod_search_modal")
+                                    hbox:
+                                        spacing 8
+                                        yalign 0.5
+                                        add "gui/icons/ic_search.png" at ui_icon_tf(18, UI_ACCENT_ICE if mod_search_query else UI_TEXT_MUTED)
+                                        text search_btn_text font UI_FONT_MEDIUM size 18 color (UI_ACCENT_ICE if mod_search_query else UI_TEXT_SECONDARY)
 
-                # Строка поиска и фильтрации
-                frame:
+                                if mod_search_query:
+                                    button:
+                                        style "twilight_mini_btn"
+                                        xsize 38
+                                        ysize 38
+                                        padding (0, 0)
+                                        action Function(clear_mod_search_query)
+                                        tooltip _("Очистить поиск")
+                                        add "gui/icons/ic_close.png" at ui_icon_tf(16, UI_STATUS_DANGER)
+
+                            # Фильтры
+                            hbox:
+                                spacing 6
+                                yalign 0.5
+
+                                for _fid, _flbl in [("all", _("Все")), ("translation", _("Переводы")), ("asset_replacement", _("Ассеты")), ("modular", _("Модули")), ("active", _("Активные"))]:
+                                    button:
+                                        style "twilight_mini_btn"
+                                        selected (mod_category_filter == _fid)
+                                        padding (12, 8)
+                                        action Function(set_mod_category_filter, _fid)
+                                        text _flbl style "twilight_mini_btn_text" size 17
+
+                            # Сортировка
+                            $ sort_label = _("По приоритету") if mod_sort_mode == "priority" else (_("По имени A-Z") if mod_sort_mode == "name" else _("По автору"))
+                            textbutton sort_label:
+                                style "twilight_mini_btn"
+                                text_style "twilight_mini_btn_text"
+                                xalign 1.0
+                                yalign 0.5
+                                action Function(cycle_mod_sort_mode)
+
+                    # Статистика
+                    hbox:
+                        xfill True
+                        yalign 0.5
+                        text _("Показано: {0} из {1}  •  Активно: {2}").format(len(filtered_mods), len(all_mods), enabled_count):
+                            style "twilight_hint_text"
+                            yalign 0.5
+
+                        if getattr(persistent, "mod_priorities", None):
+                            textbutton _("Сбросить приоритеты"):
+                                action Function(reset_mod_priorities)
+                                style "twilight_mini_btn"
+                                text_style "twilight_mini_btn_text"
+                                xalign 1.0
+
+                    # Список модов
+                    viewport:
+                        scrollbars "vertical"
+                        mousewheel True
+                        draggable True
+                        xfill True
+                        yfill True
+                        side_spacing 14
+
+                        if len(filtered_mods) == 0:
+                            vbox:
+                                xalign 0.5
+                                yalign 0.5
+                                spacing 14
+                                null height 80
+                                add "gui/icons/ic_search.png" at ui_icon_tf(42, UI_TEXT_MUTED)
+                                text _("Модификации не найдены.") font UI_FONT_SEMIBOLD size 22 color UI_TEXT_PRIMARY xalign 0.5
+                                text _("Попробуйте изменить запрос поиска или выбранный фильтр.") font UI_FONT_BODY size 18 color UI_TEXT_MUTED xalign 0.5
+                        else:
+                            vbox:
+                                spacing 12
+                                xfill True
+
+                                for mod in filtered_mods:
+                                    $ mod_id = mod["id"]
+                                    $ is_active = is_mod_enabled(mod_id)
+                                    $ icon_disp = get_mod_icon_displayable(mod)
+                                    $ mod_type = mod.get("type", "general")
+                                    $ cur_priority = get_mod_priority(mod_id)
+                                    $ has_custom_pri = mod_id in getattr(persistent, "mod_priorities", {})
+                                    $ has_settings = mod.get("has_settings", False)
+
+                                    frame:
+                                        background (UI_FRAME_CARD_SEL if is_active else UI_FRAME_CARD_IDLE)
+                                        xfill True
+                                        padding (16, 12)
+
+                                        hbox:
+                                            spacing 16
+                                            yalign 0.5
+                                            xfill True
+
+                                            # Управление приоритетом
+                                            vbox:
+                                                xsize 46
+                                                yalign 0.5
+                                                spacing 2
+
+                                                button:
+                                                    style "twilight_mini_btn"
+                                                    xsize 38
+                                                    ysize 26
+                                                    padding (0, 0)
+                                                    xalign 0.5
+                                                    action Function(adjust_mod_priority, mod_id, 1)
+                                                    tooltip _("Повысить приоритет")
+                                                    add "gui/icons/ic_up.png" at ui_icon_interactive(14)
+
+                                                text str(cur_priority):
+                                                    font UI_FONT_BOLD
+                                                    size 16
+                                                    color (UI_ACCENT_ICE if has_custom_pri else UI_TEXT_MUTED)
+                                                    xalign 0.5
+
+                                                button:
+                                                    style "twilight_mini_btn"
+                                                    xsize 38
+                                                    ysize 26
+                                                    padding (0, 0)
+                                                    xalign 0.5
+                                                    action Function(adjust_mod_priority, mod_id, -1)
+                                                    tooltip _("Понизить приоритет")
+                                                    add "gui/icons/ic_down.png" at ui_icon_interactive(14)
+
+                                            # Превью-иконка 1:1
+                                            frame:
+                                                xsize 76
+                                                ysize 76
+                                                padding (4, 4)
+                                                background (Solid("#9cd5ff33") if is_active else Solid("#0b162ecc"))
+                                                yalign 0.5
+
+                                                if icon_disp:
+                                                    add icon_disp xsize 68 ysize 68 fit "contain" align (0.5, 0.5)
+                                                else:
+                                                    add ("gui/icons/ic_globe.png" if mod_type == "translation" else "gui/icons/ic_puzzle.png") at ui_icon_tf(34, UI_ACCENT_ICE)
+
+                                            # Информация о моде
+                                            vbox:
+                                                spacing 4
+                                                xsize 680
+                                                yalign 0.5
+
+                                                hbox:
+                                                    spacing 10
+                                                    yalign 0.5
+                                                    text mod["name"] font UI_FONT_BOLD size 22 color (UI_ACCENT_ICE if is_active else UI_TEXT_PRIMARY)
+                                                    text ("v" + mod["version"]) font UI_FONT_MEDIUM size 17 color UI_TEXT_MUTED yalign 0.5
+
+                                                    if mod_type == "translation":
+                                                        text _("[[ПЕРЕВОД]]") substitute False font UI_FONT_BOLD size 15 color UI_ACCENT_ICE yalign 0.5
+                                                    elif mod_type == "modular":
+                                                        text _("[[МОДУЛЬ]]") substitute False font UI_FONT_BOLD size 15 color UI_STATUS_OK yalign 0.5
+                                                    elif mod_type == "asset_replacement":
+                                                        text _("[[АССЕТЫ]]") substitute False font UI_FONT_BOLD size 15 color UI_STATUS_WARN yalign 0.5
+                                                    elif mod_type == "script":
+                                                        text _("[[СЦЕНАРИЙ]]") substitute False font UI_FONT_BOLD size 15 color "#d8b4fe" yalign 0.5
+                                                    else:
+                                                        text _("[[МОД]]") substitute False font UI_FONT_BOLD size 15 color UI_TEXT_MUTED yalign 0.5
+
+                                                text (_("Автор: ") + mod["author"]) font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
+
+                                                if mod.get("description"):
+                                                    text mod["description"] font UI_FONT_BODY size 17 color UI_TEXT_MUTED
+
+                                            # Действия справа
+                                            hbox:
+                                                xalign 1.0
+                                                yalign 0.5
+                                                spacing 10
+
+                                                if has_settings:
+                                                    button:
+                                                        style "twilight_mini_btn"
+                                                        xsize 46
+                                                        ysize 44
+                                                        padding (0, 0)
+                                                        action Show("mod_settings_screen", mod=mod)
+                                                        tooltip _("Настройки модификации")
+                                                        add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
+
+                                                if is_active:
+                                                    textbutton _("Активен"):
+                                                        action Function(toggle_mod, mod_id)
+                                                        style "twilight_button_ok"
+                                                        xsize 160
+                                                        ysize 44
+                                                else:
+                                                    textbutton _("Отключён"):
+                                                        action Function(toggle_mod, mod_id)
+                                                        style "twilight_button_secondary"
+                                                        xsize 160
+                                                        ysize 44
+
+                use ui_section_divider()
+
+                # Нижняя панель
+                hbox:
                     xfill True
-                    padding (12, 8)
-                    background Solid("#141420cc")
+                    yalign 0.5
 
                     hbox:
                         spacing 12
                         yalign 0.5
-                        xfill True
 
-                        # Кнопка / поле поиска
-                        hbox:
-                            spacing 6
-                            yalign 0.5
+                        button:
+                            style "twilight_mini_btn"
+                            padding (16, 10)
+                            action Function(open_mods_folder)
+                            hbox:
+                                spacing 8
+                                yalign 0.5
+                                add "gui/icons/ic_folder.png" at ui_icon_interactive(18)
+                                text _("Папка модов") style "twilight_mini_btn_text"
 
-                            $ search_btn_text = ("🔍 " + mod_search_query) if mod_search_query else _("🔍 Поиск...")
-                            textbutton search_btn_text:
-                                action Show("mod_search_modal")
-                                text_size 15
-                                text_color ("#39ff14" if mod_search_query else "#aaaaaa")
-                                background Solid("#222233")
-                                hover_background Solid("#333344")
-                                padding (12, 6)
+                        button:
+                            style "twilight_mini_btn"
+                            padding (16, 10)
+                            action Function(rescan_mods)
+                            hbox:
+                                spacing 8
+                                yalign 0.5
+                                add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
+                                text _("Обновить") style "twilight_mini_btn_text"
 
-                            if mod_search_query:
-                                textbutton "✖":
-                                    action Function(clear_mod_search_query)
-                                    text_size 15
-                                    text_color "#ff5555"
-                                    background Solid("#332222")
-                                    hover_background Solid("#442222")
-                                    padding (8, 6)
+                    textbutton _("Назад"):
+                        action Return()
+                        style "twilight_button_secondary"
+                        xsize 190
+                        ysize 44
+                        xalign 1.0
 
-                        # Фильтры по категориям
-                        hbox:
-                            spacing 6
-                            yalign 0.5
-
-                            textbutton _("Все"):
-                                action Function(set_mod_category_filter, "all")
-                                text_size 14
-                                text_color ("#000000" if mod_category_filter == "all" else "#cccccc")
-                                background (Solid("#00d4ff") if mod_category_filter == "all" else Solid("#222233"))
-                                padding (10, 6)
-
-                            textbutton _("Переводы"):
-                                action Function(set_mod_category_filter, "translation")
-                                text_size 14
-                                text_color ("#000000" if mod_category_filter == "translation" else "#cccccc")
-                                background (Solid("#00d4ff") if mod_category_filter == "translation" else Solid("#222233"))
-                                padding (10, 6)
-
-                            textbutton _("Ассеты"):
-                                action Function(set_mod_category_filter, "asset_replacement")
-                                text_size 14
-                                text_color ("#000000" if mod_category_filter == "asset_replacement" else "#cccccc")
-                                background (Solid("#00d4ff") if mod_category_filter == "asset_replacement" else Solid("#222233"))
-                                padding (10, 6)
-
-                            textbutton _("Модули"):
-                                action Function(set_mod_category_filter, "modular")
-                                text_size 14
-                                text_color ("#000000" if mod_category_filter == "modular" else "#cccccc")
-                                background (Solid("#00ffcc") if mod_category_filter == "modular" else Solid("#222233"))
-                                padding (10, 6)
-
-                            textbutton _("Активные"):
-                                action Function(set_mod_category_filter, "active")
-                                text_size 14
-                                text_color ("#000000" if mod_category_filter == "active" else "#cccccc")
-                                background (Solid("#39ff14") if mod_category_filter == "active" else Solid("#222233"))
-                                padding (10, 6)
-
-                        # Сортировка
-                        frame:
-                            xalign 1.0
-                            yalign 0.5
-                            background None
-
-                            $ sort_label = _("По приоритету ↓") if mod_sort_mode == "priority" else (_("По имени A-Z") if mod_sort_mode == "name" else _("По автору"))
-                            textbutton ("↕ " + sort_label):
-                                action Function(cycle_mod_sort_mode)
-                                text_size 14
-                                text_color "#ffaa00"
-                                background Solid("#2a2a38")
-                                hover_background Solid("#3a3a48")
-                                padding (10, 6)
-
-                # Статистика
-                hbox:
-                    xfill True
-                    text _("Показано: {0} из {1} | Активно: {2}").format(len(filtered_mods), len(all_mods), enabled_count) size 15 color "#888888" yalign 0.5
-                    
-                    if getattr(persistent, "mod_priorities", None):
-                        textbutton _("Сбросить приоритеты к дефолтным"):
-                            action Function(reset_mod_priorities)
-                            text_size 13
-                            text_color "#ffaa00"
-                            background None
-                            xalign 1.0
-                            yalign 0.5
-
-                # Список модов
-                viewport:
-                    scrollbars "vertical"
-                    mousewheel True
-                    draggable True
-                    ysize 330
-
-                    if len(filtered_mods) == 0:
-                        vbox:
-                            xalign 0.5
-                            yalign 0.5
-                            spacing 12
-                            null height 50
-                            text "🔍" size 36 xalign 0.5
-                            text _("Модификации не найдены.") size 18 color "#ffffff" xalign 0.5
-                            text _("Попробуйте изменить запрос поиска или выбранный фильтр.") size 15 color "#888888" xalign 0.5
-                    else:
-                        vbox:
-                            spacing 10
-                            xfill True
-
-                            for mod in filtered_mods:
-                                $ mod_id = mod["id"]
-                                $ is_active = is_mod_enabled(mod_id)
-                                $ icon_disp = get_mod_icon_displayable(mod)
-                                $ mod_type = mod.get("type", "general")
-                                $ cur_priority = get_mod_priority(mod_id)
-                                $ has_custom_pri = mod_id in getattr(persistent, "mod_priorities", {})
-                                $ has_settings = mod.get("has_settings", False)
-
-                                frame:
-                                    xfill True
-                                    padding (12, 10)
-                                    background (Solid("#1c2233cc") if is_active else Solid("#13131bcc"))
-
-                                    hbox:
-                                        spacing 14
-                                        yalign 0.5
-                                        xfill True
-
-                                        # Управление приоритетом (стрелки ▲ / ▼)
-                                        vbox:
-                                            xsize 44
-                                            yalign 0.5
-                                            spacing 1
-
-                                            textbutton "▲":
-                                                action Function(adjust_mod_priority, mod_id, 1)
-                                                text_size 14
-                                                text_color "#39ff14"
-                                                background Solid("#1a2a22")
-                                                hover_background Solid("#2a4a33")
-                                                padding (6, 1)
-                                                xalign 0.5
-                                                tooltip _("Повысить приоритет")
-
-                                            text str(cur_priority) size 13 bold True color ("#39ff14" if has_custom_pri else "#888888") xalign 0.5 tooltip _("Текущий приоритет загрузки")
-
-                                            textbutton "▼":
-                                                action Function(adjust_mod_priority, mod_id, -1)
-                                                text_size 14
-                                                text_color "#ffaa00"
-                                                background Solid("#2a221a")
-                                                hover_background Solid("#4a3322")
-                                                padding (6, 1)
-                                                xalign 0.5
-                                                tooltip _("Понизить приоритет")
-
-                                        # Квадратная 1:1 превью-иконка
-                                        frame:
-                                            xsize 72
-                                            ysize 72
-                                            padding (2, 2)
-                                            background (Solid("#39ff1444") if is_active else Solid("#252533"))
-
-                                            if icon_disp:
-                                                add icon_disp xsize 68 ysize 68 fit "contain" xalign 0.5 yalign 0.5
-                                            else:
-                                                text ("🌐" if mod_type == "translation" else "🧩") size 32 xalign 0.5 yalign 0.5
-
-                                        # Информация о моде
-                                        vbox:
-                                            spacing 3
-                                            xsize 620
-
-                                            hbox:
-                                                spacing 10
-                                                text mod["name"] size 20 bold True color ("#39ff14" if is_active else "#ffffff")
-                                                text ("v" + mod["version"]) size 14 color "#888888" yalign 0.5
-
-                                                # Бейджи типа мода (экранированные для Ren'Py!)
-                                                if mod_type == "translation":
-                                                    text _("[[ПЕРЕВОД]]") substitute False size 13 bold True color "#00d4ff" yalign 0.5
-                                                elif mod_type == "modular":
-                                                    text _("[[МОДУЛЬ]]") substitute False size 13 bold True color "#00ffcc" yalign 0.5
-                                                elif mod_type == "asset_replacement":
-                                                    text _("[[АССЕТЫ]]") substitute False size 13 bold True color "#ffaa00" yalign 0.5
-                                                elif mod_type == "script":
-                                                    text _("[[СЦЕНАРИЙ]]") substitute False size 13 bold True color "#bb88ff" yalign 0.5
-                                                else:
-                                                    text _("[[МОД]]") substitute False size 13 bold True color "#aaaaaa" yalign 0.5
-
-                                            text (_("Автор: ") + mod["author"]) size 14 color "#aaaaaa"
-                                            
-                                            if mod.get("description"):
-                                                text mod["description"] size 14 color "#dddddd"
-
-                                        # Правый блок: шестеренка настроек (если есть) и статус активности
-                                        hbox:
-                                            xalign 1.0
-                                            yalign 0.5
-                                            spacing 10
-
-                                            # Шестеренка настроек (отображается ТОЛЬКО если мододел включил настройки)
-                                            if has_settings:
-                                                textbutton "⚙":
-                                                    action Show("mod_settings_screen", mod=mod)
-                                                    text_size 22
-                                                    text_color "#00d4ff"
-                                                    background Solid("#182838")
-                                                    hover_background Solid("#284868")
-                                                    padding (12, 8)
-                                                    tooltip _("Настройки модификации")
-
-                                            # Кнопка включения/отключения
-                                            if is_active:
-                                                textbutton _("АКТИВЕН"):
-                                                    action Function(toggle_mod, mod_id)
-                                                    text_size 16
-                                                    text_bold True
-                                                    text_color "#000000"
-                                                    background Solid("#39ff14")
-                                                    hover_background Solid("#55ff44")
-                                                    padding (16, 8)
-                                            else:
-                                                textbutton _("ОТКЛЮЧЕН"):
-                                                    action Function(toggle_mod, mod_id)
-                                                    text_size 16
-                                                    text_bold True
-                                                    text_color "#ffffff"
-                                                    background Solid("#333344")
-                                                    hover_background Solid("#555566")
-                                                    padding (16, 8)
-
-            null height 5
-
-            # Нижняя панель действий
-            hbox:
-                xalign 0.5
-                spacing 25
-
-                textbutton _("📁 Папка модов"):
-                    action Function(open_mods_folder)
-                    style "modern_button"
-                    xsize 230
-                    ysize 55
-                    text_size 19
-
-                textbutton _("🔄 Обновить"):
-                    action Function(rescan_mods)
-                    style "modern_button"
-                    xsize 230
-                    ysize 55
-                    text_size 19
-
-                textbutton _("Назад"):
-                    action ShowMenu("settings_menu")
-                    style "modern_button"
-                    xsize 180
-                    ysize 55
-                    text_size 19
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
 
 ################################################################################
-## Экран настроек отдельного мода (Mod Settings Screen)
+## Экран настроек отдельного мода
 ################################################################################
 
 screen mod_settings_screen(mod):
     modal True
     zorder 250
 
-    add Solid("#000000cc")
+    add Solid("#050b18cc")
 
-    frame:
-        style "modern_panel"
-        xsize 880
-        padding (35, 30)
+    fixed:
+        align (0.5, 0.5)
+        xsize 960
+        ysize 720
 
-        vbox:
-            spacing 16
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 30)
 
-            # Шапка
-            hbox:
-                spacing 12
-                yalign 0.5
-                text "⚙" size 26 color "#00d4ff" yalign 0.5
-                text (_("Настройки: ") + mod["name"]) size 24 bold True color "#ffffff" yalign 0.5
+            vbox:
+                spacing 16
+                xfill True
+                yfill True
 
-            $ schema = mod.get("settings_schema") or {}
-            $ options = schema.get("options", [])
+                hbox:
+                    spacing 12
+                    yalign 0.5
+                    add "gui/icons/ic_settings.png" at ui_icon_tf(26, UI_ACCENT_ICE)
+                    text (_("Настройки: ") + mod["name"]) font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY yalign 0.5
 
-            if schema.get("description"):
-                text schema["description"] size 15 color "#aaaaaa"
+                $ schema = mod.get("settings_schema") or {}
+                $ options = schema.get("options", [])
 
-            null height 5
+                if schema.get("description"):
+                    text schema["description"] font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
 
-            # Список настроек
-            viewport:
-                scrollbars "vertical"
-                mousewheel True
-                draggable True
-                ysize 380
+                use ui_section_divider()
 
-                if len(options) == 0:
-                    vbox:
-                        xalign 0.5
-                        yalign 0.5
-                        null height 80
-                        text _("У этого мода нет доступных параметров конфигурации.") size 18 color "#888888" xalign 0.5
-                else:
-                    vbox:
-                        spacing 12
-                        xfill True
+                viewport:
+                    scrollbars "vertical"
+                    mousewheel True
+                    draggable True
+                    xfill True
+                    yfill True
+                    side_spacing 12
 
-                        for opt in options:
-                            $ opt_id = opt.get("id")
-                            $ opt_name = opt.get("name", opt_id)
-                            $ opt_type = opt.get("type", "toggle")
-                            $ opt_desc = opt.get("description", "")
-                            $ cur_val = get_mod_setting(mod["id"], opt_id, opt.get("default"))
+                    if len(options) == 0:
+                        vbox:
+                            xalign 0.5
+                            yalign 0.5
+                            null height 100
+                            text _("У этого мода нет доступных параметров конфигурации.") font UI_FONT_BODY size 20 color UI_TEXT_MUTED xalign 0.5
+                    else:
+                        vbox:
+                            spacing 12
+                            xfill True
 
-                            frame:
-                                xfill True
-                                padding (14, 10)
-                                background Solid("#161622cc")
+                            for opt in options:
+                                $ opt_id = opt.get("id")
+                                $ opt_name = opt.get("name", opt_id)
+                                $ opt_type = opt.get("type", "toggle")
+                                $ opt_desc = opt.get("description", "")
+                                $ cur_val = get_mod_setting(mod["id"], opt_id, opt.get("default"))
 
-                                hbox:
+                                frame:
+                                    style "twilight_card"
                                     xfill True
-                                    yalign 0.5
-                                    spacing 15
 
-                                    # Название и описание
-                                    vbox:
-                                        xsize 500
-                                        spacing 2
-
-                                        text opt_name size 18 bold True color "#ffffff"
-                                        if opt_desc:
-                                            text opt_desc size 14 color "#aaaaaa"
-
-                                    # Интерактивный контрол в зависимости от типа
-                                    frame:
-                                        xalign 1.0
+                                    hbox:
+                                        xfill True
                                         yalign 0.5
-                                        background None
+                                        spacing 16
 
-                                        if opt_type == "toggle":
-                                            textbutton ("🟢 ВКЛ" if cur_val else "⚪ ВЫКЛ"):
-                                                action Function(toggle_mod_setting, mod["id"], opt_id)
-                                                text_size 16
-                                                text_bold True
-                                                text_color ("#000000" if cur_val else "#ffffff")
-                                                background (Solid("#39ff14") if cur_val else Solid("#333344"))
-                                                hover_background (Solid("#55ff44") if cur_val else Solid("#444455"))
-                                                padding (18, 6)
+                                        vbox:
+                                            xsize 520
+                                            spacing 3
+                                            text opt_name font UI_FONT_SEMIBOLD size 20 color UI_TEXT_PRIMARY
+                                            if opt_desc:
+                                                text opt_desc font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY
 
-                                        elif opt_type == "slider":
-                                            $ min_v = opt.get("min", 0)
-                                            $ max_v = opt.get("max", 100)
-                                            $ step_v = opt.get("step", 5)
+                                        frame:
+                                            xalign 1.0
+                                            yalign 0.5
+                                            background None
 
-                                            hbox:
-                                                spacing 8
-                                                yalign 0.5
+                                            if opt_type == "toggle":
+                                                textbutton (_("ВКЛ") if cur_val else _("ВЫКЛ")):
+                                                    action Function(toggle_mod_setting, mod["id"], opt_id)
+                                                    style ("twilight_button_ok" if cur_val else "twilight_button_secondary")
+                                                    xsize 140
+                                                    ysize 42
 
-                                                textbutton "−":
-                                                    action Function(adjust_slider_setting, mod["id"], opt_id, -step_v, min_v, max_v)
-                                                    text_size 18
-                                                    background Solid("#2a2a3a")
-                                                    hover_background Solid("#3a3a4a")
-                                                    padding (10, 3)
+                                            elif opt_type == "slider":
+                                                $ min_v = opt.get("min", 0)
+                                                $ max_v = opt.get("max", 100)
+                                                $ step_v = opt.get("step", 5)
 
-                                                text str(cur_val) size 16 bold True color "#39ff14" yalign 0.5 xsize 45 text_align 0.5
+                                                hbox:
+                                                    spacing 8
+                                                    yalign 0.5
 
-                                                textbutton "+":
-                                                    action Function(adjust_slider_setting, mod["id"], opt_id, step_v, min_v, max_v)
-                                                    text_size 18
-                                                    background Solid("#2a2a3a")
-                                                    hover_background Solid("#3a3a4a")
-                                                    padding (10, 3)
+                                                    textbutton "−":
+                                                        action Function(adjust_slider_setting, mod["id"], opt_id, -step_v, min_v, max_v)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+                                                        xsize 42
 
-                                        elif opt_type == "choice":
-                                            $ choices_list = opt.get("choices", [])
-                                            python:
-                                                choice_val = cur_val.get("value", cur_val.get("label")) if isinstance(cur_val, dict) else cur_val
-                                                display_label = choice_val
-                                                for c in choices_list:
-                                                    if isinstance(c, dict):
-                                                        if c.get("value") == choice_val:
-                                                            display_label = c.get("label", choice_val)
+                                                    text str(cur_val) font UI_FONT_BOLD size 19 color UI_ACCENT_ICE yalign 0.5 xsize 54 text_align 0.5
+
+                                                    textbutton "+":
+                                                        action Function(adjust_slider_setting, mod["id"], opt_id, step_v, min_v, max_v)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+                                                        xsize 42
+
+                                            elif opt_type == "choice":
+                                                $ choices_list = opt.get("choices", [])
+                                                python:
+                                                    choice_val = cur_val.get("value", cur_val.get("label")) if isinstance(cur_val, dict) else cur_val
+                                                    display_label = choice_val
+                                                    for c in choices_list:
+                                                        if isinstance(c, dict):
+                                                            if c.get("value") == choice_val:
+                                                                display_label = c.get("label", choice_val)
+                                                                break
+                                                        elif c == choice_val:
+                                                            display_label = c
                                                             break
-                                                    elif c == choice_val:
-                                                        display_label = c
-                                                        break
-                                                safe_choice_text = str(display_label).replace("{", "{{").replace("}", "}}").replace("[", "[[").replace("]", "]]")
+                                                    safe_choice_text = str(display_label).replace("{", "{{").replace("}", "}}").replace("[", "[[").replace("]", "]]")
 
-                                            textbutton (safe_choice_text + " 🔁"):
-                                                action Function(cycle_choice_setting, mod["id"], opt_id, choices_list)
-                                                text_size 15
-                                                text_color "#00d4ff"
-                                                background Solid("#1e2a3a")
-                                                hover_background Solid("#2e3a4a")
-                                                padding (12, 6)
+                                                textbutton safe_choice_text:
+                                                    action Function(cycle_choice_setting, mod["id"], opt_id, choices_list)
+                                                    style "twilight_mini_btn"
+                                                    text_style "twilight_mini_btn_text"
 
-                                        elif opt_type == "input":
-                                            $ safe_input_val = str(cur_val).replace("{", "{{").replace("}", "}}").replace("[", "[[").replace("]", "]]")
-                                            textbutton ("« " + safe_input_val + " » ✏️"):
-                                                action Show("mod_text_input_modal", title=_("Изменить: ") + opt_name, current_val=str(cur_val), mod_id=mod["id"], opt_id=opt_id)
-                                                text_size 15
-                                                text_color "#39ff14"
-                                                background Solid("#222230")
-                                                hover_background Solid("#333344")
-                                                padding (12, 6)
+                                            elif opt_type == "input":
+                                                $ safe_input_val = str(cur_val).replace("{", "{{").replace("}", "}}").replace("[", "[[").replace("]", "]]")
+                                                textbutton ("« " + safe_input_val + " »"):
+                                                    action Show("mod_text_input_modal", title=_("Изменить: ") + opt_name, current_val=str(cur_val), mod_id=mod["id"], opt_id=opt_id)
+                                                    style "twilight_mini_btn"
+                                                    text_style "twilight_mini_btn_text"
 
-            null height 5
+                use ui_section_divider()
 
-            # Нижняя панель
-            hbox:
-                xalign 0.5
-                spacing 30
+                hbox:
+                    xalign 0.5
+                    spacing 24
 
-                textbutton _("Сбросить по умолчанию"):
-                    action Function(reset_mod_settings, mod["id"])
-                    text_size 18
-                    text_color "#ffaa00"
-                    background Solid("#332211")
-                    hover_background Solid("#553311")
-                    padding (20, 10)
+                    textbutton _("Сбросить по умолчанию"):
+                        action Function(reset_mod_settings, mod["id"])
+                        style "twilight_button_secondary"
+                        xsize 280
+                        ysize 46
 
-                textbutton _("Закрыть"):
-                    action Hide("mod_settings_screen")
-                    text_size 18
-                    text_color "#ffffff"
-                    background Solid("#2a2a3a")
-                    hover_background Solid("#3a3a4a")
-                    padding (25, 10)
+                    textbutton _("Закрыть"):
+                        action Hide("mod_settings_screen")
+                        style "twilight_button"
+                        xsize 220
+                        ysize 46
+
+        use ui_panel_hydrangeas(tl_size=135, br_size=105)
 
     key "game_menu" action Hide("mod_settings_screen")
 
 
 ################################################################################
-## Модальное окно поиска (Search Modal)
+## Модальное окно поиска
 ################################################################################
 
 screen mod_search_modal():
     modal True
     zorder 350
 
-    add Solid("#000000cc")
+    add Solid("#050b18cc")
     default search_input = mod_search_query
 
-    frame:
-        style "modern_panel"
-        xsize 620
-        padding (35, 30)
+    fixed:
+        align (0.5, 0.5)
+        xsize 680
+        ysize 340
 
-        vbox:
-            spacing 20
-            xalign 0.5
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (42, 32)
 
-            text _("Поиск модификаций:") size 22 bold True color "#00d4ff" xalign 0.5
-            text _("Введите текст для поиска по названию, автору или описанию:") size 15 color "#aaaaaa" xalign 0.5
-
-            frame:
-                background Solid("#11111acc")
-                padding (15, 10)
+            vbox:
+                spacing 16
                 xfill True
+                yalign 0.5
 
-                input:
-                    value ScreenVariableInputValue("search_input")
-                    length 35
-                    size 22
-                    color "#ffffff"
+                text _("Поиск модификаций") font UI_FONT_DISPLAY_BOLD size 28 color UI_ACCENT_ICE xalign 0.5
+                text _("Введите часть названия, автора или описания:") font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY xalign 0.5
 
-            hbox:
-                spacing 20
-                xalign 0.5
+                frame:
+                    style "twilight_inset_frame"
+                    xfill True
+                    input:
+                        value ScreenVariableInputValue("search_input")
+                        length 35
+                        font UI_FONT_BODY
+                        size 22
+                        color UI_TEXT_PRIMARY
 
-                textbutton _("Применить"):
-                    action [Function(set_mod_search_query, search_input), Hide("mod_search_modal")]
-                    text_size 19
-                    text_bold True
-                    text_color "#000000"
-                    background Solid("#39ff14")
-                    hover_background Solid("#55ff44")
-                    padding (20, 8)
+                hbox:
+                    spacing 16
+                    xalign 0.5
 
-                textbutton _("Сбросить"):
-                    action [Function(clear_mod_search_query), Hide("mod_search_modal")]
-                    text_size 19
-                    text_color "#ffffff"
-                    background Solid("#444455")
-                    hover_background Solid("#555566")
-                    padding (20, 8)
+                    textbutton _("Применить"):
+                        action [Function(set_mod_search_query, search_input), Hide("mod_search_modal")]
+                        style "twilight_button"
+                        xsize 180
+                        ysize 46
 
-                textbutton _("Отмена"):
-                    action Hide("mod_search_modal")
-                    text_size 19
-                    text_color "#ffffff"
-                    background Solid("#222233")
-                    hover_background Solid("#333344")
-                    padding (20, 8)
+                    textbutton _("Сбросить"):
+                        action [Function(clear_mod_search_query), Hide("mod_search_modal")]
+                        style "twilight_button_secondary"
+                        xsize 160
+                        ysize 46
+
+                    textbutton _("Отмена"):
+                        action Hide("mod_search_modal")
+                        style "twilight_button_secondary"
+                        xsize 160
+                        ysize 46
+
+        use ui_panel_hydrangeas(tl_size=120, br_size=90)
 
     key "game_menu" action Hide("mod_search_modal")
 
 
 ################################################################################
-## Модальное окно текстового ввода настройки (Text Input Modal)
+## Модальное окно текстового ввода настройки
 ################################################################################
 
 screen mod_text_input_modal(title, current_val, mod_id, opt_id):
     modal True
     zorder 350
 
-    add Solid("#000000cc")
+    add Solid("#050b18cc")
     default input_val = current_val
 
-    frame:
-        style "modern_panel"
-        xsize 620
-        padding (35, 30)
+    fixed:
+        align (0.5, 0.5)
+        xsize 680
+        ysize 310
 
-        vbox:
-            spacing 20
-            xalign 0.5
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (42, 32)
 
-            text title size 20 bold True color "#00d4ff" xalign 0.5
-
-            frame:
-                background Solid("#11111acc")
-                padding (15, 10)
+            vbox:
+                spacing 18
                 xfill True
+                yalign 0.5
 
-                input:
-                    value ScreenVariableInputValue("input_val")
-                    length 40
-                    size 22
-                    color "#ffffff"
+                text title font UI_FONT_DISPLAY_BOLD size 26 color UI_ACCENT_ICE xalign 0.5
 
-            hbox:
-                spacing 20
-                xalign 0.5
+                frame:
+                    style "twilight_inset_frame"
+                    xfill True
+                    input:
+                        value ScreenVariableInputValue("input_val")
+                        length 40
+                        font UI_FONT_BODY
+                        size 22
+                        color UI_TEXT_PRIMARY
 
-                textbutton _("Сохранить"):
-                    action [Function(set_mod_setting, mod_id, opt_id, input_val), Hide("mod_text_input_modal")]
-                    text_size 19
-                    text_bold True
-                    text_color "#000000"
-                    background Solid("#39ff14")
-                    hover_background Solid("#55ff44")
-                    padding (20, 8)
+                hbox:
+                    spacing 20
+                    xalign 0.5
 
-                textbutton _("Отмена"):
-                    action Hide("mod_text_input_modal")
-                    text_size 19
-                    text_color "#ffffff"
-                    background Solid("#444455")
-                    hover_background Solid("#555566")
-                    padding (20, 8)
+                    textbutton _("Сохранить"):
+                        action [Function(set_mod_setting, mod_id, opt_id, input_val), Hide("mod_text_input_modal")]
+                        style "twilight_button_ok"
+                        xsize 200
+                        ysize 46
+
+                    textbutton _("Отмена"):
+                        action Hide("mod_text_input_modal")
+                        style "twilight_button_secondary"
+                        xsize 180
+                        ysize 46
+
+        use ui_panel_hydrangeas(tl_size=120, br_size=90)
 
     key "game_menu" action Hide("mod_text_input_modal")
 
 
 ################################################################################
-## Модальное окно предупреждения (Warning Modal)
+## Модальное окно предупреждения о стороннем контенте
 ################################################################################
 
 screen community_content_warning_modal():
     modal True
     zorder 300
 
-    add Solid("#000000cc")
+    add Solid("#050b18cc")
 
-    frame:
-        xalign 0.5
-        yalign 0.5
-        xsize 820
-        padding (45, 40)
-        background Solid("#12121af5")
+    fixed:
+        align (0.5, 0.5)
+        xsize 860
+        ysize 540
 
-        vbox:
-            spacing 22
-            xalign 0.5
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (46, 36)
 
-            # Заголовок
-            hbox:
-                xalign 0.5
-                spacing 15
-                text "⚠️" size 34 yalign 0.5
-                text _("ВНИМАНИЕ: СТОРОННИЙ КОНТЕНТ") size 26 bold True color "#ff9900" yalign 0.5
-
-            null height 5
-
-            # Дисклеймер
             vbox:
-                spacing 12
-                text _("Модификации и коммьюнити-контент создаются сторонними авторами.") size 17 color "#e0e0e0"
-                text _("Они могут работать нестабильно, вызывать ошибки, портить файлы сохранений или приводить к вылетам игры.") size 17 color "#e0e0e0"
-                text _("Разработчики игры не несут ответственности за работу сторонних модов.") size 17 color "#aaaaaa"
-                text _("Используйте пользовательский контент с осторожностью!") size 18 bold True color "#ff5555"
+                spacing 18
+                xfill True
+                yalign 0.5
 
-            null height 5
+                hbox:
+                    xalign 0.5
+                    spacing 14
+                    add "gui/icons/ic_warning.png" at ui_icon_tf(30, UI_STATUS_WARN)
+                    text _("Внимание: сторонний контент") font UI_FONT_DISPLAY_BOLD size 32 color UI_STATUS_WARN yalign 0.5
 
-            text _("Вы действительно хотите включить поддержку коммьюнити контента?") size 19 bold True color "#ffffff" xalign 0.5
+                use ui_section_divider(width=580)
 
-            null height 10
+                vbox:
+                    spacing 10
+                    xfill True
+                    text _("Модификации и коммьюнити-контент создаются сторонними авторами.") font UI_FONT_BODY size 20 color UI_TEXT_PRIMARY
+                    text _("Они могут работать нестабильно, вызывать ошибки, портить сохранения или приводить к вылетам игры.") font UI_FONT_BODY size 20 color UI_TEXT_PRIMARY
+                    text _("Разработчики игры не несут ответственности за работу сторонних модов.") font UI_FONT_BODY size 19 color UI_TEXT_SECONDARY
+                    text _("Используйте пользовательский контент с осторожностью.") font UI_FONT_BOLD size 20 color UI_STATUS_DANGER
 
-            # Кнопки выбора
-            hbox:
-                xalign 0.5
-                spacing 40
+                text _("Вы действительно хотите включить поддержку коммьюнити-контента?") font UI_FONT_SEMIBOLD size 20 color UI_TEXT_PRIMARY xalign 0.5
 
-                textbutton _("Включить"):
-                    action [Function(enable_community_content), Hide("community_content_warning_modal")]
-                    text_size 20
-                    text_bold True
-                    text_color "#000000"
-                    background Solid("#39ff14")
-                    hover_background Solid("#55ff44")
-                    padding (30, 12)
+                hbox:
+                    xalign 0.5
+                    spacing 24
 
-                textbutton _("Отмена"):
-                    action Hide("community_content_warning_modal")
-                    text_size 20
-                    text_bold True
-                    text_color "#ffffff"
-                    background Solid("#444455")
-                    hover_background Solid("#666677")
-                    padding (30, 12)
+                    textbutton _("Включить"):
+                        action [Function(enable_community_content), Hide("community_content_warning_modal")]
+                        style "twilight_button_ok"
+                        xsize 240
+                        ysize 52
+
+                    textbutton _("Отмена"):
+                        action Hide("community_content_warning_modal")
+                        style "twilight_button_secondary"
+                        xsize 240
+                        ysize 52
+
+        use ui_panel_hydrangeas(tl_size=135, br_size=105)
 
     key "game_menu" action Hide("community_content_warning_modal")
 
@@ -781,4 +743,3 @@ screen mod_ingame_overlays():
 init python:
     if "mod_ingame_overlays" not in config.overlay_screens:
         config.overlay_screens.append("mod_ingame_overlays")
-

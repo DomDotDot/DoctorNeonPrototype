@@ -1,68 +1,60 @@
 # =============================================================================
-# ТРАНСФОРМАЦИИ И ГРАФИЧЕСКИЕ РЕСУРСЫ ДЛЯ ДОСТИЖЕНИЙ
+# ДОСТИЖЕНИЯ — Единый стиль «Сумеречная гортензия»
 # =============================================================================
 
-# Авторесайз иконки (с сохранением пропорций fit="contain")
-transform ach_icon_thumb(w=90, h=90):
+transform ach_icon_thumb(w=86, h=86):
     fit "contain"
     xysize (w, h)
     align (0.5, 0.5)
 
-transform ach_icon_locked(w=90, h=90):
+transform ach_icon_locked(w=86, h=86):
     fit "contain"
     xysize (w, h)
     align (0.5, 0.5)
-    matrixcolor TintMatrix("#777777") * SaturationMatrix(0.15)
+    matrixcolor TintMatrix("#6e84a3") * SaturationMatrix(0.15)
 
 transform ach_toast_appear:
     on show:
-        alpha 0.0 yoffset -30
-        easein 0.3 alpha 1.0 yoffset 0
+        alpha 0.0 yoffset -24
+        easeout_cubic 0.28 alpha 1.0 yoffset 0
     on hide:
-        easeout 0.3 alpha 0.0 yoffset -20
+        easein_cubic 0.24 alpha 0.0 yoffset -18
 
-# Дефолтные графические заглушки для иконок
+# Дефолтные графические заглушки для иконок в сумеречной палитре
 image ach_default_icon_unlocked:
     Composite(
         (128, 128),
-        (0, 0), Solid("#102538"),
-        (4, 4), Solid("#0066cc", xsize=120, ysize=120),
-        (8, 8), Solid("#141e2b", xsize=112, ysize=112),
-        (0, 0), Text("★", size=70, color="#ffcc00", align=(0.5, 0.5))
+        (0, 0), Solid("#102143"),
+        (4, 4), Solid("#9ad1fa", xsize=120, ysize=120),
+        (7, 7), Solid("#152a52", xsize=114, ysize=114),
+        (32, 32), Transform("gui/icons/ic_trophy.png", xysize=(64, 64), matrixcolor=TintMatrix("#fcd34d"))
     )
 
 image ach_default_icon_locked:
     Composite(
         (128, 128),
-        (0, 0), Solid("#18181b"),
-        (4, 4), Solid("#333333", xsize=120, ysize=120),
-        (8, 8), Solid("#121214", xsize=112, ysize=112),
-        (0, 0), Text("🔒", size=50, color="#555555", align=(0.5, 0.5))
+        (0, 0), Solid("#0b162e"),
+        (4, 4), Solid("#41618e", xsize=120, ysize=120),
+        (7, 7), Solid("#0d1a33", xsize=114, ysize=114),
+        (36, 36), Transform("gui/icons/ic_lock.png", xysize=(56, 56), matrixcolor=TintMatrix("#8aa8ce"), alpha=0.55)
     )
 
 
 # =============================================================================
-# ОСНОВНОЙ ЭКРАН ДОСТИЖЕНИЙ (ВКЛАДКА "ВОСПОМИНАНИЯ")
+# ОСНОВНОЙ ЭКРАН ДОСТИЖЕНИЙ
 # =============================================================================
 screen achievements_screen():
     tag menu
     modal True
     zorder 25
 
-    if main_menu:
-        use main_menu_background
-    else:
-        add Solid("#000000b3")
+    use ui_menu_backdrop(dim_alpha=0.64)
+    key "game_menu" action Return()
 
-    key "game_menu" action (ShowMenu("memory_recollection") if main_menu else Return())
-
-    # Фильтр списка
     default current_filter = "all"
 
-    # Получаем актуальную статистику
     $ unlocked_count, total_count, percent_val = get_achievements_stats()
 
-    # Фильтрация списка достижений
     python:
         if current_filter == "all":
             displayed_achievements = achievements_list
@@ -79,209 +71,228 @@ screen achievements_screen():
         else:
             displayed_achievements = achievements_list
 
-    frame:
-        style "modern_panel_wide"
+    fixed:
+        align (0.5, 0.5)
+        xsize 1380
+        ysize 920
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            style "modern_vbox"
-            spacing 15
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (42, 28)
 
-            # Заголовок
-            label _("Достижения") style "modern_title_label" bottom_margin 10
-
-            # Статистика и общий прогресс-бар
             vbox:
-                xalign 0.5
-                spacing 6
+                spacing 16
+                xfill True
+                yfill True
 
+                # Шапка со статистикой и прогресс-баром
+                hbox:
+                    xfill True
+                    yalign 0.5
+
+                    vbox:
+                        spacing 2
+                        text _("Достижения") style "twilight_title_text" text_align 0.0
+                        text _("Коллекция наград и скрытых открытий") style "twilight_hint_text"
+
+                    vbox:
+                        xalign 1.0
+                        yalign 0.5
+                        spacing 6
+
+                        hbox:
+                            xalign 1.0
+                            spacing 10
+                            text _("Разблокировано:") font UI_FONT_MEDIUM size 19 color UI_TEXT_SECONDARY
+                            text "[unlocked_count] / [total_count] ([percent_val]%)":
+                                font UI_FONT_BOLD
+                                size 20
+                                color (UI_STATUS_OK if percent_val == 100 else UI_ACCENT_ICE)
+
+                        bar:
+                            value unlocked_count
+                            range (total_count if total_count > 0 else 1)
+                            xsize 420
+                            style "twilight_progress_bar"
+                            xalign 1.0
+
+                use ui_section_divider()
+
+                # Фильтры
                 hbox:
                     xalign 0.5
                     spacing 10
-                    text _("Разблокировано:"):
-                        size 18
-                        color "#aaaaaa"
-                    text "[unlocked_count] / [total_count] ([percent_val]%)":
-                        size 18
-                        bold True
-                        color ("#2ea043" if percent_val == 100 else "#ffffff")
 
-                bar:
-                    value unlocked_count
-                    range (total_count if total_count > 0 else 1)
-                    xsize 700
-                    ysize 10
-                    left_bar Solid("#0066cc")
-                    right_bar Solid("#222222")
-                    xalign 0.5
+                    textbutton _("Все"):
+                        action SetScreenVariable("current_filter", "all")
+                        style "ach_filter_button"
+                        selected (current_filter == "all")
 
-            null height 5
+                    textbutton _("Обычные"):
+                        action SetScreenVariable("current_filter", "normal")
+                        style "ach_filter_button"
+                        selected (current_filter == "normal")
 
-            # Панель фильтров
-            hbox:
-                xalign 0.5
-                spacing 10
+                    textbutton _("Скрытые"):
+                        action SetScreenVariable("current_filter", "hidden")
+                        style "ach_filter_button"
+                        selected (current_filter == "hidden")
 
-                textbutton _("Все"):
-                    action SetScreenVariable("current_filter", "all")
-                    style "ach_filter_button"
-                    selected (current_filter == "all")
+                    textbutton _("Прогресс"):
+                        action SetScreenVariable("current_filter", "tracking")
+                        style "ach_filter_button"
+                        selected (current_filter == "tracking")
 
-                textbutton _("Обычные"):
-                    action SetScreenVariable("current_filter", "normal")
-                    style "ach_filter_button"
-                    selected (current_filter == "normal")
+                    textbutton _("Открытые"):
+                        action SetScreenVariable("current_filter", "unlocked")
+                        style "ach_filter_button"
+                        selected (current_filter == "unlocked")
 
-                textbutton _("Скрытые"):
-                    action SetScreenVariable("current_filter", "hidden")
-                    style "ach_filter_button"
-                    selected (current_filter == "hidden")
-
-                textbutton _("Прогресс"):
-                    action SetScreenVariable("current_filter", "tracking")
-                    style "ach_filter_button"
-                    selected (current_filter == "tracking")
-
-                textbutton _("Открытые"):
-                    action SetScreenVariable("current_filter", "unlocked")
-                    style "ach_filter_button"
-                    selected (current_filter == "unlocked")
-
-            null height 5
-
-            # Список достижений (Viewport)
-            viewport:
-                xsize 1100
-                ysize 500
-                xalign 0.5
-                scrollbars "vertical"
-                mousewheel True
-                draggable True
-
-                vbox:
-                    spacing 10
+                # Список достижений
+                viewport:
                     xfill True
+                    yfill True
+                    scrollbars "vertical"
+                    mousewheel True
+                    draggable True
+                    side_spacing 14
 
-                    if not displayed_achievements:
-                        frame:
-                            background None
-                            xfill True
-                            ysize 200
-                            text _("В этой категории нет достижений."):
-                                color "#666666"
-                                size 22
-                                align (0.5, 0.5)
+                    vbox:
+                        spacing 12
+                        xfill True
 
-                    for ach in displayed_achievements:
-                        $ is_un = ach.is_unlocked()
-
-                        button:
-                            style "ach_card_button"
-                            action Show("achievement_detail", ach=ach)
-                            hover_sound "audio/sfx/cursor-hover.opus"
-
-                            hbox:
-                                spacing 18
-                                yalign 0.5
+                        if not displayed_achievements:
+                            frame:
+                                background None
                                 xfill True
+                                ysize 240
+                                text _("В этой категории пока нет достижений."):
+                                    font UI_FONT_BODY
+                                    color UI_TEXT_MUTED
+                                    size 22
+                                    align (0.5, 0.5)
 
-                                # 1. Иконка с авторесайзом
-                                frame:
-                                    xysize (84, 84)
-                                    background Solid("#111115")
-                                    padding (0, 0)
+                        for ach in displayed_achievements:
+                            $ is_un = ach.is_unlocked()
+
+                            button:
+                                style ("ach_card_button_unlocked" if is_un else "ach_card_button")
+                                action Show("achievement_detail", ach=ach)
+
+                                hbox:
+                                    spacing 18
                                     yalign 0.5
-
-                                    if is_un:
-                                        add ach.get_icon_displayable() at ach_icon_thumb(84, 84)
-                                    else:
-                                        add ach.get_icon_displayable() at ach_icon_locked(84, 84)
-
-                                # 2. Описание и информация
-                                vbox:
-                                    yalign 0.5
-                                    spacing 4
                                     xfill True
 
-                                    hbox:
-                                        spacing 10
+                                    # Иконка достижения
+                                    frame:
+                                        xysize (86, 86)
+                                        background Solid("#091326")
+                                        padding (0, 0)
                                         yalign 0.5
 
-                                        # Название
-                                        text ach.get_display_name():
-                                            size 21
-                                            bold True
-                                            color ("#ffffff" if is_un else "#999999")
-
-                                        # Бейдж типа
-                                        if ach.ach_type == ACH_TYPE_HIDDEN:
-                                            frame:
-                                                background Solid("#66339944")
-                                                padding (6, 2)
-                                                yalign 0.5
-                                                text _("Скрытое") size 13 color "#c8a2c8"
-                                        elif ach.ach_type == ACH_TYPE_TRACKING:
-                                            frame:
-                                                background Solid("#0066cc44")
-                                                padding (6, 2)
-                                                yalign 0.5
-                                                text _("Прогресс") size 13 color "#66a3e0"
-                                        else:
-                                            frame:
-                                                background Solid("#33333344")
-                                                padding (6, 2)
-                                                yalign 0.5
-                                                text _("Обычное") size 13 color "#888888"
-
-                                        # Дата разблокировки
                                         if is_un:
-                                            text ach.get_unlock_time_string():
-                                                size 13
-                                                color "#2ea043"
-                                                xalign 1.0
-                                                yalign 0.5
+                                            add ach.get_icon_displayable() at ach_icon_thumb(86, 86)
+                                        else:
+                                            add ach.get_icon_displayable() at ach_icon_locked(86, 86)
 
-                                    # Описание
-                                    text ach.get_display_description():
-                                        size 15
-                                        color ("#cccccc" if is_un else "#666666")
+                                    # Информация
+                                    vbox:
+                                        yalign 0.5
+                                        spacing 5
+                                        xfill True
 
-                                    # Для трекинг-ачивок: мини-прогрессбар
-                                    if ach.ach_type == ACH_TYPE_TRACKING:
-                                        null height 2
                                         hbox:
-                                            spacing 10
+                                            spacing 12
                                             yalign 0.5
+                                            xfill True
 
-                                            bar:
-                                                value ach.get_progress()
-                                                range ach.max_progress
-                                                xsize 300
-                                                ysize 8
-                                                left_bar Solid("#0066cc")
-                                                right_bar Solid("#222222")
+                                            hbox:
+                                                spacing 10
                                                 yalign 0.5
 
-                                            text "[ach.get_progress()] / [ach.max_progress]":
-                                                size 13
-                                                color ("#2ea043" if is_un else "#888888")
+                                                text ach.get_display_name():
+                                                    font UI_FONT_SEMIBOLD
+                                                    size 22
+                                                    color (UI_TEXT_PRIMARY if is_un else UI_TEXT_SECONDARY)
+
+                                                if ach.ach_type == ACH_TYPE_HIDDEN:
+                                                    frame:
+                                                        background Solid("#3b2a66cc")
+                                                        padding (10, 3)
+                                                        yalign 0.5
+                                                        text _("Скрытое") font UI_FONT_BOLD size 15 color "#d8b4fe"
+                                                elif ach.ach_type == ACH_TYPE_TRACKING:
+                                                    frame:
+                                                        background Solid(UI_STATUS_INFO_BG)
+                                                        padding (10, 3)
+                                                        yalign 0.5
+                                                        text _("Прогресс") font UI_FONT_BOLD size 15 color UI_ACCENT_ICE
+                                                else:
+                                                    frame:
+                                                        background Solid("#102143cc")
+                                                        padding (10, 3)
+                                                        yalign 0.5
+                                                        text _("Обычное") font UI_FONT_MEDIUM size 15 color UI_TEXT_MUTED
+
+                                            if is_un:
+                                                text ach.get_unlock_time_string():
+                                                    font UI_FONT_MEDIUM
+                                                    size 17
+                                                    color UI_STATUS_OK
+                                                    xalign 1.0
+                                                    yalign 0.5
+
+                                        text ach.get_display_description():
+                                            font UI_FONT_BODY
+                                            size 18
+                                            color (UI_TEXT_SECONDARY if is_un else UI_TEXT_MUTED)
+
+                                        if ach.ach_type == ACH_TYPE_TRACKING:
+                                            hbox:
+                                                spacing 12
                                                 yalign 0.5
 
-                                # 3. Статус-значок справа
-                                frame:
-                                    background None
-                                    xsize 40
-                                    yalign 0.5
-                                    if is_un:
-                                        text "✓" size 26 color "#2ea043" align (0.5, 0.5) bold True
-                                    else:
-                                        text "🔒" size 20 color "#444444" align (0.5, 0.5)
+                                                bar:
+                                                    value ach.get_progress()
+                                                    range ach.max_progress
+                                                    xsize 320
+                                                    style "twilight_progress_bar"
+                                                    yalign 0.5
 
-            null height 15
+                                                text "[ach.get_progress()] / [ach.max_progress]":
+                                                    font UI_FONT_SEMIBOLD
+                                                    size 17
+                                                    color (UI_STATUS_OK if is_un else UI_ACCENT_ICE)
+                                                    yalign 0.5
 
-            # Кнопка НАЗАД
-            textbutton _("Назад"):
-                action (ShowMenu("memory_recollection") if main_menu else Return())
-                style "modern_back_button"
+                                    # Статус справа (линейная иконка)
+                                    frame:
+                                        background None
+                                        xsize 44
+                                        yalign 0.5
+                                        if is_un:
+                                            add "gui/icons/ic_check.png" at ui_icon_tf(26, UI_STATUS_OK)
+                                        else:
+                                            add "gui/icons/ic_lock.png" at ui_icon_tf(24, UI_TEXT_MUTED)
+
+                use ui_section_divider()
+
+                hbox:
+                    xfill True
+                    yalign 0.5
+                    text _("Нажмите на карточку для подробностей  •  ESC — Назад") style "twilight_hint_text" yalign 0.5
+                    textbutton _("Назад"):
+                        action Return()
+                        style "twilight_button_secondary"
+                        xsize 190
+                        ysize 44
+                        xalign 1.0
+
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
 
 # =============================================================================
@@ -291,114 +302,115 @@ screen achievement_detail(ach):
     modal True
     zorder 100
 
-    # Клик вне окна закрывает его
+    add Solid("#050b18cc")
+
     button:
         xfill True
         yfill True
+        background None
         action Hide("achievement_detail")
-
-    # Подложка
-    add Solid("#000000aa")
 
     $ is_un = ach.is_unlocked()
 
-    frame:
+    fixed:
         align (0.5, 0.5)
-        xsize 680
-        padding (35, 30)
-        background Solid("#141418ee")
+        xsize 740
+        ysize 640
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            xalign 0.5
-            spacing 18
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (44, 34)
 
-            # Большая иконка с авторесайзом
-            frame:
+            vbox:
                 xalign 0.5
-                xysize (160, 160)
-                background Solid("#0c0c10")
-                padding (0, 0)
-
-                if is_un:
-                    add ach.get_icon_displayable() at ach_icon_thumb(160, 160)
-                else:
-                    add ach.get_icon_displayable() at ach_icon_locked(160, 160)
-
-            # Название
-            text ach.get_display_name():
-                size 26
-                bold True
-                xalign 0.5
-                text_align 0.5
-                color ("#ffffff" if is_un else "#aaaaaa")
-
-            # Тип и статус
-            hbox:
-                xalign 0.5
-                spacing 15
-
-                if ach.ach_type == ACH_TYPE_HIDDEN:
-                    text _("Тип: Скрытое") size 16 color "#c8a2c8"
-                elif ach.ach_type == ACH_TYPE_TRACKING:
-                    text _("Тип: Прогресс") size 16 color "#66a3e0"
-                else:
-                    text _("Тип: Обычное") size 16 color "#888888"
-
-                text "•" size 16 color "#555555"
-
-                if is_un:
-                    text _("Статус: Получено") size 16 color "#2ea043" bold True
-                else:
-                    text _("Статус: Заблокировано") size 16 color "#888888"
-
-            # Полное описание
-            frame:
-                background Solid("#1c1c24")
+                spacing 16
                 xfill True
-                padding (20, 15)
 
-                vbox:
-                    spacing 6
-                    text _("Описание / Способ получения:") size 14 color "#888888"
-                    text ach.get_display_description():
-                        size 17
-                        color ("#ffffff" if is_un else "#cccccc")
+                frame:
+                    xalign 0.5
+                    xysize (156, 156)
+                    background UI_FRAME_CARD_IDLE
+                    padding (6, 6)
 
-            # Прогресс (если трекинг)
-            if ach.ach_type == ACH_TYPE_TRACKING:
-                vbox:
+                    if is_un:
+                        add ach.get_icon_displayable() at ach_icon_thumb(144, 144)
+                    else:
+                        add ach.get_icon_displayable() at ach_icon_locked(144, 144)
+
+                text ach.get_display_name():
+                    font UI_FONT_DISPLAY_BOLD
+                    size 32
+                    xalign 0.5
+                    text_align 0.5
+                    color (UI_TEXT_PRIMARY if is_un else UI_TEXT_SECONDARY)
+
+                hbox:
+                    xalign 0.5
+                    spacing 14
+
+                    if ach.ach_type == ACH_TYPE_HIDDEN:
+                        text _("Тип: Скрытое") font UI_FONT_SEMIBOLD size 18 color "#d8b4fe"
+                    elif ach.ach_type == ACH_TYPE_TRACKING:
+                        text _("Тип: Прогресс") font UI_FONT_SEMIBOLD size 18 color UI_ACCENT_ICE
+                    else:
+                        text _("Тип: Обычное") font UI_FONT_SEMIBOLD size 18 color UI_TEXT_SECONDARY
+
+                    text "•" size 18 color UI_TEXT_MUTED
+
+                    if is_un:
+                        text _("Получено") font UI_FONT_BOLD size 18 color UI_STATUS_OK
+                    else:
+                        text _("Заблокировано") font UI_FONT_SEMIBOLD size 18 color UI_TEXT_MUTED
+
+                frame:
+                    style "twilight_card"
                     xfill True
-                    spacing 6
+                    vbox:
+                        spacing 6
+                        text _("Описание / Способ получения") font UI_FONT_SEMIBOLD size 17 color UI_TEXT_MUTED
+                        text ach.get_display_description():
+                            font UI_FONT_BODY
+                            size 20
+                            color UI_TEXT_PRIMARY
 
-                    hbox:
+                if ach.ach_type == ACH_TYPE_TRACKING:
+                    vbox:
                         xfill True
-                        text _("Текущий прогресс:") size 15 color "#aaaaaa"
-                        text "[ach.get_progress()] / [ach.max_progress]" size 15 bold True color "#ffffff" align (1.0, 0.5)
+                        spacing 6
 
-                    bar:
-                        value ach.get_progress()
-                        range ach.max_progress
-                        xfill True
-                        ysize 12
-                        left_bar Solid("#0066cc")
-                        right_bar Solid("#222222")
+                        hbox:
+                            xfill True
+                            text _("Текущий прогресс:") font UI_FONT_MEDIUM size 18 color UI_TEXT_SECONDARY
+                            text "[ach.get_progress()] / [ach.max_progress]" font UI_FONT_BOLD size 18 color UI_ACCENT_ICE xalign 1.0
 
-            # Дата получения
-            if is_un and ach.get_unlock_time_string():
-                text _("Дата получения: [ach.get_unlock_time_string()]"):
-                    size 14
-                    color "#2ea043"
+                        bar:
+                            value ach.get_progress()
+                            range ach.max_progress
+                            xfill True
+                            style "twilight_progress_bar"
+
+                if is_un and ach.get_unlock_time_string():
+                    text _("Дата получения: [ach.get_unlock_time_string()]"):
+                        font UI_FONT_MEDIUM
+                        size 18
+                        color UI_STATUS_OK
+                        xalign 0.5
+
+                null yfill True
+
+                textbutton _("Закрыть"):
+                    action Hide("achievement_detail")
+                    style "twilight_button_secondary"
+                    xsize 240
+                    ysize 48
                     xalign 0.5
 
-            null height 5
+        use ui_panel_hydrangeas(tl_size=130, br_size=100)
 
-            # Кнопка закрытия
-            textbutton _("Закрыть"):
-                action Hide("achievement_detail")
-                style "modern_button"
-                xsize 250
-                ysize 50
-                xalign 0.5
+    key "game_menu" action Hide("achievement_detail")
 
 
 # =============================================================================
@@ -407,60 +419,53 @@ screen achievement_detail(ach):
 screen achievement_popup_toast(ach):
     zorder 200
 
-    # Автоматически скрывается через 4 секунды
     timer 4.0 action Hide("achievement_popup_toast")
 
     frame:
         at ach_toast_appear
-        align (0.98, 0.05)
-        xsize 440
-        ysize 95
-        padding (12, 10)
-        background Frame(Fixed(Solid("#0066cc"), Solid("#101015", xmargin=2, ymargin=2), xysize=(100,100)), 4, 4)
+        align (0.98, 0.04)
+        xsize 470
+        ysize 106
+        padding (16, 12)
+        background UI_FRAME_CARD_SEL
 
         hbox:
-            spacing 14
+            spacing 16
             yalign 0.5
 
-            # Иконка
             frame:
-                xysize (72, 72)
-                background Solid("#1a1a22")
+                xysize (74, 74)
+                background Solid("#091326")
                 padding (0, 0)
                 yalign 0.5
-                add ach.get_icon_displayable() at ach_icon_thumb(72, 72)
+                add ach.get_icon_displayable() at ach_icon_thumb(74, 74)
 
-            # Текст
             vbox:
                 yalign 0.5
-                spacing 3
-                text _("ДОСТИЖЕНИЕ ПОЛУЧЕНО!") size 14 bold True color "#ffcc00"
-                text ach.get_display_name() size 18 bold True color "#ffffff"
+                spacing 4
+                text _("ДОСТИЖЕНИЕ ПОЛУЧЕНО") font UI_FONT_BOLD size 15 color UI_STATUS_WARN
+                text ach.get_display_name() font UI_FONT_SEMIBOLD size 20 color UI_TEXT_PRIMARY
 
 
 # =============================================================================
 # СТИЛИ КАРТОЧЕК И ФИЛЬТРОВ ДОСТИЖЕНИЙ
 # =============================================================================
 style ach_card_button is button:
-    background Solid("#00000080")
-    hover_background Solid("#ffffff15")
+    background UI_FRAME_CARD_IDLE
+    hover_background UI_FRAME_CARD_HOVER
     xfill True
-    padding (16, 12)
-    ysize 100
+    padding (20, 14)
+    yminimum 114
+    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CLICK
 
-style ach_filter_button is button:
-    background Solid("#00000099")
-    hover_background Solid("#ffffff25")
-    selected_background Solid("#0066cc")
-    xsize 180
-    ysize 40
-    padding (10, 5)
+style ach_card_button_unlocked is ach_card_button:
+    background UI_FRAME_CARD_SEL
+    hover_background UI_FRAME_CARD_HOVER
 
-style ach_filter_button_text is button_text:
-    size 17
-    bold True
-    xalign 0.5
-    yalign 0.5
-    color "#aaaaaa"
-    hover_color "#ffffff"
-    selected_color "#ffffff"
+style ach_filter_button is twilight_tab_btn:
+    xsize 190
+    ysize 44
+    padding (14, 6)
+
+style ach_filter_button_text is twilight_tab_text

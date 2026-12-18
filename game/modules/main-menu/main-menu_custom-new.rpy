@@ -57,7 +57,6 @@ init python:
             import pygame
             import time
 
-            # Обрабатываем только нажатия клавиш и геймпада
             is_key_down = (ev.type == pygame.KEYDOWN)
             is_joy = False
 
@@ -79,27 +78,16 @@ init python:
 
             tokens = set()
             try:
-                # ВВЕРХ: Стрелка вверх, Numpad 8, W, D-pad вверх
                 if renpy.map_event(ev, ["K_UP", "K_KP8", "w", "W", "ц", "Ц", "pad_dpup_press"]):
                     tokens.add("up")
-
-                # ВНИЗ: Стрелка вниз, Numpad 2, S, D-pad вниз
                 if renpy.map_event(ev, ["K_DOWN", "K_KP2", "s", "S", "ы", "Ы", "pad_dpdown_press"]):
                     tokens.add("down")
-
-                # ВЛЕВО: Стрелка влево, Numpad 4, A, D-pad влево
                 if renpy.map_event(ev, ["K_LEFT", "K_KP4", "a", "A", "ф", "Ф", "pad_dpleft_press"]):
                     tokens.add("left")
-
-                # ВПРАВО: Стрелка вправо, Numpad 6, D, D-pad вправо
                 if renpy.map_event(ev, ["K_RIGHT", "K_KP6", "d", "D", "в", "В", "pad_dpright_press"]):
                     tokens.add("right")
-
-                # B: Клавиша B, D-pad/Геймпад B
                 if renpy.map_event(ev, ["K_b", "b", "B", "и", "И", "pad_b_press"]):
                     tokens.add("b")
-
-                # A: Клавиша A, D-pad/Геймпад A
                 if renpy.map_event(ev, ["K_a", "a", "A", "ф", "Ф", "pad_a_press"]):
                     tokens.add("a")
             except Exception:
@@ -131,7 +119,7 @@ init python:
 
 
 ################################################################################
-## Главное меню (HUB)
+## Динамический фон Главного меню (8 этапов сюжета + параллакс + эффекты)
 ################################################################################
 
 screen main_menu_background():
@@ -153,7 +141,6 @@ screen main_menu_background():
 
     # Динамическая анимация сакуры и атмосферные эффекты
     if not persistent.disable_gpu_animations:
-        # Динамический солнечный блик (Solar Flare) для фонов 2-5 (уровни 1-4)
         if getattr(persistent, "main_menu_level", 0) in (1, 2, 3, 4):
             use main_menu_solar_flare
 
@@ -162,37 +149,38 @@ screen main_menu_background():
         elif persistent.main_menu_level == 4:
             use sakura_menu_storm
 
-        # Тлеющие искры и пепел для горящего замка (фон 7, уровень 6)
         if persistent.main_menu_level == 6:
             add "fire_embers_particles"
 
-        # Частицы (для зимнего сезона на других фонах)
         if datetime.datetime.now().month in (12, 1, 2) and persistent.main_menu_level not in (3, 4, 6):
             add SnowBlossom("gui/particle.png", count=120, border=50, xspeed=(20, 50), yspeed=(20, 50), start=10) id "main_menu_effect"
 
-    # Виньетка
-    add "gui/main_menu/vignette.png" alpha 0.4
+    # Мягкая кинематографичная виньетка
+    add "gui/main_menu/vignette.png" alpha 0.38
 
-    # Логотип (интерактивный с реакцией на клик)
-    imagebutton:
-        idle "main_menu_logo"
-        hover "main_menu_logo"
-        xalign 0.5
-        ypos 25
-        action Function(add_achievement_progress, "dont_touch_logo", 1)
-        hover_sound "audio/sfx/cursor-hover.opus"
-        activate_sound "audio/sfx/button-click.opus"
+
+################################################################################
+## Главное меню — Левый сумеречный сайдбар + крутящаяся гортензия (AoCF)
+################################################################################
+
+transform main_menu_logo_tf:
+    zoom 0.68
+    subpixel True
+
+transform main_menu_logo_hover_tf:
+    zoom 0.70
+    subpixel True
 
 screen main_menu():
     tag menu
     zorder 10
-    
-    use main_menu_background 
+
+    use main_menu_background
 
     # Слушатель секретного кода Конами
     add KonamiCodeListener()
 
-    # Анимация раскрытия главного меню через улетающий вихрь сакуры
+    # Анимация раскрытия главного меню через вихрь сакуры
     if getattr(persistent, "_sakura_wipe_active", False):
         $ persistent._sakura_wipe_active = False
         use sakura_wipe_out_screen
@@ -201,59 +189,129 @@ screen main_menu():
     if renpy.has_screen("mod_main_menu_overlays"):
         use mod_main_menu_overlays
 
-    # Основной блок навигации
-    vbox:
-        style "main_menu_vbox"
+    $ _has_continue = bool(renpy.newest_slot())
+    python:
+        try:
+            _unread_count = get_unread_count()
+        except Exception:
+            _unread_count = 0
 
-        use icon_button("▶️", _("Играть"), action=ShowMenu("play_menu"), btn_style="main_menu_button")
-        fixed:
-            xsize 450
-            ysize 75
-            xalign 0.5
+    # ==========================================================================
+    # ЛЕВЫЙ СУМЕРЕЧНЫЙ САЙДБАР (освобождает дерево в центре и всю анимацию)
+    # ==========================================================================
+    fixed:
+        xpos 0
+        ypos 0
+        xsize 680
+        ysize 1080
 
-            use icon_button("⚙️", _("Настройки"), action=ShowMenu("settings_menu"), btn_style="main_menu_button")
+        # Плавная горизонтальная сумеречная вуаль
+        add "gui/theme/sidebar_veil.png":
+            xsize 680
+            ysize 1080
 
-            if getattr(persistent, "community_content_enabled", False):
-                button:
-                    style "main_menu_button"
-                    xsize 75
-                    ysize 75
-                    xpos 500
-                    yalign 0.5
-                    action ShowMenu("mod_manager_screen")
-                    tooltip _("Менеджер модов")
-                    text "🧩" size 30 align (0.5, 0.5)
+        # Угловая веточка голубых гортензий в верхнем левом углу
+        add "gui/theme/hydrangea_corner_tl.png":
+            xpos -18
+            ypos -18
+            xysize (200, 200)
+            fit "contain"
+            alpha 0.85
 
-        fixed:
-            xsize 450
-            ysize 75
-            xalign 0.5
-        
+        # Деликатная вертикальная ледяная линия-отбивка
+        add "gui/theme/sidebar_vline.png":
+            xpos 468
+            yalign 0.5
+            xsize 4
+            ysize 960
+
+        # Логотип игры в верхней части сайдбара (кликабелен для ачивки dont_touch_logo)
+        # Позиция (xpos=235, xanchor=0.5, ypos=38, zoom=0.68) синхронизирована с launch_logic.rpy
+        imagebutton:
+            idle At("main_menu_logo", main_menu_logo_tf)
+            hover At("main_menu_logo", main_menu_logo_hover_tf)
+            xpos 235
+            xanchor 0.5
+            ypos 38
+            yanchor 0.0
+            action Function(add_achievement_progress, "dont_touch_logo", 1)
+            hover_sound UI_SFX_HOVER
+            activate_sound UI_SFX_CLICK
+
+        # Декоративный разделитель под логотипом
+        add "gui/theme/divider_line.png":
+            xpos 56
+            ypos 256
+            xsize 356
+            ysize 3
+
+        # Прямой вертикальный список навигации с крутящимся цветком гортензии слева
+        vbox:
+            xpos 36
+            ypos 282
+            xsize 404
+            spacing 8
+
+            if _has_continue:
+                use hydrangea_nav_item(_("Продолжить"), Continue(), is_primary=True)
+
+            use hydrangea_nav_item(_("Новая игра"), Start(), is_primary=(not _has_continue))
+            use hydrangea_nav_item(_("Загрузить"), ShowMenu("load"))
+            use hydrangea_nav_item(_("Выбор глав"), ShowMenu("chapter_select"))
+
             if renpy.has_screen("memory_recollection"):
-                use icon_button("💡", _("Воспоминания"), action=ShowMenu("memory_recollection"), btn_style="main_menu_button")
+                use hydrangea_nav_item(_("Воспоминания"), ShowMenu("memory_recollection"))
 
-                button:
-                    style "main_menu_button"
-                    xsize 75
-                    ysize 75
-                    xpos 500
-                    yalign 0.5
-                    action ShowMenu("achievements_screen")
-                    tooltip _("Достижения")
-                    text "🏆" size 30 align (0.5, 0.5)
+            use hydrangea_nav_item(_("Настройки"), ShowMenu("settings_menu"))
+            use hydrangea_nav_item(_("Об игре"), ShowMenu("about_menu"))
 
+            null height 10
 
-        python:
-            try:
-                unread = get_unread_count()
-            except:
-                unread = 0
+            add "gui/theme/divider_line.png":
+                xsize 280
+                ysize 2
+                xoffset 22
+                alpha 0.55
 
-        if unread > 0:
-            $ notif_text = _("Уведомления ({0})").format(unread)
-            use icon_button("📧", notif_text, action=ShowMenu("notification_center"), btn_style="main_menu_button", txt_color="#a11919")
-        else:
-            use icon_button("📧", _("Уведомления"), action=ShowMenu("notification_center"), btn_style="main_menu_button")
+            null height 6
 
-        use icon_button("ℹ️", _("Об игре"), action=ShowMenu("about_menu"), btn_style="main_menu_button")
-        use icon_button(None, _("Выход"), action=Quit(confirm=True), btn_style="main_menu_button")
+            use hydrangea_nav_item(_("Выход"), Quit(confirm=True))
+
+        # Подпись в самом низу сайдбара
+        text "SEMITONE RESONANCE":
+            substitute False
+            xpos 56
+            ypos 1030
+            font UI_FONT_MEDIUM
+            size 15
+            color "#8aa8ce99"
+
+    # ==========================================================================
+    # ПРАВЫЙ НИЖНИЙ УГОЛ: Блок утилит (Уведомления, Достижения, Моды + Версия)
+    # ==========================================================================
+    hbox:
+        align (0.975, 0.962)
+        spacing 14
+
+        # Уведомления (с ярким контрастным бейджем непрочитанных)
+        $ _notif_tip = (_("Уведомления ({0} новых)").format(_unread_count) if _unread_count > 0 else _("Центр уведомлений"))
+        use ui_utility_icon_btn("gui/icons/ic_bell.png", ShowMenu("notification_center"), _notif_tip, badge_count=_unread_count)
+
+        # Достижения (быстрый доступ)
+        if renpy.has_screen("achievements_screen"):
+            use ui_utility_icon_btn("gui/icons/ic_trophy.png", ShowMenu("achievements_screen"), _("Достижения"))
+
+        # Менеджер модов (показывается, когда включён коммьюнити контент)
+        if getattr(persistent, "community_content_enabled", False):
+            use ui_utility_icon_btn("gui/icons/ic_puzzle.png", ShowMenu("mod_manager_screen"), _("Менеджер модов"))
+
+        # Аккуратная стеклянная плашка версии
+        frame:
+            background UI_FRAME_CARD_IDLE
+            padding (16, 12)
+            yalign 0.5
+            text "v[config.version]":
+                font UI_FONT_MEDIUM
+                size 18
+                color UI_TEXT_SECONDARY
+                yalign 0.5

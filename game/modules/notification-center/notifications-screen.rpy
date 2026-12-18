@@ -1,90 +1,164 @@
+################################################################################
+## Центр уведомлений — Единый стиль «Сумеречная гортензия»
+################################################################################
+
 screen notification_center():
     tag menu
     modal True
-    use main_menu_background
+
+    use ui_menu_backdrop(dim_alpha=0.64)
     on "show" action Function(check_notification_center_achievement)
     on "replace" action Function(check_notification_center_achievement)
+    key "game_menu" action [Function(mark_all_read), Return()]
 
-    frame:
-        style "modern_panel"
-        
-        vbox:
-            style "modern_vbox"
-            
-            # Шапка
-            hbox:
+    fixed:
+        align (0.5, 0.5)
+        xsize 1180
+        ysize 880
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
+
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (44, 32)
+
+            vbox:
+                spacing 16
                 xfill True
-                label _("Центр уведомлений") style "modern_title_label" align (0.0, 0.5)
-                
-                # Кнопка "Отметить все как прочитанные"
-                if get_unread_count() > 0:
-                    textbutton _("Прочитать все") action Function(mark_all_read) align (1.0, 0.5) text_size 18
-            
-            null height 10
+                yfill True
 
-            # --- СПИСОК (VIEWPORT) ---
-            viewport:
-                scrollbars "vertical"
-                mousewheel True
-                draggable True
-                ysize 500
-                
-                vbox:
-                    spacing 15
+                # Шапка
+                hbox:
                     xfill True
-                    
-                    if not persistent.notifications:
-                        text _("Уведомлений нет.") color "#888" xalign 0.5 yalign 0.5
-                    
-                    for note in persistent.notifications:
-                        # Карточка одного уведомления
-                        frame:
-                            background Frame("gui/frame.png", 10, 10) # Замените на свой фон
-                            xfill True
-                            padding (20, 20)
-                            
-                            hbox:
-                                spacing 20
-                                
-                                # Маркер непрочитанного (Красная точка или полоска)
-                                if not note.is_read:
-                                    frame:
-                                        background Solid("#ffcc00")
-                                        xsize 5 ysize 50
-                                        yalign 0.5
-                                else:
-                                    null width 5
+                    yalign 0.5
 
-                                vbox:
-                                    spacing 5
+                    vbox:
+                        spacing 2
+                        text _("Центр уведомлений") style "twilight_title_text" text_align 0.0
+                        text _("Системные сообщения, обращения автора и обновления") style "twilight_hint_text"
+
+                    if get_unread_count() > 0:
+                        textbutton _("Прочитать все"):
+                            action Function(mark_all_read)
+                            style "twilight_mini_btn"
+                            text_style "twilight_mini_btn_text"
+                            xalign 1.0
+                            yalign 0.5
+
+                use ui_section_divider()
+
+                # Список уведомлений
+                viewport:
+                    scrollbars "vertical"
+                    mousewheel True
+                    draggable True
+                    xfill True
+                    yfill True
+                    side_spacing 14
+
+                    vbox:
+                        spacing 14
+                        xfill True
+
+                        if not persistent.notifications:
+                            null height 180
+                            text _("Уведомлений пока нет.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED xalign 0.5
+                            null height 180
+
+                        for note in persistent.notifications:
+                            frame:
+                                style "twilight_card"
+                                background (UI_FRAME_CARD_IDLE if note.is_read else UI_FRAME_CARD_SEL)
+                                xfill True
+                                padding (22, 18)
+
+                                hbox:
+                                    spacing 18
                                     xfill True
-                                    
-                                    # Заголовок и Дата
-                                    hbox:
-                                        xfill True
-                                        text "[note.title!t]" bold True size 22 color ("#fff" if not note.is_read else "#aaa")
-                                        # Кнопка удаления (крестик)
-                                        textbutton "✕" action Function(delete_notification, note) text_color "#666" text_hover_color "#f00" align (1.0, 0.0)
 
-                                    # Текст сообщения
-                                    text "[note.message!t]" size 18 color ("#ddd" if not note.is_read else "#888")
-                                    
-                                    # ЕСЛИ ЭТО ОБНОВЛЕНИЕ - ПОКАЗЫВАЕМ КНОПКИ
-                                    if note.version_tag:
-                                        null height 10
+                                    # Вертикальный акцент непрочитанного
+                                    if not note.is_read:
+                                        frame:
+                                            background Solid(UI_STATUS_WARN)
+                                            xsize 4
+                                            yfill True
+                                            padding (0, 0)
+                                    else:
+                                        frame:
+                                            background Solid("#4c71a044")
+                                            xsize 4
+                                            yfill True
+                                            padding (0, 0)
+
+                                    vbox:
+                                        spacing 8
+                                        xfill True
+
                                         hbox:
-                                            spacing 15
-                                            if note.link_itch:
-                                                textbutton _("Itch.io") action OpenURL(note.link_itch) style "button" text_size 16 padding (10,5)
-                                            if note.link_github:
-                                                textbutton _("GitHub") action OpenURL(note.link_github) style "button" text_size 16 padding (10,5)
-                                            
-                                            # Управление игнором
-                                            if persistent.ignored_version == note.version_tag:
-                                                textbutton _("Включить напоминание") action SetField(persistent, "ignored_version", None) text_size 14 text_color "#666" yalign 0.5
-                                            else:
-                                                textbutton _("Не напоминать") action SetField(persistent, "ignored_version", note.version_tag) text_size 14 text_color "#666" yalign 0.5
-            
-            # Подвал
-            null height 20
-            textbutton _("Назад") action [Function(mark_all_read), Return()] style "modern_back_button"
+                                            xfill True
+                                            yalign 0.5
+                                            text "[note.title!t]":
+                                                font UI_FONT_BOLD
+                                                size 22
+                                                color (UI_TEXT_PRIMARY if not note.is_read else UI_TEXT_SECONDARY)
+                                                yalign 0.5
+
+                                            button:
+                                                style "twilight_mini_btn"
+                                                xsize 36
+                                                ysize 36
+                                                padding (0, 0)
+                                                xalign 1.0
+                                                yalign 0.0
+                                                action Function(delete_notification, note)
+                                                tooltip _("Удалить уведомление")
+                                                add "gui/icons/ic_close.png" at ui_icon_interactive(16, idle_tint="#8aa8ce", hover_tint="#fda4af")
+
+                                        text "[note.message!t]":
+                                            font UI_FONT_BODY
+                                            size 19
+                                            color (UI_TEXT_PRIMARY if not note.is_read else UI_TEXT_SECONDARY)
+                                            line_spacing 4
+
+                                        if note.version_tag:
+                                            null height 6
+                                            hbox:
+                                                spacing 12
+                                                yalign 0.5
+                                                if note.link_itch:
+                                                    textbutton _("Itch.io"):
+                                                        action OpenURL(note.link_itch)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+                                                if note.link_github:
+                                                    textbutton _("GitHub"):
+                                                        action OpenURL(note.link_github)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+
+                                                if persistent.ignored_version == note.version_tag:
+                                                    textbutton _("Включить напоминание"):
+                                                        action SetField(persistent, "ignored_version", None)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+                                                else:
+                                                    textbutton _("Не напоминать"):
+                                                        action SetField(persistent, "ignored_version", note.version_tag)
+                                                        style "twilight_mini_btn"
+                                                        text_style "twilight_mini_btn_text"
+
+                use ui_section_divider()
+
+                hbox:
+                    xfill True
+                    yalign 0.5
+                    text _("ESC — Вернуться назад") style "twilight_hint_text" yalign 0.5
+                    textbutton _("Назад"):
+                        action [Function(mark_all_read), Return()]
+                        style "twilight_button_secondary"
+                        xsize 190
+                        ysize 44
+                        xalign 1.0
+
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)

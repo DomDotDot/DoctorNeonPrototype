@@ -1,265 +1,184 @@
 ################################################################################
-## Раздел 3: Доступность, Моды и DLC (Accessibility & Extensibility)
+## Раздел 3: Доступность, Контент, Моды и DLC — «Сумеречная гортензия»
 ################################################################################
 
 screen settings_tab_content():
-    vbox:
-        spacing 10
+    viewport:
+        mousewheel True
+        draggable True
+        scrollbars "vertical"
         xfill True
+        yfill True
+        side_spacing 14
 
-        # Информационная плашка сверху
-        frame:
+        vbox:
+            spacing 16
             xfill True
-            padding (16, 10)
-            background Solid("#181824cc")
 
+            # Верхняя информационная плашка
+            frame:
+                style "twilight_card"
+                padding (22, 14)
+
+                hbox:
+                    spacing 16
+                    yalign 0.5
+                    xfill True
+
+                    add "gui/icons/ic_accessibility.png" at ui_icon_tf(28, UI_ACCENT_ICE)
+                    vbox:
+                        yalign 0.5
+                        spacing 2
+                        text _("Доступность, фильтры контента и дополнения") style "twilight_card_title" size 22
+                        text _("Управление шейдерами, размером шрифта, возрастными фильтрами, модами и DLC.") style "twilight_card_desc"
+
+            # Две колонки
             hbox:
-                spacing 14
-                yalign 0.5
+                spacing 20
                 xfill True
 
-                text "♿" size 24 yalign 0.5
+                # --------------------------------------------------------------
+                # ЛЕВАЯ КОЛОНКА: Оптимизация и Фильтры
+                # --------------------------------------------------------------
                 vbox:
-                    yalign 0.5
-                    text _("Специальные возможности, Моды и Дополнения:") size 17 bold True color "#ffffff"
-                    text _("Управление аппаратными шейдерами, загрузкой модификаций и DLC контентом.") size 13 color "#aaaaaa"
+                    xsize 636
+                    spacing 16
 
-        # Две колонки по 535px
-        hbox:
-            spacing 20
-            xalign 0.5
-
-            # ==================================================================
-            # ЛЕВАЯ КОЛОНКА: Доступность и Оптимизация (535px)
-            # ==================================================================
-            vbox:
-                xsize 535
-                spacing 10
-
-                # Карточка 1: Производительность и отображение
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        text _("ОПТИМИЗАЦИЯ И ИНТЕРФЕЙС") size 15 bold True color "#00d4ff"
-
-                        # GPU-анимации
-                        button:
+                    frame:
+                        style "twilight_card"
+                        vbox:
+                            spacing 12
                             xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action ToggleField(persistent, "disable_gpu_animations")
-                            tooltip _("Выключение тяжелых аппаратных GLSL-шейдеров, шторма лепестков и динамического параллакса.")
+
+                            text _("Оптимизация и интерфейс") style "twilight_section_title"
+
+                            $ is_gpu_on = not bool(getattr(persistent, "disable_gpu_animations", False))
+                            use ui_toggle_row(
+                                _("GPU-анимации и шейдеры"),
+                                is_gpu_on,
+                                ToggleField(persistent, "disable_gpu_animations"),
+                                desc_text=_("Параллакс, частицы сакуры, вращение цветков и VHS-шейдер."),
+                                tooltip_text=_("Отключите на слабых системах для снижения нагрузки на GPU.")
+                            )
+
+                            $ is_large_font = bool(getattr(persistent, "font_size_large", False))
+                            use ui_toggle_row(
+                                _("Крупный шрифт диалогов"),
+                                is_large_font,
+                                ToggleField(persistent, "font_size_large"),
+                                desc_text=_("Увеличивает кегль текста реплик для комфортного чтения.")
+                            )
+
+                            $ is_hide_ach = bool(getattr(persistent, "hide_achievement_notifications", False))
+                            use ui_toggle_row(
+                                _("Скрывать всплывающие ачивки"),
+                                is_hide_ach,
+                                ToggleField(persistent, "hide_achievement_notifications"),
+                                desc_text=_("Отключает тост-уведомления о достижениях во время чтения."),
+                                on_label=_("СКРЫТЫ"),
+                                off_label=_("ВИДНЫ"),
+                                active_tone="warn"
+                            )
+
+                    frame:
+                        style "twilight_card"
+                        vbox:
+                            spacing 12
+                            xfill True
+
+                            text _("Фильтры контента") style "twilight_section_title"
+
+                            use ui_toggle_row(
+                                _("Взрослый контент (18+)"),
+                                bool(persistent.sensitive_mode),
+                                Function(toggle_sensitive_mode_with_check),
+                                desc_text=_("Отображать откровенные и жестокие иллюстрации без цензуры."),
+                                on_label=_("ВКЛЮЧЁН"),
+                                off_label=_("ЦЕНЗУРА"),
+                                active_tone="danger"
+                            )
+
+                            use ui_toggle_row(
+                                _("ИИ-чувствительность"),
+                                bool(persistent.ai_sensitive_mode),
+                                Function(toggle_ai_sensitive_with_check),
+                                desc_text=_("Скрывать иллюстрации, созданные с участием нейросетей."),
+                                on_label=_("СКРЫТО"),
+                                off_label=_("ВЫКЛ"),
+                                active_tone="ice"
+                            )
+
+                # --------------------------------------------------------------
+                # ПРАВАЯ КОЛОНКА: Моды и DLC
+                # --------------------------------------------------------------
+                vbox:
+                    xsize 636
+                    spacing 16
+
+                    frame:
+                        style "twilight_card"
+                        vbox:
+                            spacing 12
+                            xfill True
+
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                text _("⚡ GPU-анимации и шейдеры") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_no_gpu = bool(getattr(persistent, "disable_gpu_animations", False))
-                                frame:
+                                text _("Моды и коммьюнити") style "twilight_section_title"
+                                text (_("Активны") if persistent.community_content_enabled else _("Выключены")):
+                                    font UI_FONT_BOLD
+                                    size 18
+                                    color (UI_STATUS_OK if persistent.community_content_enabled else UI_TEXT_MUTED)
                                     xalign 1.0
                                     yalign 0.5
-                                    background (Solid("#ef4444") if is_no_gpu else Solid("#16a34a"))
-                                    padding (8, 3)
-                                    text (_("✕ ВЫКЛ") if is_no_gpu else _("✓ ВКЛ")):
-                                        size 11
-                                        bold True
-                                        color "#ffffff"
 
-                        # Крупный шрифт
-                        button:
-                            xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action ToggleField(persistent, "font_size_large")
-                            tooltip _("Увеличивает базовый кегль шрифта диалогов для комфортного чтения.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("🔍 Крупный шрифт интерфейса") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_large_font = bool(getattr(persistent, "font_size_large", False))
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if is_large_font else Solid("#222230"))
-                                    padding (8, 3)
-                                    text (_("✓ ВКЛ") if is_large_font else _("✕ ВЫКЛ")) size 11 bold True color ("#000000" if is_large_font else "#888888")
+                            text _("Поддержка пользовательских модификаций, кастомных скриптов и фанатских переводов.") style "twilight_card_desc"
 
-                        # Скрыть ачивки
-                        button:
-                            xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action ToggleField(persistent, "hide_achievement_notifications")
-                            tooltip _("Отключает всплывающие уведомления о получении достижений во время игры.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("🏆 Скрыть всплывающие ачивки") size 13 color "#e2e8f0" yalign 0.5
-                                $ is_hide_ach = bool(getattr(persistent, "hide_achievement_notifications", False))
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#f59e0b") if is_hide_ach else Solid("#222230"))
-                                    padding (8, 3)
-                                    text (_("СКРЫТЫ") if is_hide_ach else _("ВИДНЫ")) size 11 bold True color ("#000000" if is_hide_ach else "#888888")
+                            use ui_toggle_row(
+                                _("Поддержка коммьюнити контента"),
+                                bool(persistent.community_content_enabled),
+                                ToggleField(persistent, "community_content_enabled"),
+                                tooltip_text=_("При включении на экране главного меню появится значок менеджера модов.")
+                            )
 
-                # Карточка 2: Чувствительный контент
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        text _("ФИЛЬТРЫ КОНТЕНТА") size 15 bold True color "#00d4ff"
-
-                        button:
-                            xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action Function(toggle_sensitive_mode_with_check)
-                            tooltip _("Включает отображение откровенных и взрослых сцен новеллы.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("🔞 Взрослый контент (18+)") size 13 color "#e2e8f0" yalign 0.5
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#f43f5e") if persistent.sensitive_mode else Solid("#222230"))
-                                    padding (8, 3)
-                                    text (_("ВКЛЮЧЕН") if persistent.sensitive_mode else _("ВЫКЛ")) size 11 bold True color ("#ffffff" if persistent.sensitive_mode else "#888888")
-
-                        button:
-                            xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action Function(toggle_ai_sensitive_with_check)
-                            tooltip _("Выключение всех изображений с участием ИИ-генерации.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                text _("🤖 ИИ-чувствительность") size 13 color "#e2e8f0" yalign 0.5
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if persistent.ai_sensitive_mode else Solid("#222230"))
-                                    padding (8, 3)
-                                    text (_("✓ ВКЛ") if persistent.ai_sensitive_mode else _("✕ ВЫКЛ")) size 11 bold True color ("#000000" if persistent.ai_sensitive_mode else "#888888")
-
-            # ==================================================================
-            # ПРАВАЯ КОЛОНКА: Моды и DLC (535px)
-            # ==================================================================
-            vbox:
-                xsize 535
-                spacing 10
-
-                # Карточка 3: Моды и коммьюнити контент
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("МОДЫ И КОММЬЮНИТИ") size 15 bold True color "#00d4ff"
-                            if persistent.community_content_enabled:
-                                text _("● Моды активны") size 12 bold True color "#39ff14" yalign 0.5
-                            else:
-                                text _("○ Моды выключены") size 12 color "#888888" yalign 0.5
-
-                        text _("Включение поддержки пользовательских модификаций, кастомных скриптов и переводов:") size 12 color "#94a3b8"
-
-                        # Тумблер включения/выключения модов
-                        button:
-                            xfill True
-                            ysize 38
-                            style "settings_chip_btn"
-                            action ToggleField(persistent, "community_content_enabled")
-                            tooltip _("Включить или отключить поддержку модов. При включении в главном меню появится значок 🧩.")
-                            hbox:
-                                xfill True
-                                yalign 0.5
-                                hbox:
-                                    spacing 6
-                                    yalign 0.5
-                                    text "🧩" size 15 yalign 0.5
-                                    text _("Поддержка коммьюнити контента:"):
-                                        style "settings_chip_text"
-                                        size 12
-                                        color ("#39ff14" if persistent.community_content_enabled else "#cbd5e1")
-                                frame:
-                                    xalign 1.0
-                                    yalign 0.5
-                                    background (Solid("#39ff14") if persistent.community_content_enabled else Solid("#222230"))
-                                    padding (8, 3)
-                                    text (_("✓ ВКЛ") if persistent.community_content_enabled else _("✕ ВЫКЛ")):
-                                        size 11
-                                        bold True
-                                        color ("#000000" if persistent.community_content_enabled else "#888888")
-
-                        # Кнопка прямого входа в менеджер модов
-                        button:
-                            xfill True
-                            ysize 44
-                            style "settings_chip_btn"
-                            background Solid("#1e293b")
-                            hover_background Solid("#334155")
-                            action ShowMenu("mod_manager_screen")
-                            tooltip _("Открыть полноценный менеджер модификаций для установки и настройки модов")
-                            hbox:
-                                align (0.5, 0.5)
-                                spacing 8
-                                text "🧩" size 16 yalign 0.5
-                                text _("Открыть Менеджер Модов ▶"):
-                                    style "settings_chip_text"
-                                    size 13
-                                    bold True
-                                    color "#38bdf8"
-                                    yalign 0.5
-
-                # Карточка 4: Менеджер DLC
-                frame:
-                    style "settings_card"
-                    vbox:
-                        spacing 8
-                        xfill True
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            text _("DLC И ДОПОЛНЕНИЯ") size 15 bold True color "#00d4ff"
-                            text _("Официальный контент") size 12 color "#b87107" yalign 0.5
-
-                        text _("Загрузка сюжетных дополнений, артбуков, саундтрека и дополнительных материалов:") size 12 color "#94a3b8"
-
-                        if not renpy.variant("web"):
                             button:
                                 xfill True
-                                ysize 44
-                                style "settings_chip_btn"
-                                background Solid("#2a1f14")
-                                hover_background Solid("#3d2c1c")
-                                action Function(renpy.call_in_new_context, "dlc_manager_main", is_in_game=not main_menu)
-                                tooltip _("Запустить официальный менеджер DLC для проверки и загрузки контента")
+                                ysize 52
+                                style "twilight_button"
+                                action ShowMenu("mod_manager_screen")
                                 hbox:
                                     align (0.5, 0.5)
-                                    spacing 8
-                                    text "📦" size 16 yalign 0.5
-                                    text _("Открыть Менеджер DLC ▶"):
-                                        style "settings_chip_text"
-                                        size 13
-                                        bold True
-                                        color "#fbbf24"
-                                        yalign 0.5
-                        else:
-                            frame:
+                                    spacing 10
+                                    add "gui/icons/ic_puzzle.png" at ui_icon_interactive(22)
+                                    text _("Открыть Менеджер Модов") style "twilight_button_text" size 20
+
+                    frame:
+                        style "twilight_card"
+                        vbox:
+                            spacing 12
+                            xfill True
+
+                            hbox:
                                 xfill True
-                                ysize 40
-                                background Solid("#1a1a24")
-                                text _("📦 DLC доступны только в версии для ПК") align (0.5, 0.5) size 12 color "#888888"
+                                yalign 0.5
+                                text _("DLC и дополнения") style "twilight_section_title"
+                                text _("Официальный контент") font UI_FONT_MEDIUM size 18 color UI_STATUS_WARN xalign 1.0 yalign 0.5
 
+                            text _("Загрузка сюжетных дополнений, артбуков, саундтрека и дополнительных материалов.") style "twilight_card_desc"
 
+                            if not renpy.variant("web"):
+                                button:
+                                    xfill True
+                                    ysize 52
+                                    style "twilight_button"
+                                    action Function(renpy.call_in_new_context, "dlc_manager_main", is_in_game=not main_menu)
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 10
+                                        add "gui/icons/ic_dlc.png" at ui_icon_interactive(22)
+                                        text _("Открыть Менеджер DLC") style "twilight_button_text" size 20
+                            else:
+                                frame:
+                                    style "twilight_inset_frame"
+                                    xfill True
+                                    text _("DLC доступны только в версии для ПК") font UI_FONT_BODY size 18 color UI_TEXT_MUTED xalign 0.5

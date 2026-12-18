@@ -153,10 +153,35 @@ screen choice(items):
 
     vbox:
         for i in items:
-            if not has_achievement("detective_intuition"):
-                textbutton i.caption action [Function(on_choice_menu_choice), i.action]
-            else:
-                textbutton i.caption action i.action
+            $ _act = ([Function(on_choice_menu_choice), i.action] if not has_achievement("detective_intuition") else i.action)
+            button:
+                style "choice_button"
+                action _act
+
+                hbox:
+                    align (0.5, 0.5)
+                    spacing 14
+
+                    fixed:
+                        xsize 28
+                        ysize 28
+                        yalign 0.5
+
+                        frame:
+                            background None
+                            padding (0, 0)
+                            xysize (28, 28)
+                            at hydrangea_hover_fade
+
+                            if getattr(persistent, "disable_gpu_animations", False):
+                                add "gui/theme/hydrangea_cursor.png" at hydrangea_static_icon(26)
+                            else:
+                                add "gui/theme/hydrangea_cursor.png" at hydrangea_spin_loop(26)
+
+                    text i.caption:
+                        style "choice_button_text"
+
+                    null width 28
 
 
 style choice_vbox is vbox
@@ -165,16 +190,30 @@ style choice_button_text is button_text
 
 style choice_vbox:
     xalign 0.5
-    ypos 405
+    ypos 415
     yanchor 0.5
-
     spacing gui.choice_spacing
 
 style choice_button is default:
-    properties gui.button_properties("choice_button")
+    xsize gui.choice_button_width
+    yminimum 68
+    background UI_FRAME_CHOICE_IDLE
+    hover_background UI_FRAME_CHOICE_HOVER
+    insensitive_background UI_FRAME_BTN_INSENS
+    padding (40, 14)
+    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CLICK
 
 style choice_button_text is default:
-    properties gui.text_properties("choice_button")
+    font gui.text_font
+    size gui.choice_button_text_size
+    color gui.choice_button_text_idle_color
+    hover_color gui.choice_button_text_hover_color
+    insensitive_color gui.choice_button_text_insensitive_color
+    xalign 0.5
+    yalign 0.5
+    text_align 0.5
+    outlines [ (1, "#060e1fcc", 0, 1) ]
 
 
 ## Реализация экрана быстрого меню (quick_menu) вынесена в отдельный модуль:
@@ -579,172 +618,132 @@ style slider_vbox:
 
 screen confirm(message, yes_action, no_action):
 
-    ## Гарантирует, что другие экраны будут недоступны, пока показан этот экран.
     modal True
-
     zorder 200
 
     $ is_quit = is_quit_confirmation(message)
     $ is_main_menu = is_main_menu_confirmation(message)
     $ final_yes_action = StartExitBurn() if is_quit else (StartSakuraMainMenuTransition() if is_main_menu else yes_action)
 
-    # Глубокое полупрозрачное затемнение заднего плана
-    add Solid("#020617d9")
+    # Сумеречное затемнение заднего плана
+    add Solid("#050b18cc")
 
-    # Внешняя рамка с кибер-свечением контура
-    frame:
+    fixed:
         align (0.5, 0.5)
-        xsize 720
-        padding (2, 2)
-        background Solid("#00e5ff33")
+        xsize 760
+        ysize 390
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        # Внутренняя панель из темного стекла
         frame:
+            background UI_FRAME_PANEL
             xfill True
-            padding (36, 26)
-            background Solid("#080f22f8")
+            yfill True
+            padding (48, 36)
 
             vbox:
-                spacing 20
+                spacing 18
                 xfill True
+                yalign 0.5
 
-                # Декоративная неоновая акцентная линия сверху
-                frame:
-                    xfill True
-                    ysize 3
-                    background (Solid("#f472b6") if is_main_menu else Solid("#00e5ff"))
-
-                # Шапка диалога с иконкой
+                # Заголовок диалога с линейной иконкой
                 hbox:
                     spacing 14
                     xalign 0.5
                     yalign 0.5
 
                     if is_quit:
-                        text "⏻" size 28 bold True color "#00e5ff" yalign 0.5
-                        text _("ВЫХОД ИЗ ИГРЫ") size 24 bold True color "#ffffff" yalign 0.5
+                        add "gui/icons/ic_warning.png" at ui_icon_tf(28, UI_STATUS_DANGER)
+                        text _("Выход из игры") font UI_FONT_DISPLAY_BOLD size 34 color UI_TEXT_PRIMARY yalign 0.5
                     elif is_main_menu:
-                        text "🌸" size 28 bold True color "#f472b6" yalign 0.5
-                        text _("ГЛАВНОЕ МЕНЮ") size 24 bold True color "#ffffff" yalign 0.5
+                        add "gui/theme/hydrangea_cursor.png" at hydrangea_static_icon(30)
+                        text _("В главное меню") font UI_FONT_DISPLAY_BOLD size 34 color UI_TEXT_PRIMARY yalign 0.5
                     else:
-                        text "⚠️" size 26 bold True color "#f59e0b" yalign 0.5
-                        text _("ПОДТВЕРЖДЕНИЕ") size 24 bold True color "#ffffff" yalign 0.5
+                        add "gui/icons/ic_warning.png" at ui_icon_tf(28, UI_ACCENT_ICE)
+                        text _("Подтверждение") font UI_FONT_DISPLAY_BOLD size 34 color UI_TEXT_PRIMARY yalign 0.5
 
-                # Разделитель
-                frame:
-                    xfill True
-                    ysize 1
-                    background Solid("#1e293b")
+                use ui_section_divider(width=520)
 
-                # Текст сообщения
+                # Текст вопроса
                 vbox:
-                    spacing 8
+                    spacing 10
                     xalign 0.5
 
                     text _(message):
-                        size 20
-                        color "#f1f5f9"
+                        font UI_FONT_SEMIBOLD
+                        size 22
+                        color UI_TEXT_PRIMARY
                         text_align 0.5
                         xalign 0.5
-                        bold True
+                        layout "subtitle"
 
                     if is_quit or is_main_menu:
-                        text _("Любой несохранённый игровой прогресс будет утерян."):
-                            size 14
-                            color "#94a3b8"
+                        text _("Несохранённый игровой прогресс будет утерян."):
+                            font UI_FONT_BODY
+                            size 18
+                            color UI_TEXT_MUTED
                             text_align 0.5
                             xalign 0.5
 
-                # Отступ перед кнопками
-                null height 4
+                null height 8
 
-                # Кнопки действий
+                # Кнопки подтверждения и отмены
                 hbox:
                     spacing 24
                     xalign 0.5
 
-                    # Кнопка подтверждения
                     button:
-                        style "confirm_cyber_yes_button"
+                        style ("twilight_button_danger" if is_quit else "twilight_button")
+                        xsize 260
+                        ysize 56
                         action final_yes_action
 
-                        hbox:
-                            spacing 10
-                            align (0.5, 0.5)
+                        text (_("Да, выйти") if is_quit else (_("Да, в меню") if is_main_menu else _("Да"))):
+                            style ("twilight_button_danger_text" if is_quit else "twilight_button_text")
+                            size 21
 
-                            if is_quit:
-                                text "⏻" size 18 bold True color "#00e5ff"
-                                text _("Да, выйти") size 17 bold True color "#ffffff"
-                            elif is_main_menu:
-                                text "🌸" size 18 bold True color "#f472b6"
-                                text _("Да, в меню") size 17 bold True color "#ffffff"
-                            else:
-                                text "✓" size 18 bold True color "#4ade80"
-                                text _("Да") size 17 bold True color "#ffffff"
-
-                    # Кнопка отмены
                     button:
-                        style "confirm_cyber_no_button"
+                        style "twilight_button_secondary"
+                        xsize 260
+                        ysize 56
                         action no_action
 
-                        hbox:
-                            spacing 10
-                            align (0.5, 0.5)
-                            text "X" size 16 bold True color "#94a3b8"
-                            text (_("Отмена") if is_quit else _("Нет")) size 17 bold True color "#cbd5e1"
+                        text (_("Отмена") if is_quit else _("Нет")):
+                            style "twilight_button_secondary_text"
+                            size 21
 
-    ## Правый клик и esc, как ответ "Нет".
+        # Декоративные угловые гортензии поверх рамки
+        use ui_panel_hydrangeas(tl_size=135, br_size=105)
+
     key "game_menu" action no_action
 
 
 style confirm_frame is gui_frame
 style confirm_prompt is gui_prompt
 style confirm_prompt_text is gui_prompt_text
-style confirm_button is gui_medium_button
-style confirm_button_text is gui_medium_button_text
+style confirm_button is twilight_button
+style confirm_button_text is twilight_button_text
 
 style confirm_frame:
-    background Frame([ "gui/confirm_frame.png", "gui/frame.png"], gui.confirm_frame_borders, tile=gui.frame_tile)
-    padding gui.confirm_frame_borders.padding
-    xalign .5
-    yalign .5
+    background UI_FRAME_PANEL
+    padding (44, 36)
+    xalign 0.5
+    yalign 0.5
 
 style confirm_prompt_text:
     textalign 0.5
     layout "subtitle"
 
-style confirm_button:
-    properties gui.button_properties("confirm_button")
-
-style confirm_button_text:
-    properties gui.text_properties("confirm_button")
-
-style confirm_cyber_yes_button is button:
+style confirm_cyber_yes_button is twilight_button:
     xsize 260
-    ysize 52
-    background Solid("#0f2b48cc")
-    hover_background Solid("#0284c7dd")
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-    padding (16, 12)
+    ysize 56
 
-style confirm_cyber_no_button is button:
+style confirm_cyber_no_button is twilight_button_secondary:
     xsize 260
-    ysize 52
-    background Solid("#1e293b88")
-    hover_background Solid("#334155bb")
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-    padding (16, 12)
+    ysize 56
 
 
 
 ## Экран индикатора пропуска ###################################################
-##
-## Экран индикатора пропуска появляется для того, чтобы показать, что идёт
-## пропуск.
-##
-## https://www.renpy.org/doc/html/screen_special.html#skip-indicator
 
 screen skip_indicator():
 
@@ -752,28 +751,33 @@ screen skip_indicator():
     style_prefix "skip"
 
     frame:
+        background UI_FRAME_TOOLTIP
+        padding (20, 10)
+        xpos 24
+        ypos 20
 
         hbox:
-            spacing 9
+            spacing 10
+            yalign 0.5
 
-            text _("Пропускаю")
+            add "gui/icons/ic_skip.png" at ui_icon_tf(20, UI_ACCENT_ICE)
+            text _("Пропуск") font UI_FONT_SEMIBOLD size 20 color UI_TEXT_PRIMARY yalign 0.5
 
-            text "▸" at delayed_blink(0.0, 1.0) style "skip_triangle"
-            text "▸" at delayed_blink(0.2, 1.0) style "skip_triangle"
-            text "▸" at delayed_blink(0.4, 1.0) style "skip_triangle"
+            text "•" at delayed_blink(0.0, 1.0) font UI_FONT_BOLD size 22 color UI_ACCENT_ICE yalign 0.5
+            text "•" at delayed_blink(0.2, 1.0) font UI_FONT_BOLD size 22 color UI_ACCENT_ICE yalign 0.5
+            text "•" at delayed_blink(0.4, 1.0) font UI_FONT_BOLD size 22 color UI_ACCENT_ICE yalign 0.5
 
 
-## Эта трансформация используется, чтобы мигать стрелками одна за другой.
 transform delayed_blink(delay, cycle):
-    alpha .5
+    alpha 0.35
 
     pause delay
 
     block:
-        linear .2 alpha 1.0
-        pause .2
-        linear .2 alpha 0.5
-        pause (cycle - .4)
+        linear 0.2 alpha 1.0
+        pause 0.2
+        linear 0.2 alpha 0.35
+        pause (cycle - 0.4)
         repeat
 
 
@@ -783,23 +787,20 @@ style skip_triangle is skip_text
 
 style skip_frame:
     ypos gui.skip_ypos
-    background Frame("gui/skip.png", gui.skip_frame_borders, tile=gui.frame_tile)
-    padding gui.skip_frame_borders.padding
+    background UI_FRAME_TOOLTIP
+    padding (20, 10)
 
 style skip_text:
-    size gui.notify_text_size
+    font UI_FONT_SEMIBOLD
+    size 20
+    color UI_TEXT_PRIMARY
 
 style skip_triangle:
-    ## Нам надо использовать шрифт, имеющий в себе символ U+25B8 (стрелку выше).
-    font "DejaVuSans.ttf"
+    font UI_FONT_BOLD
+    color UI_ACCENT_ICE
 
 
 ## Экран уведомлений ###########################################################
-##
-## Экран уведомлений используется, чтобы показать игроку оповещение. (Например,
-## когда игра автосохранилась, или был сделан скриншот)
-##
-## https://www.renpy.org/doc/html/screen_special.html#notify-screen
 
 screen notify(message):
 
@@ -807,16 +808,16 @@ screen notify(message):
     style_prefix "notify"
 
     frame at notify_appear:
-        background Frame("gui/notify.png", 10, 10)
-        padding (20, 10)
-        xalign 0.98 # Справа
-        yalign 0.05 # Сверху
-        
+        background UI_FRAME_TOOLTIP
+        padding (22, 12)
+        xalign 0.98
+        yalign 0.04
+
         hbox:
-            spacing 10
-            # Иконка информации (восклицательный знак или "i")
-            add "gui/icon_info.png" yalign 0.5 size (24, 24) 
-            text "[message!tq]" size 22 color "#fff" yalign 0.5
+            spacing 12
+            yalign 0.5
+            add "gui/icons/ic_info.png" at ui_icon_tf(22, UI_ACCENT_ICE)
+            text "[message!tq]" font UI_FONT_MEDIUM size 20 color UI_TEXT_PRIMARY yalign 0.5
 
     timer 3.25 action Hide('notify')
 

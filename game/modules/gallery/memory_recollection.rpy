@@ -1,38 +1,53 @@
-# --- MEMORY RECOLLECTION HUB SCREEN ---
+# --- MEMORY RECOLLECTION HUB SCREEN («Сумеречная гортензия») ---
 screen memory_recollection():
     tag menu
     modal True
     zorder 25
-    use main_menu_background
+
+    use ui_menu_backdrop(dim_alpha=0.60)
     key "game_menu" action (ShowMenu("main_menu") if main_menu else Return())
 
-    frame:
-        style "modern_panel"
-        vbox:
-            style "modern_vbox"
-            label _("Воспоминания") style "modern_title_label"
-            
+    fixed:
+        align (0.5, 0.5)
+        xsize 680
+        ysize 660
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
+
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (48, 38)
+
             vbox:
-                xalign 0.5
-                spacing 25
-                
+                style "modern_vbox"
+                spacing 16
+                xfill True
+
+                text _("Воспоминания") style "twilight_title_text" xalign 0.5
+                use ui_section_divider(width=460)
+                null height 8
+
                 textbutton _("Галерея CG"):
                     action ShowMenu("gallery")
-                    style "modern_button"
-                    
+                    style "twilight_button"
+
                 textbutton _("Флешбеки"):
                     action ShowMenu("flashback_gallery")
-                    style "modern_button"
+                    style "twilight_button"
+
+                if renpy.has_screen("achievements_screen"):
+                    textbutton _("Достижения"):
+                        action ShowMenu("achievements_screen")
+                        style "twilight_button"
 
                 textbutton _("Титры"):
                     action ShowMenu("credits_recollection_menu")
-                    style "modern_button"
+                    style "twilight_button"
 
-                #textbutton _("Персонажи"):
-                    #action ShowMenu("bio_menu")
-                    #style "modern_button"
+                null height 14
+                textbutton _("Назад"):
+                    action (ShowMenu("main_menu") if main_menu else Return())
+                    style "twilight_button_secondary"
 
-            null height 30
-            textbutton _("Назад") action (ShowMenu("main_menu") if main_menu else Return()) style "modern_back_button"
-
-
+        use ui_panel_hydrangeas(tl_size=145, br_size=110)

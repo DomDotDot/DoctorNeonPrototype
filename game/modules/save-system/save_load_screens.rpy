@@ -1,11 +1,9 @@
 ################################################################################
 ## Экраны сохранений и загрузки (Save & Load Screens)
-## Doctor Neon Prototype — Native Cyber-Glassmorphic Save Architecture
+## Semitone Resonance — Единый стиль «Сумеречная гортензия»
 ################################################################################
 
 init offset = 2
-
-## Точки входа для Ren'Py #######################################################
 
 screen save():
     tag menu
@@ -16,14 +14,11 @@ screen load():
     use save_load_screen("load")
 
 
-## Основной экран сохранений и загрузки #########################################
-
 screen save_load_screen(mode="load"):
 
-    add gui.main_menu_background
-    add Solid("#030712bf")
+    use ui_menu_backdrop(dim_alpha=0.64)
 
-    # Горячие клавиши навигации по страницам (Q / E + стандартные клавиши Ren'Py)
+    # Горячие клавиши навигации по страницам
     key "save_page_prev" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
     key "save_page_next" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "K_q" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
@@ -36,150 +31,171 @@ screen save_load_screen(mode="load"):
 
     use global_tooltip_display
 
-    frame:
-        style "modern_panel_wide"
-        xsize 1280
-        padding (32, 22)
+    fixed:
+        align (0.5, 0.5)
+        xsize 1400
+        ysize 920
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            spacing 14
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 28)
 
-            # -----------------------------------------------------------------
-            # Шапка: Переключатель режимов (слева) и Навигация страниц (справа)
-            # -----------------------------------------------------------------
-            hbox:
+            vbox:
+                spacing 16
                 xfill True
-                yalign 0.5
+                yfill True
 
-                # Переключатель «Сохранение / Загрузка»
+                # -------------------------------------------------------------
+                # Шапка: Заголовок/Режимы (слева) и Навигация страниц (справа)
+                # -------------------------------------------------------------
                 hbox:
-                    spacing 8
+                    xfill True
                     yalign 0.5
 
-                    button:
-                        style "saveload_mode_btn"
-                        selected (mode == "save")
-                        sensitive (not main_menu)
-                        action ShowMenu("save")
-                        tooltip (_("Режим сохранения прогресса") if not main_menu else _("Сохранение доступно только во время игры"))
-                        text _("💾 Сохранение") style "saveload_mode_text"
-
-                    button:
-                        style "saveload_mode_btn"
-                        selected (mode == "load")
-                        action ShowMenu("load")
-                        tooltip _("Режим загрузки сохранённой игры")
-                        text _("📂 Загрузка") style "saveload_mode_text"
-
-                # Полоса страниц: [ ◀ Q ] [ Авто ] [ Быстрые ] [ 1..9 ] [ E ▶ ]
-                hbox:
-                    xalign 1.0
-                    yalign 0.5
-                    spacing 5
-
-                    button:
-                        style "saveload_page_arrow_btn"
-                        action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
-                        tooltip _("Предыдущая страница [[Клавиша Q]]")
-                        text "◀ Q" style "saveload_page_arrow_text"
-
-                    if config.has_autosave:
-                        button:
-                            style "saveload_page_special_btn"
-                            action FilePage("auto")
-                            tooltip _("Автоматические сохранения")
-                            text _("Авто") style "saveload_page_btn_text"
-
-                    if config.has_quicksave:
-                        button:
-                            style "saveload_page_special_btn"
-                            action FilePage("quick")
-                            tooltip _("Быстрые сохранения")
-                            text _("Быстрые") style "saveload_page_btn_text"
-
-                    for page in range(1, 10):
-                        button:
-                            style "saveload_page_num_btn"
-                            action FilePage(page)
-                            tooltip (_("Страница {}") .format(page))
-                            text "[page]" style "saveload_page_btn_text"
-
-                    button:
-                        style "saveload_page_arrow_btn"
-                        action FilePageNext(max=9, wrap=False, auto=True, quick=True)
-                        tooltip _("Следующая страница [[Клавиша E]]")
-                        text "E ▶" style "saveload_page_arrow_text"
-
-            # Неоновая разделительная линия
-            frame:
-                xfill True
-                ysize 1
-                background Solid("#00e5ff33")
-
-            # Подсказка, если открыт режим сохранения на странице «Авто»
-            if mode == "save" and FileCurrentPage() == "auto":
-                frame:
-                    style "saveload_readonly_banner"
+                    # Переключатель «Сохранение / Загрузка»
                     hbox:
                         spacing 10
-                        xalign 0.5
                         yalign 0.5
-                        text _("🔒 Автосохранения перезаписываются самой игрой. Выберите страницу 1–9 или «Быстрые» для сохранения."):
-                            size 14
-                            color "#38bdf8"
+
+                        use ui_tab_icon_btn(
+                            "gui/icons/ic_save.png",
+                            _("Сохранение"),
+                            (mode == "save"),
+                            ShowMenu("save"),
+                            tooltip_text=(_("Режим сохранения прогресса") if not main_menu else _("Сохранение доступно только во время игры")),
+                            btn_width=200,
+                            is_sensitive=(not main_menu)
+                        )
+
+                        use ui_tab_icon_btn(
+                            "gui/icons/ic_folder.png",
+                            _("Загрузка"),
+                            (mode == "load"),
+                            ShowMenu("load"),
+                            tooltip_text=_("Режим загрузки сохранённой игры"),
+                            btn_width=190
+                        )
+
+                    # Полоса страниц: [ Q ] [ Авто ] [ Быстрые ] [ 1..9 ] [ E ]
+                    hbox:
+                        xalign 1.0
+                        yalign 0.5
+                        spacing 6
+
+                        button:
+                            style "saveload_page_arrow_btn"
+                            action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
+                            tooltip _("Предыдущая страница (Q)")
+                            hbox:
+                                align (0.5, 0.5)
+                                spacing 4
+                                add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+                                text "Q" style "saveload_page_arrow_text"
+
+                        if config.has_autosave:
+                            button:
+                                style "saveload_page_special_btn"
+                                action FilePage("auto")
+                                tooltip _("Автоматические сохранения")
+                                text _("Авто") style "saveload_page_btn_text"
+
+                        if config.has_quicksave:
+                            button:
+                                style "saveload_page_special_btn"
+                                action FilePage("quick")
+                                tooltip _("Быстрые сохранения")
+                                text _("Быстрые") style "saveload_page_btn_text"
+
+                        for page in range(1, 10):
+                            button:
+                                style "saveload_page_num_btn"
+                                action FilePage(page)
+                                tooltip (_("Страница {}").format(page))
+                                text "[page]" style "saveload_page_btn_text"
+
+                        button:
+                            style "saveload_page_arrow_btn"
+                            action FilePageNext(max=9, wrap=False, auto=True, quick=True)
+                            tooltip _("Следующая страница (E)")
+                            hbox:
+                                align (0.5, 0.5)
+                                spacing 4
+                                text "E" style "saveload_page_arrow_text"
+                                add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+
+                use ui_section_divider()
+
+                # Подсказка на странице «Авто» в режиме сохранения
+                if mode == "save" and FileCurrentPage() == "auto":
+                    frame:
+                        style "saveload_readonly_banner"
+                        hbox:
+                            spacing 10
+                            xalign 0.5
                             yalign 0.5
+                            add "gui/icons/ic_lock.png" at ui_icon_tf(20, UI_ACCENT_ICE)
+                            text _("Автосохранения перезаписываются игрой. Выберите страницу 1–9 или «Быстрые» для записи."):
+                                font UI_FONT_MEDIUM
+                                size 18
+                                color UI_ACCENT_ICE
+                                yalign 0.5
 
-            # -----------------------------------------------------------------
-            # Сетка слотов 3 × 2
-            # -----------------------------------------------------------------
-            grid 3 2:
-                spacing 20
-                xalign 0.5
-                yalign 0.5
-
-                for i in range(6):
-                    $ slot = i + 1
-                    use save_slot_card(slot, mode)
-
-            # -----------------------------------------------------------------
-            # Нижняя панель: Подсказки горячих клавиш, Sync и кнопка «Назад»
-            # -----------------------------------------------------------------
-            hbox:
-                xfill True
-                yalign 0.5
-
-                text _("[[ ESC ]] — Выйти    [[ Q / E ]] — Страницы    [[ DEL ]] — Удалить слот"):
-                    substitute False
-                    size 13
-                    color "#64748b"
+                # -------------------------------------------------------------
+                # Сетка слотов 3 × 2
+                # -------------------------------------------------------------
+                grid 3 2:
+                    spacing 20
+                    xalign 0.5
                     yalign 0.5
 
+                    for i in range(6):
+                        $ slot = i + 1
+                        use save_slot_card(slot, mode)
+
+                null yfill True
+
+                use ui_section_divider()
+
+                # -------------------------------------------------------------
+                # Нижняя панель
+                # -------------------------------------------------------------
                 hbox:
-                    xalign 1.0
+                    xfill True
                     yalign 0.5
-                    spacing 12
 
-                    if config.has_sync:
-                        if mode == "save":
-                            textbutton _("☁ Выгрузить Sync"):
-                                action UploadSync()
-                                style "settings_mini_btn"
-                                text_style "settings_mini_btn_text"
-                                yalign 0.5
-                        else:
-                            textbutton _("☁ Скачать Sync"):
-                                action DownloadSync()
-                                style "settings_mini_btn"
-                                text_style "settings_mini_btn_text"
-                                yalign 0.5
+                    text _("ESC — Выйти  •  Q / E — Страницы  •  DEL — Удалить слот"):
+                        style "twilight_hint_text"
+                        yalign 0.5
 
-                    textbutton _("← Назад"):
-                        action Return()
-                        style "modern_back_button"
-                        ysize 40
-                        xsize 170
-                        text_size 16
+                    hbox:
+                        xalign 1.0
+                        yalign 0.5
+                        spacing 12
+
+                        if config.has_sync:
+                            if mode == "save":
+                                textbutton _("Выгрузить Sync"):
+                                    action UploadSync()
+                                    style "twilight_mini_btn"
+                                    text_style "twilight_mini_btn_text"
+                                    yalign 0.5
+                            else:
+                                textbutton _("Скачать Sync"):
+                                    action DownloadSync()
+                                    style "twilight_mini_btn"
+                                    text_style "twilight_mini_btn_text"
+                                    yalign 0.5
+
+                        textbutton _("Назад"):
+                            action Return()
+                            style "twilight_button_secondary"
+                            xsize 190
+                            ysize 44
+
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
 
 ## Карточка одного слота сохранения ############################################
@@ -190,10 +206,9 @@ screen save_slot_card(slot, mode):
     $ can_save_here = (mode == "save" and not main_menu and not is_auto_page)
 
     fixed:
-        xsize 388
-        ysize 284
+        xsize 418
+        ysize 304
 
-        # Основная интерактивная кнопка слота (нативные FileLoad / FileSave)
         button:
             style "saveload_card_btn"
             xfill True
@@ -203,44 +218,44 @@ screen save_slot_card(slot, mode):
             key "save_delete" action FileDelete(slot)
 
             vbox:
-                spacing 6
+                spacing 8
                 xfill True
                 yfill True
 
-                # 1. Верхняя строка карточки: номер слота и статус
+                # Верхняя строка: номер слота
                 hbox:
                     xfill True
-                    ysize 22
+                    ysize 24
                     yalign 0.5
 
                     text get_save_slot_title(slot):
                         style "saveload_slot_badge_text"
                         yalign 0.5
 
-                # 2. Превью скриншота (16:9) или аккуратная заглушка пустого слота
+                # Превью скриншота (16:9) или пустой слот
                 frame:
                     style "saveload_thumb_frame"
-                    xsize 360
-                    ysize 186
+                    xsize 386
+                    ysize 194
                     xalign 0.5
 
                     if is_loadable:
                         add FileScreenshot(slot):
-                            size (360, 186)
+                            size (386, 194)
                             align (0.5, 0.5)
                     else:
                         vbox:
                             align (0.5, 0.5)
-                            spacing 4
+                            spacing 6
 
-                            text (_("＋ Свободный слот") if can_save_here else _("Пустой слот")):
+                            text (_("Свободный слот") if can_save_here else _("Пустой слот")):
                                 style "saveload_empty_title_text"
 
                             if can_save_here:
                                 text _("Нажмите, чтобы сохранить"):
                                     style "saveload_empty_sub_text"
 
-                # 3. Подвал карточки: название главы и дата/время
+                # Подвал карточки: название главы и дата/время
                 vbox:
                     spacing 2
                     xfill True
@@ -258,154 +273,112 @@ screen save_slot_card(slot, mode):
                         text "—":
                             style "saveload_time_text"
 
-        # Кнопка удаления слота (крестик X в правом верхнем углу карточки)
+        # Кнопка удаления слота
         if is_loadable:
             button:
                 style "saveload_delete_btn"
                 action FileDelete(slot)
-                tooltip _("Удалить сохранение [[Клавиша Delete]]")
-                text "X" style "saveload_delete_btn_text"
+                tooltip _("Удалить сохранение (Delete)")
+                add "gui/icons/ic_trash.png" at ui_icon_interactive(18, idle_tint="#b8cde8", hover_tint="#ffffff")
 
 
 ################################################################################
-## Стили Cyber-Glassmorphic Save & Load
+## Стили Save & Load («Сумеречная гортензия»)
 ################################################################################
 
-style saveload_mode_btn is button:
-    background Solid("#121726cc")
-    hover_background Solid("#1e293bcc")
-    selected_idle_background Solid("#0284c7")
-    selected_hover_background Solid("#0369a1")
-    insensitive_background Solid("#0f172a66")
-    xsize 185
-    ysize 40
-    padding (12, 6)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style saveload_mode_text is text:
-    size 15
-    bold True
-    color "#94a3b8"
-    hover_color "#ffffff"
-    selected_color "#ffffff"
-    insensitive_color "#475569"
-    align (0.5, 0.5)
-
-style saveload_page_arrow_btn is button:
-    background Solid("#0f172a99")
-    hover_background Solid("#1e293bcc")
-    insensitive_background Solid("#0f172a44")
-    xsize 54
-    ysize 38
+style saveload_page_arrow_btn is twilight_mini_btn:
+    xsize 60
+    ysize 44
     padding (6, 4)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
 
 style saveload_page_arrow_text is text:
-    size 13
-    bold True
-    color "#38bdf8"
+    font UI_FONT_BOLD
+    size 17
+    color UI_ACCENT_ICE
     hover_color "#ffffff"
-    insensitive_color "#334155"
-    align (0.5, 0.5)
+    insensitive_color UI_TEXT_DISABLED
+    yalign 0.5
 
-style saveload_page_special_btn is button:
-    background Solid("#121726cc")
-    hover_background Solid("#1e293bcc")
-    selected_idle_background Solid("#0284c7")
-    selected_hover_background Solid("#0369a1")
-    ysize 38
-    xminimum 84
-    padding (12, 4)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
+style saveload_page_special_btn is twilight_tab_btn:
+    ysize 44
+    xminimum 96
+    padding (14, 4)
 
-style saveload_page_num_btn is button:
-    background Solid("#121726cc")
-    hover_background Solid("#1e293bcc")
-    selected_idle_background Solid("#0284c7")
-    selected_hover_background Solid("#0369a1")
-    xsize 38
-    ysize 38
+style saveload_page_num_btn is twilight_tab_btn:
+    xsize 44
+    ysize 44
     padding (4, 4)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
 
 style saveload_page_btn_text is text:
-    size 14
-    bold True
-    color "#94a3b8"
+    font UI_FONT_SEMIBOLD
+    size 18
+    color UI_TEXT_SECONDARY
     hover_color "#ffffff"
     selected_color "#ffffff"
     align (0.5, 0.5)
 
 style saveload_readonly_banner is frame:
     xfill True
-    ysize 32
-    background Solid("#0c192ecc")
-    padding (14, 4)
+    ysize 40
+    background Solid(UI_STATUS_INFO_BG)
+    padding (16, 6)
 
 style saveload_card_btn is button:
-    background Frame(Fixed(Solid("#1e293b88"), Solid("#0b111ecc", xmargin=1, ymargin=1), xysize=(100, 100)), 4, 4)
-    hover_background Frame(Fixed(Solid("#00e5ffaa"), Solid("#111c30dd", xmargin=2, ymargin=2), xysize=(100, 100)), 4, 4)
-    insensitive_background Frame(Fixed(Solid("#1e293b44"), Solid("#080c16aa", xmargin=1, ymargin=1), xysize=(100, 100)), 4, 4)
-    padding (14, 10, 14, 10)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
+    background UI_FRAME_CARD_IDLE
+    hover_background UI_FRAME_CARD_HOVER
+    insensitive_background UI_FRAME_BTN_INSENS
+    padding (16, 12)
+    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CLICK
 
 style saveload_slot_badge_text is text:
-    size 13
-    bold True
-    color "#38bdf8"
+    font UI_FONT_BOLD
+    size 18
+    color UI_ACCENT_ICE
 
 style saveload_thumb_frame is frame:
-    background Solid("#040812")
+    background Solid("#071022")
     padding (0, 0)
 
 style saveload_empty_title_text is text:
-    size 16
-    bold True
-    color "#475569"
+    font UI_FONT_SEMIBOLD
+    size 20
+    color UI_TEXT_MUTED
     xalign 0.5
     text_align 0.5
 
 style saveload_empty_sub_text is text:
-    size 13
-    color "#38bdf899"
+    font UI_FONT_BODY
+    size 18
+    color UI_ACCENT_ICE
     xalign 0.5
     text_align 0.5
 
 style saveload_chapter_text is text:
-    size 15
-    bold True
-    color "#f1f5f9"
-    xmaximum 356
+    font UI_FONT_SEMIBOLD
+    size 19
+    color UI_TEXT_PRIMARY
+    xmaximum 386
 
 style saveload_chapter_empty_text is text:
-    size 14
-    color "#475569"
+    font UI_FONT_BODY
+    size 18
+    color UI_TEXT_MUTED
 
 style saveload_time_text is text:
-    size 12
-    color "#94a3b8"
+    font UI_FONT_BODY
+    size 17
+    color UI_TEXT_SECONDARY
 
 style saveload_delete_btn is button:
     xpos 0.965
-    ypos 0.03
+    ypos 0.032
     xanchor 1.0
     yanchor 0.0
-    xsize 26
-    ysize 24
-    background Solid("#1e293bcc")
-    hover_background Solid("#dc2626")
+    xsize 32
+    ysize 30
+    background Solid("#102143dd")
+    hover_background Solid("#832341ee")
     padding (0, 0)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style saveload_delete_btn_text is text:
-    align (0.5, 0.5)
-    size 14
-    bold True
-    color "#cbd5e1"
-    hover_color "#ffffff"
+    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CLICK

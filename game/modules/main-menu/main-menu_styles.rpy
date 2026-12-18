@@ -1,100 +1,69 @@
 ################################################################################
-## Unified Modern GUI Styles (Glassmorphism & Dark Theme)
+## Совместимые стили меню (делегируют в единую систему «Сумеречная гортензия»)
+## Все старые имена стилей (modern_*, settings_*, danger_*, chapter_*)
+## сохранены ради обратной совместимости с модами и подэкранами.
 ################################################################################
 
 #
-# Modern Panels (Sub-menus, PAUSE)
+# Основные панели
 #
-style modern_panel is frame:
-    background Solid("#000000cc") # Glassmorphism dark background
-    xalign 0.5
-    yalign 0.5
-    xsize 1000
-    padding (50, 50)
-    modal True
+style modern_panel is twilight_panel
 
-style modern_panel_wide is modern_panel:
-    xsize 1200
+style modern_panel_wide is twilight_panel_wide
 
 #
-# Common Layouts
+# Вертикальные контейнеры
 #
 style modern_vbox is vbox:
     xalign 0.5
-    spacing 20
+    spacing 18
 
-style main_menu_vbox is modern_vbox:
-    xalign 0.5
-    yalign 0.80
-    yoffset 0
-    spacing 15
+style main_menu_vbox is vbox:
+    xalign 0.0
+    spacing 10
 
 #
-# Titles
+# Заголовки
 #
-style modern_title_label is label:
-    xalign 0.5
-    bottom_margin 40
+style modern_title_label is twilight_title_label:
+    bottom_margin 18
 
-style modern_title_text is label_text:
-    size 50
-    color gui.accent_color
-    text_align 0.5
-    bold True
+style modern_title_text is twilight_title_text
 
 #
-# Base Buttons
+# Кнопки
 #
-style modern_button is button:
-    xsize 450
-    ysize 75
-    xalign 0.5
-    yalign 0.5
-    background Solid("#000000cc") 
-    hover_background Solid("#222222cc")
-    hover_sound "audio/sfx/cursor-hover.opus" 
-    activate_sound "audio/sfx/button-click.opus"
+style modern_button is twilight_button
 
-style modern_button_text is button_text:
+style modern_button_text is twilight_button_text
+
+style main_menu_button is twilight_button:
+    xsize 420
+    ysize 64
+
+style main_menu_button_text is twilight_button_text:
+    font UI_FONT_DISPLAY_BOLD
     size 28
-    color "#e8e8e8"
-    hover_color "#ffffff"
-    selected_color "#ffffff"
-    insensitive_color "#555555"
-    xalign 0.5
-    yalign 0.5
-    bold True
 
-#
-# Specific Buttons
-#
-style main_menu_button is modern_button:
-    xsize 440
-    ysize 75
-
-style main_menu_button_text is modern_button_text:
-    size 32
-
-style modern_back_button is modern_button:
-    xsize 400
-    ysize 50
-    background None 
-    hover_background Solid("#222222cc")
+style modern_back_button is twilight_button_secondary:
+    xsize 220
+    ysize 48
     xalign 0.5
 
-style modern_back_button_text is modern_button_text:
+style modern_back_button_text is twilight_button_secondary_text:
     xalign 0.5
     text_align 0.5
 
 #
-# Settings Check/Sliders
+# Настройки (единый сумеречный стиль без кислотных цветов)
 #
 style settings_check_label is label:
-    xalign 0
+    xalign 0.0
 
 style settings_check_label_text is label_text:
-    size 24
-    color "#cccccc"
+    font UI_FONT_SEMIBOLD
+    size 20
+    color UI_TEXT_SECONDARY
     bottom_margin 5
 
 style settings_check_button is button:
@@ -104,178 +73,115 @@ style settings_check_button is button:
 
 style settings_check_button_text is button_text:
     properties gui.text_properties("check_button")
-    size 22
+    size 20
 
 style settings_slider_label is settings_check_label:
-    text_align 1
+    text_align 1.0
 
 style settings_slider_label_text is settings_check_label_text:
-    size 24
-    color "#ffffff"
-    bottom_margin 5
-
-style settings_slider_bar is bar:
-    xfill True 
-    ysize 10
-    left_bar Solid("#00d4ff")
-    right_bar Solid("#1e2235")
-    thumb Solid("#38bdf8")
-    thumb_shadow None
-    thumb_offset 5
-
-style settings_test_button is button:
-    xsize 100
-    ysize 35
-    left_margin 15
-    background Solid("#ffffff10")
-    hover_background Solid("#ffffff30")
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-    
-style settings_test_button_text is button_text:
     size 20
-    xalign 0.5
-    yalign 0.5
+    color UI_TEXT_PRIMARY
+
+style settings_slider_bar is twilight_slider_bar
+
+style settings_test_button is twilight_mini_btn:
+    xsize 120
+    ysize 40
+    left_margin 12
+
+style settings_test_button_text is twilight_mini_btn_text
+
+style settings_card is twilight_card
+
+style settings_chip_btn is twilight_chip_btn
+
+style settings_chip_text is twilight_chip_text
+
+style settings_mini_btn is twilight_mini_btn
+
+style settings_mini_btn_text is twilight_mini_btn_text
+
+style settings_tab_btn is twilight_tab_btn:
+    xsize 216
+    ysize 48
+
+style settings_tab_text is twilight_tab_text
+
+style settings_tab_nav_arrow is twilight_mini_btn:
+    xsize 64
+    ysize 48
+    padding (8, 6)
+
+style settings_tab_nav_arrow_text is twilight_mini_btn_text:
+    color UI_ACCENT_ICE
+    hover_color "#ffffff"
 
 #
-# Cyber-Glassmorphic Settings Component Styles
-#
-style settings_card is frame:
-    background Solid("#141420cc")
-    xfill True
-    padding (18, 14)
-
-style settings_chip_btn is button:
-    background Solid("#1a1a2acc")
-    hover_background Solid("#25253bcc")
-    selected_idle_background Solid("#00ffcc22")
-    selected_hover_background Solid("#00ffcc3a")
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-    padding (12, 10)
-
-style settings_chip_text is text:
-    size 15
-    bold True
-    color "#cbd5e1"
-    hover_color "#ffffff"
-    selected_color "#39ff14"
-    align (0.5, 0.5)
-
-style settings_mini_btn is button:
-    background Solid("#1e2235")
-    hover_background Solid("#2d334d")
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-    padding (10, 5)
-
-style settings_mini_btn_text is text:
-    size 13
-    bold True
-    color "#94a3b8"
-    hover_color "#00e5ff"
-    align (0.5, 0.5)
-
-style settings_tab_btn is button:
-    background Solid("#121726cc")
-    hover_background Solid("#1e293bcc")
-    selected_idle_background Solid("#0284c7")
-    selected_hover_background Solid("#0369a1")
-    xsize 200
-    ysize 42
-    padding (10, 6)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style settings_tab_text is text:
-    size 14
-    bold True
-    color "#94a3b8"
-    hover_color "#ffffff"
-    selected_color "#ffffff"
-    align (0.5, 0.5)
-
-style settings_tab_nav_arrow is button:
-    background Solid("#0f172a99")
-    hover_background Solid("#1e293bcc")
-    xsize 48
-    ysize 42
-    padding (6, 6)
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style settings_tab_nav_arrow_text is text:
-    size 14
-    bold True
-    color "#38bdf8"
-    hover_color "#ffffff"
-    align (0.5, 0.5)
-
-#
-# Chapter Buttons
+# Карточки выбора глав
 #
 style chapter_button is button:
-    background Solid("#00000080")
-    hover_background Solid("#ffffff20")
-    xsize 335
-    ysize 250
+    background UI_FRAME_CARD_IDLE
+    hover_background UI_FRAME_CARD_HOVER
+    xsize 376
+    ysize 292
+    padding (14, 14)
+    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CLICK
 
 style chapter_title_text is text:
-    size 22
-    bold True
-    color "#eba900"
+    font UI_FONT_DISPLAY_BOLD
+    size 24
+    color UI_ACCENT_ICE
     layout "subtitle"
 
 style chapter_subtitle_text is text:
-    size 16
-    color "#cccccc"
-
-#
-# Danger / Safe Zones (Data Menu)
-#
-style danger_zone_frame:
-    background Solid("#00000080") 
-    xfill True
-    ysize 110
-    padding (20, 15)
-    margin (0, 10)
-
-style danger_zone_frame_red is danger_zone_frame:
-    background Frame(Fixed(Solid("#b60205"), Solid("#000000", xmargin=2, ymargin=2), xysize=(100,100)), 4, 4)
-
-style danger_zone_frame_green is danger_zone_frame:
-    background Frame(Fixed(Solid("#2ea043"), Solid("#000000", xmargin=2, ymargin=2), xysize=(100,100)), 4, 4)
-
-style danger_title_text:
-    size 28
-    bold True
-    color "#ffffff"
-
-style danger_desc_text:
+    font UI_FONT_BODY
     size 18
-    color "#aaaaaa"
-
-style danger_button is modern_button:
-    background Solid("#b60205")
-    hover_background Solid("#ff4444")
-    xsize 200
-    ysize 50
-    xalign 1.0 
-    yalign 0.5
-    
-style danger_button_text is modern_button_text:
-    color "#ffffff"
-
-style safe_button is danger_button:
-    background Solid("#2ea043")
-    hover_background Solid("#4ac260")
-
-style neutral_button is danger_button:
-    background Solid("#333333")
-    hover_background Solid("#555555")
+    color UI_TEXT_SECONDARY
 
 #
-# Icon Button Component
+# Опасная зона / Разработка (гармоничные сумеречные карточки)
+#
+style danger_zone_frame is twilight_card:
+    ysize 114
+    margin (0, 6)
+
+style danger_zone_frame_red is twilight_card_danger:
+    ysize 114
+    margin (0, 6)
+
+style danger_zone_frame_green is twilight_card_ok:
+    ysize 114
+    margin (0, 6)
+
+style danger_title_text is text:
+    font UI_FONT_SEMIBOLD
+    size 21
+    color UI_TEXT_PRIMARY
+
+style danger_desc_text is text:
+    font UI_FONT_BODY
+    size 18
+    color UI_TEXT_SECONDARY
+
+style danger_button is twilight_button_danger:
+    xalign 1.0
+    yalign 0.5
+
+style danger_button_text is twilight_button_danger_text
+
+style safe_button is twilight_button_ok:
+    xalign 1.0
+    yalign 0.5
+
+style neutral_button is twilight_button_secondary:
+    xsize 210
+    ysize 48
+    xalign 1.0
+    yalign 0.5
+
+#
+# Совместимый компонент icon_button (принимает путь к PNG-иконке или None; без эмодзи)
 #
 screen icon_button(icon, txt, action, btn_style="modern_button", txt_color=None):
     button:
@@ -283,29 +189,16 @@ screen icon_button(icon, txt, action, btn_style="modern_button", txt_color=None)
         style btn_style
 
         hbox:
-            xfill True
-            yfill True
+            align (0.5, 0.5)
+            spacing 12
 
-            if icon:
-                # Плашка под иконку слева
-                frame:
-                    background Solid("#ffffff10") # Полупрозрачный фон
-                    xsize (75 if btn_style == "main_menu_button" else 65)
-                    yfill True
-                    text icon align (0.5, 0.5):
-                        style btn_style + "_text"
-                        if txt_color:
-                            idle_color txt_color
-            
-            # Текст кнопки центрируется в оставшемся пространстве
-            frame:
-                background None
-                xfill True
-                yfill True
-                text txt align (0.5, 0.5):
-                    style btn_style + "_text"
-                    if txt_color:
-                        idle_color txt_color
+            if icon and isinstance(icon, str) and (icon.endswith(".png") or icon.endswith(".avif") or icon.endswith(".webp")):
+                add icon at ui_icon_interactive(22)
+
+            text txt:
+                style btn_style + "_text"
+                if txt_color:
+                    idle_color txt_color
 
 
 ################################################################################
@@ -323,20 +216,8 @@ screen global_tooltip_display():
                 style "modern_tooltip_frame"
                 text tt style "modern_tooltip_text"
 
-style modern_tooltip_frame is frame:
-    background Solid("#12151fdd")
-    padding (14, 8)
-    xminimum 60
-    xmaximum 450
-
-style modern_tooltip_text is text:
-    color "#e0e6ed"
-    size 16
-    outlines [ (1, "#000000ee", 0, 0) ]
-
 init python:
     if "global_tooltip_display" not in config.overlay_screens:
         config.overlay_screens.append("global_tooltip_display")
     if hasattr(config, "always_shown_screens") and "global_tooltip_display" not in config.always_shown_screens:
         config.always_shown_screens.append("global_tooltip_display")
-

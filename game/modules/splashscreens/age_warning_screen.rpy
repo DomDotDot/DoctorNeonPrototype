@@ -1,5 +1,5 @@
 # ==============================================================================
-# Экран предупреждения о контенте 18+ (Cyber-Glassmorphism Redesign)
+# Экран предупреждения о контенте 18+ — «Сумеречная гортензия»
 # ==============================================================================
 
 screen age_warning():
@@ -7,255 +7,179 @@ screen age_warning():
     modal True
     zorder 100
 
-    if main_menu:
-        use main_menu_background
-        add Solid("#000000cc")
-    else:
-        add Solid("#000000eb")
+    use ui_menu_backdrop(dim_alpha=0.72)
 
-    frame:
-        style "modern_panel_wide"
-        xsize 1240
-        padding (35, 20)
-        background Solid("#0e131ff2")
-        xalign 0.5
-        yalign 0.5
+    fixed:
+        align (0.5, 0.5)
+        xsize 1340
+        ysize 930
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            spacing 10
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 28)
 
-            # ------------------------------------------------------------------
-            # 1. Верхний информационный баннер со статусом режима 18+
-            # ------------------------------------------------------------------
-            frame:
+            vbox:
+                spacing 14
                 xfill True
-                padding (16, 10)
-                background Solid("#181824cc")
+                yfill True
 
-                hbox:
-                    spacing 15
-                    yalign 0.5
+                # 1. Верхний баннер
+                frame:
+                    style "twilight_card_danger"
+                    padding (22, 14)
+
+                    hbox:
+                        spacing 16
+                        yalign 0.5
+                        xfill True
+
+                        add "gui/icons/ic_warning.png" at ui_icon_tf(30, UI_STATUS_DANGER)
+                        vbox:
+                            yalign 0.5
+                            spacing 2
+                            text _("Внимание: Возрастной рейтинг 18+") font UI_FONT_DISPLAY_BOLD size 30 color UI_STATUS_DANGER
+                            text _("Материалы и темы предназначены исключительно для совершеннолетней аудитории.") style "twilight_card_desc"
+
+                        frame:
+                            xalign 1.0
+                            yalign 0.5
+                            background (Solid(UI_STATUS_DANGER_BG) if persistent.sensitive_mode else Solid("#0e1d3acc"))
+                            padding (14, 7)
+                            text (_("Режим 18+: Включён") if persistent.sensitive_mode else _("Режим 18+: Цензура")):
+                                font UI_FONT_BOLD
+                                size 17
+                                color (UI_STATUS_DANGER if persistent.sensitive_mode else UI_TEXT_SECONDARY)
+
+                # 2. Сетка тематических триггеров (2×3)
+                frame:
+                    style "twilight_card"
+                    padding (20, 14)
                     xfill True
 
-                    text "🔞" size 28 yalign 0.5
                     vbox:
-                        yalign 0.5
-                        spacing 2
-                        text _("ВНИМАНИЕ: ВОЗРАСТНОЙ РЕЙТИНГ 18+") size 18 bold True color "#f43f5e"
-                        text _("Материалы и темы предназначены исключительно для совершеннолетней аудитории.") size 13 color "#94a3b8"
+                        spacing 10
+                        xfill True
 
-                    frame:
-                        xalign 1.0
-                        yalign 0.5
-                        background None
-                        if persistent.sensitive_mode:
+                        text _("Тематические триггеры и элементы повествования") style "twilight_section_title"
+
+                        grid 2 3:
+                            spacing 12
+                            xfill True
+
                             frame:
-                                background Solid("#f43f5e")
-                                padding (12, 6)
-                                text _("🔞 РЕЖИМ 18+: ВКЛЮЧЕН") size 12 bold True color "#ffffff"
-                        else:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Жестокое насилие и кровь") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Физическая расправа, оружие, травмы и ранения.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
+
                             frame:
-                                background Solid("#1e293b")
-                                padding (12, 6)
-                                text _("🛡️ РЕЖИМ 18+: ВЫКЛ (ЦЕНЗУРА)") size 12 bold True color "#94a3b8"
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Боди-хоррор и паразиты") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Изувеченные тела, паразиты, трипофобия, мутации.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
 
-            # ------------------------------------------------------------------
-            # 2. Карточка тематических триггеров (Сетка 2x3)
-            # ------------------------------------------------------------------
-            frame:
-                style "settings_card"
-                background Solid("#141420cc")
-                padding (16, 12)
-                xfill True
+                            frame:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Психологическое насилие") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Газлайтинг, манипуляции, потеря контроля, темы суицида.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
 
-                vbox:
-                    spacing 8
+                            frame:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Сексуализированный подтекст") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Намёки на принуждение, одурманивающие вещества.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
+
+                            frame:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Табуированная лексика и вещества") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Ненормативная лексика, алкоголь, психоактивные вещества.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
+
+                            frame:
+                                style "twilight_inset_frame"
+                                xfill True
+                                vbox:
+                                    spacing 3
+                                    text _("Ограничение 18+") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY
+                                    text _("Если вы чувствительны к этим темам, воздержитесь от прохождения.") font UI_FONT_BODY size 17 color UI_TEXT_SECONDARY layout "subtitle"
+
+                # 3. Параметры контента
+                frame:
+                    style "twilight_card"
+                    padding (20, 14)
                     xfill True
 
-                    hbox:
-                        xfill True
-                        yalign 0.5
-                        text _("ТЕМАТИЧЕСКИЕ ТРИГГЕРЫ И ЭЛЕМЕНТЫ ПОВЕСТВОВАНИЯ") size 14 bold True color "#00d4ff"
-                        text _("Предупреждение о содержании") size 12 color "#888888" yalign 0.5
-
-                    grid 2 3:
-                        spacing 8
+                    vbox:
+                        spacing 10
                         xfill True
 
-                        # Триггер 1
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "🩸" size 18 yalign 0.0
-                                vbox:
-                                    text _("Жестокое насилие и кровь") size 13 bold True color "#e2e8f0"
-                                    text _("Физическая расправа, оружие, травмы и ранения.") size 11 color "#94a3b8" layout "subtitle"
-
-                        # Триггер 2
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "🪱" size 18 yalign 0.0
-                                vbox:
-                                    text _("Боди-хоррор и паразиты") size 13 bold True color "#e2e8f0"
-                                    text _("Изувеченные тела, насекомые-паразиты, трипофобия, мутации.") size 11 color "#94a3b8" layout "subtitle"
-
-                        # Триггер 3
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "🧠" size 18 yalign 0.0
-                                vbox:
-                                    text _("Психологическое насилие") size 13 bold True color "#e2e8f0"
-                                    text _("Газлайтинг, манипуляции, потеря контроля над разумом, темы суицида.") size 11 color "#94a3b8" layout "subtitle"
-
-                        # Триггер 4
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "⚠️" size 18 yalign 0.0
-                                vbox:
-                                    text _("Сексуализированный подтекст") size 13 bold True color "#e2e8f0"
-                                    text _("Намёки на принуждение, одурманивающие вещества, фетишизированное насилие.") size 11 color "#94a3b8" layout "subtitle"
-
-                        # Триггер 5
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "🍷" size 18 yalign 0.0
-                                vbox:
-                                    text _("Табуированная лексика и вещества") size 13 bold True color "#e2e8f0"
-                                    text _("Ненормативная лексика, употребление алкоголя, психоактивные вещества.") size 11 color "#94a3b8" layout "subtitle"
-
-                        # Триггер 6 (Инфо)
-                        frame:
-                            background Solid("#18182acc")
-                            padding (10, 6)
-                            xfill True
-                            hbox:
-                                spacing 10
-                                text "🛡️" size 18 yalign 0.0
-                                vbox:
-                                    text _("Ограничение 18+") size 13 bold True color "#e2e8f0"
-                                    text _("Если вы чувствительны к данным темам, пожалуйста, воздержитесь от прохождения.") size 11 color "#94a3b8" layout "subtitle"
-
-            # ------------------------------------------------------------------
-            # 3. Интерактивный блок настроек (Явные тумблеры как в меню настроек)
-            # ------------------------------------------------------------------
-            frame:
-                style "settings_card"
-                background Solid("#141420cc")
-                padding (16, 12)
-                xfill True
-
-                vbox:
-                    spacing 8
-                    xfill True
-
-                    hbox:
-                        xfill True
-                        yalign 0.5
-                        text _("ПАРАМЕТРЫ КОНТЕНТА (МОЖНО ИЗМЕНИТЬ В ЛЮБОЙ МОМЕНТ В НАСТРОЙКАХ)") size 14 bold True color "#00d4ff"
-                        text _("Управление режимами") size 12 color "#888888" yalign 0.5
-
-                    # Тумблер 1: Режим 18+
-                    button:
-                        xfill True
-                        ysize 46
-                        style "settings_chip_btn"
-                        action Function(toggle_sensitive_mode_with_check)
-                        tooltip _("Включает или выключает отображение откровенных и особо жестоких иллюстраций (CG).")
                         hbox:
                             xfill True
                             yalign 0.5
-                            spacing 12
-                            text "🔞" size 20 yalign 0.5
-                            vbox:
-                                yalign 0.5
-                                spacing 2
-                                text _("Взрослый контент (Режим 18+)") size 13 bold True color "#e2e8f0"
-                                if persistent.sensitive_mode:
-                                    text _("Откровенные и жестокие иллюстрации (CG) отображаются без цензуры") size 11 color "#fca5a5"
-                                else:
-                                    text _("Откровенные иллюстрации заменены цензурными версиями (влияет только на CG)") size 11 color "#94a3b8"
-                            frame:
-                                xalign 1.0
-                                yalign 0.5
-                                background (Solid("#f43f5e") if persistent.sensitive_mode else Solid("#222230"))
-                                padding (12, 5)
-                                text (_("✓ ВКЛЮЧЕН") if persistent.sensitive_mode else _("✕ ВЫКЛ (ЦЕНЗУРА)")) size 11 bold True color ("#ffffff" if persistent.sensitive_mode else "#888888")
+                            text _("Параметры контента") style "twilight_section_title"
+                            text _("Можно изменить в любой момент в Настройках") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                    # Тумблер 2: ИИ-чувствительность
-                    button:
-                        xfill True
-                        ysize 46
-                        style "settings_chip_btn"
-                        action Function(toggle_ai_sensitive_with_check)
-                        tooltip _("Включает или выключает скрытие нейросетевых изображений (замена заглушкой).")
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            spacing 12
-                            text "🤖" size 20 yalign 0.5
-                            vbox:
-                                yalign 0.5
-                                spacing 2
-                                text _("ИИ-чувствительность (AI Sensitive Mode)") size 13 bold True color "#e2e8f0"
-                                if persistent.ai_sensitive_mode:
-                                    text _("Изображения с участием нейросетей скрыты и заменены системными экранами") size 11 color "#86efac"
-                                else:
-                                    text _("Изображения и иллюстрации отображаются в штатном режиме") size 11 color "#94a3b8"
-                            frame:
-                                xalign 1.0
-                                yalign 0.5
-                                background (Solid("#39ff14") if persistent.ai_sensitive_mode else Solid("#222230"))
-                                padding (12, 5)
-                                text (_("✓ ВКЛ (СКРЫТО)") if persistent.ai_sensitive_mode else _("✕ ВЫКЛ (АКТИВНО)")) size 11 bold True color ("#000000" if persistent.ai_sensitive_mode else "#888888")
+                        use ui_toggle_row(
+                            _("Взрослый контент (Режим 18+)"),
+                            bool(persistent.sensitive_mode),
+                            Function(toggle_sensitive_mode_with_check),
+                            desc_text=(_("Откровенные и жестокие иллюстрации (CG) отображаются без цензуры.") if persistent.sensitive_mode else _("Откровенные иллюстрации заменены цензурными версиями (влияет только на CG).")),
+                            on_label=_("ВКЛЮЧЁН"),
+                            off_label=_("ЦЕНЗУРА"),
+                            active_tone="danger"
+                        )
 
-            # Важное пояснение
-            text _("ВАЖНО: Настройка «Режим 18+» скрывает только откровенные и жестокие иллюстрации (CG). Текстовое повествование остаётся неизменным.") size 11 color "#888888" text_align 0.5 xalign 0.5 layout "subtitle"
+                        use ui_toggle_row(
+                            _("ИИ-чувствительность (AI Sensitive Mode)"),
+                            bool(persistent.ai_sensitive_mode),
+                            Function(toggle_ai_sensitive_with_check),
+                            desc_text=(_("Изображения с участием нейросетей скрыты и заменены заглушками.") if persistent.ai_sensitive_mode else _("Иллюстрации отображаются в штатном режиме.")),
+                            on_label=_("СКРЫТО"),
+                            off_label=_("ВЫКЛ"),
+                            active_tone="ice"
+                        )
 
-            null height 4
+                text _("Настройка «Режим 18+» влияет только на иллюстрации (CG). Текстовое повествование остаётся неизменным."):
+                    font UI_FONT_BODY
+                    size 17
+                    color UI_TEXT_MUTED
+                    text_align 0.5
+                    xalign 0.5
 
-            # ------------------------------------------------------------------
-            # 4. Навигация внизу
-            # ------------------------------------------------------------------
-            hbox:
-                spacing 30
-                xalign 0.5
+                null yfill True
+                use ui_section_divider()
 
-                textbutton _("В главное меню"):
-                    action Return("cancel")
-                    style "modern_button"
-                    xsize 260
-                    ysize 46
-                    text_size 15
-                    background Solid("#222230")
-                    hover_background Solid("#333348")
+                # 4. Навигация
+                hbox:
+                    spacing 24
+                    xalign 0.5
 
-                textbutton _("Далее ➔"):
-                    action Return("next")
-                    style "modern_button"
-                    xsize 260
-                    ysize 46
-                    text_size 15
-                    background Solid("#f43f5e")
-                    hover_background Solid("#fb7185")
+                    textbutton _("В главное меню"):
+                        action Return("cancel")
+                        style "twilight_button_secondary"
+                        xsize 260
+                        ysize 52
+
+                    textbutton _("Далее"):
+                        action Return("next")
+                        style "twilight_button_danger"
+                        xsize 260
+                        ysize 52
+
+        use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
     key "game_menu" action Return("cancel")

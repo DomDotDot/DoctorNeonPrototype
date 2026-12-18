@@ -192,35 +192,35 @@ screen chapter_screen(chapter_text, title_text, subtitle_text=None):
 ## Стили оформления текста #####################################################
 
 style chapter_number_style is default:
-    color "#00e5ff"
+    color "#9cd5ff"
     font gui.name_text_font
     size 34
     xalign 0.5
     text_align 0.5
     bold True
-    outlines [ (1, "#002851aa", 0, 0) ]
+    outlines [ (1, "#060e1fcc", 0, 1) ]
 
 style chapter_title_style is default:
-    color "#ffffff"
+    color "#f2f7ff"
     font gui.name_text_font
     size 58
     xalign 0.5
     text_align 0.5
     bold True
-    outlines [ (2, "#030712ee", 0, 0), (1, "#00e5ff33", 0, 0) ]
+    outlines [ (2, "#060e1fee", 0, 2), (1, "#74b1fd33", 0, 0) ]
 
 style chapter_subtitle_style is default:
-    color "#94a3b8"
+    color "#c4d8f2"
     font gui.text_font
-    size 24
+    size 26
     xalign 0.5
     text_align 0.5
     italic True
     top_margin 6
 
 style chapter_skip_hint is default:
-    color "#64748b"
-    font gui.text_font
-    size 15
+    color "#8aa8ce"
+    font UI_FONT_MEDIUM
+    size 18
     xalign 0.5
     yalign 0.95

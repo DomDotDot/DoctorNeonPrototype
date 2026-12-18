@@ -39,7 +39,7 @@ init -1 python:
             store.preview_text_start_time = time.time()
 
         if cps <= 0:
-            return Text(sample, size=13, color="#cbd5e1"), None
+            return Text(sample, font=UI_FONT_DIALOGUE, size=22, color=UI_TEXT_PRIMARY), None
 
         now = time.time()
         start = getattr(store, "preview_text_start_time", now)
@@ -51,9 +51,9 @@ init -1 python:
         if chars < len(sample):
             partial = sample[:chars] + " |"
             delay = min(0.04, 1.0 / max(1, cps))
-            return Text(partial, size=13, color="#cbd5e1"), delay
+            return Text(partial, font=UI_FONT_DIALOGUE, size=22, color=UI_TEXT_PRIMARY), delay
         else:
-            return Text(sample, size=13, color="#cbd5e1"), None
+            return Text(sample, font=UI_FONT_DIALOGUE, size=22, color=UI_TEXT_PRIMARY), None
 
     def get_game_display_mode():
         saved = getattr(persistent, "custom_display_mode", None)
@@ -197,12 +197,9 @@ screen settings_menu(current_tab="display"):
 
     default active_tab = current_tab
 
-    if main_menu:
-        use main_menu_background
-    else:
-        add Solid("#000000b3")
+    use ui_menu_backdrop(dim_alpha=0.64)
 
-    # Горячие клавиши навигации: Q / E переключение разделов (с поддержкой русской раскладки), ESC возврат
+    # Горячие клавиши навигации: Q / E переключение разделов, ESC возврат
     key "K_q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
     key "q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
     key "Q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
@@ -213,112 +210,103 @@ screen settings_menu(current_tab="display"):
 
     use global_tooltip_display
 
-    frame:
-        style "modern_panel_wide"
-        xsize 1220
-        padding (30, 18)
+    fixed:
+        align (0.5, 0.5)
+        xsize 1400
+        ysize 920
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            spacing 12
+        frame:
+            background UI_FRAME_PANEL
             xfill True
+            yfill True
+            padding (42, 28)
 
-            # -----------------------------------------------------------------
-            # Верхняя панель: Вкладки + Быстрый доступ к DLC и Модам
-            # -----------------------------------------------------------------
-            hbox:
+            vbox:
+                spacing 16
                 xfill True
-                yalign 0.5
+                yfill True
 
-                # Блок навигации по основным вкладкам
+                # -------------------------------------------------------------
+                # Шапка: Название + Сквозные вкладки с линейными иконками
+                # -------------------------------------------------------------
                 hbox:
+                    xfill True
                     yalign 0.5
-                    spacing 6
 
-                    textbutton "◀ Q":
-                        style "settings_tab_nav_arrow"
-                        action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
-                        tooltip _("Предыдущий раздел [[Клавиша Q]]")
+                    hbox:
+                        xalign 0.5
+                        yalign 0.5
+                        spacing 8
 
-                    button:
-                        style "settings_tab_btn"
-                        selected (active_tab == "display")
-                        action SetScreenVariable("active_tab", "display")
-                        text _("🖥️ Текст и Графика") style "settings_tab_text"
+                        button:
+                            style "settings_tab_nav_arrow"
+                            action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
+                            tooltip _("Предыдущий раздел (Q)")
+                            hbox:
+                                align (0.5, 0.5)
+                                spacing 4
+                                add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+                                text "Q" style "settings_tab_nav_arrow_text"
 
-                    button:
-                        style "settings_tab_btn"
-                        selected (active_tab == "sound")
-                        action SetScreenVariable("active_tab", "sound")
-                        text _("🔊 Звук") style "settings_tab_text"
+                        use ui_tab_icon_btn("gui/icons/ic_display.png", _("Экран и текст"), (active_tab == "display"), SetScreenVariable("active_tab", "display"), btn_width=225)
+                        use ui_tab_icon_btn("gui/icons/ic_sound.png", _("Звук"), (active_tab == "sound"), SetScreenVariable("active_tab", "sound"), btn_width=175)
+                        use ui_tab_icon_btn("gui/icons/ic_accessibility.png", _("Доступность"), (active_tab == "content"), SetScreenVariable("active_tab", "content"), btn_width=220)
+                        use ui_tab_icon_btn("gui/icons/ic_globe.png", _("Язык"), (active_tab == "language"), SetScreenVariable("active_tab", "language"), btn_width=175)
+                        use ui_tab_icon_btn("gui/icons/ic_database.png", _("Данные"), (active_tab == "data"), SetScreenVariable("active_tab", "data"), btn_width=185)
 
-                    button:
-                        style "settings_tab_btn"
-                        selected (active_tab == "content")
-                        action SetScreenVariable("active_tab", "content")
-                        text _("♿ Доступность") style "settings_tab_text"
+                        button:
+                            style "settings_tab_nav_arrow"
+                            action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
+                            tooltip _("Следующий раздел (E)")
+                            hbox:
+                                align (0.5, 0.5)
+                                spacing 4
+                                text "E" style "settings_tab_nav_arrow_text"
+                                add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
 
-                    button:
-                        style "settings_tab_btn"
-                        selected (active_tab == "language")
-                        action SetScreenVariable("active_tab", "language")
-                        text _("🌐 Язык") style "settings_tab_text"
+                use ui_section_divider()
 
-                    button:
-                        style "settings_tab_btn"
-                        selected (active_tab == "data")
-                        action SetScreenVariable("active_tab", "data")
-                        text _("💾 Данные") style "settings_tab_text"
+                # -------------------------------------------------------------
+                # Контентная область активного раздела
+                # -------------------------------------------------------------
+                fixed:
+                    xfill True
+                    yfill True
 
-                    textbutton "E ▶":
-                        style "settings_tab_nav_arrow"
-                        action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
-                        tooltip _("Следующий раздел [[Клавиша E]]")
+                    if active_tab == "display":
+                        use settings_tab_display
+                    elif active_tab == "sound":
+                        use settings_tab_sound
+                    elif active_tab == "content":
+                        use settings_tab_content
+                    elif active_tab == "language":
+                        use settings_tab_language
+                    elif active_tab == "data":
+                        use settings_tab_data
 
-            # -----------------------------------------------------------------
-            # Контентная область активного раздела
-            # -----------------------------------------------------------------
-            fixed:
-                xfill True
-                ysize 575
+                use ui_section_divider()
 
-                if active_tab == "display":
-                    use settings_tab_display
-                elif active_tab == "sound":
-                    use settings_tab_sound
-                elif active_tab == "content":
-                    use settings_tab_content
-                elif active_tab == "language":
-                    use settings_tab_language
-                elif active_tab == "data":
-                    use settings_tab_data
+                # -------------------------------------------------------------
+                # Нижняя строка состояния и кнопка «Назад»
+                # -------------------------------------------------------------
+                hbox:
+                    xfill True
+                    yalign 0.5
 
-            # -----------------------------------------------------------------
-            # Нижняя строка состояния и кнопка "Назад"
-            # -----------------------------------------------------------------
-            hbox:
-                xfill True
-                yalign 0.5
+                    text _("ESC — Выйти  •  Q / E — Переключение вкладок"):
+                        style "twilight_hint_text"
+                        yalign 0.5
 
-                text _("[[ ESC ]] — Выйти") substitute False size 12 color "#64748b" yalign 0.5
+                    textbutton _("Назад"):
+                        action Return()
+                        style "twilight_button_secondary"
+                        xsize 190
+                        ysize 44
+                        xalign 1.0
 
-                textbutton _("← Назад"):
-                    action Return()
-                    style "modern_back_button"
-                    ysize 40
-                    xsize 170
-                    text_size 16
-                    xalign 1.0
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
-
-
-################################################################################
-## Модульные экраны вкладок настроек (вынесены в settings/):
-## - settings/tab_display.rpy   (screen settings_tab_display)
-## - settings/tab_sound.rpy     (screen settings_tab_sound)
-## - settings/tab_content.rpy   (screen settings_tab_content)
-## - settings/tab_language.rpy  (screen settings_tab_language)
-## - settings/tab_data.rpy      (screen settings_tab_data)
-################################################################################
 
 ################################################################################
 ## Обратная совместимость для старых вызовов саб-меню
@@ -329,6 +317,3 @@ screen graphics_settings_screen():
 
 screen sound_settings_screen():
     use settings_menu(current_tab="sound")
-
-screen language_selection_screen():
-    use settings_menu(current_tab="language")

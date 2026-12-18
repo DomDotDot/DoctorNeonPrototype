@@ -1,167 +1,202 @@
-# Определим картинки-заглушки и стили
-image oga_prof_img = "images/sprites/oganesson/oganesson shadowed.avif" # Замени на свои пути
+# ==============================================================================
+# Глоссарий / Досье персонажей — Единый стиль «Сумеречная гортензия»
+# ==============================================================================
+
+image oga_prof_img = "images/sprites/oganesson/oganesson shadowed.avif"
 image sera_prof_img = "images/sprites/seraphina/seraphina neutral.avif"
 image unknown_prof_img = "images/sprites/illusion/illusion shadowed.avif"
 
-# Основной экран
 screen bio_menu():
     tag menu
-    add "#0b1019" # Темно-синий фон как на скрине
+    modal True
 
-    # Кнопка выхода
-    textbutton "Закрыть":
-        action (ShowMenu("main_menu") if main_menu else Return())
-        align (0.95, 0.05)
-        text_color "#ffffff"
+    use ui_menu_backdrop(dim_alpha=0.70)
+    key "game_menu" action (ShowMenu("main_menu") if main_menu else Return())
 
-    hbox:
+    fixed:
         align (0.5, 0.5)
-        spacing 40
-        ysize 900
+        xsize 1680
+        ysize 950
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        # --- ЛЕВАЯ КОЛОНКА: СПИСОК ПЕРСОНАЖЕЙ ---
         frame:
-            background "#0f1623" # Чуть светлее фона
-            xsize 300
-            ysize 900
-            padding (20, 20)
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (40, 28)
 
-            viewport:
-                mousewheel True
-                draggable True
-                scrollbars "vertical"
-                
-                vbox:
-                    spacing 10
-                    for char in all_bios:
-                        if char.seen:
-                            textbutton char.name:
-                                action [SetVariable("active_bio_char", char), Function(track_bio_char, char.id)]
-                                text_size 30
-                                text_hover_color "#3498db"
-                                text_selected_color "#3498db"
-                                # Если этот персонаж выбран сейчас, красим
-                                if active_bio_char == char:
-                                    text_color "#3498db"
-                                else:
-                                    text_color "#888888"
-                        else:
-                            text "???" color "#444" size 30
+            vbox:
+                spacing 16
+                xfill True
+                yfill True
 
-        # --- ПРАВАЯ ЧАСТЬ: ИНФОРМАЦИЯ ---
-        if active_bio_char:
-            hbox:
-                spacing 30
-                
-                # 1. АРТ ПЕРСОНАЖА
-                frame:
-                    background None
-                    xsize 400 ysize 800
-                    # Если мы не знаем имя (совсем не знакомы), показываем силуэт
-                    if active_bio_char.name_known:
-                        add active_bio_char.image_tag:
-                            fit "contain"
-                            yalign 1.0
-                    else:
-                        add "unknown_prof_img":
-                            fit "contain"
-                            yalign 1.0
+                hbox:
+                    xfill True
+                    yalign 0.5
+                    text _("Глоссарий персонажей") style "twilight_title_text" text_align 0.0
+                    textbutton _("Закрыть"):
+                        action (ShowMenu("main_menu") if main_menu else Return())
+                        style "twilight_button_secondary"
+                        xsize 180
+                        ysize 44
+                        xalign 1.0
 
-                # 2. ТЕКСТОВАЯ ИНФОРМАЦИЯ (Скроллируемая зона)
-                viewport:
-                    mousewheel True
-                    draggable True
-                    scrollbars "vertical"
-                    xsize 800
-                    ysize 900
-                    
-                    vbox:
-                        spacing 15
-                        
-                        # ЗАГОЛОВОК
-                        hbox:
-                            spacing 15
-                            text active_bio_char.get_display_name() size 50 color "#3498db" bold True
-                            text active_bio_char.get_display_gender() size 40 color "#888" yalign 0.6 font "DejaVuSans.ttf"
+                use ui_section_divider()
 
-                        null height 10
+                hbox:
+                    spacing 28
+                    xfill True
+                    yfill True
 
-                        # ТАБЛИЦА ДАННЫХ (Имитация Grid как на скрине)
-                        # Используем вспомогательный экран или просто макрос vbox
-                        
-                        # Names
-                        use bio_row("Names", active_bio_char.get_display_name())
-                        
-                        # Aliases
-                        if active_bio_char.aliases:
-                            use bio_row("Aliases", ", ".join(active_bio_char.aliases))
+                    # --- ЛЕВАЯ КОЛОНКА: СПИСОК ПЕРСОНАЖЕЙ ---
+                    frame:
+                        style "twilight_card"
+                        xsize 320
+                        yfill True
+                        padding (16, 16)
 
-                        # Measurements / Age
-                        hbox:
-                            spacing 50
-                            use bio_field("Height", active_bio_char.height)
-                            use bio_field("Age", active_bio_char.age)
-
-                        # Внешность
-                        use bio_row("Hair", active_bio_char.hair)
-                        use bio_row("Eyes", active_bio_char.eyes)
-                        use bio_row("Clothes", active_bio_char.clothes)
-
-                        null height 10
-                        
-                        # Характер и Роль
-                        use bio_row("Personality", active_bio_char.personality)
-                        use bio_row("Role", active_bio_char.role)
-                        
-                        # Элемент (Сила)
-                        use bio_row("Element", active_bio_char.element)
-
-                        # Engages In (Грехи)
-                        use bio_row("Engages in", ", ".join(active_bio_char.get_engages_list()))
-
-                        null height 20
-                        
-                        # РАЗДЕЛИТЕЛЬ
-                        frame:
-                            ysize 2
+                        viewport:
+                            mousewheel True
+                            draggable True
+                            scrollbars "vertical"
                             xfill True
-                            background "#3498db"
-                        
-                        null height 20
+                            yfill True
+                            side_spacing 10
 
-                        # ОПИСАНИЕ (Постепенное открытие)
-                        text "Description" size 30 color "#fff" bold True
-                        
-                        vbox:
-                            spacing 15
-                            if active_bio_char.desc_level > 0:
-                                for i in range(active_bio_char.desc_level):
-                                    if i < len(active_bio_char.desc_stages):
-                                        text active_bio_char.desc_stages[i] color "#ccc" layout "subtitle" size 22
-                            else:
-                                text _("Информация пока недоступна.") color "#555" italic True
+                            vbox:
+                                spacing 8
+                                xfill True
+                                for char in all_bios:
+                                    if char.seen:
+                                        $ _is_sel = (active_bio_char == char)
+                                        button:
+                                            xfill True
+                                            ysize 50
+                                            padding (16, 8)
+                                            background (UI_FRAME_BTN_SEL if _is_sel else UI_FRAME_CARD_IDLE)
+                                            hover_background UI_FRAME_CARD_HOVER
+                                            hover_sound UI_SFX_HOVER
+                                            activate_sound UI_SFX_CLICK
+                                            action [SetVariable("active_bio_char", char), Function(track_bio_char, char.id)]
+                                            text char.name:
+                                                font (UI_FONT_DISPLAY_BOLD if _is_sel else UI_FONT_DISPLAY)
+                                                size 24
+                                                color ("#ffffff" if _is_sel else UI_TEXT_SECONDARY)
+                                                yalign 0.5
+                                    else:
+                                        frame:
+                                            background Solid("#0b162e88")
+                                            xfill True
+                                            ysize 50
+                                            padding (16, 8)
+                                            text "???" font UI_FONT_DISPLAY size 24 color UI_TEXT_MUTED yalign 0.5
 
-# Вспомогательный компонент для строки (Заголовок: Значение)
+                    # --- ПРАВАЯ ЧАСТЬ: ПОРТРЕТ И ДОСЬЕ ---
+                    if active_bio_char:
+                        hbox:
+                            spacing 26
+                            xfill True
+                            yfill True
+
+                            frame:
+                                style "twilight_card"
+                                xsize 410
+                                yfill True
+                                padding (12, 12)
+                                if active_bio_char.name_known:
+                                    add active_bio_char.image_tag:
+                                        fit "contain"
+                                        xalign 0.5
+                                        yalign 1.0
+                                else:
+                                    add "unknown_prof_img":
+                                        fit "contain"
+                                        xalign 0.5
+                                        yalign 1.0
+
+                            frame:
+                                style "twilight_card"
+                                xfill True
+                                yfill True
+                                padding (28, 22)
+
+                                viewport:
+                                    mousewheel True
+                                    draggable True
+                                    scrollbars "vertical"
+                                    xfill True
+                                    yfill True
+                                    side_spacing 14
+
+                                    vbox:
+                                        spacing 14
+                                        xfill True
+
+                                        hbox:
+                                            spacing 14
+                                            yalign 0.5
+                                            text active_bio_char.get_display_name() font UI_FONT_DISPLAY_BOLD size 44 color UI_ACCENT_ICE
+                                            text active_bio_char.get_display_gender() font UI_FONT_BODY size 28 color UI_TEXT_MUTED yalign 0.6
+
+                                        use ui_section_divider()
+
+                                        use bio_row(_("Имя"), active_bio_char.get_display_name())
+                                        if active_bio_char.aliases:
+                                            use bio_row(_("Псевдонимы"), ", ".join(active_bio_char.aliases))
+
+                                        hbox:
+                                            spacing 48
+                                            use bio_field(_("Рост"), active_bio_char.height)
+                                            use bio_field(_("Возраст"), active_bio_char.age)
+
+                                        use bio_row(_("Волосы"), active_bio_char.hair)
+                                        use bio_row(_("Глаза"), active_bio_char.eyes)
+                                        use bio_row(_("Одежда"), active_bio_char.clothes)
+                                        null height 4
+                                        use bio_row(_("Характер"), active_bio_char.personality)
+                                        use bio_row(_("Роль"), active_bio_char.role)
+                                        use bio_row(_("Элемент"), active_bio_char.element)
+                                        use bio_row(_("Интересы"), ", ".join(active_bio_char.get_engages_list()))
+
+                                        null height 8
+                                        use ui_section_divider()
+                                        null height 4
+
+                                        text _("Описание") font UI_FONT_DISPLAY_BOLD size 28 color UI_TEXT_PRIMARY
+
+                                        vbox:
+                                            spacing 14
+                                            if active_bio_char.desc_level > 0:
+                                                for i in range(active_bio_char.desc_level):
+                                                    if i < len(active_bio_char.desc_stages):
+                                                        text active_bio_char.desc_stages[i] font UI_FONT_BODY color UI_TEXT_PRIMARY layout "subtitle" size 20 line_spacing 5
+                                            else:
+                                                text _("Информация пока недоступна.") font UI_FONT_BODY color UI_TEXT_MUTED italic True size 20
+
+        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+
 screen bio_row(label_t, value_t):
     hbox:
-        spacing 20
+        spacing 18
         text label_t:
             min_width 180
-            color "#3498db" # Голубой цвет заголовков
-            size 22
-            bold True
+            font UI_FONT_BOLD
+            color UI_ACCENT_ICE
+            size 20
         text value_t:
-            color "#eee"
-            size 22
-            layout "subtitle" # Позволяет тексту переноситься
+            font UI_FONT_BODY
+            color UI_TEXT_PRIMARY
+            size 20
+            layout "subtitle"
 
-# Вспомогательный компонент для короткого поля (Height: 180cm)
 screen bio_field(label_t, value_t):
     hbox:
         spacing 10
         text label_t + ":":
-            color "#3498db"
-            size 22
+            font UI_FONT_BOLD
+            color UI_ACCENT_ICE
+            size 20
         text value_t:
-            color "#eee"
-            size 22
+            font UI_FONT_BODY
+            color UI_TEXT_PRIMARY
+            size 20

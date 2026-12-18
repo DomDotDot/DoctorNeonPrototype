@@ -414,34 +414,47 @@ screen credits_recollection_menu():
     tag menu
     modal True
     zorder 25
-    use main_menu_background
+    use ui_menu_backdrop(dim_alpha=0.62)
 
     key "game_menu" action ShowMenu("memory_recollection")
 
     $ vol1_open = persistent.unlock_gallery or getattr(persistent, "credits_vol1_unlocked", False) or getattr(persistent, "cutcene_vol_1_end_unlocked", False) or getattr(persistent, "chapter_5_unlocked", False)
     $ vol2_open = persistent.unlock_gallery or getattr(persistent, "credits_vol2_unlocked", False) or getattr(persistent, "main_menu_level", 0) >= 7
 
-    frame:
-        style "modern_panel"
-        vbox:
-            style "modern_vbox"
-            label _("Титры") style "modern_title_label"
+    fixed:
+        align (0.5, 0.5)
+        xsize 760
+        ysize 500
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
+
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (48, 38)
 
             vbox:
-                xalign 0.5
-                spacing 25
+                style "modern_vbox"
+                spacing 18
+                xfill True
+
+                text _("Титры") style "twilight_title_text" xalign 0.5
+                use ui_section_divider(width=500)
+                null height 8
 
                 textbutton (_("Том 1 — Синяя Ворона") if vol1_open else _("Том 1 — Закрыто")):
                     sensitive vol1_open
                     action Replay("credits_replay_vol1", locked=False)
-                    style "modern_button"
+                    style "twilight_button"
                     xsize 560
 
                 textbutton (_("Том 2 — Резонирующий Диссонанс") if vol2_open else _("Том 2 — Закрыто")):
                     sensitive vol2_open
                     action Replay("credits_replay_vol2", locked=False)
-                    style "modern_button"
+                    style "twilight_button"
                     xsize 560
 
-            null height 30
-            textbutton _("Назад") action ShowMenu("memory_recollection") style "modern_back_button"
+                null height 14
+                textbutton _("Назад") action ShowMenu("memory_recollection") style "twilight_button_secondary"
+
+        use ui_panel_hydrangeas(tl_size=145, br_size=110)

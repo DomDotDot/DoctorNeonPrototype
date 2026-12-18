@@ -1,3 +1,5 @@
+# --- ГАЛЕРЕЯ ФЛЕШБЕКОВ («Сумеречная гортензия») ---
+
 init python:
     def flashback_delayed_thumb(st, at, item, delay):
         if st < delay:
@@ -6,83 +8,140 @@ init python:
 
 screen flashback_thumbnail_button(item, delay_time=0.05):
     button:
-        xysize (384, 216)
-        background Solid("#333")
-        
+        xysize (400, 232)
+        background UI_FRAME_CARD_IDLE
+        hover_background UI_FRAME_CARD_HOVER
+        padding (8, 8)
+        hover_sound UI_SFX_HOVER
+        activate_sound UI_SFX_CLICK
+
+        fixed:
+            xysize (384, 216)
+            align (0.5, 0.5)
+
+            if item.is_unlocked():
+                add DynamicDisplayable(flashback_delayed_thumb, item=item, delay=delay_time)
+
+                frame:
+                    background Solid("#071022d9")
+                    xfill True
+                    yalign 1.0
+                    padding (12, 6)
+                    text "[item.name!t]" font UI_FONT_SEMIBOLD size 18 color UI_TEXT_PRIMARY align (0.0, 0.5)
+            else:
+                add item.get_thumbnail_displayable()
+                add Solid("#07102288")
+                add "gui/icons/ic_lock.png" at ui_icon_tf(42, "#8aa8ce") alpha 0.65
+                frame:
+                    background Solid("#071022cc")
+                    xfill True
+                    yalign 1.0
+                    padding (12, 6)
+                    text _("Воспоминание закрыто") font UI_FONT_MEDIUM size 17 color UI_TEXT_MUTED align (0.5, 0.5)
+
         if item.is_unlocked():
-            add DynamicDisplayable(flashback_delayed_thumb, item=item, delay=delay_time)
-                
             action Replay(item.label, locked=False)
-            hover_foreground Solid("#ffffff22")
-            hovered Play("audio", "audio/sfx/cursor-hover.opus")
-
-            # Label
-            frame:
-                background Solid("#00000099")
-                xfill True
-                yalign 1.0
-                padding (10, 5)
-                text "[item.name!t]" size 18 color "#fff" align (0.0, 0.5)
         else:
-            add item.get_thumbnail_displayable()
             action NullAction()
-            foreground Text("?", size=80, align=(0.5, 0.5), color="#555")
 
-# --- FLASHBACK GALLERY SCREEN ---
+
 screen flashback_gallery():
     tag menu
-    add gui.main_menu_background
+    use ui_menu_backdrop(dim_alpha=0.64)
+    key "game_menu" action ShowMenu("memory_recollection")
 
     default page = 0
     default has_paginated = False
     $ fb_rows = 3
     $ fb_cols = 3
     $ fb_cells = fb_rows * fb_cols
-    
+
     $ max_page = (len(flashback_items) - 1) // fb_cells if len(flashback_items) > 0 else 0
     $ start_index = page * fb_cells
     $ end_index = min(start_index + fb_cells, len(flashback_items))
     $ current_items = flashback_items[start_index:end_index]
 
-    frame:
-        style "modern_panel_wide"
+    fixed:
+        align (0.5, 0.5)
+        xsize 1400
+        ysize 930
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        vbox:
-            style "modern_vbox"
+        frame:
+            background UI_FRAME_PANEL
+            xfill True
+            yfill True
+            padding (42, 28)
 
-            label _("Флешбеки") style "modern_title_label"
+            vbox:
+                spacing 16
+                xfill True
+                yfill True
 
-            if len(flashback_items) == 0:
-                text _("Пока нет воспоминаний.") align (0.5, 0.5)
-            else:
-                grid fb_cols fb_rows:
-                    spacing 30
-                    xalign 0.5
-
-                    for i, item in enumerate(current_items):
-                        $ delay_val = i * 0.05 if has_paginated else 0.0
-                        use flashback_thumbnail_button(item, delay_val) id ("fb_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
-
-                    # Fill empty cells
-                    for i in range(fb_cells - len(current_items)):
-                        null width 384 height 216
-
-                # Pagination
                 hbox:
-                    xalign 0.5
-                    spacing 50
-                    
-                    textbutton "<":
-                        action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
-                        sensitive (page > 0)
-                        text_size 40
-                        
-                    text _("Страница [page+1] / [max_page+1]") yalign 0.5 color "#fff"
-                    
-                    textbutton ">":
-                        action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
-                        sensitive (page < max_page)
-                        text_size 40
+                    xfill True
+                    yalign 0.5
+                    text _("Флешбеки") style "twilight_title_text" text_align 0.0
+                    text _("Повторный просмотр ключевых сцен") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-            null height 40
-            textbutton _("Назад") action ShowMenu("memory_recollection") style "modern_back_button"
+                use ui_section_divider()
+
+                if len(flashback_items) == 0:
+                    null yfill True
+                    text _("Пока нет открытых воспоминаний.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
+                    null yfill True
+                else:
+                    grid fb_cols fb_rows:
+                        spacing 22
+                        xalign 0.5
+                        yalign 0.5
+
+                        for i, item in enumerate(current_items):
+                            $ delay_val = i * 0.05 if has_paginated else 0.0
+                            use flashback_thumbnail_button(item, delay_val) id ("fb_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
+
+                        for i in range(fb_cells - len(current_items)):
+                            null width 400 height 232
+
+                null yfill True
+                use ui_section_divider()
+
+                hbox:
+                    xfill True
+                    yalign 0.5
+
+                    text _("ESC — Вернуться в Воспоминания") style "twilight_hint_text" yalign 0.5
+
+                    hbox:
+                        xalign 0.5
+                        spacing 16
+                        yalign 0.5
+
+                        button:
+                            style "twilight_mini_btn"
+                            xsize 52
+                            ysize 44
+                            padding (0, 0)
+                            sensitive (page > 0)
+                            action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
+                            add "gui/icons/ic_left.png" at ui_icon_interactive(22)
+
+                        text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY yalign 0.5
+
+                        button:
+                            style "twilight_mini_btn"
+                            xsize 52
+                            ysize 44
+                            padding (0, 0)
+                            sensitive (page < max_page)
+                            action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
+                            add "gui/icons/ic_right.png" at ui_icon_interactive(22)
+
+                    textbutton _("Назад"):
+                        action ShowMenu("memory_recollection")
+                        style "twilight_button_secondary"
+                        xsize 190
+                        ysize 44
+                        xalign 1.0
+
+        use ui_panel_hydrangeas(tl_size=150, br_size=115)

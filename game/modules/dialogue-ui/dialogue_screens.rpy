@@ -1,13 +1,9 @@
 ################################################################################
 ## Модуль интерфейса диалогов (Say & Quick Menu)
-## Doctor Neon Prototype - Glassmorphism & Cyberpunk Theme
+## Semitone Resonance — Единый стиль «Сумеречная гортензия»
 ################################################################################
 
 ## Экран say ###################################################################
-##
-## Этот экран используется для отображения диалогов игроку в режиме чтения.
-## Имя персонажа и белая разделительная линия строго зафиксированы сверху,
-## а текст реплики плавно растёт вниз внутри единого монолитного блока тёмного стекла.
 
 screen say(who, what):
 
@@ -81,7 +77,6 @@ style window:
     ysize gui.textbox_height
     yalign gui.textbox_yalign
     padding (0, 0, 0, 0)
-
     background "gui/textbox.png"
 
 style namebox:
@@ -92,20 +87,21 @@ style say_label:
     properties gui.text_properties("name", accent=True)
     xalign 0.5
     text_align 0.5
+    outlines [ (2, "#060e1fcc", 0, 1) ]
 
 style say_dialogue:
     properties gui.text_properties("dialogue")
-
     xalign 0.5
     xsize gui.dialogue_width
     text_align gui.dialogue_text_xalign
-
+    outlines [ (1, "#060e1fbb", 0, 1) ]
     adjust_spacing False
 
 
 ## Экран быстрого меню #########################################################
 ##
-## Высокотехнологичные кибер-плашки быстрого меню с подсветкой и звуками.
+## Минималистичная сумеречно-стеклянная полоса тонких линейных иконок с
+## всплывающими подсказками (tooltip) в правом нижнем углу текстового окна.
 
 screen quick_menu():
 
@@ -113,21 +109,74 @@ screen quick_menu():
 
     if quick_menu:
 
-        hbox:
-            style_prefix "quick"
+        frame:
+            background UI_FRAME_QUICK_BAR
+            padding (12, 4)
+            xpos 1656
+            xanchor 1.0
+            ypos 1020
+            yanchor 0.0
 
-            xalign 0.5
-            ypos 1030
-            spacing 10
+            hbox:
+                spacing 4
+                yalign 0.5
 
-            textbutton _("Назад") action Rollback()
-            textbutton _("История") action ShowMenu('history')
-            textbutton _("Пропуск") action Skip() alternate Skip(fast=True, confirm=True)
-            textbutton _("Авто") action Preference("auto-forward", "toggle")
-            textbutton _("Сохранить") action ShowMenu('save')
-            textbutton _("Б.Сохр") action QuickSave()
-            textbutton _("Б.Загр") action QuickLoad()
-            textbutton _("Опции") action ShowMenu('settings_menu')
+                button:
+                    style "twilight_quick_icon_btn"
+                    action Rollback()
+                    tooltip _("Назад (Rollback)")
+                    add "gui/icons/ic_back.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action ShowMenu('history')
+                    tooltip _("История диалогов")
+                    add "gui/icons/ic_history.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action Skip()
+                    alternate Skip(fast=True, confirm=True)
+                    tooltip _("Пропуск (ПКМ — быстрый)")
+                    add "gui/icons/ic_skip.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action Preference("auto-forward", "toggle")
+                    tooltip _("Авточтение")
+                    add "gui/icons/ic_auto.png" at ui_icon_interactive(22)
+
+                # Тонкий вертикальный разделитель между навигацией и сейвами
+                frame:
+                    background Solid("#6fa6de44")
+                    xsize 1
+                    ysize 22
+                    yalign 0.5
+                    margin (4, 0)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action ShowMenu('save')
+                    tooltip _("Сохранить игру")
+                    add "gui/icons/ic_save.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action QuickSave()
+                    tooltip _("Быстрое сохранение")
+                    add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action QuickLoad()
+                    tooltip _("Быстрая загрузка")
+                    add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action ShowMenu('settings_menu')
+                    tooltip _("Настройки")
+                    add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
 
 
 init python:
@@ -136,26 +185,13 @@ init python:
 
 default quick_menu = True
 
-style quick_button is default
-style quick_button_text is button_text
-
-style quick_button:
-    background Frame("gui/button/quick_idle.png", 10, 10)
-    hover_background Frame("gui/button/quick_hover.png", 10, 10)
-    selected_background Frame("gui/button/quick_selected.png", 10, 10)
-    insensitive_background Frame("gui/button/quick_insensitive.png", 10, 10)
-    padding (16, 6, 16, 6)
-    xalign 0.5
-    yalign 0.5
-    hover_sound "audio/sfx/cursor-hover.opus"
-    activate_sound "audio/sfx/button-click.opus"
-
-style quick_button_text:
-    font gui.text_font
+style quick_button is twilight_quick_icon_btn
+style quick_button_text is button_text:
+    font UI_FONT_SEMIBOLD
     size 20
-    idle_color "#a0b2c6"
+    idle_color UI_TEXT_SECONDARY
     hover_color "#ffffff"
-    selected_color "#00e5ff"
-    insensitive_color "#48526277"
+    selected_color UI_ACCENT_ICE
+    insensitive_color UI_TEXT_DISABLED
     xalign 0.5
     yalign 0.5
