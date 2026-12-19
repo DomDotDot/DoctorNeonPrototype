@@ -100,9 +100,14 @@ define config.exit_transition = dissolve
 define config.intra_transition = dissolve
 
 
-## Переход, используемый после загрузки слота сохранения.
+## Переход, используемый после загрузки слота сохранения (из главного меню и паузы).
 
-define config.after_load_transition = dissolve
+define config.after_load_transition = diamond_wipe
+
+
+## Переход при запуске флешбека / воспоминания (Replay) из главного меню.
+
+define config.enter_replay_transition = diamond_wipe
 
 
 ## Используется при входе в главное меню после того, как игра закончится.

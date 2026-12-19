@@ -244,10 +244,10 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **135 086** | `100%` |
+| **Total Words** | **135 073** | `100%` |
 | **Total Script Lines** | **6 124** | `100%` |
 | Narration / Description | 89 988 words / 3 238 lines | `66.6%` ███████░░░ |
-| Spoken Dialogue (Characters) | 45 098 words / 2 886 lines | `33.4%` ███░░░░░░░ |
+| Spoken Dialogue (Characters) | 45 085 words / 2 886 lines | `33.4%` ███░░░░░░░ |
 | Unique Speakers | 102 | — |
 | Script Files (.rpy) | 160 | — |
 
@@ -261,21 +261,21 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 4.0: Ark Aground** | 6 | 323 | 7 655 | `49.2%` ████░░░░ |
 | **Chapter 4.5: From Exile to Constellation** | 23 | 1 213 | 32 534 | `36.6%` ███░░░░░ |
 | **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 010 | 17 445 | `37.1%` ███░░░░░ |
-| **Chapter 6: First row. Fifth seat.** | 7 | 349 | 7 763 | `30.7%` ██░░░░░░ |
+| **Chapter 6: First row. Fifth seat.** | 7 | 349 | 7 750 | `30.6%` ██░░░░░░ |
 | **Chapter 7: Fog of War** | 6 | 310 | 6 682 | `32.6%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
 | **Flashbacks & Memory Fragments** | 13 | 338 | 9 999 | `24.5%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 124** | **135 086** | `33.4%` |
+| **TOTAL** | **160** | **6 124** | **135 073** | `33.4%` |
 
 ### Character Dialogue Distribution
 
 | Character | Lines | Words | Word Share (of dialogue) |
 | :--- | :---: | :---: | :--- |
 | **Neon** | 1 229 | 16 062 | `35.6%` ███░░░░░ |
-| **Argon** | 184 | 3 765 | `8.3%` █░░░░░░░ |
+| **Argon** | 184 | 3 765 | `8.4%` █░░░░░░░ |
 | **Seraphina** | 175 | 3 576 | `7.9%` █░░░░░░░ |
-| **Oganesson (Guardian)** | 137 | 2 356 | `5.2%` ░░░░░░░░ |
+| **Oganesson (Guardian)** | 137 | 2 343 | `5.2%` ░░░░░░░░ |
 | **Lily** | 141 | 2 122 | `4.7%` ░░░░░░░░ |
 | **Celeste** | 112 | 1 680 | `3.7%` ░░░░░░░░ |
 | **Alex** | 91 | 1 560 | `3.5%` ░░░░░░░░ |
