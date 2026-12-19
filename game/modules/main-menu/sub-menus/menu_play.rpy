@@ -208,7 +208,7 @@ screen play_menu():
                 use ui_section_divider(width=460)
                 null height 8
 
-                textbutton _("Новая игра") action Start() style "twilight_button"
+                textbutton _("Новая игра") action DiamondStart() style "twilight_button"
 
                 if renpy.newest_slot():
                     textbutton _("Продолжить") action Continue() style "twilight_button"
@@ -279,7 +279,7 @@ screen chapter_select():
                             if item.is_unlocked():
                                 button:
                                     style "chapter_button"
-                                    action Start(item.label_start)
+                                    action DiamondStart(item.label_start)
                                     tooltip item.title
 
                                     vbox:
@@ -348,7 +348,7 @@ screen chapter_select():
                                 for sub in selected_chapter.subchapters:
                                     button:
                                         style "subchapter_button"
-                                        action Start(sub.label_start)
+                                        action DiamondStart(sub.label_start)
 
                                         vbox:
                                             spacing 4

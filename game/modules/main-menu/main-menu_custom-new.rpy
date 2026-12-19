@@ -255,7 +255,7 @@ screen main_menu():
             if _has_continue:
                 use hydrangea_nav_item(_("Продолжить"), Continue(), is_primary=True)
 
-            use hydrangea_nav_item(_("Новая игра"), Start(), is_primary=(not _has_continue))
+            use hydrangea_nav_item(_("Новая игра"), DiamondStart(), is_primary=(not _has_continue))
             use hydrangea_nav_item(_("Загрузить"), ShowMenu("load"))
             use hydrangea_nav_item(_("Выбор глав"), ShowMenu("chapter_select"))
 
