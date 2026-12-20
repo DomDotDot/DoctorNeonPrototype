@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## Версия игры.
 
-define config.version = "0.8.16-early"
+define config.version = "0.8.19-early"
 
 ## Текст, помещённый в экран "Об игре". Поместите текст между тройными скобками.
 ## Для отделения абзацев оставляйте между ними пустую строку.
@@ -258,6 +258,7 @@ init python:
     build.classify('errors.txt', None)
     build.classify('traceback.txt', None)
     build.classify('log.txt', None)
+    build.classify('*.txt', None)
     build.classify('audio_errors.txt', None)
     build.classify('image_errors.txt', None)
     build.classify('project.json', None)
