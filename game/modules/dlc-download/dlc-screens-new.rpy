@@ -59,8 +59,8 @@ screen dlc_selection_screen(all_dlcs, is_first_run=False):
                                 padding (18, 14)
                                 background (UI_FRAME_CARD_SEL if is_selected else UI_FRAME_CARD_IDLE)
                                 hover_background UI_FRAME_CARD_HOVER
-                                hover_sound UI_SFX_HOVER
-                                activate_sound UI_SFX_CLICK
+                                hover_sound UI_SFX_CARD_HOVER
+                                activate_sound (UI_SFX_TOGGLE_OFF if is_selected else UI_SFX_TOGGLE_ON)
 
                                 hbox:
                                     spacing 18

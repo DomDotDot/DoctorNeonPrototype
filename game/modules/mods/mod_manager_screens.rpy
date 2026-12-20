@@ -536,6 +536,7 @@ screen mod_search_modal():
     modal True
     zorder 350
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     add Solid("#050b18cc")
     default search_input = mod_search_query
 
@@ -592,7 +593,7 @@ screen mod_search_modal():
 
         use ui_panel_hydrangeas(tl_size=120, br_size=90)
 
-    key "game_menu" action Hide("mod_search_modal")
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Hide("mod_search_modal")]
 
 
 ################################################################################
@@ -603,6 +604,7 @@ screen mod_text_input_modal(title, current_val, mod_id, opt_id):
     modal True
     zorder 350
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     add Solid("#050b18cc")
     default input_val = current_val
 
@@ -652,7 +654,7 @@ screen mod_text_input_modal(title, current_val, mod_id, opt_id):
 
         use ui_panel_hydrangeas(tl_size=120, br_size=90)
 
-    key "game_menu" action Hide("mod_text_input_modal")
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Hide("mod_text_input_modal")]
 
 
 ################################################################################
@@ -663,6 +665,7 @@ screen community_content_warning_modal():
     modal True
     zorder 300
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     add Solid("#050b18cc")
 
     fixed:

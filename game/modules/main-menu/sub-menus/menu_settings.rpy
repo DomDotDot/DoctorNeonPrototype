@@ -195,18 +195,19 @@ screen settings_menu(current_tab="display"):
     zorder 25
     modal True
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     default active_tab = current_tab
 
     use ui_menu_backdrop(dim_alpha=0.64)
 
     # Горячие клавиши навигации: Q / E переключение разделов, ESC возврат
-    key "K_q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
-    key "q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
-    key "Q" action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
-    key "K_e" action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
-    key "e" action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
-    key "E" action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
-    key "game_menu" action Return()
+    key "K_q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
+    key "q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
+    key "Q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
+    key "K_e" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
+    key "e" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
+    key "E" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
 
     use global_tooltip_display
 

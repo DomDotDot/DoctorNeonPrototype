@@ -66,8 +66,8 @@ screen settings_tab_language():
                         padding (18, 14)
                         background (UI_FRAME_CARD_SEL if is_active else UI_FRAME_CARD_IDLE)
                         hover_background UI_FRAME_CARD_HOVER
-                        hover_sound UI_SFX_HOVER
-                        activate_sound UI_SFX_CLICK
+                        hover_sound UI_SFX_CARD_HOVER
+                        activate_sound UI_SFX_CARD_CLICK
                         action Function(select_game_language, code)
 
                         hbox:

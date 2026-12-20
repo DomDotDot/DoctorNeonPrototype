@@ -302,6 +302,8 @@ screen achievement_detail(ach):
     modal True
     zorder 100
 
+    on "show" action Function(ui_sfx_play, "panel_open")
+
     add Solid("#050b18cc")
 
     button:
@@ -410,7 +412,7 @@ screen achievement_detail(ach):
 
         use ui_panel_hydrangeas(tl_size=130, br_size=100)
 
-    key "game_menu" action Hide("achievement_detail")
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Hide("achievement_detail")]
 
 
 # =============================================================================
@@ -419,6 +421,7 @@ screen achievement_detail(ach):
 screen achievement_popup_toast(ach):
     zorder 200
 
+    on "show" action Function(ui_sfx_play, "achievement")
     timer 4.0 action Hide("achievement_popup_toast")
 
     frame:
@@ -456,8 +459,8 @@ style ach_card_button is button:
     xfill True
     padding (20, 14)
     yminimum 114
-    hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    hover_sound UI_SFX_CARD_HOVER
+    activate_sound UI_SFX_CARD_CLICK
 
 style ach_card_button_unlocked is ach_card_button:
     background UI_FRAME_CARD_SEL

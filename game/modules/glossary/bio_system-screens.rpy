@@ -75,8 +75,8 @@ screen bio_menu():
                                             padding (16, 8)
                                             background (UI_FRAME_BTN_SEL if _is_sel else UI_FRAME_CARD_IDLE)
                                             hover_background UI_FRAME_CARD_HOVER
-                                            hover_sound UI_SFX_HOVER
-                                            activate_sound UI_SFX_CLICK
+                                            hover_sound UI_SFX_CARD_HOVER
+                                            activate_sound UI_SFX_CARD_CLICK
                                             action [SetVariable("active_bio_char", char), Function(track_bio_char, char.id)]
                                             text char.name:
                                                 font (UI_FONT_DISPLAY_BOLD if _is_sel else UI_FONT_DISPLAY)

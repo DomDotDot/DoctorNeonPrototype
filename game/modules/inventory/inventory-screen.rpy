@@ -5,8 +5,9 @@ screen inventory_listener():
 
 screen inventory_screen():
     modal True
+    on "show" action Function(ui_sfx_play, "panel_open")
     add Solid("#050b18cc")
-    key "game_menu" action [SetVariable("selected_item", None), Hide("inventory_screen")]
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), SetVariable("selected_item", None), Hide("inventory_screen")]
 
     fixed:
         align (0.5, 0.5)
@@ -50,8 +51,8 @@ screen inventory_screen():
                             hover_background UI_FRAME_CARD_HOVER
                             xysize (136, 118)
                             padding (10, 10)
-                            hover_sound UI_SFX_HOVER
-                            activate_sound UI_SFX_CLICK
+                            hover_sound UI_SFX_CARD_HOVER
+                            activate_sound UI_SFX_CARD_CLICK
                             action SetVariable("selected_item", item)
                             tooltip _(item.name)
 

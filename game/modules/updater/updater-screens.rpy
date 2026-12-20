@@ -156,8 +156,8 @@ screen updater_catalog_screen():
                                     padding (22, 16)
                                     background (UI_FRAME_CARD_SEL if is_sel else UI_FRAME_CARD_IDLE)
                                     hover_background UI_FRAME_CARD_HOVER
-                                    hover_sound UI_SFX_HOVER
-                                    activate_sound UI_SFX_CLICK
+                                    hover_sound UI_SFX_CARD_HOVER
+                                    activate_sound UI_SFX_CARD_CLICK
 
                                     hbox:
                                         spacing 20
@@ -211,6 +211,7 @@ screen update_popup_screen(note):
     modal True
     zorder 2000
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     add Solid("#050b18cc")
 
     fixed:

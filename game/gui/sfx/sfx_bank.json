@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "selection": {
+    "mahjong": "B",
+    "bloom_nav": "D",
+    "bloom_confirm": "A",
+    "ui_click": "B",
+    "controls": "A",
+    "atmosphere": "C"
+  },
+  "themes": {
+    "enhanced": {
+      "title": "Гортензия (Расширенный)",
+      "events": {
+        "nav_hover": {
+          "variants": [
+            "gui/sfx/enhanced/nav_hover_00.opus",
+            "gui/sfx/enhanced/nav_hover_01.opus",
+            "gui/sfx/enhanced/nav_hover_02.opus",
+            "gui/sfx/enhanced/nav_hover_03.opus",
+            "gui/sfx/enhanced/nav_hover_04.opus",
+            "gui/sfx/enhanced/nav_hover_05.opus",
+            "gui/sfx/enhanced/nav_hover_06.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/nav_hover_01.opus",
+          "strategy": "melodic_sweep",
+          "volume": 0.8,
+          "cooldown_ms": 42
+        },
+        "nav_click": {
+          "variants": [
+            "gui/sfx/enhanced/nav_click_00.opus",
+            "gui/sfx/enhanced/nav_click_01.opus",
+            "gui/sfx/enhanced/nav_click_02.opus",
+            "gui/sfx/enhanced/nav_click_03.opus",
+            "gui/sfx/enhanced/nav_click_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/nav_click_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.94,
+          "cooldown_ms": 25
+        },
+        "hover": {
+          "variants": [
+            "gui/sfx/enhanced/hover_00.opus",
+            "gui/sfx/enhanced/hover_01.opus",
+            "gui/sfx/enhanced/hover_02.opus",
+            "gui/sfx/enhanced/hover_03.opus",
+            "gui/sfx/enhanced/hover_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/hover_02.opus",
+          "strategy": "melodic_sweep",
+          "volume": 0.72,
+          "cooldown_ms": 42
+        },
+        "click": {
+          "variants": [
+            "gui/sfx/enhanced/click_00.opus",
+            "gui/sfx/enhanced/click_01.opus",
+            "gui/sfx/enhanced/click_02.opus",
+            "gui/sfx/enhanced/click_03.opus",
+            "gui/sfx/enhanced/click_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/click_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.9,
+          "cooldown_ms": 25
+        },
+        "confirm": {
+          "variants": [
+            "gui/sfx/enhanced/confirm_00.opus",
+            "gui/sfx/enhanced/confirm_01.opus",
+            "gui/sfx/enhanced/confirm_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/confirm_00.opus",
+          "strategy": "directional",
+          "volume": 0.98,
+          "cooldown_ms": 40
+        },
+        "back": {
+          "variants": [
+            "gui/sfx/enhanced/back_00.opus",
+            "gui/sfx/enhanced/back_01.opus",
+            "gui/sfx/enhanced/back_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/back_02.opus",
+          "strategy": "directional",
+          "volume": 0.85,
+          "cooldown_ms": 30
+        },
+        "danger": {
+          "variants": [
+            "gui/sfx/enhanced/danger_00.opus",
+            "gui/sfx/enhanced/danger_01.opus",
+            "gui/sfx/enhanced/danger_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/danger_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.92,
+          "cooldown_ms": 40
+        },
+        "tab": {
+          "variants": [
+            "gui/sfx/enhanced/tab_00.opus",
+            "gui/sfx/enhanced/tab_01.opus",
+            "gui/sfx/enhanced/tab_02.opus",
+            "gui/sfx/enhanced/tab_03.opus",
+            "gui/sfx/enhanced/tab_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/tab_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.84,
+          "cooldown_ms": 30
+        },
+        "card_hover": {
+          "variants": [
+            "gui/sfx/enhanced/card_hover_00.opus",
+            "gui/sfx/enhanced/card_hover_01.opus",
+            "gui/sfx/enhanced/card_hover_02.opus",
+            "gui/sfx/enhanced/card_hover_03.opus",
+            "gui/sfx/enhanced/card_hover_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/card_hover_01.opus",
+          "strategy": "melodic_sweep",
+          "volume": 0.68,
+          "cooldown_ms": 42
+        },
+        "card_click": {
+          "variants": [
+            "gui/sfx/enhanced/card_click_00.opus",
+            "gui/sfx/enhanced/card_click_01.opus",
+            "gui/sfx/enhanced/card_click_02.opus",
+            "gui/sfx/enhanced/card_click_03.opus",
+            "gui/sfx/enhanced/card_click_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/card_click_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.9,
+          "cooldown_ms": 25
+        },
+        "toggle_on": {
+          "variants": [
+            "gui/sfx/enhanced/toggle_on_00.opus",
+            "gui/sfx/enhanced/toggle_on_01.opus",
+            "gui/sfx/enhanced/toggle_on_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/toggle_on_00.opus",
+          "strategy": "directional",
+          "volume": 0.88,
+          "cooldown_ms": 30
+        },
+        "toggle_off": {
+          "variants": [
+            "gui/sfx/enhanced/toggle_off_00.opus",
+            "gui/sfx/enhanced/toggle_off_01.opus",
+            "gui/sfx/enhanced/toggle_off_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/toggle_off_02.opus",
+          "strategy": "directional",
+          "volume": 0.82,
+          "cooldown_ms": 30
+        },
+        "slider_tick": {
+          "variants": [
+            "gui/sfx/enhanced/slider_tick_00.opus",
+            "gui/sfx/enhanced/slider_tick_01.opus",
+            "gui/sfx/enhanced/slider_tick_02.opus",
+            "gui/sfx/enhanced/slider_tick_03.opus",
+            "gui/sfx/enhanced/slider_tick_04.opus",
+            "gui/sfx/enhanced/slider_tick_05.opus",
+            "gui/sfx/enhanced/slider_tick_06.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/slider_tick_03.opus",
+          "strategy": "slider_pitch",
+          "volume": 0.52,
+          "cooldown_ms": 55
+        },
+        "panel_open": {
+          "variants": [
+            "gui/sfx/enhanced/panel_open_00.opus",
+            "gui/sfx/enhanced/panel_open_01.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/panel_open_00.opus",
+          "strategy": "directional",
+          "volume": 0.65,
+          "cooldown_ms": 90
+        },
+        "panel_close": {
+          "variants": [
+            "gui/sfx/enhanced/panel_close_00.opus",
+            "gui/sfx/enhanced/panel_close_01.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/panel_close_01.opus",
+          "strategy": "directional",
+          "volume": 0.6,
+          "cooldown_ms": 90
+        },
+        "save": {
+          "variants": [
+            "gui/sfx/enhanced/save_00.opus",
+            "gui/sfx/enhanced/save_01.opus",
+            "gui/sfx/enhanced/save_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/save_00.opus",
+          "strategy": "directional",
+          "volume": 0.94,
+          "cooldown_ms": 80
+        },
+        "load": {
+          "variants": [
+            "gui/sfx/enhanced/load_00.opus",
+            "gui/sfx/enhanced/load_01.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/load_01.opus",
+          "strategy": "directional",
+          "volume": 0.94,
+          "cooldown_ms": 80
+        },
+        "choice_hover": {
+          "variants": [
+            "gui/sfx/enhanced/choice_hover_00.opus",
+            "gui/sfx/enhanced/choice_hover_01.opus",
+            "gui/sfx/enhanced/choice_hover_02.opus",
+            "gui/sfx/enhanced/choice_hover_03.opus",
+            "gui/sfx/enhanced/choice_hover_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/choice_hover_01.opus",
+          "strategy": "melodic_sweep",
+          "volume": 0.58,
+          "cooldown_ms": 45
+        },
+        "choice_select": {
+          "variants": [
+            "gui/sfx/enhanced/choice_select_00.opus",
+            "gui/sfx/enhanced/choice_select_01.opus",
+            "gui/sfx/enhanced/choice_select_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/choice_select_01.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.78,
+          "cooldown_ms": 40
+        },
+        "quick_hover": {
+          "variants": [
+            "gui/sfx/enhanced/quick_hover_00.opus",
+            "gui/sfx/enhanced/quick_hover_01.opus",
+            "gui/sfx/enhanced/quick_hover_02.opus",
+            "gui/sfx/enhanced/quick_hover_03.opus",
+            "gui/sfx/enhanced/quick_hover_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/quick_hover_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.45,
+          "cooldown_ms": 45
+        },
+        "quick_click": {
+          "variants": [
+            "gui/sfx/enhanced/quick_click_00.opus",
+            "gui/sfx/enhanced/quick_click_01.opus",
+            "gui/sfx/enhanced/quick_click_02.opus",
+            "gui/sfx/enhanced/quick_click_03.opus",
+            "gui/sfx/enhanced/quick_click_04.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/quick_click_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.58,
+          "cooldown_ms": 30
+        },
+        "achievement": {
+          "variants": [
+            "gui/sfx/enhanced/achievement_00.opus",
+            "gui/sfx/enhanced/achievement_01.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/achievement_00.opus",
+          "strategy": "fixed",
+          "volume": 0.96,
+          "cooldown_ms": 200
+        },
+        "notify": {
+          "variants": [
+            "gui/sfx/enhanced/notify_00.opus",
+            "gui/sfx/enhanced/notify_01.opus",
+            "gui/sfx/enhanced/notify_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/notify_01.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.8,
+          "cooldown_ms": 150
+        },
+        "locked": {
+          "variants": [
+            "gui/sfx/enhanced/locked_00.opus",
+            "gui/sfx/enhanced/locked_01.opus",
+            "gui/sfx/enhanced/locked_02.opus"
+          ],
+          "canonical": "gui/sfx/enhanced/locked_01.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.74,
+          "cooldown_ms": 60
+        }
+      }
+    },
+    "classic": {
+      "title": "Классический (Оригинал + питч)",
+      "events": {
+        "hover": {
+          "variants": [
+            "gui/sfx/classic/hover_00.opus",
+            "gui/sfx/classic/hover_01.opus",
+            "gui/sfx/classic/hover_02.opus",
+            "gui/sfx/classic/hover_03.opus",
+            "gui/sfx/classic/hover_04.opus",
+            "gui/sfx/classic/hover_05.opus",
+            "gui/sfx/classic/hover_06.opus"
+          ],
+          "canonical": "gui/sfx/classic/hover_02.opus",
+          "strategy": "melodic_sweep",
+          "volume": 0.85,
+          "cooldown_ms": 42
+        },
+        "click": {
+          "variants": [
+            "gui/sfx/classic/click_00.opus",
+            "gui/sfx/classic/click_01.opus",
+            "gui/sfx/classic/click_02.opus",
+            "gui/sfx/classic/click_03.opus",
+            "gui/sfx/classic/click_04.opus"
+          ],
+          "canonical": "gui/sfx/classic/click_02.opus",
+          "strategy": "shuffle_no_repeat",
+          "volume": 0.92,
+          "cooldown_ms": 25
+        },
+        "confirm": {
+          "variants": [
+            "gui/sfx/classic/confirm_00.opus",
+            "gui/sfx/classic/confirm_01.opus",
+            "gui/sfx/classic/confirm_02.opus"
+          ],
+          "canonical": "gui/sfx/classic/confirm_00.opus",
+          "strategy": "directional",
+          "volume": 0.98,
+          "cooldown_ms": 35
+        },
+        "back": {
+          "variants": [
+            "gui/sfx/classic/back_00.opus",
+            "gui/sfx/classic/back_01.opus",
+            "gui/sfx/classic/back_02.opus"
+          ],
+          "canonical": "gui/sfx/classic/back_02.opus",
+          "strategy": "directional",
+          "volume": 0.82,
+          "cooldown_ms": 30
+        },
+        "toggle_on": {
+          "variants": [
+            "gui/sfx/classic/toggle_on_00.opus",
+            "gui/sfx/classic/toggle_on_01.opus",
+            "gui/sfx/classic/toggle_on_02.opus"
+          ],
+          "canonical": "gui/sfx/classic/toggle_on_00.opus",
+          "strategy": "directional",
+          "volume": 0.9,
+          "cooldown_ms": 30
+        },
+        "toggle_off": {
+          "variants": [
+            "gui/sfx/classic/toggle_off_00.opus",
+            "gui/sfx/classic/toggle_off_01.opus",
+            "gui/sfx/classic/toggle_off_02.opus"
+          ],
+          "canonical": "gui/sfx/classic/toggle_off_02.opus",
+          "strategy": "directional",
+          "volume": 0.82,
+          "cooldown_ms": 30
+        },
+        "slider_tick": {
+          "variants": [
+            "gui/sfx/classic/slider_tick_00.opus",
+            "gui/sfx/classic/slider_tick_01.opus",
+            "gui/sfx/classic/slider_tick_02.opus",
+            "gui/sfx/classic/slider_tick_03.opus",
+            "gui/sfx/classic/slider_tick_04.opus",
+            "gui/sfx/classic/slider_tick_05.opus",
+            "gui/sfx/classic/slider_tick_06.opus"
+          ],
+          "canonical": "gui/sfx/classic/slider_tick_03.opus",
+          "strategy": "slider_pitch",
+          "volume": 0.5,
+          "cooldown_ms": 55
+        }
+      }
+    }
+  }
+}

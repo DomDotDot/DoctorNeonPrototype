@@ -141,7 +141,7 @@ screen settings_tab_display():
                                             tooltip _("Сбросить скорость текста (25 зн/с)")
                                             add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
 
-                                bar value Preference("text speed") style "twilight_slider_bar"
+                                bar value Preference("text speed") style "twilight_slider_bar" changed ui_sfx_make_slider_cb(200.0)
 
                             # Время авточтения
                             vbox:
@@ -165,7 +165,7 @@ screen settings_tab_display():
                                             tooltip _("Сбросить задержку авточтения (15 сек)")
                                             add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
 
-                                bar value Preference("auto-forward time") style "twilight_slider_bar"
+                                bar value Preference("auto-forward time") style "twilight_slider_bar" changed ui_sfx_make_slider_cb(30.0)
 
                             # Живой предпросмотр вывода текста
                             frame:

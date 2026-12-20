@@ -162,12 +162,14 @@ screen quick_menu():
 
                 button:
                     style "twilight_quick_icon_btn"
+                    activate_sound UI_SFX_SAVE
                     action QuickSave()
                     tooltip _("Быстрое сохранение")
                     add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
 
                 button:
                     style "twilight_quick_icon_btn"
+                    activate_sound UI_SFX_LOAD
                     action QuickLoad()
                     tooltip _("Быстрая загрузка")
                     add "gui/icons/ic_qload.png" at ui_icon_interactive(22)

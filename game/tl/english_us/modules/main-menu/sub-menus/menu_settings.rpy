@@ -98,3 +98,20 @@ translate english_us strings:
     old "← Назад"
     new "← Back"
 
+    # game/modules/audio-system/ui_sfx_engine.rpy & settings/tab_sound.rpy
+    old "Гортензия"
+    new "Hydrangea"
+
+    old "Классический"
+    new "Classic"
+
+    old "Звуковой профиль интерфейса: {0}"
+    new "UI sound profile: {0}"
+
+    old "Прослушать примеры звуков активной темы интерфейса"
+    new "Preview sounds from the active UI sound theme"
+
+    old "DEV: Открыть панель прослушки всех UI-звуков"
+    new "DEV: Open UI SFX audition panel"
+
+

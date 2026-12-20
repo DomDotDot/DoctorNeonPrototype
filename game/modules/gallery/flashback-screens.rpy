@@ -12,8 +12,8 @@ screen flashback_thumbnail_button(item, delay_time=0.05):
         background UI_FRAME_CARD_IDLE
         hover_background UI_FRAME_CARD_HOVER
         padding (8, 8)
-        hover_sound UI_SFX_HOVER
-        activate_sound UI_SFX_CLICK
+        hover_sound UI_SFX_CARD_HOVER
+        activate_sound (UI_SFX_CONFIRM if item.is_unlocked() else UI_SFX_LOCKED)
 
         fixed:
             xysize (384, 216)

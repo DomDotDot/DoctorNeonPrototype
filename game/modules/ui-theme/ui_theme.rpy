@@ -55,9 +55,26 @@ define UI_FONT_MEDIUM       = "fonts/Manrope-Medium.ttf"
 define UI_FONT_SEMIBOLD     = "fonts/Manrope-SemiBold.ttf"
 define UI_FONT_BOLD         = "fonts/Manrope-Bold.ttf"
 
-# Звуки интерфейса
-define UI_SFX_HOVER         = "audio/sfx/cursor-hover.opus"
-define UI_SFX_CLICK         = "audio/sfx/button-click.opus"
+# Звуки интерфейса (полифонический банк в game/gui/sfx/, с перехватом в ui_sfx_engine.rpy)
+define UI_SFX_HOVER         = ui_sfx_canonical("hover", "audio/sfx/cursor-hover.opus")
+define UI_SFX_CLICK         = ui_sfx_canonical("click", "audio/sfx/button-click.opus")
+define UI_SFX_NAV_HOVER     = ui_sfx_canonical("nav_hover", UI_SFX_HOVER)
+define UI_SFX_NAV_CLICK     = ui_sfx_canonical("nav_click", UI_SFX_CLICK)
+define UI_SFX_CONFIRM       = ui_sfx_canonical("confirm", UI_SFX_CLICK)
+define UI_SFX_BACK          = ui_sfx_canonical("back", UI_SFX_CLICK)
+define UI_SFX_DANGER        = ui_sfx_canonical("danger", UI_SFX_CLICK)
+define UI_SFX_TAB           = ui_sfx_canonical("tab", UI_SFX_CLICK)
+define UI_SFX_CARD_HOVER    = ui_sfx_canonical("card_hover", UI_SFX_HOVER)
+define UI_SFX_CARD_CLICK    = ui_sfx_canonical("card_click", UI_SFX_CLICK)
+define UI_SFX_TOGGLE_ON     = ui_sfx_canonical("toggle_on", UI_SFX_CLICK)
+define UI_SFX_TOGGLE_OFF    = ui_sfx_canonical("toggle_off", UI_SFX_CLICK)
+define UI_SFX_SAVE          = ui_sfx_canonical("save", UI_SFX_CONFIRM)
+define UI_SFX_LOAD          = ui_sfx_canonical("load", UI_SFX_CONFIRM)
+define UI_SFX_CHOICE_HOVER  = ui_sfx_canonical("choice_hover", UI_SFX_HOVER)
+define UI_SFX_CHOICE_SELECT = ui_sfx_canonical("choice_select", UI_SFX_CONFIRM)
+define UI_SFX_QUICK_HOVER   = ui_sfx_canonical("quick_hover", UI_SFX_HOVER)
+define UI_SFX_QUICK_CLICK   = ui_sfx_canonical("quick_click", UI_SFX_CLICK)
+define UI_SFX_LOCKED        = ui_sfx_canonical("locked", UI_SFX_BACK)
 
 # ==============================================================================
 # 3. 9-SLICE ГРАФИЧЕСКИЕ ПРИМИТИВЫ
@@ -259,8 +276,8 @@ style twilight_nav_item_btn is button:
     xfill True
     ysize 58
     padding (8, 6)
-    hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    hover_sound UI_SFX_NAV_HOVER
+    activate_sound UI_SFX_NAV_CLICK
 
 style twilight_nav_item_text is text:
     font UI_FONT_DISPLAY
@@ -307,6 +324,7 @@ style twilight_button_secondary is twilight_button:
     padding (20, 10)
     background UI_FRAME_CARD_IDLE
     hover_background UI_FRAME_BTN_HOVER
+    activate_sound UI_SFX_BACK
 
 style twilight_button_secondary_text is twilight_button_text:
     font UI_FONT_SEMIBOLD
@@ -320,6 +338,7 @@ style twilight_button_danger is twilight_button:
     padding (18, 8)
     background UI_FRAME_BTN_DANGER
     hover_background UI_FRAME_BTN_DANGER_H
+    activate_sound UI_SFX_DANGER
 
 style twilight_button_danger_text is twilight_button_text:
     font UI_FONT_SEMIBOLD
@@ -333,6 +352,7 @@ style twilight_button_ok is twilight_button:
     padding (18, 8)
     background UI_FRAME_BTN_OK
     hover_background UI_FRAME_BTN_OK_H
+    activate_sound UI_SFX_CONFIRM
 
 style twilight_button_ok_text is twilight_button_text:
     font UI_FONT_SEMIBOLD
@@ -350,7 +370,7 @@ style twilight_tab_btn is button:
     ysize 48
     padding (18, 8)
     hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    activate_sound UI_SFX_TAB
 
 style twilight_tab_text is text:
     font UI_FONT_SEMIBOLD
@@ -410,6 +430,8 @@ style twilight_slider_bar is bar:
     thumb_offset 12
     left_gutter 8
     right_gutter 8
+    hover_sound UI_SFX_QUICK_HOVER
+    activate_sound UI_SFX_QUICK_CLICK
 
 style twilight_progress_bar is bar:
     ysize 12
@@ -443,8 +465,8 @@ style twilight_quick_icon_btn is button:
     selected_background Solid("#9cd5ff33")
     insensitive_background None
     padding (0, 0)
-    hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    hover_sound UI_SFX_QUICK_HOVER
+    activate_sound UI_SFX_QUICK_CLICK
 
 # Тултипы
 style modern_tooltip_frame is frame:

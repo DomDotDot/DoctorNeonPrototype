@@ -375,8 +375,8 @@ style subchapter_button is button:
     hover_background UI_FRAME_CARD_HOVER
     xfill True
     padding (18, 12)
-    activate_sound UI_SFX_CLICK
-    hover_sound UI_SFX_HOVER
+    activate_sound UI_SFX_CONFIRM
+    hover_sound UI_SFX_CARD_HOVER
 
 style subchapter_title_text is text:
     font UI_FONT_SEMIBOLD

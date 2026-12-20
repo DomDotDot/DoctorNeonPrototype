@@ -70,11 +70,15 @@ screen ui_panel_hydrangeas(show_top_left=True, show_bottom_right=True, tl_size=1
 # ==============================================================================
 # 4. Пункт бокового меню с крутящейся гортензией (Antinomy of Common Flowers)
 # ==============================================================================
-screen hydrangea_nav_item(label_text, action, is_sensitive=True, is_primary=False, tooltip_text=None):
+screen hydrangea_nav_item(label_text, action, is_sensitive=True, is_primary=False, tooltip_text=None, sfx_activate=None):
     button:
         style "twilight_nav_item_btn"
         sensitive is_sensitive
         action action
+        if sfx_activate is not None:
+            activate_sound sfx_activate
+        elif is_primary:
+            activate_sound UI_SFX_CONFIRM
         if tooltip_text:
             tooltip tooltip_text
 
@@ -130,6 +134,7 @@ screen ui_toggle_row(label_text, is_on, action, desc_text=None, tooltip_text=Non
             ysize row_height
         style "twilight_chip_btn"
         selected is_on
+        activate_sound (UI_SFX_TOGGLE_OFF if is_on else UI_SFX_TOGGLE_ON)
         action action
         if tooltip_text:
             tooltip tooltip_text

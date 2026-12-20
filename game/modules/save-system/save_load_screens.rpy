@@ -16,6 +16,7 @@ screen load():
 
 screen save_load_screen(mode="load"):
 
+    on "show" action Function(ui_sfx_play, "panel_open")
     use ui_menu_backdrop(dim_alpha=0.64)
 
     # Горячие клавиши навигации по страницам
@@ -27,7 +28,7 @@ screen save_load_screen(mode="load"):
     key "K_e" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "e" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "E" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
-    key "game_menu" action Return()
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
 
     use global_tooltip_display
 
@@ -213,6 +214,7 @@ screen save_slot_card(slot, mode):
             style "saveload_card_btn"
             xfill True
             yfill True
+            activate_sound ((UI_SFX_SAVE if can_save_here else UI_SFX_LOCKED) if mode == "save" else (UI_SFX_LOAD if is_loadable else UI_SFX_LOCKED))
             action (FileLoad(slot) if mode == "load" else FileSave(slot))
 
             key "save_delete" action FileDelete(slot)
@@ -328,8 +330,8 @@ style saveload_card_btn is button:
     hover_background UI_FRAME_CARD_HOVER
     insensitive_background UI_FRAME_BTN_INSENS
     padding (16, 12)
-    hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    hover_sound UI_SFX_CARD_HOVER
+    activate_sound UI_SFX_CARD_CLICK
 
 style saveload_slot_badge_text is text:
     font UI_FONT_BOLD
@@ -381,4 +383,4 @@ style saveload_delete_btn is button:
     hover_background Solid("#832341ee")
     padding (0, 0)
     hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    activate_sound UI_SFX_DANGER

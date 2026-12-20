@@ -318,3 +318,54 @@ screen settings_tab_data():
                                     preview_mode=True
                                 )
                                 text _("Свой HEX") style "twilight_chip_text"
+
+                $ _cur_cursor_broken = is_cursor_shattered()
+                frame:
+                    style "twilight_card"
+                    vbox:
+                        spacing 12
+                        xfill True
+
+                        hbox:
+                            xfill True
+                            yalign 0.5
+                            vbox:
+                                yalign 0.5
+                                spacing 3
+                                text _("Тест курсора (Developer)") style "danger_title_text"
+                                text _("Проверка финальной анимации раскола стекла, восстановления и режима fast-forward (>>).") style "danger_desc_text"
+
+                            frame:
+                                xalign 1.0
+                                yalign 0.5
+                                background Solid(UI_STATUS_INFO_BG)
+                                padding (14, 6)
+                                if _cur_cursor_broken:
+                                    text _("Курсор: Расколот") font UI_FONT_BOLD size 17 color UI_STATUS_WARN
+                                else:
+                                    text _("Курсор: Целый") font UI_FONT_BOLD size 17 color UI_ACCENT_ICE
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 260
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Function(trigger_cursor_shatter, force_preview=True)
+                                text _("Расколоть курсор") style "twilight_chip_text"
+
+                            button:
+                                xsize 250
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Function(reset_cursor_shatter, dev_only=True)
+                                text _("Восстановить целый") style "twilight_chip_text"
+
+                            button:
+                                xsize 280
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Function(trigger_cursor_ff_preview, 2.5)
+                                text _("Превью пропуска (>>)") style "twilight_chip_text"

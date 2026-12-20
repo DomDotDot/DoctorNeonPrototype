@@ -71,6 +71,16 @@ screen settings_tab_content():
                                 active_tone="ice"
                             )
 
+                            $ is_custom_cursor_on = bool(getattr(persistent, "custom_cursor_enabled", True))
+                            use ui_toggle_row(
+                                _("Кастомный курсор"),
+                                is_custom_cursor_on,
+                                [ToggleField(persistent, "custom_cursor_enabled"), Function(renpy.save_persistent)],
+                                desc_text=_("Интерактивный стеклянный курсор с откликом клика, рукой-указателем и режимом пропуска."),
+                                tooltip_text=_("Отключите, чтобы использовать стандартный системный курсор ОС."),
+                                active_tone="ice"
+                            )
+
                             $ is_large_font = bool(getattr(persistent, "font_size_large", False))
                             use ui_toggle_row(
                                 _("Крупный шрифт диалогов"),

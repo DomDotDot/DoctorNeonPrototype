@@ -81,7 +81,7 @@ screen settings_tab_sound():
                                     text _("Основной уровень всех каналов") style "twilight_hint_text"
                                 text f"{main_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                            bar value Preference("main volume") style "twilight_slider_bar"
+                            bar value Preference("main volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                             hbox:
                                 xalign 1.0
@@ -118,7 +118,7 @@ screen settings_tab_sound():
                                         text _("Саундтрек и фоновые композиции") style "twilight_hint_text"
                                     text f"{mus_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                bar value Preference("music volume") style "twilight_slider_bar"
+                                bar value Preference("music volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                                 hbox:
                                     xalign 1.0
@@ -168,7 +168,7 @@ screen settings_tab_sound():
                                         text _("Шаги, взаимодействия и эффекты сцен") style "twilight_hint_text"
                                     text f"{sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                bar value Preference("sound volume") style "twilight_slider_bar"
+                                bar value Preference("sound volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                                 hbox:
                                     xalign 1.0
@@ -214,28 +214,55 @@ screen settings_tab_sound():
                                     text _("Наведение, клики и переходы меню") style "twilight_hint_text"
                                 text f"{menu_sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                            bar value Preference("menu_sfx volume") style "twilight_slider_bar"
+                            bar value Preference("menu_sfx volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                             hbox:
-                                xalign 1.0
-                                spacing 10
-                                button:
-                                    style "twilight_mini_btn"
-                                    action Preference("menu_sfx volume", 1.0)
-                                    hbox:
-                                        spacing 6
-                                        yalign 0.5
-                                        add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
-                                        text _("Сброс") style "twilight_mini_btn_text"
+                                xfill True
+                                yalign 0.5
+                                spacing 8
 
-                                button:
-                                    style "twilight_mini_btn"
-                                    action Play("menu_sfx", "audio/sfx/button-click.opus")
-                                    hbox:
-                                        spacing 6
-                                        yalign 0.5
-                                        add "gui/icons/ic_play.png" at ui_icon_interactive(15)
-                                        text _("Тест клика") style "twilight_mini_btn_text"
+                                $ _cur_sfx_theme = get_ui_sfx_theme()
+                                hbox:
+                                    spacing 6
+                                    yalign 0.5
+                                    for _pack_id, _pack_title in get_available_ui_sfx_packs():
+                                        button:
+                                            style "twilight_mini_btn"
+                                            selected (_cur_sfx_theme == _pack_id)
+                                            activate_sound None
+                                            action Function(set_ui_sfx_theme, _pack_id)
+                                            tooltip (_("Звуковой профиль интерфейса: {0}").format(_pack_title))
+                                            text _pack_title style "twilight_mini_btn_text" size 17
+
+                                hbox:
+                                    xalign 1.0
+                                    spacing 8
+                                    button:
+                                        style "twilight_mini_btn"
+                                        action Preference("menu_sfx volume", 1.0)
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_reset.png" at ui_icon_interactive(16)
+                                            text _("Сброс") style "twilight_mini_btn_text"
+
+                                    button:
+                                        style "twilight_mini_btn"
+                                        activate_sound None
+                                        action Function(ui_sfx_play_test_cycle)
+                                        tooltip _("Прослушать примеры звуков активной темы интерфейса")
+                                        hbox:
+                                            spacing 6
+                                            yalign 0.5
+                                            add "gui/icons/ic_play.png" at ui_icon_interactive(15)
+                                            text _("Тест") style "twilight_mini_btn_text"
+
+                                    if config.developer and renpy.has_screen("ui_sfx_audition_dev"):
+                                        button:
+                                            style "twilight_mini_btn"
+                                            action Show("ui_sfx_audition_dev")
+                                            tooltip _("DEV: Открыть панель прослушки всех UI-звуков")
+                                            text "DEV" style "twilight_mini_btn_text" size 16
 
                     # Фоновый эмбиент
                     frame:
@@ -252,7 +279,7 @@ screen settings_tab_sound():
                                     text _("Дождь, ветер, шум города и атмосфера") style "twilight_hint_text"
                                 text f"{amb_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                            bar value Preference("ambient volume") style "twilight_slider_bar"
+                            bar value Preference("ambient volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                             hbox:
                                 xalign 1.0
@@ -282,7 +309,7 @@ screen settings_tab_sound():
                                         text _("Реплики персонажей") style "twilight_hint_text"
                                     text f"{voi_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
 
-                                bar value Preference("voice volume") style "twilight_slider_bar"
+                                bar value Preference("voice volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
                                 hbox:
                                     xalign 1.0

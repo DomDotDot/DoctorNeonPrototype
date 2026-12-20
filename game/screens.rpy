@@ -201,8 +201,8 @@ style choice_button is default:
     hover_background UI_FRAME_CHOICE_HOVER
     insensitive_background UI_FRAME_BTN_INSENS
     padding (40, 14)
-    hover_sound UI_SFX_HOVER
-    activate_sound UI_SFX_CLICK
+    hover_sound UI_SFX_CHOICE_HOVER
+    activate_sound UI_SFX_CHOICE_SELECT
 
 style choice_button_text is default:
     font gui.text_font
@@ -621,6 +621,8 @@ screen confirm(message, yes_action, no_action):
     modal True
     zorder 200
 
+    on "show" action Function(ui_sfx_play, "panel_open")
+
     $ is_quit = is_quit_confirmation(message)
     $ is_main_menu = is_main_menu_confirmation(message)
     $ final_yes_action = StartExitBurn() if is_quit else (StartSakuraMainMenuTransition() if is_main_menu else yes_action)
@@ -695,6 +697,7 @@ screen confirm(message, yes_action, no_action):
                         style ("twilight_button_danger" if is_quit else "twilight_button")
                         xsize 260
                         ysize 56
+                        activate_sound (UI_SFX_DANGER if is_quit else UI_SFX_CONFIRM)
                         action final_yes_action
 
                         text (_("Да, выйти") if is_quit else (_("Да, в меню") if is_main_menu else _("Да"))):
@@ -714,7 +717,7 @@ screen confirm(message, yes_action, no_action):
         # Декоративные угловые гортензии поверх рамки
         use ui_panel_hydrangeas(tl_size=135, br_size=105)
 
-    key "game_menu" action no_action
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), no_action]
 
 
 style confirm_frame is gui_frame
@@ -806,6 +809,8 @@ screen notify(message):
 
     zorder 100
     style_prefix "notify"
+
+    on "show" action Function(ui_sfx_play, "notify")
 
     frame at notify_appear:
         background UI_FRAME_TOOLTIP
