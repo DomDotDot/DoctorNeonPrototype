@@ -2,6 +2,93 @@
 ## Базовые позиционные экранные трансформации персонажей и переходы
 ################################################################################
 
+init -1 python:
+    class _SafeTransition(renpy.store.object):
+        """Обёртка перехода: динамически заменяет резкий переход мягким при включённой опции доступности."""
+        def __init__(self, persistent_flag, normal_trans, safe_trans):
+            self.persistent_flag = persistent_flag
+            self.normal_trans = normal_trans
+            self.safe_trans = safe_trans
+
+        def __call__(self, old_widget=None, new_widget=None, **kwargs):
+            use_safe = bool(getattr(persistent, self.persistent_flag, False))
+            target = self.safe_trans if use_safe else self.normal_trans
+            return target(old_widget=old_widget, new_widget=new_widget, **kwargs)
+
+    def _shake_guard_cb(trans, st, at):
+        if getattr(persistent, "reduce_screen_shake", False):
+            trans.xoffset = 0
+            trans.yoffset = 0
+            trans.rotate = 0.0
+            return 0.0
+        return 0.25
+
+    def _shake_guard_turbulence_cb(trans, st, at):
+        if getattr(persistent, "reduce_screen_shake", False):
+            trans.xoffset = 0
+            trans.yoffset = 0
+            trans.rotate = 0.0
+            trans.zoom = 1.06
+            return 0.0
+        return 0.25
+
+    def _shake_guard_once_cb(trans, st, at):
+        if getattr(persistent, "reduce_screen_shake", False):
+            trans.xoffset = 0
+            trans.yoffset = 0
+            trans.rotate = 0.0
+            trans.zoom = 1.06
+            return 0.0 if st < 2.2 else None
+        return 0.25 if st < 2.2 else None
+
+    def _ghost_guard_cb(trans, st, at):
+        if getattr(persistent, "reduce_screen_shake", False):
+            trans.alpha = 0.0
+            trans.xoffset = 0
+            trans.yoffset = 0
+            trans.zoom = 1.0
+            return 0.0
+        return 0.25
+
+    def _flash_guard_cb(trans, st, at):
+        if getattr(persistent, "reduce_flashes", False):
+            trans.alpha = 1.0
+            trans.xzoom = 1.0
+            trans.yzoom = 1.0
+            trans.xoffset = 0
+            trans.yoffset = 0
+            return 0.0
+        return 0.25
+
+    def _sway_and_flicker_guard_cb(trans, st, at):
+        active = False
+        if getattr(persistent, "reduce_screen_shake", False):
+            trans.xoffset = 0
+            trans.yoffset = 0
+            active = True
+        if getattr(persistent, "reduce_flashes", False):
+            trans.alpha = 1.0
+            active = True
+        return 0.0 if active else 0.25
+
+define flash = _SafeTransition(
+    "reduce_flashes",
+    Fade(0.5, 0, 0.5, color="#FFFFFF"),
+    Fade(0.22, 0.0, 0.22, color="#0a1224")
+)
+
+define vpunch = _SafeTransition(
+    "reduce_screen_shake",
+    Move((0, 10), (0, -10), .10, bounce=True, repeat=True, delay=.275),
+    Pause(0.0)
+)
+
+define hpunch = _SafeTransition(
+    "reduce_screen_shake",
+    Move((15, 0), (-15, 0), .10, bounce=True, repeat=True, delay=.275),
+    Pause(0.0)
+)
+
 init:
     transform flip:
         xzoom -1.0
@@ -29,8 +116,6 @@ init:
         yalign 1.0
         linear 0.25
 
-    $ flash = Fade(0.5, 0, 0.5, color="#FFFFFF")
-
 image white = "#FFFFFF"
 
 ################################################################################
@@ -50,6 +135,8 @@ transform dizzy_sway:
         ease 4.0 yoffset 10
         ease 4.0 yoffset -10
         repeat
+    parallel:
+        function _shake_guard_cb
 
 # Эффект легкого покачивания (16:9 версия)
 transform dizzy_sway169:
@@ -65,67 +152,77 @@ transform dizzy_sway169:
         ease 4.0 yoffset 10
         ease 4.0 yoffset -10
         repeat
+    parallel:
+        function _shake_guard_cb
 
 
 # Эффект покачивания (призрак)
 transform dizzy_ghost_anim_light:
     anchor (0.125, 0.125)
     alpha 0.0
-    
-    # Блок движения (вправо-вниз, потом влево-вверх)
-    block:
-        parallel:
-            ease 1.0 alpha 0.4 
-            ease 1.0 alpha 0.0
-        parallel:
-            ease 2.0 xoffset 20 yoffset 10
-        
-        xoffset 0 yoffset 0
-        
-        parallel:
-            ease 1.0 alpha 0.4
-            ease 1.0 alpha 0.0
-        parallel:
-            ease 2.0 xoffset -20 yoffset -10
-            
-        xoffset 0 yoffset 0
-        repeat
+
+    parallel:
+        # Блок движения (вправо-вниз, потом влево-вверх)
+        block:
+            parallel:
+                ease 1.0 alpha 0.4
+                ease 1.0 alpha 0.0
+            parallel:
+                ease 2.0 xoffset 20 yoffset 10
+
+            xoffset 0 yoffset 0
+
+            parallel:
+                ease 1.0 alpha 0.4
+                ease 1.0 alpha 0.0
+            parallel:
+                ease 2.0 xoffset -20 yoffset -10
+
+            xoffset 0 yoffset 0
+            repeat
+    parallel:
+        function _ghost_guard_cb
 
 # Эффект покачивания (призрак) (16:9 версия)
 transform dizzy_ghost_anim_light169:
     anchor (0,0)
     alpha 0.0
-    
-    block:
-        parallel:
-            ease 1.0 alpha 0.4 
-            ease 1.0 alpha 0.0
-        parallel:
-            ease 2.0 xoffset 20 yoffset 10
-        
-        xoffset 0 yoffset 0
-        
-        parallel:
-            ease 1.0 alpha 0.4
-            ease 1.0 alpha 0.0
-        parallel:
-            ease 2.0 xoffset -20 yoffset -10
-            
-        xoffset 0 yoffset 0
-        repeat
+
+    parallel:
+        block:
+            parallel:
+                ease 1.0 alpha 0.4
+                ease 1.0 alpha 0.0
+            parallel:
+                ease 2.0 xoffset 20 yoffset 10
+
+            xoffset 0 yoffset 0
+
+            parallel:
+                ease 1.0 alpha 0.4
+                ease 1.0 alpha 0.0
+            parallel:
+                ease 2.0 xoffset -20 yoffset -10
+
+            xoffset 0 yoffset 0
+            repeat
+    parallel:
+        function _ghost_guard_cb
 
 # 2. Эффект двоения в глазах
 transform dizzy_ghost_anim:
     alpha 0.0 xoffset 0 yoffset 0 zoom 1.0
-    
+
     parallel:
-        ease 1.5 alpha 0.4 
+        ease 1.5 alpha 0.4
         ease 1.5 alpha 0.0
         repeat
     parallel:
         ease 3.0 xoffset 40 yoffset 20 zoom 1.05
         xoffset 0 yoffset 0 zoom 1.0
         repeat
+    parallel:
+        function _ghost_guard_cb
 
 
 # Трансформация искажения (Жар)
@@ -146,69 +243,74 @@ transform walking_zoom(time_duration):
 # Эффект страшного мигания с блюром
 transform blur_flicker:
 
-    blur 15.0 
+    blur 15.0
     align (0.5, 0.5)
-    
 
-    block:
-        choice:
-            # Вариант 1: Горит нормально
-            alpha 1.0
-            pause 0.1
-        choice:
-            # Вариант 2: Слегка тускнеет
-            alpha 0.6
-            pause 0.05
-        choice:
-            # Вариант 3: Полная темнота (лампа погасла)
-            alpha 0.0
-            pause 0.1
-            alpha 1.0
-        choice:
-            # Вариант 4: Быстрый стробоскоп
-            alpha 0.2
-            pause 0.05
-            alpha 1.0
-            pause 0.05
-        
-        repeat
+    parallel:
+        block:
+            choice:
+                # Вариант 1: Горит нормально
+                alpha 1.0
+                pause 0.1
+            choice:
+                # Вариант 2: Слегка тускнеет
+                alpha 0.6
+                pause 0.05
+            choice:
+                # Вариант 3: Полная темнота (лампа погасла)
+                alpha 0.0
+                pause 0.1
+                alpha 1.0
+            choice:
+                # Вариант 4: Быстрый стробоскоп
+                alpha 0.2
+                pause 0.05
+                alpha 1.0
+                pause 0.05
+
+            repeat
+    parallel:
+        function _flash_guard_cb
 
 # Эффект глитча (треск изображения)
 transform glitch_effect:
-    block:
-        # Случайная пауза перед каждым глитчем
-        choice:
-            pause 2.0
-        choice:
-            pause 3.5
-        choice:
-            pause 5.0
-            
-        # Сам эффект искажения (смещение + изменение масштаба и прозрачности)
-        parallel:
+    parallel:
+        block:
+            # Случайная пауза перед каждым глитчем
             choice:
-                alpha 0.5
-                pause 0.04
-                alpha 0.8
-                pause 0.04
-                alpha 1.0
+                pause 2.0
             choice:
-                # Без изменения прозрачности
-                pause 0.08
-        parallel:
-            xzoom 1.03 yzoom 0.97
-            pause 0.04
-            xzoom 0.97 yzoom 1.03
-            pause 0.04
-            xzoom 1.0 yzoom 1.0
-        parallel:
-            xoffset 15 yoffset -10
-            pause 0.04
-            xoffset -15 yoffset 10
-            pause 0.04
-            xoffset 0 yoffset 0
-            
-        repeat
+                pause 3.5
+            choice:
+                pause 5.0
+
+            # Сам эффект искажения (смещение + изменение масштаба и прозрачности)
+            parallel:
+                choice:
+                    alpha 0.5
+                    pause 0.04
+                    alpha 0.8
+                    pause 0.04
+                    alpha 1.0
+                choice:
+                    # Без изменения прозрачности
+                    pause 0.08
+            parallel:
+                xzoom 1.03 yzoom 0.97
+                pause 0.04
+                xzoom 0.97 yzoom 1.03
+                pause 0.04
+                xzoom 1.0 yzoom 1.0
+            parallel:
+                xoffset 15 yoffset -10
+                pause 0.04
+                xoffset -15 yoffset 10
+                pause 0.04
+                xoffset 0 yoffset 0
+
+            repeat
+    parallel:
+        function _flash_guard_cb
 
 # Эффект Параллакса (от мыши):
 # speed=0.0 — мгновенный 1:1 отклик без задержки и статтеров
@@ -266,6 +368,8 @@ transform sway_and_flicker:
                 alpha 1.0
                 pause 0.05
             repeat
+    parallel:
+        function _sway_and_flicker_guard_cb
 
 
 # Эффект турбулентности / порывов воздуха
@@ -314,6 +418,8 @@ transform turbulence:
         easein 0.6 zoom 1.085
         easeout 1.2 zoom 1.06
         repeat
+    parallel:
+        function _shake_guard_turbulence_cb
 
 # Синоним для соблюдения единого стиля именования 16:9 (по аналогии с dizzy_sway169)
 transform turbulence169:
@@ -342,37 +448,43 @@ transform air_gust:
         easeout 0.4 rotate -0.5 zoom 1.065
         easeout_quad 0.85 rotate 0.0 zoom 1.06
 
+    parallel:
+        function _shake_guard_once_cb
+
 # Циклические порывы воздуха (спокойствие -> нарастающий порыв ветра -> спад -> повтор)
 transform air_gust_loop:
     align (0.5, 0.5)
     subpixel True
     zoom 1.06
 
-    block:
-        # Относительное затишье с легким дыханием воздуха
-        parallel:
-            ease 1.4 xoffset 6 yoffset -4 rotate 0.3 zoom 1.06
-            ease 1.4 xoffset -4 yoffset 3 rotate -0.2 zoom 1.062
+    parallel:
+        block:
+            # Относительное затишье с легким дыханием воздуха
+            parallel:
+                ease 1.4 xoffset 6 yoffset -4 rotate 0.3 zoom 1.06
+                ease 1.4 xoffset -4 yoffset 3 rotate -0.2 zoom 1.062
 
-        # Налетает порыв воздуха
-        parallel:
-            easein 0.5 xoffset 34
-            easeout 0.35 xoffset 14
-            easein 0.3 xoffset 24
-            easeout_quad 0.95 xoffset 0
+            # Налетает порыв воздуха
+            parallel:
+                easein 0.5 xoffset 34
+                easeout 0.35 xoffset 14
+                easein 0.3 xoffset 24
+                easeout_quad 0.95 xoffset 0
 
-        parallel:
-            easein 0.5 yoffset -22
-            easeout 0.4 yoffset -6
-            easeout_quad 0.85 yoffset 0
+            parallel:
+                easein 0.5 yoffset -22
+                easeout 0.4 yoffset -6
+                easeout_quad 0.85 yoffset 0
 
-        parallel:
-            easein 0.5 rotate 1.4 zoom 1.085
-            easeout 0.4 rotate -0.6 zoom 1.065
-            easeout_quad 0.8 rotate 0.0 zoom 1.06
+            parallel:
+                easein 0.5 rotate 1.4 zoom 1.085
+                easeout 0.4 rotate -0.6 zoom 1.065
+                easeout_quad 0.8 rotate 0.0 zoom 1.06
 
-        # Небольшая пауза между порывами
-        pause 0.6
+            # Небольшая пауза между порывами
+            pause 0.6
 
-        repeat
+            repeat
+    parallel:
+        function _shake_guard_turbulence_cb
 

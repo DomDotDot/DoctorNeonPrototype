@@ -277,9 +277,28 @@ define fcs = Character(_('АБСУ'), color=c_fcs, voice_tag="fcs")
 
 init python:
     def _dynamic_say_arguments_callback(who, *args, **kwargs):
-        if getattr(persistent, "font_size_large", False):
-            kwargs["what_size"] = 58
-            kwargs["what_line_spacing"] = 4
+        if hasattr(store, "get_dialogue_font_size_level") and hasattr(store, "get_dialogue_font_preset"):
+            lvl = get_dialogue_font_size_level()
+            _preset = get_dialogue_font_preset(lvl)
+            char_px, narr_px, line_sp = _preset[0], _preset[1], _preset[2]
+        else:
+            lvl = 3 if getattr(persistent, "font_size_large", False) else 1
+            char_px, narr_px, line_sp = (48, 43, 4) if lvl == 3 else (33, 28, 0)
+
+        if lvl != 1:
+            is_narrator = (
+                who is getattr(store, "narrator", None)
+                or (getattr(who, "name", None) is None and getattr(who, "image_tag", None) is None)
+            )
+            kwargs["what_size"] = narr_px if is_narrator else char_px
+            if line_sp > 0:
+                kwargs["what_line_spacing"] = line_sp
+
+        if hasattr(store, "get_dialogue_font_family") and hasattr(store, "get_dialogue_font_path"):
+            fam = get_dialogue_font_family()
+            if fam != "default":
+                kwargs["what_font"] = get_dialogue_font_path(fam)
+
         return args, kwargs
 
     config.say_arguments_callback = _dynamic_say_arguments_callback

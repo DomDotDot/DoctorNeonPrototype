@@ -32,6 +32,70 @@ screen settings_tab_data():
                         text _("Управление данными, прогрессом и сохранениями") style "twilight_card_title" size 22
                         text _("Сброс параметров, очистка сохранений, обнуление прогресса и инструменты отладки.") style "twilight_card_desc"
 
+            # --- СЕКЦИЯ: СИСТЕМА И СОХРАНЕНИЯ ---
+            text _("Система и сохранения") style "twilight_section_title"
+
+            frame:
+                style "twilight_card"
+                vbox:
+                    spacing 12
+                    xfill True
+
+                    $ is_autosave_on = bool(getattr(persistent, "autosave_enabled", True))
+                    use ui_toggle_row(
+                        _("Автосохранения"),
+                        is_autosave_on,
+                        Function(toggle_autosave_enabled),
+                        desc_text=_("Автоматически сохранять прогресс при выборах и ключевых переходах."),
+                        active_tone="ok"
+                    )
+
+                    if not renpy.variant("web"):
+                        $ is_auto_upd_on = bool(getattr(persistent, "auto_check_updates", True))
+                        use ui_toggle_row(
+                            _("Автопроверка обновлений при запуске"),
+                            is_auto_upd_on,
+                            [ToggleField(persistent, "auto_check_updates"), Function(renpy.save_persistent)],
+                            desc_text=_("Проверять выход новых версий игры при старте (требуется интернет)."),
+                            active_tone="ice"
+                        )
+
+                    $ is_confirm_qload = bool(getattr(persistent, "confirm_quick_load", True))
+                    use ui_toggle_row(
+                        _("Подтверждение быстрой загрузки"),
+                        is_confirm_qload,
+                        [ToggleField(persistent, "confirm_quick_load"), Function(renpy.save_persistent)],
+                        desc_text=_("Запрашивать подтверждение перед загрузкой быстрого сохранения."),
+                        active_tone="ice"
+                    )
+
+            if not renpy.variant("web"):
+                frame:
+                    style "twilight_card"
+                    hbox:
+                        yalign 0.5
+                        xfill True
+                        spacing 20
+
+                        vbox:
+                            yalign 0.5
+                            spacing 3
+                            text _("Папка сохранений") style "danger_title_text"
+                            text _("Открыть директорию с файлами сохранений на диске для резервного копирования.") style "danger_desc_text"
+
+                        button:
+                            style "twilight_button_secondary"
+                            padding (18, 10)
+                            action Function(open_saves_directory)
+                            tooltip _("Открыть папку сохранений в проводнике")
+                            hbox:
+                                spacing 8
+                                yalign 0.5
+                                add "gui/icons/ic_folder.png" at ui_icon_interactive(20)
+                                text _("Открыть папку") style "twilight_button_secondary_text"
+
+            null height 4
+
             # --- СЕКЦИЯ: ОБЩИЕ НАСТРОЙКИ ---
             text _("Общие настройки") style "twilight_section_title"
 
@@ -46,12 +110,12 @@ screen settings_tab_data():
                         yalign 0.5
                         spacing 3
                         text _("Сброс настроек") style "danger_title_text"
-                        text _("Вернуть громкость, скорость текста и параметры пропуска к значениям по умолчанию.") style "danger_desc_text"
+                        text _("Вернуть параметры экрана, текста, звука, доступности и HUD к значениям по умолчанию (язык, фильтры 18+/ИИ, моды и прогресс сохранятся).") style "danger_desc_text"
 
                     textbutton _("Сбросить"):
                         style "neutral_button"
                         text_style "twilight_button_secondary_text"
-                        action Confirm(_("Сбросить все настройки звука и текста по умолчанию?"), yes=Function(reset_preferences_to_default))
+                        action Confirm(_("Сбросить настройки экрана, текста, звука и доступности к значениям по умолчанию?\nЯзык, фильтры контента, моды и прогресс не будут затронуты."), yes=Function(reset_preferences_to_default))
 
             null height 6
 

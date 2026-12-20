@@ -1,8 +1,10 @@
 ################################################################################
-## Раздел 3: Доступность, Контент, Моды и DLC — «Сумеречная гортензия»
+## Раздел 4: Доступность, Фильтры контента, Моды и DLC — «Сумеречная гортензия»
 ################################################################################
 
 screen settings_tab_content():
+    $ cur_self_voicing = getattr(_preferences, "self_voicing", False)
+
     viewport:
         mousewheel True
         draggable True
@@ -30,7 +32,7 @@ screen settings_tab_content():
                         yalign 0.5
                         spacing 2
                         text _("Доступность, фильтры контента и дополнения") style "twilight_card_title" size 22
-                        text _("Управление шейдерами, размером шрифта, возрастными фильтрами, модами и DLC.") style "twilight_card_desc"
+                        text _("Защита от вспышек и тряски, контраст, синтезатор речи, возрастные фильтры, моды и DLC.") style "twilight_card_desc"
 
             # Две колонки
             hbox:
@@ -38,7 +40,7 @@ screen settings_tab_content():
                 xfill True
 
                 # --------------------------------------------------------------
-                # ЛЕВАЯ КОЛОНКА: Оптимизация и Фильтры
+                # ЛЕВАЯ КОЛОНКА: Комфорт для глаз, TTS и Фильтры контента
                 # --------------------------------------------------------------
                 vbox:
                     xsize 636
@@ -50,55 +52,90 @@ screen settings_tab_content():
                             spacing 12
                             xfill True
 
-                            text _("Оптимизация и интерфейс") style "twilight_section_title"
+                            hbox:
+                                xfill True
+                                yalign 0.5
+                                text _("Комфорт для глаз и спецвозможности") style "twilight_section_title"
+                                text _("Фоточувствительность и TTS") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                            $ is_gpu_on = not bool(getattr(persistent, "disable_gpu_animations", False))
+                            $ is_reduce_flashes = bool(getattr(persistent, "reduce_flashes", False))
                             use ui_toggle_row(
-                                _("GPU-анимации и шейдеры"),
-                                is_gpu_on,
-                                ToggleField(persistent, "disable_gpu_animations"),
-                                desc_text=_("Параллакс, частицы сакуры, вращение цветков и VHS-шейдер."),
-                                tooltip_text=_("Отключите на слабых системах для снижения нагрузки на GPU.")
-                            )
-
-                            $ is_seasonal_on = bool(getattr(persistent, "seasonal_events_enabled", True))
-                            use ui_toggle_row(
-                                _("Ивентовые оформления"),
-                                is_seasonal_on,
-                                [ToggleField(persistent, "seasonal_events_enabled"), Function(renpy.save_persistent)],
-                                desc_text=_("Сезонные зимние и новогодние фоны, логотип и атмосферные эффекты в меню."),
-                                tooltip_text=_("Отключите, чтобы всегда видеть стандартное сюжетное оформление главного меню."),
+                                _("Смягчить вспышки и мерцание"),
+                                is_reduce_flashes,
+                                [ToggleField(persistent, "reduce_flashes"), Function(renpy.save_persistent)],
+                                desc_text=_("Заменяет резкие белые вспышки и стробоскоп на мягкий тёмный переход."),
+                                tooltip_text=_("Рекомендуется при фоточувствительности или усталости глаз."),
                                 active_tone="ice"
                             )
 
-                            $ is_custom_cursor_on = bool(getattr(persistent, "custom_cursor_enabled", True))
+                            $ is_reduce_shake = bool(getattr(persistent, "reduce_screen_shake", False))
                             use ui_toggle_row(
-                                _("Кастомный курсор"),
-                                is_custom_cursor_on,
-                                [ToggleField(persistent, "custom_cursor_enabled"), Function(renpy.save_persistent)],
-                                desc_text=_("Интерактивный стеклянный курсор с откликом клика, рукой-указателем и режимом пропуска."),
-                                tooltip_text=_("Отключите, чтобы использовать стандартный системный курсор ОС."),
+                                _("Отключить тряску и качку камеры"),
+                                is_reduce_shake,
+                                [ToggleField(persistent, "reduce_screen_shake"), Function(renpy.save_persistent)],
+                                desc_text=_("Убирает тряску экрана, покачивание, двоение и эффекты турбулентности."),
+                                tooltip_text=_("Помогает при дискомфорте от движения и укачивании."),
                                 active_tone="ice"
                             )
 
-                            $ is_large_font = bool(getattr(persistent, "font_size_large", False))
+                            $ is_high_contrast = bool(getattr(_preferences, "high_contrast", False))
                             use ui_toggle_row(
-                                _("Крупный шрифт диалогов"),
-                                is_large_font,
-                                ToggleField(persistent, "font_size_large"),
-                                desc_text=_("Увеличивает кегль текста реплик для комфортного чтения.")
+                                _("Высокий контраст текста"),
+                                is_high_contrast,
+                                Preference("high contrast text", "toggle"),
+                                desc_text=_("Повышает контрастность шрифта и подложки текста по всей игре."),
+                                active_tone="ice"
                             )
 
-                            $ is_hide_ach = bool(getattr(persistent, "hide_achievement_notifications", False))
-                            use ui_toggle_row(
-                                _("Скрывать всплывающие ачивки"),
-                                is_hide_ach,
-                                ToggleField(persistent, "hide_achievement_notifications"),
-                                desc_text=_("Отключает тост-уведомления о достижениях во время чтения."),
-                                on_label=_("СКРЫТЫ"),
-                                off_label=_("ВИДНЫ"),
-                                active_tone="warn"
-                            )
+                            use ui_section_divider()
+
+                            vbox:
+                                spacing 8
+                                xfill True
+
+                                hbox:
+                                    xfill True
+                                    yalign 0.5
+                                    text _("Озвучивание интерфейса (TTS)") font UI_FONT_MEDIUM size 19 color UI_TEXT_PRIMARY yalign 0.5
+                                    text _("Речь или буфер") style "twilight_hint_text" xalign 1.0 yalign 0.5
+
+                                hbox:
+                                    spacing 10
+                                    xfill True
+
+                                    button:
+                                        xsize 190
+                                        ysize 46
+                                        style "twilight_chip_btn"
+                                        selected (not cur_self_voicing)
+                                        action Preference("self voicing", "disable")
+                                        text _("Выкл") style "twilight_chip_text" size 17
+
+                                    button:
+                                        xsize 190
+                                        ysize 46
+                                        style "twilight_chip_btn"
+                                        selected (cur_self_voicing is True)
+                                        action Preference("self voicing", "enable")
+                                        tooltip _("Включить системный синтезатор речи Ren'Py (клавиша V)")
+                                        text _("TTS (Речь)") style "twilight_chip_text" size 17
+
+                                    button:
+                                        xsize 190
+                                        ysize 46
+                                        style "twilight_chip_btn"
+                                        selected (cur_self_voicing == "clipboard")
+                                        action Preference("clipboard voicing", "enable")
+                                        tooltip _("Копировать текущие реплики в буфер обмена (удобно для скринридеров и словарей)")
+                                        text _("Буфер обмена") style "twilight_chip_text" size 17
+
+                            button:
+                                xfill True
+                                ysize 44
+                                style "twilight_mini_btn"
+                                action Preference("accessibility menu")
+                                tooltip _("Выбор системного голоса ОС, скорость TTS, приглушение фона и кернинг")
+                                text _("Расширенные параметры Ren'Py (Shift+A)") style "twilight_mini_btn_text" size 18
 
                     frame:
                         style "twilight_card"
@@ -157,7 +194,7 @@ screen settings_tab_content():
                             use ui_toggle_row(
                                 _("Поддержка коммьюнити контента"),
                                 bool(persistent.community_content_enabled),
-                                ToggleField(persistent, "community_content_enabled"),
+                                [ToggleField(persistent, "community_content_enabled"), Function(renpy.save_persistent)],
                                 tooltip_text=_("При включении на экране главного меню появится значок менеджера модов.")
                             )
 

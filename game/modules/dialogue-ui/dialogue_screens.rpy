@@ -11,9 +11,11 @@ screen say(who, what):
     # Гипнотический эффект Серафины (при репликах с тильдой '~')
     # -------------------------------------------------------------------------
     $ seraphina_hypnosis_update_state(who, what)
+    $ _hyp_active = is_seraphina_hypnosis(who, what)
+    $ _hyp_static = bool(getattr(persistent, "disable_gpu_animations", False) or getattr(persistent, "reduce_flashes", False))
 
-    if is_seraphina_hypnosis(who, what):
-        if not getattr(persistent, "disable_gpu_animations", False):
+    if _hyp_active:
+        if not _hyp_static:
             add Solid("#050811"):
                 xsize config.screen_width
                 ysize config.screen_height
@@ -24,8 +26,10 @@ screen say(who, what):
                 ysize config.screen_height
                 at seraphina_hypnosis_static_tf
 
+    $ _tb_alpha = get_textbox_opacity() if hasattr(store, "get_textbox_opacity") else 1.0
     window:
         id "window"
+        background Transform("gui/textbox.png", alpha=_tb_alpha)
 
         if who is not None:
             vbox:
@@ -46,7 +50,7 @@ screen say(who, what):
             ypos (98 if who is not None else 58)
             xsize gui.dialogue_width
             text_align gui.dialogue_text_xalign
-            at (seraphina_hypnosis_text_flicker if is_seraphina_hypnosis(who, what) else default_dialogue_tf)
+            at (seraphina_hypnosis_text_flicker if (_hyp_active and not _hyp_static) else default_dialogue_tf)
 
     ## Боковое изображение ("голова"), если используется
     if not renpy.variant("small"):
@@ -107,7 +111,7 @@ screen quick_menu():
 
     zorder 100
 
-    if quick_menu:
+    if quick_menu and getattr(persistent, "show_quick_menu", True):
 
         frame:
             background UI_FRAME_QUICK_BAR
@@ -170,7 +174,7 @@ screen quick_menu():
                 button:
                     style "twilight_quick_icon_btn"
                     activate_sound UI_SFX_LOAD
-                    action QuickLoad()
+                    action QuickLoad(confirm=bool(getattr(persistent, "confirm_quick_load", True)))
                     tooltip _("Быстрая загрузка")
                     add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
 

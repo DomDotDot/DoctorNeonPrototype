@@ -28,7 +28,9 @@ init python:
             self.char_name = char_name
 
             # Восстанавливаем из кеша (при show/смене выражения/позиции)
-            if char_name in _dimmer_brightness:
+            if not getattr(persistent, "auto_highlight_enabled", True):
+                self.current_value = 1.0
+            elif char_name in _dimmer_brightness:
                 self.current_value = _dimmer_brightness[char_name]
             elif store.active_speaker is None:
                 # Никто не говорит → все яркие
@@ -40,8 +42,8 @@ init python:
 
         def __call__(self, trans, st, at):
 
-            # Никто не говорит → все яркие (1.0)
-            if store.active_speaker is None:
+            # Если автоподсветка отключена игроком или никто не говорит → все яркие (1.0)
+            if not getattr(persistent, "auto_highlight_enabled", True) or store.active_speaker is None:
                 target = 1.0
             elif store.active_speaker == self.char_name:
                 target = 1.0

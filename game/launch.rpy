@@ -2,6 +2,10 @@ label splashscreen:
     # Обновление иконки окна при запуске (если игра уже пройдена)
     $ update_window_icon()
 
+    # Восстановление режима «Без рамок» и выбранного размера окна
+    if hasattr(store, "apply_saved_display_mode"):
+        $ apply_saved_display_mode()
+
     # Принудительная смена языка по команде из лаунчера
     python:
         import os
@@ -40,8 +44,8 @@ label splashscreen:
         import os
         launched_from_launcher = os.environ.get('BN_LAUNCHER') == '1'
 
-    # Сначала проверяем обновления (если у вас есть эта функция и нет лаунчера)
-    if not launched_from_launcher:
+    # Сначала проверяем обновления (если включено в настройках и игра запущена без лаунчера)
+    if not launched_from_launcher and getattr(persistent, "auto_check_updates", True):
         if hasattr(store, 'check_for_updates'):
             $ check_for_updates()
 

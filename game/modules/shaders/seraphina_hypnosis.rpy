@@ -256,7 +256,7 @@ init -1 python:
     # Контроллер обновления времени и прогресса глитча (ATL Updater)
     class SeraphinaHypnosisUpdater(object):
         def __call__(self, trans, st, at):
-            if getattr(persistent, "disable_gpu_animations", False):
+            if getattr(persistent, "disable_gpu_animations", False) or getattr(persistent, "reduce_flashes", False):
                 trans.u_time = 0.0
                 trans.u_glitch_progress = 1.0
                 return 0.2

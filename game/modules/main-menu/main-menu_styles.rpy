@@ -207,14 +207,15 @@ screen icon_button(icon, txt, action, btn_style="modern_button", txt_color=None)
 
 screen global_tooltip_display():
     zorder 1000
-    $ tt = GetTooltip()
-    if tt:
-        nearrect:
-            focus "tooltip"
-            prefer_top True
-            frame:
-                style "modern_tooltip_frame"
-                text tt style "modern_tooltip_text"
+    if getattr(persistent, "show_tooltips", True):
+        $ tt = GetTooltip()
+        if tt:
+            nearrect:
+                focus "tooltip"
+                prefer_top True
+                frame:
+                    style "modern_tooltip_frame"
+                    text tt style "modern_tooltip_text"
 
 init python:
     if "global_tooltip_display" not in config.overlay_screens:

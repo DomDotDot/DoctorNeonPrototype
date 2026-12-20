@@ -187,26 +187,70 @@ init python:
         
 
 
-    # Сброс настроек (Preferences)
+    # Полный сброс пользовательских настроек к значениям по умолчанию
+    # (не затрагивает язык, фильтры 18+/ИИ, моды, сюжетный прогресс и сохранения)
     def reset_preferences_to_default():
-        # Сброс громкости
-        renpy.music.set_volume(1, channel='main')
-        renpy.music.set_volume(0.5, channel='main')
-        renpy.music.set_volume(0.5, channel='music')
-        renpy.music.set_volume(0.5, channel='sfx')
-        renpy.music.set_volume(0.5, channel='voice')
-        renpy.music.set_volume(0.5, channel='ambient')
-        
-        # Сбрас текстовых настройек
-        preferences.text_cps = 25    # Скорость текста (0-100 или больше)
-        preferences.afm_time = 15    # Время авточтения
-    
-        preferences.fullscreen = False 
-        
-        # Сбрас пропускка
-        preferences.skip_unseen = False
-        preferences.skip_after_choices = False
-        
+        # 1. Звук: стартовый баланс всех 6 микшеров, снятие мьютов и поведение аудио
+        reset_audio_mixer_defaults()
+        persistent.ui_sfx_theme = "enhanced"
+        persistent.main_menu_music_enabled = True
+        if getattr(store, "main_menu", False) and hasattr(store, "play_main_menu_music"):
+            if not renpy.music.get_playing(channel="music"):
+                store.play_main_menu_music()
+
+        _preferences.audio_when_minimized = True
+        _preferences.audio_when_unfocused = True
+        _preferences.voice_sustain = False
+        _preferences.wait_for_voice = True
+        _preferences.voice_after_game_menu = False
+        _preferences.emphasize_audio = False
+        _preferences.mono_audio = False
+
+        # 2. Экран, производительность и HUD
+        persistent.window_resolution_preset = None
+        set_game_display_mode("window", save=False)
+        _preferences.gl_framerate = None
+        _preferences.gl_powersave = "auto"
+        _preferences.restore_window_position = True
+        persistent.disable_gpu_animations = False
+        persistent.seasonal_events_enabled = True
+        persistent.custom_cursor_enabled = True
+        persistent.show_quick_menu = True
+        persistent.auto_highlight_enabled = True
+        persistent.show_tooltips = True
+        persistent.hide_achievement_notifications = False
+
+        # 3. Текст, диалоги, авточтение и пропуск
+        _preferences.text_cps = 25
+        _preferences.afm_time = 15
+        _preferences.afm_after_click = False
+        _preferences.skip_unseen = False
+        _preferences.skip_after_choices = False
+        _preferences.transitions = 2
+        persistent.dialogue_font_size_level = 1
+        persistent.font_size_large = False
+        persistent.dialogue_font_family = "default"
+        persistent.textbox_opacity = 1.0
+        persistent.slow_punctuation = True
+
+        # 4. Доступность (кроме фильтров контента 18+/ИИ)
+        persistent.reduce_flashes = False
+        persistent.reduce_screen_shake = False
+        _preferences.high_contrast = False
+        _preferences.self_voicing = False
+
+        # 5. Системные QoL-параметры
+        persistent.autosave_enabled = True
+        apply_autosave_preference()
+        persistent.auto_check_updates = True
+        persistent.confirm_quick_load = True
+
+        renpy.save_persistent()
+        restart_text_preview()
+        try:
+            renpy.display.interface.display_reset = True
+        except Exception:
+            pass
         renpy.notify(_("Настройки восстановлены по умолчанию."))
         renpy.restart_interaction()
 

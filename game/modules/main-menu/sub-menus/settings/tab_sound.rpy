@@ -1,17 +1,24 @@
 ################################################################################
-## Раздел 2: Звук (Audio Settings) — «Сумеречная гортензия»
+## Раздел 3: Звук (Audio Settings) — «Сумеречная гортензия»
 ################################################################################
 
 screen settings_tab_sound():
     timer 0.8 action NullAction() repeat True
 
-    $ is_all_muted = bool(_preferences.get_mute("music") and _preferences.get_mute("sfx"))
+    $ is_all_muted = is_all_audio_muted()
     $ mus_vol = int(preferences.volumes["music"] * 100) if config.has_music else 0
     $ sfx_vol = int(preferences.volumes["sfx"] * 100) if config.has_sound else 0
-    $ amb_vol = int(preferences.volumes.get("ambient", 1.0) * 100)
+    $ amb_vol = int(preferences.volumes.get("ambient", 0.5) * 100)
     $ voi_vol = int(preferences.volumes["voice"] * 100) if config.has_voice else 0
     $ menu_sfx_vol = int(preferences.volumes.get("menu_sfx", 0.8) * 100)
     $ main_vol = int(preferences.volumes.get("main", 1.0) * 100)
+
+    $ is_mus_muted = bool(_preferences.get_mute("music"))
+    $ is_sfx_muted = bool(_preferences.get_mute("sfx"))
+    $ is_amb_muted = bool(_preferences.get_mute("ambient"))
+    $ is_voi_muted = bool(_preferences.get_mute("voice"))
+    $ is_ui_muted = bool(_preferences.get_mute("menu_sfx"))
+
     $ menu_music_on = getattr(persistent, "main_menu_music_enabled", True)
     $ cur_track_filename, cur_track_path = get_playing_track_info()
 
@@ -42,7 +49,7 @@ screen settings_tab_sound():
                         yalign 0.5
                         spacing 2
                         text _("Аудиосистема и баланс громкости") style "twilight_card_title" size 22
-                        text _("Точная настройка музыки, эффектов, интерфейса, окружения и озвучки.") style "twilight_card_desc"
+                        text _("Точная настройка 6 каналов, фонового воспроизведения, озвучки и моно-аудио.") style "twilight_card_desc"
 
                     frame:
                         xalign 1.0
@@ -79,7 +86,12 @@ screen settings_tab_sound():
                                 vbox:
                                     text _("Общая громкость") style "twilight_card_title"
                                     text _("Основной уровень всех каналов") style "twilight_hint_text"
-                                text f"{main_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                text (_("Мьют") if is_all_muted else "{0}%".format(main_vol)):
+                                    font UI_FONT_BOLD
+                                    size 22
+                                    color (UI_STATUS_DANGER if is_all_muted else UI_ACCENT_ICE)
+                                    xalign 1.0
+                                    yalign 0.5
 
                             bar value Preference("main volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -88,7 +100,7 @@ screen settings_tab_sound():
                                 spacing 10
                                 button:
                                     style "twilight_mini_btn"
-                                    action Preference("main volume", 1.0)
+                                    action Function(reset_single_mixer, "main")
                                     tooltip _("Вернуть общую громкость на 100%")
                                     hbox:
                                         spacing 6
@@ -98,9 +110,14 @@ screen settings_tab_sound():
 
                                 button:
                                     style "twilight_mini_btn"
+                                    selected is_all_muted
                                     action Preference("all mute", "toggle")
                                     tooltip _("Заглушить или включить все звуки")
-                                    text (_("Включить звук") if is_all_muted else _("Заглушить всё")) style "twilight_mini_btn_text"
+                                    hbox:
+                                        spacing 6
+                                        yalign 0.5
+                                        add ("gui/icons/ic_mute.png" if is_all_muted else "gui/icons/ic_sound.png") at ui_icon_interactive(16)
+                                        text (_("Включить звук") if is_all_muted else _("Заглушить всё")) style "twilight_mini_btn_text"
 
                     # Музыка
                     if config.has_music:
@@ -116,7 +133,12 @@ screen settings_tab_sound():
                                     vbox:
                                         text _("Музыка") style "twilight_card_title"
                                         text _("Саундтрек и фоновые композиции") style "twilight_hint_text"
-                                    text f"{mus_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                    text (_("Мьют") if is_mus_muted else "{0}%".format(mus_vol)):
+                                        font UI_FONT_BOLD
+                                        size 22
+                                        color (UI_STATUS_DANGER if is_mus_muted else UI_ACCENT_ICE)
+                                        xalign 1.0
+                                        yalign 0.5
 
                                 bar value Preference("music volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -125,7 +147,15 @@ screen settings_tab_sound():
                                     spacing 10
                                     button:
                                         style "twilight_mini_btn"
-                                        action Preference("music volume", 1.0)
+                                        selected is_mus_muted
+                                        action ToggleMute("music")
+                                        tooltip (_("Включить музыку") if is_mus_muted else _("Заглушить музыку"))
+                                        add ("gui/icons/ic_mute.png" if is_mus_muted else "gui/icons/ic_sound.png") at ui_icon_tf(17, UI_STATUS_DANGER if is_mus_muted else UI_TEXT_SECONDARY)
+
+                                    button:
+                                        style "twilight_mini_btn"
+                                        action Function(reset_single_mixer, "music")
+                                        tooltip _("Вернуть стандартную громкость музыки (50%)")
                                         hbox:
                                             spacing 6
                                             yalign 0.5
@@ -166,7 +196,12 @@ screen settings_tab_sound():
                                     vbox:
                                         text _("Звуковые эффекты (SFX)") style "twilight_card_title"
                                         text _("Шаги, взаимодействия и эффекты сцен") style "twilight_hint_text"
-                                    text f"{sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                    text (_("Мьют") if is_sfx_muted else "{0}%".format(sfx_vol)):
+                                        font UI_FONT_BOLD
+                                        size 22
+                                        color (UI_STATUS_DANGER if is_sfx_muted else UI_ACCENT_ICE)
+                                        xalign 1.0
+                                        yalign 0.5
 
                                 bar value Preference("sound volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -175,7 +210,15 @@ screen settings_tab_sound():
                                     spacing 10
                                     button:
                                         style "twilight_mini_btn"
-                                        action Preference("sound volume", 1.0)
+                                        selected is_sfx_muted
+                                        action ToggleMute("sfx")
+                                        tooltip (_("Включить звуковые эффекты") if is_sfx_muted else _("Заглушить звуковые эффекты"))
+                                        add ("gui/icons/ic_mute.png" if is_sfx_muted else "gui/icons/ic_sound.png") at ui_icon_tf(17, UI_STATUS_DANGER if is_sfx_muted else UI_TEXT_SECONDARY)
+
+                                    button:
+                                        style "twilight_mini_btn"
+                                        action Function(reset_single_mixer, "sfx")
+                                        tooltip _("Вернуть стандартную громкость эффектов (50%)")
                                         hbox:
                                             spacing 6
                                             yalign 0.5
@@ -212,7 +255,12 @@ screen settings_tab_sound():
                                 vbox:
                                     text _("Звуки интерфейса (UI)") style "twilight_card_title"
                                     text _("Наведение, клики и переходы меню") style "twilight_hint_text"
-                                text f"{menu_sfx_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                text (_("Мьют") if is_ui_muted else "{0}%".format(menu_sfx_vol)):
+                                    font UI_FONT_BOLD
+                                    size 22
+                                    color (UI_STATUS_DANGER if is_ui_muted else UI_ACCENT_ICE)
+                                    xalign 1.0
+                                    yalign 0.5
 
                             bar value Preference("menu_sfx volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -239,7 +287,15 @@ screen settings_tab_sound():
                                     spacing 8
                                     button:
                                         style "twilight_mini_btn"
-                                        action Preference("menu_sfx volume", 1.0)
+                                        selected is_ui_muted
+                                        action ToggleMute("menu_sfx")
+                                        tooltip (_("Включить звуки интерфейса") if is_ui_muted else _("Заглушить звуки интерфейса"))
+                                        add ("gui/icons/ic_mute.png" if is_ui_muted else "gui/icons/ic_sound.png") at ui_icon_tf(17, UI_STATUS_DANGER if is_ui_muted else UI_TEXT_SECONDARY)
+
+                                    button:
+                                        style "twilight_mini_btn"
+                                        action Function(reset_single_mixer, "menu_sfx")
+                                        tooltip _("Вернуть стандартную громкость интерфейса (80%)")
                                         hbox:
                                             spacing 6
                                             yalign 0.5
@@ -277,7 +333,12 @@ screen settings_tab_sound():
                                 vbox:
                                     text _("Фоновый эмбиент") style "twilight_card_title"
                                     text _("Дождь, ветер, шум города и атмосфера") style "twilight_hint_text"
-                                text f"{amb_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                text (_("Мьют") if is_amb_muted else "{0}%".format(amb_vol)):
+                                    font UI_FONT_BOLD
+                                    size 22
+                                    color (UI_STATUS_DANGER if is_amb_muted else UI_ACCENT_ICE)
+                                    xalign 1.0
+                                    yalign 0.5
 
                             bar value Preference("ambient volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -286,7 +347,15 @@ screen settings_tab_sound():
                                 spacing 10
                                 button:
                                     style "twilight_mini_btn"
-                                    action Preference("ambient volume", 1.0)
+                                    selected is_amb_muted
+                                    action ToggleMute("ambient")
+                                    tooltip (_("Включить эмбиент") if is_amb_muted else _("Заглушить эмбиент"))
+                                    add ("gui/icons/ic_mute.png" if is_amb_muted else "gui/icons/ic_sound.png") at ui_icon_tf(17, UI_STATUS_DANGER if is_amb_muted else UI_TEXT_SECONDARY)
+
+                                button:
+                                    style "twilight_mini_btn"
+                                    action Function(reset_single_mixer, "ambient")
+                                    tooltip _("Вернуть стандартную громкость эмбиента (50%)")
                                     hbox:
                                         spacing 6
                                         yalign 0.5
@@ -307,7 +376,12 @@ screen settings_tab_sound():
                                     vbox:
                                         text _("Голос и озвучка") style "twilight_card_title"
                                         text _("Реплики персонажей") style "twilight_hint_text"
-                                    text f"{voi_vol}%" font UI_FONT_BOLD size 22 color UI_ACCENT_ICE xalign 1.0 yalign 0.5
+                                    text (_("Мьют") if is_voi_muted else "{0}%".format(voi_vol)):
+                                        font UI_FONT_BOLD
+                                        size 22
+                                        color (UI_STATUS_DANGER if is_voi_muted else UI_ACCENT_ICE)
+                                        xalign 1.0
+                                        yalign 0.5
 
                                 bar value Preference("voice volume") style "twilight_slider_bar" changed ui_sfx_slider_tick
 
@@ -316,7 +390,15 @@ screen settings_tab_sound():
                                     spacing 10
                                     button:
                                         style "twilight_mini_btn"
-                                        action Preference("voice volume", 1.0)
+                                        selected is_voi_muted
+                                        action ToggleMute("voice")
+                                        tooltip (_("Включить озвучку") if is_voi_muted else _("Заглушить озвучку"))
+                                        add ("gui/icons/ic_mute.png" if is_voi_muted else "gui/icons/ic_sound.png") at ui_icon_tf(17, UI_STATUS_DANGER if is_voi_muted else UI_TEXT_SECONDARY)
+
+                                    button:
+                                        style "twilight_mini_btn"
+                                        action Function(reset_single_mixer, "voice")
+                                        tooltip _("Вернуть стандартную громкость озвучки (50%)")
                                         hbox:
                                             spacing 6
                                             yalign 0.5
@@ -333,6 +415,96 @@ screen settings_tab_sound():
                                                 yalign 0.5
                                                 add "gui/icons/ic_play.png" at ui_icon_interactive(15)
                                                 text _("Тест") style "twilight_mini_btn_text"
+
+            # Блок поведения звука и озвучки (2 ровные колонки)
+            frame:
+                style "twilight_card"
+                xfill True
+                vbox:
+                    spacing 12
+                    xfill True
+
+                    hbox:
+                        xfill True
+                        yalign 0.5
+                        text _("Поведение звука и озвучки") style "twilight_section_title"
+                        text _("Фон, речь и моно-режим") style "twilight_hint_text" xalign 1.0 yalign 0.5
+
+                    hbox:
+                        spacing 18
+                        xfill True
+
+                        vbox:
+                            xsize 604
+                            spacing 10
+
+                            if not renpy.variant("web"):
+                                $ is_audio_min = bool(getattr(_preferences, "audio_when_minimized", True))
+                                use ui_toggle_row(
+                                    _("Звук при сворачивании окна"),
+                                    is_audio_min,
+                                    Preference("audio when minimized", "toggle"),
+                                    desc_text=_("Продолжать воспроизведение звука, когда окно игры свёрнуто."),
+                                    active_tone="ice"
+                                )
+
+                                $ is_audio_unfoc = bool(getattr(_preferences, "audio_when_unfocused", True))
+                                use ui_toggle_row(
+                                    _("Звук в неактивном окне"),
+                                    is_audio_unfoc,
+                                    Preference("audio when unfocused", "toggle"),
+                                    desc_text=_("Сохранять звук при переключении фокуса на другое приложение."),
+                                    active_tone="ice"
+                                )
+
+                            $ is_emph_audio = bool(getattr(_preferences, "emphasize_audio", False))
+                            use ui_toggle_row(
+                                _("Приглушать музыку во время голоса"),
+                                is_emph_audio,
+                                Preference("emphasize audio", "toggle"),
+                                desc_text=_("Плавно снижать громкость фоновой музыки при звучании реплик озвучки."),
+                                active_tone="ice"
+                            )
+
+                            $ is_mono_audio = bool(getattr(_preferences, "mono_audio", False))
+                            use ui_toggle_row(
+                                _("Моно-аудио"),
+                                is_mono_audio,
+                                Preference("mono audio", "toggle"),
+                                desc_text=_("Сводить левый и правый аудиоканалы в один для комфорта при прослушивании в одном наушнике."),
+                                active_tone="ice"
+                            )
+
+                        vbox:
+                            xsize 604
+                            spacing 10
+
+                            $ is_voice_sustain = bool(getattr(_preferences, "voice_sustain", False))
+                            use ui_toggle_row(
+                                _("Доигрывать озвучку при перелистывании"),
+                                is_voice_sustain,
+                                Preference("voice sustain", "toggle"),
+                                desc_text=_("Не прерывать текущую реплику озвучки при переходе к следующей строке."),
+                                active_tone="ice"
+                            )
+
+                            $ is_wait_voice = bool(getattr(_preferences, "wait_for_voice", True))
+                            use ui_toggle_row(
+                                _("Ждать окончания озвучки в авточтении"),
+                                is_wait_voice,
+                                Preference("wait for voice", "toggle"),
+                                desc_text=_("Не перелистывать диалог в режиме Авто, пока актёр не договорит фразу."),
+                                active_tone="ice"
+                            )
+
+                            $ is_voice_menu = bool(getattr(_preferences, "voice_after_game_menu", False))
+                            use ui_toggle_row(
+                                _("Продолжать озвучку в меню паузы"),
+                                is_voice_menu,
+                                Preference("voice after game menu", "toggle"),
+                                desc_text=_("Не останавливать голосовую дорожку при открытии паузы или настроек."),
+                                active_tone="ice"
+                            )
 
             # Нижний ряд: Музыка главного меню + Общий сброс
             hbox:
@@ -374,22 +546,15 @@ screen settings_tab_sound():
                         xfill True
 
                         text _("Сброс микшера") style "twilight_section_title"
-                        text _("Вернуть все 6 каналов (Мастер, Музыка, SFX, UI, Эмбиент, Голос) к 100%.") style "twilight_card_desc"
+                        text _("Вернуть все 6 каналов к комфортному балансу (Мастер 100%, UI 80%, остальные 50%) и снять заглушение.") style "twilight_card_desc"
 
                         button:
                             xfill True
                             ysize 48
                             style "twilight_mini_btn"
-                            action [
-                                Preference("main volume", 1.0),
-                                Preference("music volume", 1.0),
-                                Preference("sound volume", 1.0),
-                                Preference("ambient volume", 1.0),
-                                Preference("voice volume", 1.0),
-                                Preference("menu_sfx volume", 1.0)
-                            ]
+                            action Function(reset_audio_mixer_defaults)
                             hbox:
                                 align (0.5, 0.5)
                                 spacing 10
                                 add "gui/icons/ic_reset.png" at ui_icon_interactive(18)
-                                text _("Сбросить все каналы на 100%") style "twilight_mini_btn_text" size 19
+                                text _("Вернуть стандартный баланс") style "twilight_mini_btn_text" size 19
