@@ -235,8 +235,8 @@ screen main_menu():
             ypos 38
             yanchor 0.0
             action Function(add_achievement_progress, "dont_touch_logo", 1)
-            hover_sound UI_SFX_HOVER
-            activate_sound UI_SFX_CLICK
+            hover_sound UI_SFX_CARD_HOVER
+            activate_sound UI_SFX_CARD_CLICK
 
         # Декоративный разделитель под логотипом
         add "gui/theme/divider_line.png":
@@ -275,7 +275,7 @@ screen main_menu():
 
             null height 6
 
-            use hydrangea_nav_item(_("Выход"), Quit(confirm=True))
+            use hydrangea_nav_item(_("Выход"), Quit(confirm=True), sfx_activate=UI_SFX_DANGER)
 
         # Подпись в самом низу сайдбара
         text "SEMITONE RESONANCE":

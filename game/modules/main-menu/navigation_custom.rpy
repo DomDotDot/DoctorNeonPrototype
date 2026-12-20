@@ -106,7 +106,7 @@ screen pause_menu():
     on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
     on "replace" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
 
-    key "game_menu" action Return()
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
 
     # 1. Захваченный кадр игры со срывом кассетного видео (VHS Tape Glitch)
     add FileCurrentScreenshot(empty=Solid("#071022")):
@@ -126,6 +126,7 @@ screen pause_menu():
         ysize 1080
         background None
         hover_background None
+        activate_sound UI_SFX_BACK
         action Return()
 
     # 4. Выезжающая слева сумеречная панель (единая грамматика с Главным меню)
@@ -206,7 +207,7 @@ screen pause_menu():
             null height 8
 
             use hydrangea_nav_item(_("Главное меню"), MainMenu())
-            use hydrangea_nav_item(_("Выход"), Quit(confirm=True))
+            use hydrangea_nav_item(_("Выход"), Quit(confirm=True), sfx_activate=UI_SFX_DANGER)
 
         # Подпись внизу сайдбара
         text "SEMITONE RESONANCE":

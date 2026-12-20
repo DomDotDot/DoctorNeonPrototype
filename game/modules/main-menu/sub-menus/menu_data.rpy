@@ -43,6 +43,13 @@ init python:
 
         persistent.cutcene_vol_1_end_unlocked = False
         persistent.first_game_warning_seen = False
+        persistent.end_unlocked = False
+        persistent.game_finished = False
+        persistent.cursor_shattered = False
+        try:
+            update_window_icon()
+        except Exception:
+            pass
         
         # Сброс галереи
         if hasattr(persistent, "_seen_images"):
