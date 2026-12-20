@@ -22,8 +22,8 @@ screen gallery_thumbnail_button(item, delay_time=0.25):
         background UI_FRAME_CARD_IDLE
         hover_background UI_FRAME_CARD_HOVER
         padding (8, 8)
-        hover_sound UI_SFX_HOVER
-        activate_sound UI_SFX_CLICK
+        hover_sound UI_SFX_CARD_HOVER
+        activate_sound (UI_SFX_CARD_CLICK if item.is_unlocked() else UI_SFX_LOCKED)
 
         fixed:
             xysize (gal_thumb_x, gal_thumb_y)
@@ -170,7 +170,7 @@ screen gallery_view(item):
     modal True
     tag menu
 
-    on "show" action Function(track_gallery_cg, item.name)
+    on "show" action [Function(track_gallery_cg, item.name), Function(ui_sfx_play, "panel_open")]
 
     $ unlocked_imgs = item.get_unlocked_list()
     default idx = 0

@@ -289,6 +289,7 @@ screen end_credits(credits_list, slideshow_obj, track_duration, end_msg_offset):
     # 4. Перехватчик кликов мыши по экрану (двухшаговый пропуск)
     button:
         style "empty"
+        mouse "default"
         xfill True
         yfill True
         action If(

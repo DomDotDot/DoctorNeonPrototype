@@ -703,6 +703,7 @@ screen chapter_screen(
     # Полноэкранная невидимая кнопка для пропуска кликом
     button:
         style "empty"
+        mouse "default"
         xfill True
         yfill True
         action _skip_action
