@@ -324,20 +324,22 @@ style controls_action_btn is button:
 ## Главный экран управления (help / controls_screen)
 ################################################################################
 
-screen controls_screen():
+screen controls_screen(return_screen=None):
     tag menu
-    use help
+    use help(return_screen=return_screen)
 
-screen help():
+screen help(return_screen=None):
     tag menu
     zorder 25
     modal True
+
+    $ _back_action = ShowMenu(return_screen) if return_screen else (ShowMenu("about_menu") if main_menu else Return())
 
     on "show" action Function(grant_achievement, "novice")
     on "replace" action Function(grant_achievement, "novice")
 
     use ui_menu_backdrop(dim_alpha=0.66)
-    key "game_menu" action (ShowMenu("about_menu") if main_menu else Return())
+    key "game_menu" action _back_action
 
     $ cur_active_key = hovered_control_key if hovered_control_key else selected_control_key
 
@@ -347,101 +349,122 @@ screen help():
         ysize 960
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (40, 28)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1680
+            ysize 894
 
-            vbox:
-                spacing 14
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (40, 26)
 
-                # ВЕРХНЯЯ СТРОКА: Заголовок и переключение устройств
-                hbox:
-                    xfill True
-                    yalign 0.5
-
-                    text _("Схема управления") style "twilight_title_text" text_align 0.0
-
-                    hbox:
-                        xalign 1.0
-                        yalign 0.5
-                        spacing 10
-
-                        use ui_tab_icon_btn(
-                            "gui/icons/ic_keyboard.png",
-                            _("Клавиатура"),
-                            (active_controls_device == "keyboard"),
-                            [SetVariable("active_controls_device", "keyboard"), SetVariable("selected_control_key", "enter"), SetVariable("hovered_control_key", "")],
-                            btn_width=215
-                        )
-                        use ui_tab_icon_btn(
-                            "gui/icons/ic_mouse.png",
-                            _("Мышь"),
-                            (active_controls_device == "mouse"),
-                            [SetVariable("active_controls_device", "mouse"), SetVariable("selected_control_key", "lmb"), SetVariable("hovered_control_key", "")],
-                            btn_width=185
-                        )
-                        use ui_tab_icon_btn(
-                            "gui/icons/ic_gamepad.png",
-                            _("Геймпад"),
-                            (active_controls_device == "gamepad"),
-                            [SetVariable("active_controls_device", "gamepad"), SetVariable("selected_control_key", "gp_a"), SetVariable("hovered_control_key", "")],
-                            btn_width=205
-                        )
-
-                use ui_section_divider()
-
-                # ЦЕНТРАЛЬНАЯ ОБЛАСТЬ: Визуализатор + Инспектор (слева) и Каталог (справа)
-                hbox:
-                    spacing 20
+                fixed:
                     xfill True
                     yfill True
 
+                    # ВЕРХНЯЯ СТРОКА: Заголовок (со сдвигом от гортензии) и переключение устройств
                     vbox:
-                        xsize 1020
-                        spacing 12
+                        xpos 0
+                        ypos 0
+                        xfill True
+                        spacing 14
 
-                        if active_controls_device == "keyboard":
-                            use keyboard_visual(cur_active_key)
-                        elif active_controls_device == "mouse":
-                            use mouse_visual(cur_active_key)
-                        else:
-                            use gamepad_visual(cur_active_key)
+                        hbox:
+                            xfill True
+                            yalign 0.5
 
-                        use key_inspector_card(cur_active_key)
+                            frame:
+                                background None
+                                padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
+                                yalign 0.5
+                                text _("Схема управления") style "twilight_title_text" text_align 0.0
 
-                    vbox:
-                        xsize 560
-                        yfill True
+                            hbox:
+                                xalign 1.0
+                                yalign 0.5
+                                spacing 10
+
+                                use ui_tab_icon_btn(
+                                    "gui/icons/ic_keyboard.png",
+                                    _("Клавиатура"),
+                                    (active_controls_device == "keyboard"),
+                                    [SetVariable("active_controls_device", "keyboard"), SetVariable("selected_control_key", "enter"), SetVariable("hovered_control_key", "")],
+                                    btn_width=215
+                                )
+                                use ui_tab_icon_btn(
+                                    "gui/icons/ic_mouse.png",
+                                    _("Мышь"),
+                                    (active_controls_device == "mouse"),
+                                    [SetVariable("active_controls_device", "mouse"), SetVariable("selected_control_key", "lmb"), SetVariable("hovered_control_key", "")],
+                                    btn_width=185
+                                )
+                                use ui_tab_icon_btn(
+                                    "gui/icons/ic_gamepad.png",
+                                    _("Геймпад"),
+                                    (active_controls_device == "gamepad"),
+                                    [SetVariable("active_controls_device", "gamepad"), SetVariable("selected_control_key", "gp_a"), SetVariable("hovered_control_key", "")],
+                                    btn_width=205
+                                )
+
+                        use ui_section_divider()
+
+                    # ЦЕНТРАЛЬНАЯ ОБЛАСТЬ: Визуализатор + Инспектор (слева) и Каталог (справа)
+                    hbox:
+                        xpos 0
+                        ypos 74
+                        spacing 20
+                        xfill True
+                        ysize 768
+
+                        vbox:
+                            xsize 1020
+                            spacing 12
+
+                            if active_controls_device == "keyboard":
+                                use keyboard_visual(cur_active_key)
+                            elif active_controls_device == "mouse":
+                                use mouse_visual(cur_active_key)
+                            else:
+                                use gamepad_visual(cur_active_key)
+
+                            use key_inspector_card(cur_active_key)
 
                         frame:
                             style "controls_catalog_frame"
-                            xfill True
-                            yfill True
+                            xsize 560
+                            ysize 768
 
-                            vbox:
-                                spacing 12
+                            fixed:
                                 xfill True
                                 yfill True
 
-                                hbox:
+                                vbox:
+                                    xpos 0
+                                    ypos 0
                                     xfill True
-                                    yalign 0.5
-                                    text _("Каталог действий") style "twilight_section_title"
-                                    text _("Наведите для подсветки") font UI_FONT_BODY size 16 color UI_TEXT_MUTED xalign 1.0 yalign 0.5
+                                    spacing 10
 
-                                use ui_section_divider()
+                                    hbox:
+                                        xfill True
+                                        yalign 0.5
+                                        text _("Каталог действий") style "twilight_section_title"
+                                        text _("Наведите для подсветки") font UI_FONT_BODY size 16 color UI_TEXT_MUTED xalign 1.0 yalign 0.5
+
+                                    use ui_section_divider()
 
                                 viewport:
+                                    xpos 0
+                                    ypos 48
                                     scrollbars "vertical"
                                     mousewheel True
                                     draggable True
                                     pagekeys True
                                     xfill True
-                                    yfill True
+                                    ysize 688
                                     side_spacing 10
 
                                     vbox:
@@ -488,26 +511,26 @@ screen help():
                                                                         size 16
                                                                         color ("#091326" if is_sel else UI_ACCENT_ICE)
 
-                use ui_section_divider()
+            use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
-                # НИЖНЯЯ ПАНЕЛЬ
-                hbox:
-                    xfill True
-                    yalign 0.5
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 912
+            xsize 1680
+            ysize 48
 
-                    text _("Нажимайте на клавиши схемы или выбирайте действия из каталога справа для просмотра описания."):
-                        style "twilight_hint_text"
-                        yalign 0.5
+            text _("Нажимайте на клавиши схемы или выбирайте действия из каталога справа для просмотра описания."):
+                style "twilight_footer_hint_text"
+                yalign 0.5
 
-                    textbutton _("Назад"):
-                        action (ShowMenu("about_menu") if main_menu else Return())
-                        style "twilight_button_secondary"
-                        xsize 190
-                        ysize 44
-                        xalign 1.0
-                        yalign 0.5
-
-        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+            textbutton _("Назад"):
+                action _back_action
+                style "twilight_button_secondary"
+                xsize 190
+                ysize 44
+                xalign 1.0
+                yalign 0.5
 
 
 ################################################################################

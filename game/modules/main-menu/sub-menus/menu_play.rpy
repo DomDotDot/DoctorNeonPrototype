@@ -190,38 +190,51 @@ screen play_menu():
     fixed:
         align (0.5, 0.5)
         xsize 680
-        ysize 590
+        ysize 610
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (48, 38)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 680
+            ysize 542
 
-            vbox:
-                style "modern_vbox"
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
+                yfill True
+                padding (48, 36)
 
-                text _("Режим игры") style "twilight_title_text" xalign 0.5
-                use ui_section_divider(width=460)
-                null height 8
+                vbox:
+                    style "modern_vbox"
+                    spacing 16
+                    xfill True
 
-                textbutton _("Новая игра") action DiamondStart() style "twilight_button"
+                    text _("Режим игры") style "twilight_title_text" xalign 0.5
+                    use ui_section_divider(width=460)
+                    null height 8
 
-                if renpy.newest_slot():
-                    textbutton _("Продолжить") action Continue() style "twilight_button"
-                else:
-                    textbutton _("Продолжить") action None style "twilight_button"
+                    textbutton _("Новая игра") action DiamondStart() style "twilight_button"
 
-                textbutton _("Выбор сохранения") action ShowMenu("load") style "twilight_button"
-                textbutton _("Выбор глав") action ShowMenu("chapter_select") style "twilight_button"
+                    if renpy.newest_slot():
+                        textbutton _("Продолжить") action Continue() style "twilight_button"
+                    else:
+                        textbutton _("Продолжить") action None style "twilight_button"
 
-                null height 14
-                textbutton _("Назад") action ShowMenu("main_menu") style "twilight_button_secondary"
+                    textbutton _("Выбор сохранения") action ShowMenu("load") style "twilight_button"
+                    textbutton _("Выбор глав") action ShowMenu("chapter_select") style "twilight_button"
 
-        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+            use ui_panel_hydrangeas(tl_size=145, br_size=110)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 560
+            xsize 680
+            ysize 50
+
+            textbutton _("Назад") action ShowMenu("main_menu") style "twilight_button_secondary" xalign 0.5 yalign 0.5
 
 ################################################################################
 ## Экран Выбора Глав
@@ -243,131 +256,156 @@ screen chapter_select():
         ysize 920
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (44, 30)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1380
+            ysize 854
+
+            frame:
+                background UI_FRAME_PANEL
+                xfill True
+                yfill True
+                padding (44, 26)
+
+                if selected_chapter is None:
+                    fixed:
+                        xfill True
+                        yfill True
+
+                        vbox:
+                            xpos 0
+                            ypos 0
+                            xfill True
+                            spacing 14
+
+                            hbox:
+                                xfill True
+                                yalign 0.5
+                                frame:
+                                    background None
+                                    padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
+                                    yalign 0.5
+                                    vbox:
+                                        spacing 2
+                                        text _("Выбор глав") style "twilight_title_text" text_align 0.0
+                                        text _("Переход к открытым главам истории") style "twilight_hint_text"
+
+                            use ui_section_divider()
+
+                        vpgrid:
+                            ypos 100
+                            cols 3
+                            spacing 22
+                            draggable True
+                            mousewheel True
+                            scrollbars "vertical"
+                            xalign 0.5
+                            xfill True
+                            ysize 702
+
+                            for item in chapter_items:
+                                if item.is_unlocked():
+                                    button:
+                                        style "chapter_button"
+                                        action DiamondStart(item.label_start)
+                                        tooltip item.title
+
+                                        vbox:
+                                            spacing 10
+                                            xfill True
+
+                                            frame:
+                                                background Solid("#071022")
+                                                padding (0, 0)
+                                                xysize (348, 184)
+                                                xalign 0.5
+                                                add item.image:
+                                                    fit "cover"
+                                                    xysize (348, 184)
+
+                                            vbox:
+                                                spacing 3
+                                                xfill True
+                                                text item.title style "chapter_title_text"
+                                                text item.subtitle style "chapter_subtitle_text"
+                else:
+                    fixed:
+                        xfill True
+                        yfill True
+
+                        vbox:
+                            xpos 0
+                            ypos 0
+                            xfill True
+                            spacing 14
+
+                            text "[selected_chapter.title] — [selected_chapter.subtitle]" style "twilight_title_text" xalign 0.5
+                            use ui_section_divider()
+
+                        hbox:
+                            ypos 76
+                            spacing 32
+                            xalign 0.5
+                            ysize 726
+
+                            frame:
+                                background UI_FRAME_CARD_IDLE
+                                padding (12, 12)
+                                xysize (500, 304)
+                                yalign 0.0
+
+                                add selected_chapter.image:
+                                    fit "cover"
+                                    xysize (476, 280)
+                                    align (0.5, 0.5)
+
+                            viewport:
+                                scrollbars "vertical"
+                                mousewheel True
+                                draggable True
+                                xsize 720
+                                ysize 726
+                                yalign 0.0
+
+                                vbox:
+                                    spacing 12
+                                    xfill True
+
+                                    for sub in selected_chapter.subchapters:
+                                        button:
+                                            style "subchapter_button"
+                                            action DiamondStart(sub.label_start)
+
+                                            vbox:
+                                                spacing 4
+                                                xfill True
+
+                                                hbox:
+                                                    spacing 10
+                                                    yalign 0.5
+                                                    text sub.category style "subchapter_category_text" yalign 0.5
+                                                    text sub.title style "subchapter_title_text" yalign 0.5
+
+                                                if sub.description:
+                                                    text sub.description style "subchapter_desc_text"
+
+            use ui_panel_hydrangeas(tl_size=155, br_size=120)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 872
+            xsize 1380
+            ysize 48
 
             if selected_chapter is None:
-                vbox:
-                    spacing 16
-                    xfill True
-                    yfill True
-
-                    hbox:
-                        xfill True
-                        yalign 0.5
-                        vbox:
-                            spacing 2
-                            text _("Выбор глав") style "twilight_title_text" text_align 0.0
-                            text _("Переход к открытым главам истории") style "twilight_hint_text"
-
-                    use ui_section_divider()
-
-                    vpgrid:
-                        cols 3
-                        spacing 22
-                        draggable True
-                        mousewheel True
-                        scrollbars "vertical"
-                        xalign 0.5
-                        xfill True
-                        yfill True
-
-                        for item in chapter_items:
-                            if item.is_unlocked():
-                                button:
-                                    style "chapter_button"
-                                    action DiamondStart(item.label_start)
-                                    tooltip item.title
-
-                                    vbox:
-                                        spacing 10
-                                        xfill True
-
-                                        frame:
-                                            background Solid("#071022")
-                                            padding (0, 0)
-                                            xysize (348, 184)
-                                            xalign 0.5
-                                            add item.image:
-                                                fit "cover"
-                                                xysize (348, 184)
-
-                                        vbox:
-                                            spacing 3
-                                            xfill True
-                                            text item.title style "chapter_title_text"
-                                            text item.subtitle style "chapter_subtitle_text"
-
-                    use ui_section_divider()
-
-                    hbox:
-                        xfill True
-                        yalign 0.5
-                        text _("ESC — Вернуться в главное меню") style "twilight_hint_text" yalign 0.5
-                        textbutton _("Назад") action ShowMenu("main_menu") style "twilight_button_secondary" xalign 1.0 xsize 190 ysize 44
+                text _("ESC — Вернуться в главное меню") style "twilight_footer_hint_text" yalign 0.5
+                textbutton _("Назад") action ShowMenu("main_menu") style "twilight_button_secondary" xalign 1.0 yalign 0.5 xsize 190 ysize 44
             else:
-                vbox:
-                    spacing 16
-                    xfill True
-                    yfill True
-
-                    text "[selected_chapter.title] — [selected_chapter.subtitle]" style "twilight_title_text" xalign 0.5
-                    use ui_section_divider()
-
-                    hbox:
-                        spacing 32
-                        xalign 0.5
-                        yfill True
-
-                        frame:
-                            background UI_FRAME_CARD_IDLE
-                            padding (12, 12)
-                            xysize (500, 304)
-                            yalign 0.0
-
-                            add selected_chapter.image:
-                                fit "cover"
-                                xysize (476, 280)
-                                align (0.5, 0.5)
-
-                        viewport:
-                            scrollbars "vertical"
-                            mousewheel True
-                            draggable True
-                            xsize 720
-                            yfill True
-                            yalign 0.0
-
-                            vbox:
-                                spacing 12
-                                xfill True
-
-                                for sub in selected_chapter.subchapters:
-                                    button:
-                                        style "subchapter_button"
-                                        action DiamondStart(sub.label_start)
-
-                                        vbox:
-                                            spacing 4
-                                            xfill True
-
-                                            hbox:
-                                                spacing 10
-                                                yalign 0.5
-                                                text sub.category style "subchapter_category_text" yalign 0.5
-                                                text sub.title style "subchapter_title_text" yalign 0.5
-
-                                            if sub.description:
-                                                text sub.description style "subchapter_desc_text"
-
-                    use ui_section_divider()
-
-                    textbutton _("Назад") action SetScreenVariable("selected_chapter", None) style "twilight_button_secondary" xalign 1.0 xsize 190 ysize 44
-
-        use ui_panel_hydrangeas(tl_size=155, br_size=120)
+                text _("ESC — К списку глав") style "twilight_footer_hint_text" yalign 0.5
+                textbutton _("Назад") action SetScreenVariable("selected_chapter", None) style "twilight_button_secondary" xalign 1.0 yalign 0.5 xsize 190 ysize 44
 
 
 style subchapter_button is button:

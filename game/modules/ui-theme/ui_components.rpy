@@ -110,23 +110,17 @@ screen hydrangea_nav_item(label_text, action, is_sensitive=True, is_primary=Fals
 
 # ==============================================================================
 # 5. Стандартная кнопка-тумблер (для Настроек и экранов 18+/AI)
+#    Без текстовых бейджей: состояние читается по подсветке карточки и цветному маркеру слева
 # ==============================================================================
 screen ui_toggle_row(label_text, is_on, action, desc_text=None, tooltip_text=None, on_label=None, off_label=None, active_tone="ok", row_height=None):
-    $ _on_lbl = on_label if on_label is not None else _("ВКЛ")
-    $ _off_lbl = off_label if off_label is not None else _("ВЫКЛ")
-
     if active_tone == "danger":
-        $ _badge_bg = UI_STATUS_DANGER_BG
-        $ _badge_fg = UI_STATUS_DANGER
+        $ _marker_color = UI_STATUS_DANGER
     elif active_tone == "warn":
-        $ _badge_bg = UI_STATUS_WARN_BG
-        $ _badge_fg = UI_STATUS_WARN
+        $ _marker_color = UI_STATUS_WARN
     elif active_tone == "ice":
-        $ _badge_bg = UI_STATUS_INFO_BG
-        $ _badge_fg = UI_STATUS_INFO
+        $ _marker_color = UI_STATUS_INFO
     else:
-        $ _badge_bg = UI_STATUS_OK_BG
-        $ _badge_fg = UI_STATUS_OK
+        $ _marker_color = UI_STATUS_OK
 
     button:
         xfill True
@@ -144,7 +138,16 @@ screen ui_toggle_row(label_text, is_on, action, desc_text=None, tooltip_text=Non
             yalign 0.5
             spacing 14
 
+            # Компактный цветовой маркер фиксированной высоты (без yfill True)
+            frame:
+                xsize 4
+                ysize 34
+                yalign 0.5
+                padding (0, 0)
+                background (Solid(_marker_color) if is_on else Solid("#3d5a8044"))
+
             vbox:
+                xfill True
                 yalign 0.5
                 spacing 2
                 text label_text:
@@ -156,16 +159,6 @@ screen ui_toggle_row(label_text, is_on, action, desc_text=None, tooltip_text=Non
                         font UI_FONT_BODY
                         size 17
                         color UI_TEXT_MUTED
-
-            frame:
-                xalign 1.0
-                yalign 0.5
-                background (Solid(_badge_bg) if is_on else Solid("#0d1a33cc"))
-                padding (14, 5)
-                text (_on_lbl if is_on else _off_lbl):
-                    font UI_FONT_BOLD
-                    size 16
-                    color (_badge_fg if is_on else UI_TEXT_MUTED)
 
 
 # ==============================================================================

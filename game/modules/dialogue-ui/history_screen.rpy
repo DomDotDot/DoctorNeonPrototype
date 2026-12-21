@@ -31,17 +31,19 @@ init python:
             renpy.restart_interaction()
 
 
-screen history():
+screen history(return_screen=None):
 
     tag menu
     modal True
     zorder 150
     predict False
 
+    $ _back_action = ShowMenu(return_screen) if return_screen else Return()
+
     use ui_menu_backdrop(dim_alpha=0.72)
 
-    key "game_menu" action Return()
-    key "hide_windows" action Return()
+    key "game_menu" action _back_action
+    key "hide_windows" action _back_action
 
     fixed:
         align (0.5, 0.5)
@@ -49,204 +51,218 @@ screen history():
         ysize 940
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            style "history_panel"
-            xfill True
-            yfill True
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1440
+            ysize 874
 
-            vbox:
-                spacing 16
+            frame:
+                style "history_panel"
                 xfill True
                 yfill True
 
-                # -------------------------------------------------------------
-                # Шапка журнала
-                # -------------------------------------------------------------
-                hbox:
-                    xfill True
-                    yalign 0.5
-
-                    vbox:
-                        spacing 2
-                        yalign 0.5
-                        text _("История диалогов"):
-                            font UI_FONT_DISPLAY_BOLD
-                            size 38
-                            color UI_TEXT_PRIMARY
-                            outlines [ (2, "#060e1fcc", 0, 2) ]
-                        text _("Журнал прочитанных реплик"):
-                            font UI_FONT_BODY
-                            size 18
-                            color UI_TEXT_MUTED
-
-                    button:
-                        style "twilight_mini_btn"
-                        xalign 1.0
-                        yalign 0.5
-                        padding (16, 10)
-                        action Return()
-                        tooltip _("Закрыть историю (ESC)")
-                        hbox:
-                            spacing 8
-                            yalign 0.5
-                            add "gui/icons/ic_close.png" at ui_icon_interactive(18)
-                            text _("Закрыть") style "twilight_mini_btn_text" size 18
-
-                use ui_section_divider()
-
-                # -------------------------------------------------------------
-                # Классический читабельный журнал VN
-                # -------------------------------------------------------------
-                viewport:
-                    id "history_vp"
-                    scrollbars "vertical"
-                    mousewheel True
-                    draggable True
-                    pagekeys True
-                    yinitial 1.0
-                    side_spacing 16
+                fixed:
                     xfill True
                     yfill True
 
+                    # Шапка журнала (заголовок сдвинут правее угловой гортензии)
                     vbox:
-                        spacing 0
+                        xpos 0
+                        ypos 0
                         xfill True
+                        spacing 14
 
-                        for h in _history_list:
-                            $ _is_neon = is_history_protagonist(h)
-                            $ what = renpy.filter_text_tags(h.what, allow=gui.history_allow_tags)
-                            $ _has_voice = bool(getattr(h, "voice", None) and getattr(h.voice, "filename", None))
+                        hbox:
+                            xfill True
+                            yalign 0.5
 
                             frame:
-                                style ("history_row_neon" if _is_neon else "history_row_base")
-                                xfill True
+                                background None
+                                padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
+                                yalign 0.5
+                                vbox:
+                                    spacing 2
+                                    yalign 0.5
+                                    text _("История диалогов"):
+                                        font UI_FONT_DISPLAY_BOLD
+                                        size 38
+                                        color UI_TEXT_PRIMARY
+                                        outlines [ (2, "#060e1fcc", 0, 2) ]
+                                    text _("Журнал прочитанных реплик"):
+                                        font UI_FONT_BODY
+                                        size 18
+                                        color UI_TEXT_MUTED
 
+                            button:
+                                style "twilight_mini_btn"
+                                xalign 1.0
+                                yalign 0.5
+                                padding (16, 10)
+                                action _back_action
+                                tooltip _("Закрыть историю (ESC)")
                                 hbox:
-                                    spacing 22
+                                    spacing 8
+                                    yalign 0.5
+                                    add "gui/icons/ic_close.png" at ui_icon_interactive(18)
+                                    text _("Закрыть") style "twilight_mini_btn_text" size 18
+
+                        use ui_section_divider()
+
+                    # Классический читабельный журнал VN (точная высота вьюпорта)
+                    viewport:
+                        id "history_vp"
+                        xpos 0
+                        ypos 96
+                        scrollbars "vertical"
+                        mousewheel True
+                        draggable True
+                        pagekeys True
+                        yinitial 1.0
+                        side_spacing 16
+                        xfill True
+                        ysize 722
+
+                        vbox:
+                            spacing 0
+                            xfill True
+
+                            for h in _history_list:
+                                $ _is_neon = is_history_protagonist(h)
+                                $ what = renpy.filter_text_tags(h.what, allow=gui.history_allow_tags)
+                                $ _has_voice = bool(getattr(h, "voice", None) and getattr(h.voice, "filename", None))
+
+                                frame:
+                                    style ("history_row_neon" if _is_neon else "history_row_base")
                                     xfill True
 
-                                    # Левая акцентная линия для реплик протагониста (Неон)
-                                    if _is_neon:
-                                        frame:
-                                            background Solid(UI_ACCENT_ICE)
-                                            xsize 3
-                                            yfill True
-                                            padding (0, 0)
-                                    else:
-                                        null width 3
-
-                                    # Колонка имени персонажа
-                                    frame:
-                                        background None
-                                        padding (0, 0)
-                                        xsize 230
-                                        yalign 0.0
-
-                                        if h.who:
-                                            $ _speaker_color = h.who_args.get("color", UI_ACCENT_ICE)
-                                            text h.who:
-                                                font UI_FONT_DIALOGUE
-                                                size 26
-                                                color _speaker_color
-                                                xalign 1.0
-                                                text_align 1.0
-                                                outlines [ (1, "#060e1fcc", 0, 1) ]
-                                        else:
-                                            text "—":
-                                                font UI_FONT_BODY
-                                                size 22
-                                                color UI_TEXT_MUTED
-                                                xalign 1.0
-
-                                    # Основной текст реплики
-                                    text what:
-                                        style ("history_text_narrator" if not h.who else "history_text_dialogue")
+                                    hbox:
+                                        spacing 22
                                         xfill True
-                                        substitute False
 
-                                    # Кнопка повторного воспроизведения озвучки
-                                    if _has_voice:
-                                        button:
-                                            style "twilight_mini_btn"
-                                            xsize 42
-                                            ysize 38
+                                        # Компактный левый акцент для реплик протагониста (без yfill True!)
+                                        if _is_neon:
+                                            frame:
+                                                background Solid(UI_ACCENT_ICE)
+                                                xsize 3
+                                                ysize 30
+                                                yalign 0.0
+                                                yoffset 4
+                                                padding (0, 0)
+                                        else:
+                                            null width 3
+
+                                        # Колонка имени персонажа
+                                        frame:
+                                            background None
                                             padding (0, 0)
+                                            xsize 230
                                             yalign 0.0
-                                            action Play("voice", h.voice.filename)
-                                            tooltip _("Повторить озвучку")
-                                            add "gui/icons/ic_sound.png" at ui_icon_interactive(20)
-                                    else:
-                                        null width 42
 
-                            # Тонкий делитель между строками журнала
-                            frame:
-                                background Solid("#6fa6de24")
-                                xfill True
-                                ysize 1
-                                padding (0, 0)
+                                            if h.who:
+                                                $ _speaker_color = h.who_args.get("color", UI_ACCENT_ICE)
+                                                text h.who:
+                                                    font UI_FONT_DIALOGUE
+                                                    size 26
+                                                    color _speaker_color
+                                                    xalign 1.0
+                                                    text_align 1.0
+                                                    outlines [ (1, "#060e1fcc", 0, 1) ]
+                                            else:
+                                                text "—":
+                                                    font UI_FONT_BODY
+                                                    size 22
+                                                    color UI_TEXT_MUTED
+                                                    xalign 1.0
 
-                        if not _history_list:
-                            null height 180
-                            text _("История диалогов пока пуста."):
-                                font UI_FONT_BODY
-                                size 24
-                                color UI_TEXT_MUTED
-                                xalign 0.5
-                            null height 180
+                                        # Основной текст реплики
+                                        text what:
+                                            style ("history_text_narrator" if not h.who else "history_text_dialogue")
+                                            xfill True
+                                            substitute False
 
-                use ui_section_divider()
+                                        # Кнопка повторного воспроизведения озвучки
+                                        if _has_voice:
+                                            button:
+                                                style "twilight_mini_btn"
+                                                xsize 42
+                                                ysize 38
+                                                padding (0, 0)
+                                                yalign 0.0
+                                                action Play("voice", h.voice.filename)
+                                                tooltip _("Повторить озвучку")
+                                                add "gui/icons/ic_sound.png" at ui_icon_interactive(20)
+                                        else:
+                                            null width 42
 
-                # -------------------------------------------------------------
-                # Нижняя панель навигации
-                # -------------------------------------------------------------
-                hbox:
-                    xfill True
-                    yalign 0.5
+                                # Тонкий делитель между строками журнала
+                                frame:
+                                    background Solid("#6fa6de24")
+                                    xfill True
+                                    ysize 1
+                                    padding (0, 0)
 
-                    text _("Колесо мыши / Стрелки — прокрутка  •  ESC / ПКМ — закрыть"):
-                        style "twilight_hint_text"
-                        yalign 0.5
+                            if not _history_list:
+                                null height 180
+                                text _("История диалогов пока пуста."):
+                                    font UI_FONT_BODY
+                                    size 24
+                                    color UI_TEXT_MUTED
+                                    xalign 0.5
+                                null height 180
 
+            # Нерастягиваемые угловые гортензии поверх чистой 9-slice панели
+            use ui_panel_hydrangeas(tl_size=155, br_size=120)
+
+        # Внешняя панель навигации строго под рамкой
+        hbox:
+            xpos 0
+            ypos 892
+            xsize 1440
+            ysize 48
+
+            text _("Колесо мыши / Стрелки — прокрутка  •  ESC / ПКМ — закрыть"):
+                style "twilight_footer_hint_text"
+                yalign 0.5
+
+            hbox:
+                xalign 1.0
+                yalign 0.5
+                spacing 12
+
+                button:
+                    style "twilight_mini_btn"
+                    padding (14, 8)
+                    action HistoryScrollTo("history_vp", "top")
                     hbox:
-                        xalign 1.0
+                        spacing 6
                         yalign 0.5
-                        spacing 12
+                        add "gui/icons/ic_up.png" at ui_icon_interactive(18)
+                        text _("В начало") style "twilight_mini_btn_text" size 18
 
-                        button:
-                            style "twilight_mini_btn"
-                            padding (14, 8)
-                            action HistoryScrollTo("history_vp", "top")
-                            hbox:
-                                spacing 6
-                                yalign 0.5
-                                add "gui/icons/ic_up.png" at ui_icon_interactive(18)
-                                text _("В начало") style "twilight_mini_btn_text" size 18
+                button:
+                    style "twilight_mini_btn"
+                    padding (14, 8)
+                    action HistoryScrollTo("history_vp", "bottom")
+                    hbox:
+                        spacing 6
+                        yalign 0.5
+                        add "gui/icons/ic_down.png" at ui_icon_interactive(18)
+                        text _("В конец") style "twilight_mini_btn_text" size 18
 
-                        button:
-                            style "twilight_mini_btn"
-                            padding (14, 8)
-                            action HistoryScrollTo("history_vp", "bottom")
-                            hbox:
-                                spacing 6
-                                yalign 0.5
-                                add "gui/icons/ic_down.png" at ui_icon_interactive(18)
-                                text _("В конец") style "twilight_mini_btn_text" size 18
-
-                        textbutton _("Вернуться в игру"):
-                            style "twilight_button_secondary"
-                            xsize 230
-                            ysize 44
-                            action Return()
-
-        # Нерастягиваемые угловые гортензии поверх чистой 9-slice панели
-        use ui_panel_hydrangeas(tl_size=165, br_size=130)
+                textbutton (_("Назад") if return_screen else _("Вернуться в игру")):
+                    style "twilight_button_secondary"
+                    xsize (190 if return_screen else 230)
+                    ysize 44
+                    action _back_action
 
 
 ## Стили журнала истории #######################################################
 
 style history_panel is frame:
     background UI_FRAME_PANEL
-    padding (44, 32, 44, 28)
+    padding (44, 28, 44, 28)
 
 style history_row_base is frame:
     background None

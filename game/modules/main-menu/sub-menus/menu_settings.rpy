@@ -552,24 +552,33 @@ init 5 python:
 ## Главный экран настроек со сквозными вкладками и быстрым доступом
 ################################################################################
 
-screen settings_menu(current_tab="display"):
+default _settings_active_tab = "display"
+
+screen settings_menu(current_tab="display", return_screen=None):
     tag menu
     zorder 25
     modal True
 
-    on "show" action Function(ui_sfx_play, "panel_open")
-    default active_tab = current_tab
+    on "show" action [Function(ui_sfx_play, "panel_open"), SetVariable("_settings_active_tab", current_tab)]
+    on "replace" action SetVariable("_settings_active_tab", current_tab)
+
+    $ active_tab = _settings_active_tab if _settings_active_tab in SETTINGS_TABS else "display"
+    $ _back_action = ShowMenu(return_screen) if return_screen else Return()
 
     use ui_menu_backdrop(dim_alpha=0.64)
 
-    # Горячие клавиши навигации: Q / E переключение разделов, ESC возврат
-    key "K_q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
-    key "q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
-    key "Q" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))]
-    key "K_e" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
-    key "e" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
-    key "E" action [Function(ui_sfx_play, "tab"), SetScreenVariable("active_tab", get_next_settings_tab(active_tab))]
-    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
+    # Горячие клавиши навигации: Q / E (и рус. Й / У) переключение разделов, ESC возврат
+    key "K_q" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+    key "q" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+    key "Q" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+    key "й" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+    key "Й" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+    key "K_e" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+    key "e" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+    key "E" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+    key "у" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+    key "У" action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), _back_action]
 
     use global_tooltip_display
 
@@ -579,99 +588,108 @@ screen settings_menu(current_tab="display"):
         ysize 920
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (42, 28)
+        # Верхняя стеклянная панель (внутри только вкладки и контент)
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1400
+            ysize 854
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (42, 26)
 
-                # -------------------------------------------------------------
-                # Шапка: Сквозные 6 вкладок с линейными иконками
-                # -------------------------------------------------------------
-                hbox:
-                    xfill True
-                    yalign 0.5
-
-                    hbox:
-                        xalign 0.5
-                        yalign 0.5
-                        spacing 8
-
-                        button:
-                            style "settings_tab_nav_arrow"
-                            action SetScreenVariable("active_tab", get_prev_settings_tab(active_tab))
-                            tooltip _("Предыдущий раздел (Q)")
-                            hbox:
-                                align (0.5, 0.5)
-                                spacing 4
-                                add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
-                                text "Q" style "settings_tab_nav_arrow_text"
-
-                        use ui_tab_icon_btn("gui/icons/ic_display.png", _("Экран"), (active_tab == "display"), SetScreenVariable("active_tab", "display"), btn_width=165)
-                        use ui_tab_icon_btn("gui/icons/ic_text.png", _("Текст"), (active_tab == "text"), SetScreenVariable("active_tab", "text"), btn_width=165)
-                        use ui_tab_icon_btn("gui/icons/ic_sound.png", _("Звук"), (active_tab == "sound"), SetScreenVariable("active_tab", "sound"), btn_width=165)
-                        use ui_tab_icon_btn("gui/icons/ic_accessibility.png", _("Доступность"), (active_tab == "content"), SetScreenVariable("active_tab", "content"), btn_width=225)
-                        use ui_tab_icon_btn("gui/icons/ic_globe.png", _("Язык"), (active_tab == "language"), SetScreenVariable("active_tab", "language"), btn_width=170)
-                        use ui_tab_icon_btn("gui/icons/ic_database.png", _("Данные"), (active_tab == "data"), SetScreenVariable("active_tab", "data"), btn_width=170)
-
-                        button:
-                            style "settings_tab_nav_arrow"
-                            action SetScreenVariable("active_tab", get_next_settings_tab(active_tab))
-                            tooltip _("Следующий раздел (E)")
-                            hbox:
-                                align (0.5, 0.5)
-                                spacing 4
-                                text "E" style "settings_tab_nav_arrow_text"
-                                add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
-
-                use ui_section_divider()
-
-                # -------------------------------------------------------------
-                # Контентная область активного раздела
-                # -------------------------------------------------------------
                 fixed:
                     xfill True
                     yfill True
 
-                    if active_tab == "display":
-                        use settings_tab_display
-                    elif active_tab == "text":
-                        use settings_tab_text
-                    elif active_tab == "sound":
-                        use settings_tab_sound
-                    elif active_tab == "content":
-                        use settings_tab_content
-                    elif active_tab == "language":
-                        use settings_tab_language
-                    elif active_tab == "data":
-                        use settings_tab_data
+                    # Шапка: Сквозные 6 вкладок с линейными иконками
+                    vbox:
+                        xpos 0
+                        ypos 0
+                        xfill True
+                        spacing 14
 
-                use ui_section_divider()
+                        hbox:
+                            xfill True
+                            yalign 0.5
 
-                # -------------------------------------------------------------
-                # Нижняя строка состояния и кнопка «Назад»
-                # -------------------------------------------------------------
-                hbox:
-                    xfill True
-                    yalign 0.5
+                            hbox:
+                                xalign 0.5
+                                yalign 0.5
+                                spacing 8
 
-                    text _("ESC — Выйти  •  Q / E — Переключение вкладок"):
-                        style "twilight_hint_text"
-                        yalign 0.5
+                                button:
+                                    style "settings_tab_nav_arrow"
+                                    action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_prev_settings_tab(active_tab))]
+                                    tooltip _("Предыдущий раздел (Q)")
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 4
+                                        add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+                                        text "Q" style "settings_tab_nav_arrow_text"
 
-                    textbutton _("Назад"):
-                        action Return()
-                        style "twilight_button_secondary"
-                        xsize 190
-                        ysize 44
-                        xalign 1.0
+                                use ui_tab_icon_btn("gui/icons/ic_display.png", _("Экран"), (active_tab == "display"), SetVariable("_settings_active_tab", "display"), btn_width=165)
+                                use ui_tab_icon_btn("gui/icons/ic_text.png", _("Текст"), (active_tab == "text"), SetVariable("_settings_active_tab", "text"), btn_width=165)
+                                use ui_tab_icon_btn("gui/icons/ic_sound.png", _("Звук"), (active_tab == "sound"), SetVariable("_settings_active_tab", "sound"), btn_width=165)
+                                use ui_tab_icon_btn("gui/icons/ic_accessibility.png", _("Доступность"), (active_tab == "content"), SetVariable("_settings_active_tab", "content"), btn_width=225)
+                                use ui_tab_icon_btn("gui/icons/ic_globe.png", _("Язык"), (active_tab == "language"), SetVariable("_settings_active_tab", "language"), btn_width=170)
+                                use ui_tab_icon_btn("gui/icons/ic_database.png", _("Данные"), (active_tab == "data"), SetVariable("_settings_active_tab", "data"), btn_width=170)
 
-        use ui_panel_hydrangeas(tl_size=150, br_size=115)
+                                button:
+                                    style "settings_tab_nav_arrow"
+                                    action [Function(ui_sfx_play, "tab"), SetVariable("_settings_active_tab", get_next_settings_tab(active_tab))]
+                                    tooltip _("Следующий раздел (E)")
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 4
+                                        text "E" style "settings_tab_nav_arrow_text"
+                                        add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+
+                        use ui_section_divider()
+
+                    # Контентная область активного раздела (строго внутри рамки)
+                    fixed:
+                        xpos 0
+                        ypos 76
+                        xfill True
+                        ysize 726
+
+                        if active_tab == "display":
+                            use settings_tab_display
+                        elif active_tab == "text":
+                            use settings_tab_text
+                        elif active_tab == "sound":
+                            use settings_tab_sound
+                        elif active_tab == "content":
+                            use settings_tab_content
+                        elif active_tab == "language":
+                            use settings_tab_language(viewport_height=588)
+                        elif active_tab == "data":
+                            use settings_tab_data
+
+            use ui_panel_hydrangeas(tl_size=135, br_size=110)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 872
+            xsize 1400
+            ysize 48
+
+            text _("ESC — Выйти  •  Q / E — Переключение вкладок"):
+                style "twilight_footer_hint_text"
+                yalign 0.5
+
+            textbutton _("Назад"):
+                action _back_action
+                style "twilight_button_secondary"
+                xsize 190
+                ysize 44
+                xalign 1.0
+                yalign 0.5
 
 
 ################################################################################
@@ -679,10 +697,19 @@ screen settings_menu(current_tab="display"):
 ################################################################################
 
 screen graphics_settings_screen():
+    tag menu
+    on "show" action [Function(ui_sfx_play, "panel_open"), SetVariable("_settings_active_tab", "display")]
+    on "replace" action SetVariable("_settings_active_tab", "display")
     use settings_menu(current_tab="display")
 
 screen text_settings_screen():
+    tag menu
+    on "show" action [Function(ui_sfx_play, "panel_open"), SetVariable("_settings_active_tab", "text")]
+    on "replace" action SetVariable("_settings_active_tab", "text")
     use settings_menu(current_tab="text")
 
 screen sound_settings_screen():
+    tag menu
+    on "show" action [Function(ui_sfx_play, "panel_open"), SetVariable("_settings_active_tab", "sound")]
+    on "replace" action SetVariable("_settings_active_tab", "sound")
     use settings_menu(current_tab="sound")

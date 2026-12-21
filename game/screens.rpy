@@ -516,8 +516,10 @@ style slot_button_text:
 screen preferences():
 
     tag menu
+    on "show" action [Function(ui_sfx_play, "panel_open"), SetVariable("_settings_active_tab", "display")]
+    on "replace" action SetVariable("_settings_active_tab", "display")
 
-    use settings_menu
+    use settings_menu(current_tab="display")
 
 
 style pref_label is gui_label

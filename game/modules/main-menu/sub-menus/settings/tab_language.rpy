@@ -2,13 +2,12 @@
 ## Раздел 4: Язык (Language Selection) — «Сумеречная гортензия»
 ################################################################################
 
-screen settings_tab_language():
+screen settings_tab_language(viewport_height=588, card_width=610):
     $ active_langs = get_active_languages()
 
     vbox:
         spacing 16
         xfill True
-        yfill True
 
         # Верхняя информационная плашка
         frame:
@@ -37,13 +36,13 @@ screen settings_tab_language():
                     else:
                         text _("Официальные языки") font UI_FONT_BOLD size 17 color UI_ACCENT_ICE
 
-        # Список языков (2 колонки)
+        # Список языков (2 колонки, фиксированная высота вьюпорта без yfill True)
         viewport:
             mousewheel True
             draggable True
             scrollbars "vertical"
             xfill True
-            yfill True
+            ysize viewport_height
             side_spacing 14
 
             vpgrid:
@@ -61,7 +60,7 @@ screen settings_tab_language():
                     $ sub_title = lang.get("sub_name") or (_("Официальный перевод") if is_official else (f"Автор: {lang.get('author')}" if lang.get("author") else _("Коммьюнити перевод")))
 
                     button:
-                        xsize 620
+                        xsize card_width
                         ysize 124
                         padding (18, 14)
                         background (UI_FRAME_CARD_SEL if is_active else UI_FRAME_CARD_IDLE)
@@ -74,6 +73,14 @@ screen settings_tab_language():
                             spacing 16
                             yalign 0.5
                             xfill True
+
+                            # Компактный левый цветовой маркер активного языка (без текстовых бейджей)
+                            frame:
+                                xsize 4
+                                ysize 68
+                                yalign 0.5
+                                padding (0, 0)
+                                background (Solid(UI_ACCENT_ICE) if is_active else Solid("#3d5a8044"))
 
                             frame:
                                 xsize 74
@@ -90,7 +97,7 @@ screen settings_tab_language():
                             vbox:
                                 spacing 4
                                 yalign 0.5
-                                xsize 335
+                                xfill True
 
                                 hbox:
                                     spacing 10
@@ -111,13 +118,3 @@ screen settings_tab_language():
                                     font UI_FONT_MEDIUM
                                     size 17
                                     color (UI_STATUS_OK if percent >= 100 else UI_ACCENT_ICE)
-
-                            frame:
-                                xalign 1.0
-                                yalign 0.5
-                                background (Solid(UI_STATUS_OK_BG) if is_active else Solid("#102143cc"))
-                                padding (14, 7)
-                                text (_("Активен") if is_active else _("Выбрать")):
-                                    font UI_FONT_BOLD
-                                    size 17
-                                    color (UI_STATUS_OK if is_active else UI_TEXT_SECONDARY)

@@ -54,149 +54,186 @@ screen updater_catalog_screen():
         xsize 1160
         ysize 840
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (44, 32)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1160
+            ysize 772
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (44, 28)
 
                 if updater_state["status"] in ["downloading", "running", "error"]:
-                    text _("Обновление до версии [updater_state['new_version']]") style "twilight_title_text" size 34 xalign 0.5
-                    use ui_section_divider()
-                    null height 40
+                    vbox:
+                        spacing 18
+                        xfill True
+                        yalign 0.5
 
-                    if updater_state["status"] == "downloading":
-                        $ cur_fmt = "{:.1f}".format(updater_state['mb_cur'])
-                        $ tot_fmt = "{:.1f}".format(updater_state['mb_total'])
-                        text _("Загрузка установщика: [cur_fmt] из [tot_fmt] МБ") xalign 0.5 font UI_FONT_SEMIBOLD size 24 color UI_TEXT_PRIMARY
+                        text _("Обновление до версии [updater_state['new_version']]") style "twilight_title_text" size 34 xalign 0.5
+                        use ui_section_divider()
+                        null height 24
 
-                        bar:
-                            value updater_state['progress']
-                            range 1.0
-                            ysize 18
-                            xsize 760
-                            xalign 0.5
-                            style "twilight_progress_bar"
+                        if updater_state["status"] == "downloading":
+                            $ cur_fmt = "{:.1f}".format(updater_state['mb_cur'])
+                            $ tot_fmt = "{:.1f}".format(updater_state['mb_total'])
+                            text _("Загрузка установщика: [cur_fmt] из [tot_fmt] МБ") xalign 0.5 font UI_FONT_SEMIBOLD size 24 color UI_TEXT_PRIMARY
 
-                        null height 30
-                        textbutton _("Отмена загрузки") action [Function(cancel_update), Return("cancel")] style "twilight_button_danger" xsize 300 ysize 50 xalign 0.5
+                            bar:
+                                value updater_state['progress']
+                                range 1.0
+                                ysize 18
+                                xsize 760
+                                xalign 0.5
+                                style "twilight_progress_bar"
 
-                    elif updater_state["status"] == "running":
-                        text _("Запуск мастера установки...") xalign 0.5 color UI_STATUS_OK font UI_FONT_BOLD size 28
-                        text _("Сейчас игра будет автоматически закрыта.") xalign 0.5 font UI_FONT_BODY size 20 color UI_TEXT_SECONDARY
-                        timer 1.5 action Quit(confirm=False)
+                        elif updater_state["status"] == "running":
+                            text _("Запуск мастера установки...") xalign 0.5 color UI_STATUS_OK font UI_FONT_BOLD size 28
+                            text _("Сейчас игра будет автоматически закрыта.") xalign 0.5 font UI_FONT_BODY size 20 color UI_TEXT_SECONDARY
+                            timer 1.5 action Quit(confirm=False)
 
-                    elif updater_state["status"] == "error":
-                        text _("Ошибка обновления") color UI_STATUS_DANGER xalign 0.5 font UI_FONT_DISPLAY_BOLD size 34
-                        text "[updater_state['error_msg']!t]" font UI_FONT_BODY size 20 xalign 0.5 color UI_TEXT_SECONDARY
-
-                        null height 26
-                        textbutton _("Закрыть") action Return("cancel") style "twilight_button_secondary" xsize 260 ysize 50 xalign 0.5
+                        elif updater_state["status"] == "error":
+                            text _("Ошибка обновления") color UI_STATUS_DANGER xalign 0.5 font UI_FONT_DISPLAY_BOLD size 34
+                            text "[updater_state['error_msg']!t]" font UI_FONT_BODY size 20 xalign 0.5 color UI_TEXT_SECONDARY
 
                 else:
-                    vbox:
-                        xalign 0.5
-                        spacing 4
-                        text _("Доступные версии игры") style "twilight_title_text" xalign 0.5
-                        text _("Выберите канал и сборку для скачивания.") style "twilight_subtitle_text" xalign 0.5
-
-                    use ui_section_divider()
-
-                    hbox:
-                        xalign 0.5
-                        spacing 20
-                        $ is_stable = updater_state["selected_track"] == "stable"
-                        $ is_early = updater_state["selected_track"] == "early"
-
-                        textbutton _("Stable Releases"):
-                            style "twilight_tab_btn"
-                            text_style "twilight_tab_text"
-                            xsize 280
-                            ysize 50
-                            selected is_stable
-                            action SetDict(updater_state, "selected_track", "stable")
-
-                        textbutton _("Early Access"):
-                            style "twilight_tab_btn"
-                            text_style "twilight_tab_text"
-                            xsize 280
-                            ysize 50
-                            selected is_early
-                            action SetDict(updater_state, "selected_track", "early")
-
-                    viewport:
-                        scrollbars "vertical"
-                        mousewheel True
-                        draggable True
+                    fixed:
                         xfill True
                         yfill True
-                        side_spacing 14
 
                         vbox:
-                            spacing 12
+                            xpos 0
+                            ypos 0
                             xfill True
-                            $ rel_list = updater_state["releases"].get(updater_state["selected_track"], [])
+                            spacing 14
 
-                            if not rel_list:
-                                null height 100
-                                text _("В этом канале нет доступных версий.") xalign 0.5 color UI_TEXT_MUTED font UI_FONT_BODY size 22
+                            vbox:
+                                xalign 0.5
+                                spacing 4
+                                text _("Доступные версии игры") style "twilight_title_text" xalign 0.5
+                                text _("Выберите канал и сборку для скачивания.") style "twilight_subtitle_text" xalign 0.5
 
-                            for item in rel_list:
-                                $ is_sel = (updater_state["selected_release"] == item)
-                                $ has_exe = item["exe_url"] is not None
+                            use ui_section_divider()
 
-                                button:
-                                    action SetDict(updater_state, "selected_release", item)
-                                    xfill True
-                                    padding (22, 16)
-                                    background (UI_FRAME_CARD_SEL if is_sel else UI_FRAME_CARD_IDLE)
-                                    hover_background UI_FRAME_CARD_HOVER
-                                    hover_sound UI_SFX_CARD_HOVER
-                                    activate_sound UI_SFX_CARD_CLICK
+                            hbox:
+                                xalign 0.5
+                                spacing 20
+                                $ is_stable = updater_state["selected_track"] == "stable"
+                                $ is_early = updater_state["selected_track"] == "early"
 
-                                    hbox:
-                                        spacing 20
+                                textbutton _("Stable Releases"):
+                                    style "twilight_tab_btn"
+                                    text_style "twilight_tab_text"
+                                    xsize 280
+                                    ysize 50
+                                    selected is_stable
+                                    action SetDict(updater_state, "selected_track", "stable")
+
+                                textbutton _("Early Access"):
+                                    style "twilight_tab_btn"
+                                    text_style "twilight_tab_text"
+                                    xsize 280
+                                    ysize 50
+                                    selected is_early
+                                    action SetDict(updater_state, "selected_track", "early")
+
+                        viewport:
+                            xpos 0
+                            ypos 164
+                            scrollbars "vertical"
+                            mousewheel True
+                            draggable True
+                            xfill True
+                            ysize 552
+                            side_spacing 14
+
+                            vbox:
+                                spacing 12
+                                xfill True
+                                $ rel_list = updater_state["releases"].get(updater_state["selected_track"], [])
+
+                                if not rel_list:
+                                    null height 100
+                                    text _("В этом канале нет доступных версий.") xalign 0.5 color UI_TEXT_MUTED font UI_FONT_BODY size 22
+
+                                for item in rel_list:
+                                    $ is_sel = (updater_state["selected_release"] == item)
+                                    $ has_exe = item["exe_url"] is not None
+
+                                    button:
+                                        action SetDict(updater_state, "selected_release", item)
                                         xfill True
-                                        yalign 0.5
-                                        vbox:
-                                            spacing 3
-                                            text "[item['name']!t]" font UI_FONT_BOLD size 22 color (UI_ACCENT_ICE if is_sel else UI_TEXT_PRIMARY)
-                                            text _("Версия: [item['version']]") font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
+                                        padding (22, 16)
+                                        background (UI_FRAME_CARD_SEL if is_sel else UI_FRAME_CARD_IDLE)
+                                        hover_background UI_FRAME_CARD_HOVER
+                                        hover_sound UI_SFX_CARD_HOVER
+                                        activate_sound UI_SFX_CARD_CLICK
 
-                                        frame:
-                                            xalign 1.0
+                                        hbox:
+                                            spacing 20
+                                            xfill True
                                             yalign 0.5
-                                            background (Solid(UI_STATUS_OK_BG) if has_exe else Solid(UI_STATUS_DANGER_BG))
-                                            padding (14, 6)
-                                            if has_exe:
-                                                text _("Установщик доступен") color UI_STATUS_OK font UI_FONT_BOLD size 17
-                                            else:
-                                                text _("Нет установщика") color UI_STATUS_DANGER font UI_FONT_BOLD size 17
+                                            vbox:
+                                                spacing 3
+                                                xfill True
+                                                text "[item['name']!t]" font UI_FONT_BOLD size 22 color (UI_ACCENT_ICE if is_sel else UI_TEXT_PRIMARY)
+                                                text _("Версия: [item['version']]") font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
 
-                    use ui_section_divider()
+                                            frame:
+                                                xalign 1.0
+                                                yalign 0.5
+                                                background (Solid(UI_STATUS_OK_BG) if has_exe else Solid(UI_STATUS_DANGER_BG))
+                                                padding (14, 6)
+                                                if has_exe:
+                                                    text _("Установщик доступен") color UI_STATUS_OK font UI_FONT_BOLD size 17
+                                                else:
+                                                    text _("Нет установщика") color UI_STATUS_DANGER font UI_FONT_BOLD size 17
 
-                    hbox:
-                        xalign 0.5
-                        spacing 24
+            use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
-                        $ sel_item = updater_state.get("selected_release")
-                        $ can_install = sel_item and sel_item.get("exe_url")
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 790
+            xsize 1160
+            ysize 50
 
-                        textbutton _("Установить"):
-                            action If(can_install, true=Function(start_game_update, sel_item), false=None)
-                            style ("twilight_button_ok" if can_install else "twilight_button_secondary")
-                            sensitive bool(can_install)
-                            xsize 280
-                            ysize 50
+            if updater_state["status"] == "downloading":
+                textbutton _("Отмена загрузки"):
+                    action [Function(cancel_update), Return("cancel")]
+                    style "twilight_button_danger"
+                    xsize 300
+                    ysize 50
+                    xalign 0.5
+                    yalign 0.5
+            elif updater_state["status"] == "error":
+                textbutton _("Закрыть"):
+                    action Return("cancel")
+                    style "twilight_button_secondary"
+                    xsize 260
+                    ysize 50
+                    xalign 0.5
+                    yalign 0.5
+            elif updater_state["status"] != "running":
+                hbox:
+                    xalign 0.5
+                    yalign 0.5
+                    spacing 24
 
-                        textbutton _("Закрыть") action Return("close") style "twilight_button_secondary" xsize 220 ysize 50
+                    $ sel_item = updater_state.get("selected_release")
+                    $ can_install = sel_item and sel_item.get("exe_url")
 
-        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+                    textbutton _("Установить"):
+                        action If(can_install, true=Function(start_game_update, sel_item), false=None)
+                        style ("twilight_button_ok" if can_install else "twilight_button_secondary")
+                        sensitive bool(can_install)
+                        xsize 280
+                        ysize 50
+
+                    textbutton _("Закрыть") action Return("close") style "twilight_button_secondary" xsize 220 ysize 50
 
 
 label show_updater_prompt:

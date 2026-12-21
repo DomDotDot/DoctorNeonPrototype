@@ -150,7 +150,7 @@ screen quick_menu():
                     tooltip _("Авточтение")
                     add "gui/icons/ic_auto.png" at ui_icon_interactive(22)
 
-                # Тонкий вертикальный разделитель между навигацией и сейвами
+                # Тонкий вертикальный разделитель между навигацией и сейвами / меню
                 frame:
                     background Solid("#6fa6de44")
                     xsize 1
@@ -158,31 +158,45 @@ screen quick_menu():
                     yalign 0.5
                     margin (4, 0)
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    action ShowMenu('save')
-                    tooltip _("Сохранить игру")
-                    add "gui/icons/ic_save.png" at ui_icon_interactive(22)
+                if not _in_replay:
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu('save')
+                        tooltip _("Сохранить игру")
+                        add "gui/icons/ic_save.png" at ui_icon_interactive(22)
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    activate_sound UI_SFX_SAVE
-                    action QuickSave()
-                    tooltip _("Быстрое сохранение")
-                    add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
+                    button:
+                        style "twilight_quick_icon_btn"
+                        activate_sound UI_SFX_SAVE
+                        action QuickSave()
+                        tooltip _("Быстрое сохранение")
+                        add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    activate_sound UI_SFX_LOAD
-                    action QuickLoad(confirm=bool(getattr(persistent, "confirm_quick_load", True)))
-                    tooltip _("Быстрая загрузка")
-                    add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
+                    button:
+                        style "twilight_quick_icon_btn"
+                        activate_sound UI_SFX_LOAD
+                        action QuickLoad(confirm=bool(getattr(persistent, "confirm_quick_load", True)))
+                        tooltip _("Быстрая загрузка")
+                        add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
+
+                    frame:
+                        background Solid("#6fa6de44")
+                        xsize 1
+                        ysize 22
+                        yalign 0.5
+                        margin (4, 0)
 
                 button:
                     style "twilight_quick_icon_btn"
                     action ShowMenu('settings_menu')
                     tooltip _("Настройки")
                     add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
+
+                button:
+                    style "twilight_quick_icon_btn"
+                    action ShowMenu()
+                    tooltip _("Меню паузы (ESC)")
+                    add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
 
 
 init python:

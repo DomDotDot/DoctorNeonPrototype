@@ -15,103 +15,124 @@ screen dlc_selection_screen(all_dlcs, is_first_run=False):
         ysize 820
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (44, 32)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1140
+            ysize 750
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (44, 28)
 
-                vbox:
-                    xalign 0.5
-                    spacing 4
-                    text _("Менеджер DLC и контента") style "twilight_title_text" xalign 0.5
-                    if is_first_run:
-                        text _("Обнаружен первый запуск. Рекомендуется загрузить выбранные файлы.") style "twilight_subtitle_text" xalign 0.5
-                    else:
-                        text _("Управление дополнительными пакетами и материалами.") style "twilight_subtitle_text" xalign 0.5
-
-                use ui_section_divider()
-
-                viewport:
-                    scrollbars "vertical"
-                    mousewheel True
-                    draggable True
+                fixed:
                     xfill True
                     yfill True
-                    side_spacing 14
 
                     vbox:
-                        spacing 12
+                        xpos 0
+                        ypos 0
                         xfill True
+                        spacing 14
 
-                        for item in all_dlcs:
-                            $ is_inst = is_dlc_installed(item)
-                            $ is_selected = selection_map.get(item['id'], False)
+                        vbox:
+                            xalign 0.5
+                            spacing 4
+                            text _("Менеджер DLC и контента") style "twilight_title_text" xalign 0.5
+                            if is_first_run:
+                                text _("Обнаружен первый запуск. Рекомендуется загрузить выбранные файлы.") style "twilight_subtitle_text" xalign 0.5
+                            else:
+                                text _("Управление дополнительными пакетами и материалами.") style "twilight_subtitle_text" xalign 0.5
 
-                            button:
-                                action ToggleDict(selection_map, item['id'])
-                                xfill True
-                                padding (18, 14)
-                                background (UI_FRAME_CARD_SEL if is_selected else UI_FRAME_CARD_IDLE)
-                                hover_background UI_FRAME_CARD_HOVER
-                                hover_sound UI_SFX_CARD_HOVER
-                                activate_sound (UI_SFX_TOGGLE_OFF if is_selected else UI_SFX_TOGGLE_ON)
+                        use ui_section_divider()
 
-                                hbox:
-                                    spacing 18
-                                    yalign 0.5
+                    viewport:
+                        xpos 0
+                        ypos 102
+                        scrollbars "vertical"
+                        mousewheel True
+                        draggable True
+                        xfill True
+                        ysize 592
+                        side_spacing 14
+
+                        vbox:
+                            spacing 12
+                            xfill True
+
+                            for item in all_dlcs:
+                                $ is_inst = is_dlc_installed(item)
+                                $ is_selected = selection_map.get(item['id'], False)
+
+                                button:
+                                    action ToggleDict(selection_map, item['id'])
                                     xfill True
+                                    padding (18, 14)
+                                    background (UI_FRAME_CARD_SEL if is_selected else UI_FRAME_CARD_IDLE)
+                                    hover_background UI_FRAME_CARD_HOVER
+                                    hover_sound UI_SFX_CARD_HOVER
+                                    activate_sound (UI_SFX_TOGGLE_OFF if is_selected else UI_SFX_TOGGLE_ON)
 
-                                    # Чекбокс
-                                    frame:
-                                        xsize 34
-                                        ysize 34
-                                        padding (0, 0)
-                                        background (Solid(UI_STATUS_INFO_BG) if is_selected else Solid("#0b162ecc"))
+                                    hbox:
+                                        spacing 18
                                         yalign 0.5
-                                        if is_selected:
-                                            add "gui/icons/ic_check.png" at ui_icon_tf(22, UI_ACCENT_ICE)
+                                        xfill True
 
-                                    vbox:
-                                        spacing 3
-                                        yalign 0.5
-                                        text "[item['title']!t]" font UI_FONT_BOLD size 22 color UI_TEXT_PRIMARY
-                                        text "[item['desc']!t]" font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
+                                        # Чекбокс
+                                        frame:
+                                            xsize 34
+                                            ysize 34
+                                            padding (0, 0)
+                                            background (Solid(UI_STATUS_INFO_BG) if is_selected else Solid("#0b162ecc"))
+                                            yalign 0.5
+                                            if is_selected:
+                                                add "gui/icons/ic_check.png" at ui_icon_tf(22, UI_ACCENT_ICE)
 
-                                    frame:
-                                        xalign 1.0
-                                        yalign 0.5
-                                        background (Solid(UI_STATUS_OK_BG) if is_inst else Solid(UI_STATUS_DANGER_BG))
-                                        padding (14, 6)
-                                        if is_inst:
-                                            text _("Установлено") font UI_FONT_BOLD size 17 color UI_STATUS_OK
-                                        else:
-                                            text _("Отсутствует") font UI_FONT_BOLD size 17 color UI_STATUS_DANGER
+                                        vbox:
+                                            spacing 3
+                                            yalign 0.5
+                                            xfill True
+                                            text "[item['title']!t]" font UI_FONT_BOLD size 22 color UI_TEXT_PRIMARY
+                                            text "[item['desc']!t]" font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
 
-                use ui_section_divider()
+                                        frame:
+                                            xalign 1.0
+                                            yalign 0.5
+                                            background (Solid(UI_STATUS_OK_BG) if is_inst else Solid(UI_STATUS_DANGER_BG))
+                                            padding (14, 6)
+                                            if is_inst:
+                                                text _("Установлено") font UI_FONT_BOLD size 17 color UI_STATUS_OK
+                                            else:
+                                                text _("Отсутствует") font UI_FONT_BOLD size 17 color UI_STATUS_DANGER
 
-                hbox:
-                    xalign 0.5
-                    spacing 24
+            use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
-                    textbutton _("Начать загрузку"):
-                        action Return(selection_map)
-                        style "twilight_button"
-                        xsize 280
-                        ysize 52
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 768
+            xsize 1140
+            ysize 52
 
-                    textbutton _("Закрыть"):
-                        action Return({})
-                        style "twilight_button_secondary"
-                        xsize 220
-                        ysize 52
+            hbox:
+                xalign 0.5
+                yalign 0.5
+                spacing 24
 
-        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+                textbutton _("Начать загрузку"):
+                    action Return(selection_map)
+                    style "twilight_button"
+                    xsize 280
+                    ysize 52
+
+                textbutton _("Закрыть"):
+                    action Return({})
+                    style "twilight_button_secondary"
+                    xsize 220
+                    ysize 52
 
 
 screen dlc_progress_screen():

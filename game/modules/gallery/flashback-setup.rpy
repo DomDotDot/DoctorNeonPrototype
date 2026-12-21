@@ -42,7 +42,7 @@ init python:
         def get_thumbnail_displayable(self):
             if self.is_unlocked():
                 if self.thumb:
-                    return Transform(self.thumb, fit="cover", size=(384, 216))
+                    return Transform(self.thumb, fit="cover", size=(352, 198))
                 else:
                     return renpy.displayable("gallery_locked_thumb")
             else:

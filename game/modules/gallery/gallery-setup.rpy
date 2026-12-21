@@ -4,13 +4,13 @@ init offset = -1
 default persistent.unlock_gallery = False
 
 init python:
-    # Размеры миниатюры в меню
-    gal_thumb_x = 384
-    gal_thumb_y = 216
+    # Размеры миниатюры в меню (точное соотношение 16:9 под сетку 3×3 внутри рамки)
+    gal_thumb_x = 352
+    gal_thumb_y = 198
 
     gal_cols = 3
     gal_rows = 3
-    # Сколько картинок на одной странице (3 * 2 = 6)
+    # Сколько картинок на одной странице (3 * 3 = 9)
     gal_cells = gal_cols * gal_rows 
     
     class GalleryItem:
@@ -102,13 +102,13 @@ init python:
 # Создается один раз в памяти, используется везде. Супер-легкий.
 image gallery_locked_thumb:
     Solid("#1a1a1a") # Темно-серый фон
-    size(384, 216)
-    Text("LOCKED", size=40, color="#444", align=(0.5, 0.5), outlines=[(2, "#000")])
+    size(352, 198)
+    Text("LOCKED", size=36, color="#444", align=(0.5, 0.5), outlines=[(2, "#000")])
 
 image gallery_skeleton_thumb:
     Solid("#111111")
-    size(384, 216)
-    Text("...", size=60, color="#444", align=(0.5, 0.5), outlines=[(2, "#000")])
+    size(352, 198)
+    Text("...", size=54, color="#444", align=(0.5, 0.5), outlines=[(2, "#000")])
 
 
 

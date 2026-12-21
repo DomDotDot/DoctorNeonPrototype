@@ -1,7 +1,8 @@
 init offset = 1 # Force this to load after standard screens
 
-# Переопределяем экран, вызываемый по ESC (game_menu)
+# Переопределяем экран, вызываемый по ESC (game_menu), включая режим повтора (флешбеки)
 define _game_menu_screen = "pause_menu"
+define config.replay_scope = { "_game_menu_screen": "pause_menu" }
 
 # =============================================================================
 # GPU-шейдер эффекта срыва кассетного видео (VHS Tape Tearing Glitch)
@@ -104,7 +105,7 @@ screen pause_menu():
     modal True
 
     on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
-    on "replace" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
+    on "replace" action [Function(mark_pause_opened), Function(ui_sfx_play, "panel_open")]
 
     key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
 
@@ -170,7 +171,7 @@ screen pause_menu():
                 color UI_TEXT_PRIMARY
                 outlines [ (2, "#050b18dd", 0, 2) ]
 
-            text _("ESC — вернуться в игру"):
+            text (_("ESC — вернуться во флешбек") if _in_replay else _("ESC — вернуться в игру")):
                 font UI_FONT_MEDIUM
                 size 18
                 color UI_TEXT_MUTED
@@ -190,11 +191,14 @@ screen pause_menu():
             spacing 10
 
             use hydrangea_nav_item(_("Продолжить"), Return(), is_primary=True)
-            use hydrangea_nav_item(_("Сохранить"), ShowMenu("save"))
-            use hydrangea_nav_item(_("Загрузить"), ShowMenu("load"))
-            use hydrangea_nav_item(_("История"), ShowMenu("history"))
-            use hydrangea_nav_item(_("Настройки"), ShowMenu("settings_menu"))
-            use hydrangea_nav_item(_("Управление"), ShowMenu("help"))
+
+            if not _in_replay:
+                use hydrangea_nav_item(_("Сохранить"), ShowMenu("save", return_screen="pause_menu"))
+                use hydrangea_nav_item(_("Загрузить"), ShowMenu("load", return_screen="pause_menu"))
+
+            use hydrangea_nav_item(_("История"), ShowMenu("history", return_screen="pause_menu"))
+            use hydrangea_nav_item(_("Настройки"), ShowMenu("settings_menu", return_screen="pause_menu"))
+            use hydrangea_nav_item(_("Управление"), ShowMenu("help", return_screen="pause_menu"))
 
             null height 10
 
@@ -206,7 +210,11 @@ screen pause_menu():
 
             null height 8
 
-            use hydrangea_nav_item(_("Главное меню"), MainMenu())
+            if _in_replay:
+                use hydrangea_nav_item(_("Завершить флешбек"), EndReplay(confirm=True), sfx_activate=UI_SFX_BACK)
+            else:
+                use hydrangea_nav_item(_("Главное меню"), MainMenu())
+
             use hydrangea_nav_item(_("Выход"), Quit(confirm=True), sfx_activate=UI_SFX_DANGER)
 
         # Подпись внизу сайдбара

@@ -5,30 +5,36 @@
 
 init offset = 2
 
-screen save():
+screen save(return_screen=None):
     tag menu
-    use save_load_screen("save")
+    use save_load_screen("save", return_screen=return_screen)
 
-screen load():
+screen load(return_screen=None):
     tag menu
-    use save_load_screen("load")
+    use save_load_screen("load", return_screen=return_screen)
 
 
-screen save_load_screen(mode="load"):
+screen save_load_screen(mode="load", return_screen=None):
+
+    $ _back_action = ShowMenu(return_screen) if return_screen else Return()
 
     on "show" action Function(ui_sfx_play, "panel_open")
     use ui_menu_backdrop(dim_alpha=0.64)
 
-    # Горячие клавиши навигации по страницам
+    # Горячие клавиши навигации по страницам (англ. и рус. раскладка)
     key "save_page_prev" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
     key "save_page_next" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "K_q" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
     key "q" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
     key "Q" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
+    key "й" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
+    key "Й" action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
     key "K_e" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "e" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
     key "E" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
-    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
+    key "у" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
+    key "У" action FilePageNext(max=9, wrap=False, auto=True, quick=True)
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), _back_action]
 
     use global_tooltip_display
 
@@ -38,165 +44,183 @@ screen save_load_screen(mode="load"):
         ysize 920
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (42, 28)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1400
+            ysize 854
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (42, 26)
 
-                # -------------------------------------------------------------
-                # Шапка: Заголовок/Режимы (слева) и Навигация страниц (справа)
-                # -------------------------------------------------------------
-                hbox:
+                fixed:
                     xfill True
-                    yalign 0.5
+                    yfill True
 
-                    # Переключатель «Сохранение / Загрузка»
-                    hbox:
-                        spacing 10
-                        yalign 0.5
+                    # Шапка: Режимы (со сдвигом от гортензии) и Навигация страниц
+                    vbox:
+                        xpos 0
+                        ypos 0
+                        xfill True
+                        spacing 14
 
-                        use ui_tab_icon_btn(
-                            "gui/icons/ic_save.png",
-                            _("Сохранение"),
-                            (mode == "save"),
-                            ShowMenu("save"),
-                            tooltip_text=(_("Режим сохранения прогресса") if not main_menu else _("Сохранение доступно только во время игры")),
-                            btn_width=200,
-                            is_sensitive=(not main_menu)
-                        )
-
-                        use ui_tab_icon_btn(
-                            "gui/icons/ic_folder.png",
-                            _("Загрузка"),
-                            (mode == "load"),
-                            ShowMenu("load"),
-                            tooltip_text=_("Режим загрузки сохранённой игры"),
-                            btn_width=190
-                        )
-
-                    # Полоса страниц: [ Q ] [ Авто ] [ Быстрые ] [ 1..9 ] [ E ]
-                    hbox:
-                        xalign 1.0
-                        yalign 0.5
-                        spacing 6
-
-                        button:
-                            style "saveload_page_arrow_btn"
-                            action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
-                            tooltip _("Предыдущая страница (Q)")
-                            hbox:
-                                align (0.5, 0.5)
-                                spacing 4
-                                add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
-                                text "Q" style "saveload_page_arrow_text"
-
-                        if config.has_autosave:
-                            button:
-                                style "saveload_page_special_btn"
-                                action FilePage("auto")
-                                tooltip _("Автоматические сохранения")
-                                text _("Авто") style "saveload_page_btn_text"
-
-                        if config.has_quicksave:
-                            button:
-                                style "saveload_page_special_btn"
-                                action FilePage("quick")
-                                tooltip _("Быстрые сохранения")
-                                text _("Быстрые") style "saveload_page_btn_text"
-
-                        for page in range(1, 10):
-                            button:
-                                style "saveload_page_num_btn"
-                                action FilePage(page)
-                                tooltip (_("Страница {}").format(page))
-                                text "[page]" style "saveload_page_btn_text"
-
-                        button:
-                            style "saveload_page_arrow_btn"
-                            action FilePageNext(max=9, wrap=False, auto=True, quick=True)
-                            tooltip _("Следующая страница (E)")
-                            hbox:
-                                align (0.5, 0.5)
-                                spacing 4
-                                text "E" style "saveload_page_arrow_text"
-                                add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
-
-                use ui_section_divider()
-
-                # Подсказка на странице «Авто» в режиме сохранения
-                if mode == "save" and FileCurrentPage() == "auto":
-                    frame:
-                        style "saveload_readonly_banner"
                         hbox:
-                            spacing 10
-                            xalign 0.5
+                            xfill True
                             yalign 0.5
-                            add "gui/icons/ic_lock.png" at ui_icon_tf(20, UI_ACCENT_ICE)
-                            text _("Автосохранения перезаписываются игрой. Выберите страницу 1–9 или «Быстрые» для записи."):
-                                font UI_FONT_MEDIUM
-                                size 18
-                                color UI_ACCENT_ICE
+
+                            # Переключатель «Сохранение / Загрузка» (правее угловой гортензии)
+                            frame:
+                                background None
+                                padding (52, 0, 0, 0)
                                 yalign 0.5
-
-                # -------------------------------------------------------------
-                # Сетка слотов 3 × 2
-                # -------------------------------------------------------------
-                grid 3 2:
-                    spacing 20
-                    xalign 0.5
-                    yalign 0.5
-
-                    for i in range(6):
-                        $ slot = i + 1
-                        use save_slot_card(slot, mode)
-
-                null yfill True
-
-                use ui_section_divider()
-
-                # -------------------------------------------------------------
-                # Нижняя панель
-                # -------------------------------------------------------------
-                hbox:
-                    xfill True
-                    yalign 0.5
-
-                    text _("ESC — Выйти  •  Q / E — Страницы  •  DEL — Удалить слот"):
-                        style "twilight_hint_text"
-                        yalign 0.5
-
-                    hbox:
-                        xalign 1.0
-                        yalign 0.5
-                        spacing 12
-
-                        if config.has_sync:
-                            if mode == "save":
-                                textbutton _("Выгрузить Sync"):
-                                    action UploadSync()
-                                    style "twilight_mini_btn"
-                                    text_style "twilight_mini_btn_text"
-                                    yalign 0.5
-                            else:
-                                textbutton _("Скачать Sync"):
-                                    action DownloadSync()
-                                    style "twilight_mini_btn"
-                                    text_style "twilight_mini_btn_text"
+                                hbox:
+                                    spacing 10
                                     yalign 0.5
 
-                        textbutton _("Назад"):
-                            action Return()
-                            style "twilight_button_secondary"
-                            xsize 190
-                            ysize 44
+                                    use ui_tab_icon_btn(
+                                        "gui/icons/ic_save.png",
+                                        _("Сохранение"),
+                                        (mode == "save"),
+                                        ShowMenu("save", return_screen=return_screen),
+                                        tooltip_text=(_("Режим сохранения прогресса") if not main_menu else _("Сохранение доступно только во время игры")),
+                                        btn_width=200,
+                                        is_sensitive=(not main_menu)
+                                    )
 
-        use ui_panel_hydrangeas(tl_size=150, br_size=115)
+                                    use ui_tab_icon_btn(
+                                        "gui/icons/ic_folder.png",
+                                        _("Загрузка"),
+                                        (mode == "load"),
+                                        ShowMenu("load", return_screen=return_screen),
+                                        tooltip_text=_("Режим загрузки сохранённой игры"),
+                                        btn_width=190
+                                    )
+
+                            # Полоса страниц: [ Q ] [ Авто ] [ Быстрые ] [ 1..9 ] [ E ]
+                            hbox:
+                                xalign 1.0
+                                yalign 0.5
+                                spacing 6
+
+                                button:
+                                    style "saveload_page_arrow_btn"
+                                    action FilePagePrevious(max=9, wrap=False, auto=True, quick=True)
+                                    tooltip _("Предыдущая страница (Q)")
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 4
+                                        add "gui/icons/ic_left.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+                                        text "Q" style "saveload_page_arrow_text"
+
+                                if config.has_autosave:
+                                    button:
+                                        style "saveload_page_special_btn"
+                                        action FilePage("auto")
+                                        tooltip _("Автоматические сохранения")
+                                        text _("Авто") style "saveload_page_btn_text"
+
+                                if config.has_quicksave:
+                                    button:
+                                        style "saveload_page_special_btn"
+                                        action FilePage("quick")
+                                        tooltip _("Быстрые сохранения")
+                                        text _("Быстрые") style "saveload_page_btn_text"
+
+                                for page in range(1, 10):
+                                    button:
+                                        style "saveload_page_num_btn"
+                                        action FilePage(page)
+                                        tooltip (_("Страница {}").format(page))
+                                        text "[page]" style "saveload_page_btn_text"
+
+                                button:
+                                    style "saveload_page_arrow_btn"
+                                    action FilePageNext(max=9, wrap=False, auto=True, quick=True)
+                                    tooltip _("Следующая страница (E)")
+                                    hbox:
+                                        align (0.5, 0.5)
+                                        spacing 4
+                                        text "E" style "saveload_page_arrow_text"
+                                        add "gui/icons/ic_right.png" at ui_icon_tf(16, UI_ACCENT_ICE)
+
+                        use ui_section_divider()
+
+                    # Средняя зона: сетка слотов 3 × 2
+                    fixed:
+                        xpos 0
+                        ypos 76
+                        xfill True
+                        ysize 726
+
+                        vbox:
+                            align (0.5, 0.5)
+                            spacing 14
+                            xfill True
+
+                            if mode == "save" and FileCurrentPage() == "auto":
+                                frame:
+                                    style "saveload_readonly_banner"
+                                    hbox:
+                                        spacing 10
+                                        xalign 0.5
+                                        yalign 0.5
+                                        add "gui/icons/ic_lock.png" at ui_icon_tf(20, UI_ACCENT_ICE)
+                                        text _("Автосохранения перезаписываются игрой. Выберите страницу 1–9 или «Быстрые» для записи."):
+                                            font UI_FONT_MEDIUM
+                                            size 18
+                                            color UI_ACCENT_ICE
+                                            yalign 0.5
+
+                            grid 3 2:
+                                spacing 20
+                                xalign 0.5
+
+                                for i in range(6):
+                                    $ slot = i + 1
+                                    use save_slot_card(slot, mode)
+
+            use ui_panel_hydrangeas(tl_size=135, br_size=110)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 872
+            xsize 1400
+            ysize 48
+
+            text _("ESC — Выйти  •  Q / E — Страницы  •  DEL — Удалить слот"):
+                style "twilight_footer_hint_text"
+                yalign 0.5
+
+            hbox:
+                xalign 1.0
+                yalign 0.5
+                spacing 12
+
+                if config.has_sync:
+                    if mode == "save":
+                        textbutton _("Выгрузить Sync"):
+                            action UploadSync()
+                            style "twilight_mini_btn"
+                            text_style "twilight_mini_btn_text"
+                            yalign 0.5
+                    else:
+                        textbutton _("Скачать Sync"):
+                            action DownloadSync()
+                            style "twilight_mini_btn"
+                            text_style "twilight_mini_btn_text"
+                            yalign 0.5
+
+                textbutton _("Назад"):
+                    action _back_action
+                    style "twilight_button_secondary"
+                    xsize 190
+                    ysize 44
+                    yalign 0.5
 
 
 ## Карточка одного слота сохранения ############################################

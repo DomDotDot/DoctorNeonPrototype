@@ -425,37 +425,50 @@ screen credits_recollection_menu():
     fixed:
         align (0.5, 0.5)
         xsize 760
-        ysize 500
+        ysize 470
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (48, 38)
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 760
+            ysize 402
 
-            vbox:
-                style "modern_vbox"
-                spacing 18
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
+                yfill True
+                padding (48, 36)
 
-                text _("Титры") style "twilight_title_text" xalign 0.5
-                use ui_section_divider(width=500)
-                null height 8
+                vbox:
+                    style "modern_vbox"
+                    spacing 18
+                    xfill True
 
-                textbutton (_("Том 1 — Синяя Ворона") if vol1_open else _("Том 1 — Закрыто")):
-                    sensitive vol1_open
-                    action Replay("credits_replay_vol1", locked=False)
-                    style "twilight_button"
-                    xsize 560
+                    text _("Титры") style "twilight_title_text" xalign 0.5
+                    use ui_section_divider(width=500)
+                    null height 8
 
-                textbutton (_("Том 2 — Резонирующий Диссонанс") if vol2_open else _("Том 2 — Закрыто")):
-                    sensitive vol2_open
-                    action Replay("credits_replay_vol2", locked=False)
-                    style "twilight_button"
-                    xsize 560
+                    textbutton (_("Том 1 — Синяя Ворона") if vol1_open else _("Том 1 — Закрыто")):
+                        sensitive vol1_open
+                        action Replay("credits_replay_vol1", locked=False)
+                        style "twilight_button"
+                        xsize 560
 
-                null height 14
-                textbutton _("Назад") action ShowMenu("memory_recollection") style "twilight_button_secondary"
+                    textbutton (_("Том 2 — Резонирующий Диссонанс") if vol2_open else _("Том 2 — Закрыто")):
+                        sensitive vol2_open
+                        action Replay("credits_replay_vol2", locked=False)
+                        style "twilight_button"
+                        xsize 560
 
-        use ui_panel_hydrangeas(tl_size=145, br_size=110)
+            use ui_panel_hydrangeas(tl_size=145, br_size=110)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 420
+            xsize 760
+            ysize 50
+
+            textbutton _("Назад") action ShowMenu("memory_recollection") style "twilight_button_secondary" xalign 0.5 yalign 0.5

@@ -43,6 +43,11 @@ define UI_STATUS_DANGER_BG  = "#4d1527e6"
 define UI_STATUS_INFO       = "#9cd5ff"
 define UI_STATUS_INFO_BG    = "#163561e6"
 
+# Константы геометрии модальных панелей (отступ заголовка от гортензии и внешний футер)
+define UI_HEADER_FLOWER_PAD = 62
+define UI_FOOTER_GAP        = 18
+define UI_FOOTER_HEIGHT     = 48
+
 # ==============================================================================
 # 2. ТИПОГРАФИКА (WDXLLubrifontTC + Philosopher + Manrope)
 # ==============================================================================
@@ -268,6 +273,13 @@ style twilight_hint_text is text:
     font UI_FONT_MEDIUM
     size 18
     color UI_TEXT_MUTED
+    outlines [ (1, "#050b18cc", 0, 1) ]
+
+style twilight_footer_hint_text is text:
+    font UI_FONT_MEDIUM
+    size 18
+    color UI_TEXT_SECONDARY
+    outlines [ (2, "#050b18e6", 0, 1) ]
 
 # Боковая навигация (Главное меню и Пауза)
 style twilight_nav_item_btn is button:

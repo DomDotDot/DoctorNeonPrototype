@@ -5,9 +5,9 @@ transform gal_thumb_hover:
 
 image gallery_locked_thumb:
     Composite(
-        (384, 216),
+        (352, 198),
         (0, 0), Solid("#0b162e"),
-        (168, 84), Transform("gui/icons/ic_lock.png", xysize=(48, 48), matrixcolor=TintMatrix("#8aa8ce"), alpha=0.55)
+        (152, 75), Transform("gui/icons/ic_lock.png", xysize=(48, 48), matrixcolor=TintMatrix("#8aa8ce"), alpha=0.55)
     )
 
 init python:
@@ -82,87 +82,107 @@ screen gallery():
     fixed:
         align (0.5, 0.5)
         xsize 1400
-        ysize 930
+        ysize 920
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (42, 28)
+        # Верхняя стеклянная рамка (внутри шапка и сетка 3×3)
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1400
+            ysize 854
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (42, 26)
 
-                hbox:
+                fixed:
                     xfill True
-                    yalign 0.5
-                    text _("Галерея CG") style "twilight_title_text" text_align 0.0
-                    text _("Страница [page+1] из [max_page+1]") style "twilight_hint_text" xalign 1.0 yalign 0.5
+                    yfill True
 
-                use ui_section_divider()
+                    vbox:
+                        xpos 0
+                        ypos 0
+                        xfill True
+                        spacing 14
 
-                if len(gallery_items) == 0:
-                    null yfill True
-                    text _("Пока нет открытых иллюстраций.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
-                    null yfill True
-                else:
-                    grid gal_cols gal_rows:
-                        spacing 22
-                        xalign 0.5
-                        yalign 0.5
+                        hbox:
+                            xfill True
+                            yalign 0.5
+                            frame:
+                                background None
+                                padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
+                                yalign 0.5
+                                text _("Галерея CG") style "twilight_title_text" text_align 0.0
+                            text _("Страница [page+1] из [max_page+1]") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                        for i, item in enumerate(current_items):
-                            $ delay_val = i * 0.05 if has_paginated else 0.0
-                            use gallery_thumbnail_button(item, delay_val) id ("gal_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
+                        use ui_section_divider()
 
-                        for i in range(gal_cells - len(current_items)):
-                            null width (gal_thumb_x + 16) height (gal_thumb_y + 16)
+                    fixed:
+                        xpos 0
+                        ypos 74
+                        xfill True
+                        ysize 728
 
-                null yfill True
-                use ui_section_divider()
+                        if len(gallery_items) == 0:
+                            text _("Пока нет открытых иллюстраций.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
+                        else:
+                            grid gal_cols gal_rows:
+                                spacing 18
+                                align (0.5, 0.5)
 
-                hbox:
-                    xfill True
-                    yalign 0.5
+                                for i, item in enumerate(current_items):
+                                    $ delay_val = i * 0.05 if has_paginated else 0.0
+                                    use gallery_thumbnail_button(item, delay_val) id ("gal_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
 
-                    text _("ESC — Вернуться в Воспоминания") style "twilight_hint_text" yalign 0.5
+                                for i in range(gal_cells - len(current_items)):
+                                    null width (gal_thumb_x + 16) height (gal_thumb_y + 16)
 
-                    hbox:
-                        xalign 0.5
-                        spacing 16
-                        yalign 0.5
+            use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
-                        button:
-                            style "twilight_mini_btn"
-                            xsize 52
-                            ysize 44
-                            padding (0, 0)
-                            sensitive (page > 0)
-                            action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
-                            add "gui/icons/ic_left.png" at ui_icon_interactive(22)
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 872
+            xsize 1400
+            ysize 48
 
-                        text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY yalign 0.5
+            text _("ESC — Вернуться в Воспоминания") style "twilight_footer_hint_text" yalign 0.5
 
-                        button:
-                            style "twilight_mini_btn"
-                            xsize 52
-                            ysize 44
-                            padding (0, 0)
-                            sensitive (page < max_page)
-                            action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
-                            add "gui/icons/ic_right.png" at ui_icon_interactive(22)
+            hbox:
+                xalign 0.5
+                spacing 16
+                yalign 0.5
 
-                    textbutton _("Назад"):
-                        action ShowMenu("memory_recollection")
-                        style "twilight_button_secondary"
-                        xsize 190
-                        ysize 44
-                        xalign 1.0
+                button:
+                    style "twilight_mini_btn"
+                    xsize 52
+                    ysize 44
+                    padding (0, 0)
+                    sensitive (page > 0)
+                    action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
+                    add "gui/icons/ic_left.png" at ui_icon_interactive(22)
 
-        use ui_panel_hydrangeas(tl_size=150, br_size=115)
+                text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY outlines [ (2, "#050b18e6", 0, 1) ] yalign 0.5
+
+                button:
+                    style "twilight_mini_btn"
+                    xsize 52
+                    ysize 44
+                    padding (0, 0)
+                    sensitive (page < max_page)
+                    action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
+                    add "gui/icons/ic_right.png" at ui_icon_interactive(22)
+
+            textbutton _("Назад"):
+                action ShowMenu("memory_recollection")
+                style "twilight_button_secondary"
+                xsize 190
+                ysize 44
+                xalign 1.0
+                yalign 0.5
 
 
 # --- ЭКРАН ПРОСМОТРА (СЛАЙДШОУ) ---

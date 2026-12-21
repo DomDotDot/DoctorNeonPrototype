@@ -8,7 +8,7 @@ init python:
 
 screen flashback_thumbnail_button(item, delay_time=0.05):
     button:
-        xysize (400, 232)
+        xysize (368, 214)
         background UI_FRAME_CARD_IDLE
         hover_background UI_FRAME_CARD_HOVER
         padding (8, 8)
@@ -16,7 +16,7 @@ screen flashback_thumbnail_button(item, delay_time=0.05):
         activate_sound (UI_SFX_CONFIRM if item.is_unlocked() else UI_SFX_LOCKED)
 
         fixed:
-            xysize (384, 216)
+            xysize (352, 198)
             align (0.5, 0.5)
 
             if item.is_unlocked():
@@ -64,84 +64,104 @@ screen flashback_gallery():
     fixed:
         align (0.5, 0.5)
         xsize 1400
-        ysize 930
+        ysize 920
         at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
 
-        frame:
-            background UI_FRAME_PANEL
-            xfill True
-            yfill True
-            padding (42, 28)
+        # Верхняя стеклянная рамка (внутри шапка и сетка 3×3)
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 1400
+            ysize 854
 
-            vbox:
-                spacing 16
+            frame:
+                background UI_FRAME_PANEL
                 xfill True
                 yfill True
+                padding (42, 26)
 
-                hbox:
+                fixed:
                     xfill True
-                    yalign 0.5
-                    text _("Флешбеки") style "twilight_title_text" text_align 0.0
-                    text _("Повторный просмотр ключевых сцен") style "twilight_hint_text" xalign 1.0 yalign 0.5
+                    yfill True
 
-                use ui_section_divider()
+                    vbox:
+                        xpos 0
+                        ypos 0
+                        xfill True
+                        spacing 14
 
-                if len(flashback_items) == 0:
-                    null yfill True
-                    text _("Пока нет открытых воспоминаний.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
-                    null yfill True
-                else:
-                    grid fb_cols fb_rows:
-                        spacing 22
-                        xalign 0.5
-                        yalign 0.5
+                        hbox:
+                            xfill True
+                            yalign 0.5
+                            frame:
+                                background None
+                                padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
+                                yalign 0.5
+                                text _("Флешбеки") style "twilight_title_text" text_align 0.0
+                            text _("Повторный просмотр ключевых сцен") style "twilight_hint_text" xalign 1.0 yalign 0.5
 
-                        for i, item in enumerate(current_items):
-                            $ delay_val = i * 0.05 if has_paginated else 0.0
-                            use flashback_thumbnail_button(item, delay_val) id ("fb_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
+                        use ui_section_divider()
 
-                        for i in range(fb_cells - len(current_items)):
-                            null width 400 height 232
+                    fixed:
+                        xpos 0
+                        ypos 74
+                        xfill True
+                        ysize 728
 
-                null yfill True
-                use ui_section_divider()
+                        if len(flashback_items) == 0:
+                            text _("Пока нет открытых воспоминаний.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
+                        else:
+                            grid fb_cols fb_rows:
+                                spacing 18
+                                align (0.5, 0.5)
 
-                hbox:
-                    xfill True
-                    yalign 0.5
+                                for i, item in enumerate(current_items):
+                                    $ delay_val = i * 0.05 if has_paginated else 0.0
+                                    use flashback_thumbnail_button(item, delay_val) id ("fb_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
 
-                    text _("ESC — Вернуться в Воспоминания") style "twilight_hint_text" yalign 0.5
+                                for i in range(fb_cells - len(current_items)):
+                                    null width 368 height 214
 
-                    hbox:
-                        xalign 0.5
-                        spacing 16
-                        yalign 0.5
+            use ui_panel_hydrangeas(tl_size=150, br_size=115)
 
-                        button:
-                            style "twilight_mini_btn"
-                            xsize 52
-                            ysize 44
-                            padding (0, 0)
-                            sensitive (page > 0)
-                            action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
-                            add "gui/icons/ic_left.png" at ui_icon_interactive(22)
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 872
+            xsize 1400
+            ysize 48
 
-                        text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY yalign 0.5
+            text _("ESC — Вернуться в Воспоминания") style "twilight_footer_hint_text" yalign 0.5
 
-                        button:
-                            style "twilight_mini_btn"
-                            xsize 52
-                            ysize 44
-                            padding (0, 0)
-                            sensitive (page < max_page)
-                            action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
-                            add "gui/icons/ic_right.png" at ui_icon_interactive(22)
+            hbox:
+                xalign 0.5
+                spacing 16
+                yalign 0.5
 
-                    textbutton _("Назад"):
-                        action ShowMenu("memory_recollection")
-                        style "twilight_button_secondary"
-                        xsize 190
-                        ysize 44
-                        xalign 1.0
+                button:
+                    style "twilight_mini_btn"
+                    xsize 52
+                    ysize 44
+                    padding (0, 0)
+                    sensitive (page > 0)
+                    action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
+                    add "gui/icons/ic_left.png" at ui_icon_interactive(22)
 
-        use ui_panel_hydrangeas(tl_size=150, br_size=115)
+                text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY outlines [ (2, "#050b18e6", 0, 1) ] yalign 0.5
+
+                button:
+                    style "twilight_mini_btn"
+                    xsize 52
+                    ysize 44
+                    padding (0, 0)
+                    sensitive (page < max_page)
+                    action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
+                    add "gui/icons/ic_right.png" at ui_icon_interactive(22)
+
+            textbutton _("Назад"):
+                action ShowMenu("memory_recollection")
+                style "twilight_button_secondary"
+                xsize 190
+                ysize 44
+                xalign 1.0
+                yalign 0.5
