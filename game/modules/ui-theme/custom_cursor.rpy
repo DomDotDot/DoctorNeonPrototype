@@ -398,5 +398,33 @@ init -1 python:
 
             return rv
 
+    def _reset_gl_state_cache_on_display_start():
+        """
+        Обход бага Ren'Py 8.6.0 (issue #7531): после autoreload / Shift+R
+        GLStateCache не сбрасывается при создании нового GL-контекста, из-за чего
+        текстуры Frame 0 (включая default-курсор на _gl_test / _load_reload_game)
+        загружаются через renpy.ftl пустыми и навсегда кэшируются невидимыми.
+        Безопасный no-op на Ren'Py <8.6, SW-рендере и исправленных 8.6.1+.
+        """
+        draw = getattr(renpy.display, "draw", None)
+        sc = getattr(draw, "state_cache", None) if draw is not None else None
+        if sc is None:
+            return
+        try:
+            new_ctx = getattr(sc, "new_context", None)
+            if callable(new_ctx):
+                new_ctx(bool(getattr(sc, "core_profile", False)))
+            reset_fn = getattr(sc, "reset", None)
+            if callable(reset_fn):
+                reset_fn()
+        except Exception:
+            pass
+
+    if (
+        hasattr(config, "display_start_callbacks")
+        and _reset_gl_state_cache_on_display_start not in config.display_start_callbacks
+    ):
+        config.display_start_callbacks.append(_reset_gl_state_cache_on_display_start)
+
 
 define config.mouse_displayable = SemitoneCursorDisplayable()
