@@ -107,6 +107,8 @@ screen pause_menu():
     on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
     on "replace" action [Function(mark_pause_opened), Function(ui_sfx_play, "panel_open")]
 
+    $ _in_dev_sandbox = bool(config.developer and getattr(store, "_dev_sandbox_active", False))
+
     key "game_menu" action [Function(ui_sfx_play, "panel_close"), Return()]
 
     # 1. Захваченный кадр игры со срывом кассетного видео (VHS Tape Glitch)
@@ -171,7 +173,7 @@ screen pause_menu():
                 color UI_TEXT_PRIMARY
                 outlines [ (2, "#050b18dd", 0, 2) ]
 
-            text (_("ESC — вернуться во флешбек") if _in_replay else _("ESC — вернуться в игру")):
+            text (_("ESC — вернуться в тест") if _in_dev_sandbox else (_("ESC — вернуться во флешбек") if _in_replay else _("ESC — вернуться в игру"))):
                 font UI_FONT_MEDIUM
                 size 18
                 color UI_TEXT_MUTED
@@ -210,7 +212,11 @@ screen pause_menu():
 
             null height 8
 
-            if _in_replay:
+            if _in_dev_sandbox:
+                if renpy.has_screen("dev_minigame_launcher"):
+                    use hydrangea_nav_item(_("Список мини-игр (F9)"), Show("dev_minigame_launcher"))
+                use hydrangea_nav_item(_("Завершить тест мини-игр"), Function(dev_minigames.exit_sandbox) if hasattr(store, "dev_minigames") else EndReplay(confirm=False), sfx_activate=UI_SFX_BACK)
+            elif _in_replay:
                 use hydrangea_nav_item(_("Завершить флешбек"), EndReplay(confirm=True), sfx_activate=UI_SFX_BACK)
             else:
                 use hydrangea_nav_item(_("Главное меню"), MainMenu())

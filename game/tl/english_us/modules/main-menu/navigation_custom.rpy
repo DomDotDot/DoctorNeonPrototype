@@ -42,3 +42,23 @@ translate english_us strings:
     old "🚪  Выход"
     new "🚪  Exit"
 
+    # Dev Minigame Sandbox UI strings (navigation_custom.rpy & tab_data.rpy)
+    old "ESC — вернуться в тест"
+    new "ESC — return to test"
+
+    old "Список мини-игр (F9)"
+    new "Minigame List (F9)"
+
+    old "Завершить тест мини-игр"
+    new "Exit Minigame Test"
+
+    old "Песочница мини-игр (Developer)"
+    new "Minigame Sandbox (Developer)"
+
+    old "Изолированный запуск и переключение всех мини-игр без прохождения глав (хоткей: F9)."
+    new "Isolated launch and switching for all minigames without replaying chapters (hotkey: F9)."
+
+    old "Открыть лаунчер"
+    new "Open Launcher"
+
+

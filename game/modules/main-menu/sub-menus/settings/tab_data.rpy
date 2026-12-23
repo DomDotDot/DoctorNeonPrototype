@@ -433,3 +433,24 @@ screen settings_tab_data():
                                 style "twilight_chip_btn"
                                 action Function(trigger_cursor_ff_preview, 2.5)
                                 text _("Превью пропуска (>>)") style "twilight_chip_text"
+
+                if renpy.has_screen("dev_minigame_launcher"):
+                    frame:
+                        style "twilight_card"
+                        hbox:
+                            xfill True
+                            yalign 0.5
+                            spacing 20
+
+                            vbox:
+                                yalign 0.5
+                                spacing 3
+                                text _("Песочница мини-игр (Developer)") style "danger_title_text"
+                                text _("Изолированный запуск и переключение всех мини-игр без прохождения глав (хоткей: F9).") style "danger_desc_text"
+
+                            button:
+                                xsize 260
+                                ysize 46
+                                style "twilight_chip_btn"
+                                action Show("dev_minigame_launcher")
+                                text _("Открыть лаунчер") style "twilight_chip_text"
