@@ -21,7 +21,6 @@ init -1 python:
             {"id": "decreasing", "desc": _("Интервал убывал: 4-3-2-1"), "func": lambda s: [s, s+4, s+7, s+9, s+10]},
         ]
         
-        # 25% шанс на случайный паттерн без понятного интервала
         is_random = random.random() < 0.25
         
         if not is_random:
@@ -38,7 +37,6 @@ init -1 python:
             while True:
                 seq = sorted(random.sample(range(0, 24), 5))
                 diffs = [seq[i] - seq[i-1] for i in range(1, 5)]
-                # Исключаем случайные попадания в наши паттерны
                 if diffs in diffs_to_avoid:
                     continue
                 break
@@ -55,9 +53,6 @@ init -1 python:
         for i in range(5):
             correct_idx = seq[i]
             prev_idx = seq[i-1] if i > 0 else -1
-            
-            # Доступные неправильные варианты: те, что ДО предыдущего выбора, ИЛИ ПОСЛЕ правильного.
-            # Таким образом правильный ответ всегда будет самым "ранним" в алфавите после предыдущего.
             available_wrong = [x for x in range(24) if x <= prev_idx or x > correct_idx]
             
             wrong_choices = random.sample(available_wrong, 3)
@@ -78,26 +73,24 @@ label ch5_corridor_alpha:
     scene ch05_bg24_v01 with dissolve
     
     if getattr(store, "ch5_corridor_alpha_solved", False):
-        narrator "Сервер A гудит стабильно. Терминал погашен. Здесь больше делать нечего."
+        narrator "Стойка A гудит ровно. Монитор погашен — здесь больше ничего не требуется."
         jump ch5_satellite_reception_menu
     
     narrator """
         Коридор A — Модуль Паттернов.
         
-        Узкий проход, стены которого увешаны кабелями. У стены — массивный сервер.
-        
-        А на нем - один-единственный пульт управления с терминалом.
+        Тесный проход в тусклом красном свете аварийных фонарей. По полу тянутся толстые пучки кабелей; в железной стойке светится старый встроенный ЭЛТ-терминал.
     """
     
-    neon "{=thoughts}Всего один терминал... и экран просит ввести последовательность.{/thoughts}"
+    neon "{=thoughts}Один пульт — и просит ручную калибровку по таблице символов.{/thoughts}"
     
     narrator """
-        На экране горит надпись: 'ПРОЦЕДУРА АЛИГНМЕНТА АКТИВИРОВАНА'.
+        На жёлто-зелёном экране горит строка: «КАЛИБРОВКА СИНХРОНИЗАЦИИ КОНТУРА».
         
-        Ниже мелким шрифтом выведена памятка.
+        Ниже выведена справочная строка:
         (Справка: Альфа, Бета, Гамма, Дельта, Эпсилон, Дзета, Эта, Тета, Йота, Каппа, Лямбда, Мю, Ню, Кси, Омикрон, Пи, Ро, Сигма, Тау, Ипсилон, Фи, Хи, Пси, Омега)
         
-        Также на экране мерцает инструкция: 'Выберите из предложенных вариантов ту букву, которая идет первой по алфавиту, УЧИТЫВАЯ ваш предыдущий выбор'.
+        Под ней мигает инструкция: «Выберите из предложенных ту букву, которая идёт первой по алфавиту, УЧИТЫВАЯ ваш предыдущий выбор».
     """
     
     $ ch5_alpha_rounds, ch5_alpha_correct_pattern, ch5_alpha_final_options = ch5_generate_alpha_puzzle()
@@ -114,7 +107,7 @@ label ch5_corridor_alpha_puzzle_loop:
     $ c3 = current_round_data["choices"][3]
     $ correct_answer = current_round_data["correct"]
     
-    narrator "Шаг [ch5_alpha_current_round + 1] из 5. Терминал предлагает четыре варианта:"
+    narrator "Шаг [ch5_alpha_current_round + 1] из 5. На экране четыре варианта:"
     
     menu:
         "[c0!t]":
@@ -125,27 +118,26 @@ label ch5_corridor_alpha_puzzle_loop:
             $ selected = c2
         "[c3!t]":
             $ selected = c3
-        "Вернуться в ресепшен":
+        "Вернуться в приёмный отсек":
             jump ch5_satellite_reception_menu
             
     if selected == correct_answer:
         # TODO: missing audio: play sound "sfx/ui_click.opus"
-        narrator "Выбор принят. Терминал переходит к следующему шагу."
+        narrator "Символ принят. Строка сдвинулась к следующему шагу."
         $ ch5_alpha_current_round += 1
         jump ch5_corridor_alpha_puzzle_loop
     else:
         # TODO: missing audio: play sound "sfx/alarm_klaxon_single.opus"
-        narrator "СИСТЕМНАЯ ОШИБКА. Последовательность нарушена. Сброс алигнмента."
-        # Генерация новой загадки при проигрыше, чтобы нельзя было подобрать перебором
+        narrator "ОШИБКА СИНХРОНИЗАЦИИ. Последовательность нарушена. Полный сброс таблицы."
         $ ch5_alpha_rounds, ch5_alpha_correct_pattern, ch5_alpha_final_options = ch5_generate_alpha_puzzle()
         $ ch5_alpha_current_round = 0
         jump ch5_corridor_alpha_puzzle_loop
 
 label ch5_corridor_alpha_final_question:
     narrator """
-        Ввод 5 символов завершен.
+        Все пять символов введены.
         
-        На экране появилась финальная проверка: 'Анализ завершен. Опишите введенный паттерн'.
+        На экране появилась контрольная строка: «Подтвердите шаг введённой последовательности».
     """
     
     $ f0 = ch5_alpha_final_options[0]
@@ -166,17 +158,17 @@ label ch5_corridor_alpha_final_question:
     if selected_pattern == ch5_alpha_correct_pattern:
         # TODO: missing audio: play sound "sfx/power_up.opus"
         narrator """
-            Экран вспыхнул зеленым. Сервер A ожил с глубоким, вибрирующим гулом.
+            Реле внутри стойки тяжело щёлкнуло. Сервер A ожил с ровным, глухим гулом вентиляторов.
             
-            Свет в коридоре усилился. На стене загорелась надпись: 'СЕРВЕР A — АКТИВЕН'.
+            Над рамой зажёгся зелёный огонёк: «СТОЙКА A — В СЕТИ».
         """
         $ ch5_corridor_alpha_solved = True
         
-        neon "Один есть. Дальше — оставшиеся коридоры."
+        neon "Первая стойка поднялась. Дальше — коридор B."
         jump ch5_satellite_reception_menu
     else:
         # TODO: missing audio: play sound "sfx/alarm_klaxon_single.opus"
-        narrator "СИСТЕМНАЯ ОШИБКА. Неверный анализ паттерна. Полный сброс."
+        narrator "ОШИБКА ПОДТВЕРЖДЕНИЯ. Неверный шаг последовательности. Полный сброс."
         $ ch5_alpha_rounds, ch5_alpha_correct_pattern, ch5_alpha_final_options = ch5_generate_alpha_puzzle()
         $ ch5_alpha_current_round = 0
         jump ch5_corridor_alpha_puzzle_loop
