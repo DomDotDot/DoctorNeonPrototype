@@ -947,7 +947,7 @@ init 2 python:
                                 extra = " («{}»)".format(ach_obj.get_display_name())
                             except Exception:
                                 pass
-                    renpy.notify("[SANDBOX] {}: {}{}".format(label_prefix, target_id, extra))
+                    renpy.notify("SANDBOX • {}: {}{}".format(label_prefix, target_id, extra))
                     return None
                 return dev_minigames._orig_hooks[func_name](*args, **kwargs)
 
@@ -1022,14 +1022,14 @@ screen dev_minigame_sandbox_hud():
                 timer 0.25 action Function(renpy.restart_interaction) repeat True
 
             vbox:
-                align (0.99, 0.012)
+                align (0.01, 0.012)
                 spacing 6
 
                 # Компактная верхняя капсула управления
                 frame:
                     background Solid("#091326e6")
                     padding (12, 6)
-                    xalign 1.0
+                    xalign 0.0
 
                     hbox:
                         spacing 8
@@ -1084,7 +1084,7 @@ screen dev_minigame_sandbox_hud():
                         background Solid("#091326f2")
                         padding (14, 12)
                         xsize 430
-                        xalign 1.0
+                        xalign 0.0
 
                         vbox:
                             spacing 8
@@ -1316,7 +1316,7 @@ screen dev_minigame_launcher():
                                 ysize 42
                                 padding (12, 6)
                                 selected dev_minigames.safe_achievements
-                                tooltip "Блокировать запись ачивок в persistent во время теста и показывать [SANDBOX]-уведомления"
+                                tooltip "Блокировать запись ачивок в persistent во время теста и показывать SANDBOX-уведомления"
                                 action Function(dev_minigames.toggle_safe_achievements)
                                 text ("Ачивки: БЕЗОПАСНО" if dev_minigames.safe_achievements else "Ачивки: В PERSISTENT") style "twilight_chip_text" size 15
 
