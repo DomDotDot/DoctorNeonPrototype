@@ -244,9 +244,9 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **136 528** | `100%` |
+| **Total Words** | **136 525** | `100%` |
 | **Total Script Lines** | **6 174** | `100%` |
-| Narration / Description | 90 931 words / 3 259 lines | `66.6%` ███████░░░ |
+| Narration / Description | 90 928 words / 3 259 lines | `66.6%` ███████░░░ |
 | Spoken Dialogue (Characters) | 45 597 words / 2 915 lines | `33.4%` ███░░░░░░░ |
 | Unique Speakers | 104 | — |
 | Script Files (.rpy) | 160 | — |
@@ -260,13 +260,13 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 3: Escapism** | 18 | 368 | 7 796 | `33.9%` ███░░░░░ |
 | **Chapter 4.0: Ark Aground** | 6 | 323 | 7 655 | `49.2%` ████░░░░ |
 | **Chapter 4.5: From Exile to Constellation** | 23 | 1 213 | 32 557 | `36.5%` ███░░░░░ |
-| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 060 | 18 912 | `37.0%` ███░░░░░ |
+| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 060 | 18 909 | `37.0%` ███░░░░░ |
 | **Chapter 6: First row. Fifth seat.** | 7 | 349 | 7 750 | `30.6%` ██░░░░░░ |
 | **Chapter 7: Fog of War** | 6 | 310 | 6 682 | `32.6%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
 | **Flashbacks & Memory Fragments** | 13 | 338 | 9 964 | `24.5%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 174** | **136 528** | `33.4%` |
+| **TOTAL** | **160** | **6 174** | **136 525** | `33.4%` |
 
 ### Character Dialogue Distribution
 
