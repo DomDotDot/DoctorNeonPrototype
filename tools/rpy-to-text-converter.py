@@ -125,6 +125,7 @@ CHAPTERS_DB = {
         "chapters/chapter5/level-3/4.3.2.2-chief-office.rpy",
         "chapters/chapter5/level-3/4.3.3-medbay-right.rpy",
         "chapters/chapter5/level-3/4.3.4-medbay-forward.rpy",
+        "chapters/chapter5/level-3/4.3.4.1-morgue.rpy",
         "chapters/chapter5/level-3/4.4-robotics.rpy",
         "chapters/chapter5/level-3/4.5-hop-office.rpy",
         "chapters/chapter5/level-4/5.0-monorail.rpy",
