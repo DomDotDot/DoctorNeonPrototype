@@ -87,7 +87,7 @@ label chapter5_oganesson:
     show oganesson purple_dress smile with dissolve
 
     narrator """
-        Улыбка Оганессон стала шире. В фиолетовых глазах блеснуло неприкрытое торжество.
+        Улыбка Оганессон стала шире. В фиолетовых глазах мелькнуло тихое, холодное торжество.
     """
 
     oganesson """
