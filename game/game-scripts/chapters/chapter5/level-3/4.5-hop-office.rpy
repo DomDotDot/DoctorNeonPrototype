@@ -20,37 +20,49 @@ init python:
 
 label ch5_level3_coolant_receive:
     if not ch5_is_biomarker_quest_active():
-        neon "{=thoughts}Нет смысла ломать исправного автомата.{/thoughts}"
+        neon "{=thoughts}Просто так ломать старую железку смысла нет.{/thoughts}"
         return
 
-    neon "{=thoughts}В автоматонах точно есть жидкость, которую я видела у сломанного медробота. Синтезатор в Медбее требует охладитель для реакции. Эта жидкость идеально подойдёт... И чтобы её забрать, мне не нужен талон.{/thoughts}"
+    neon "{=thoughts}В его гидравлике та же зелёная охлаждающая жидкость, что вытекла из разбитого медробота в Травматологии. Без неё синтезатор в Медбее не запустится... Проверить, можно ли открутить трубку на его руке прямо через прорезь стойки.{/thoughts}"
     menu:
-        "Вырвать охлаждение у Автоматона":
-            scene black with Dissolve(0.125)
-            # TODO: missing audio: play sound "sfx/glass_shatter.opus"
-            narrator "Я резким движением пробила стекло своей силой и вцепилась в его руку. Стекло разлетелось на куски, будто это были лепестки, а я с силой дернула руку на себя."
+        "Попытаться дотянуться до трубки охладителя у Автоматона":
+            narrator "Я наклонилась к пыльной щели под перегородкой, потянувшись к резиновому шлангу на ржавом суставе манипулятора."
             scene ch05_cg46_v02 with dissolve
-            "Автоматон" "ВНИМАНИЕ. НАНЕСЕН УЩЕРБ ИМУЩЕСТВУ КОМПАНИИ. ПРОТОКОЛ ЗАЩИТЫ..."
-            # TODO: missing audio: play sound "sfx/hydraulic_release.opus"
+            "Автоматон" "ВНИМАНИЕ. НАРУШЕНИЕ ПЕРИМЕТРА ОКНА. ПРОТОКОЛ СОХРАННОСТИ ИМУЩЕСТВА..."
+            narrator """
+                Синяя линза резко налилась красным. Ржавая клешня дёрнулась быстрее, чем я успела отдёрнуть руку, и с металлическим лязгом сомкнулась у меня на рукаве, зажимая запястье о край стола.
+                
+                Приводы завыли, подтягивая меня к стеклу.
+            """
+            # TODO: missing audio: play sound "sfx/glass_shatter.opus"
             scene black with Dissolve(0.125)
-            narrator "Но я рванула со всей силы. Рука с треском оборвалась. Автоматон задергался, заискрил и медленно осел на стул, издав протяжный механический писк."
-            narrator "Я быстро подставила пустую колбу под льющуюся зеленую жидкость."
+            narrator """
+                Свободной рукой я вслепую нащупала тяжёлую металлическую ножку опрокинутого стула и с размаху ударила по мутному стеклу и корпусу — раз, второй, прямо в красную линзу.
+            """
+            # TODO: missing audio: play sound "sfx/hydraulic_release.opus"
+            narrator """
+                Треснувшее стекло осыпалось на папки. Внутри коробки что-то хрустнуло; я с усилием вывернула заклинивший локтевой сустав, выдирая перебитую трубку вместе с куском клешни, чтобы освободить рукав.
+                
+                Автоматон дёрнулся, сыпанул искрами и тяжело осел на старый офисный стул с тонким затихающим писком.
+                
+                Я торопливо подставила пустую пробирку под тёплую зелёную струю, заливающую пыльный стол.
+            """
             $ add_item(Item_Coolant)
             
             show ch05_cg47_v01 with { "master" : Dissolve(10.0) }
             with { "effect": dissolve }
 
             $ store.ch5_hop_coolant_received = True
-            neon "Извини, приятель. Очередь была слишком длинная."
+            narrator "Я закрыла крышку пробирки, вытерла ладонь о куртку и секунду молча смотрела на разбитую линзу и оборванные провода. Во рту остался неприятный сухой привкус."
+            neon "{=whisper}Прости... но другого выхода не было.{/whisper}"
         "Не трогать":
-            neon "{=thoughts}Пока не буду его ломать.{/thoughts}"
-            # fall through to ch5_hop_menu
+            neon "{=thoughts}Пока не буду лезть к нему.{/thoughts}"
 return
 
 label ch5_level3_hop_office:
     scene ch05_bg18_v01 with dissolve
     
-    narrator "Отдел Кадров. Просторное помещение с рядами пустых кресел для ожидания. В дальнем конце, за пуленепробиваемым стеклом, неподвижно сидела фигура."
+    narrator "Отдел Кадров. Просторный пыльный зал с рядами пустых кресел ожидания. В глубине, за мутной стеклянной перегородкой среди стопок бумажных папок, неподвижно сидел ржавый коробчатый силуэт."
     
     if not hasattr(store, 'ch5_hop_ticket'):
         $ store.ch5_hop_ticket = random.choice("ABCDEFGHIJKLMNOPQRSTUVWXYZ") + "-" + str(random.randint(10, 99))
@@ -61,8 +73,8 @@ label ch5_level3_hop_office:
         $ store.ch5_hop_coolant_received = False
 
     if ch5_hop_coolant_received:
-        narrator "За стеклом валялся искрящийся Автоматон с вырванными трубками. Больше он никого не обслужит."
-        jump ch5_level3_inner_hall_menu
+        narrator "За разбитой перегородкой на стуле застыл разбитый Автоматон в луже зелёного охладителя. Больше он никого не примет."
+        jump ch5_level3_main_hall_menu
 
     if store.ch5_hop_chip_received and not store.ch5_hop_coolant_received and getattr(store, 'ch5_coolant_idea_unlocked', False):
         narrator "Я снова подошла к окну Автоматона."
@@ -71,62 +83,65 @@ label ch5_level3_hop_office:
 label ch5_hop_menu:
     scene ch05_bg18_v01 with dissolve
     if not store.ch5_hop_coolant_received:
-        narrator "Над окном висело электронное табло. Текущий талон: [store.ch5_hop_current_ticket]."
+        narrator "Над окном тускло горело электронное табло. Текущий талон: [store.ch5_hop_current_ticket]."
 
     menu:
         "Подойти к окну Автоматона":
             if store.ch5_hop_coolant_received:
-                narrator "Он сломан."
+                narrator "Он окончательно сломан."
                 jump ch5_hop_menu
                 
-            narrator "За стеклом сидел сервисный Автоматон устаревшей модели. Его стеклянный глаз пусто смотрели сквозь меня."
+            narrator "За грязным стеклом сидел сервисный Автоматон старой модели. Его одинокий стеклянный глаз ровно и безучастно смотрел сквозь меня."
             scene ch05_cg46_v01 with dissolve
             if store.ch5_hop_chip_received and not store.ch5_hop_coolant_received:
                 if getattr(store, 'ch5_coolant_idea_unlocked', False):
                     call ch5_level3_coolant_receive from _call_ch5_level3_coolant_receive_1
                 else:
-                    "Автоматон" "Ваш запрос уже обработан. Следующий!"
+                    "Автоматон" "Ваш запрос закрыт. Следующий."
             elif store.ch5_hop_hacked:
-                "Автоматон" "Талон [store.ch5_hop_ticket]. Пройдите к окну. Тип обращения?"
-                neon "Запрос на повышение уровня доступа до чипа Администратора."
+                "Автоматон" "Талон [store.ch5_hop_ticket]. Пройдите к окну. Цель обращения?"
+                neon "Выдача Чипа Администратора. Повышение уровня допуска."
                 
                 if not getattr(store, 'ch5_hop_ticket_correct', True):
                     $ grant_achievement("bureaucracy")
                     $ track_failure("bureaucracy_fail")
                     scene ch05_cg46_v02 with dissolve
-                    "Автоматон" "Внимание. Ваш текущий запрос не совпадает с темой выданного талона. В обслуживании отказано. Пожалуйста, возьмите новый талон."
-                    neon "Серьёзно?! Ты же просто железка без эмоций!"
+                    "Автоматон" "Несоответствие кода обращения теме выданного талона. В обслуживании отказано. Возьмите новый талон."
+                    neon "Здесь же ни души нет... ты серьёзно?"
                     scene ch05_cg46_v01 with dissolve
-                    "Автоматон" "Порядок есть порядок. Следующий!"
-                    narrator "Мне придется делать всё это заново..."
+                    "Автоматон" "Регламент един для всех смен. Следующий."
+                    narrator "Придётся брать правильный талон и перепрошивать табло заново."
                     $ store.ch5_hop_ticket_taken = False
                     $ store.ch5_hop_hacked = False
                     $ store.ch5_hop_ticket = random.choice("ABCDEFGHIJKLMNOPQRSTUVWXYZ") + "-" + str(random.randint(10, 99))
                     $ store.ch5_hop_pin = generate_unique_pin()
                 else:
-                    "Автоматон" "Обработка запроса... Подождите."
+                    "Автоматон" "Обработка... Подождите."
                     # TODO: missing audio: play sound "sfx/printer_buzz.opus"
-                    narrator "Из щели под стеклом с тихим щелчком выскочил Чип Администратора с высшей сигнатурой."
+                    narrator "Из узкой прорези под стеклом с сухим щелчком выкатился тяжёлый Чип Администратора с маркировкой «Омега»."
                     $ add_item(Item_AdminChip)
                     $ store.ch5_hop_chip_received = True
-                    neon "{=thoughts}Отлично. Чип Администратора у меня. Теперь можно открыть кабинет главврача в Медбее!{/thoughts}"
+                    if getattr(store, 'ch5_medbay_entered', False):
+                        neon "{=thoughts}Чип Администратора у меня. Теперь откроются и закрытые двери Медбея, и терминал СИВИЛЛЫ.{/thoughts}"
+                    else:
+                        neon "{=thoughts}Чип Администратора с допуском «Омега» у меня. Теперь можно проверить закрытые терминалы и двери на этаже.{/thoughts}"
                     $ store.ch5_hop_hacked = False
                     $ store.ch5_hop_ticket_taken = False
                     
                     call ch5_level3_coolant_receive from _call_ch5_level3_coolant_receive_2
             else:
-                "Автоматон" "Пожалуйста, возьмите талон в терминале и ожидайте своей очереди."
-                neon "Но тут больше никого нет!"
-                "Автоматон" "Компания 'Гелиос' заботится о своих сотрудниках. Даже если сейчас никого нет, пожалуйста, следуйте процедурам."
+                "Автоматон" "Возьмите талон в терминале и ожидайте вызова."
+                neon "Зал пустой. Тут никого нет."
+                "Автоматон" "Корпорация «Гелиос» соблюдает порядок учёта. Отсутствие сотрудников не отменяет регламент."
                 "Автоматон" "Сейчас обслуживается талон: [store.ch5_hop_current_ticket]." 
             jump ch5_hop_menu
             
         "Взять талон в терминале" if not getattr(store, 'ch5_hop_ticket_taken', False):
             if store.ch5_hop_coolant_received:
-                narrator "Мне больше не нужны талоны."
+                narrator "Талоны мне больше не нужны."
                 jump ch5_hop_menu
 
-            narrator "Экран терминала выдал 5 вариантов темы запроса."
+            narrator "Потёртый экран терминала выдал пять строк стандартных корпоративных обращений."
             scene ch05_cg45_v01 with dissolve
             menu:
                 "Оформление отпуска":
@@ -141,9 +156,9 @@ label ch5_hop_menu:
                     $ store.ch5_hop_ticket_correct = False
                     
             # TODO: missing audio: play sound "sfx/ticket_print.opus"
-            narrator "Терминал с жужжанием выдал мне талон."
-            narrator "На нём было напечатано: '[store.ch5_hop_ticket]'."
-            neon "{=thoughts}Серьёзно? Если сейчас обслуживают другой талон, мне придётся ждать вечность!{/thoughts}"
+            narrator "Принтер коротко прожужжал и выплюнул тонкую бумажную ленту."
+            narrator "На талоне пропечаталось: «[store.ch5_hop_ticket]»."
+            neon "{=thoughts}Если на табло застрял чужой номер, ждать можно до конца света. Нужно перебить очередь прямо на контроллере табло.{/thoughts}"
             $ store.ch5_hop_ticket_taken = True
             jump ch5_hop_menu
             
@@ -152,19 +167,19 @@ label ch5_hop_menu:
             show ch05_bg20_v01 with { "master" : Fade(5.0, 2.5, 5.0) }
             with { "effect": Fade }
 
-            narrator "Я подошла к управляющему терминалу табло. Экран заблокирован 4-значным PIN-кодом."
-            neon "{=thoughts}Система диагностики откликается. Я могу попытаться подобрать код перехватом сигналов.{/thoughts}"
-            narrator "Правила дешифровки: 4 уникальные цифры. 'Бык' — цифра угадана и на своём месте. 'Корова' — цифра угадана, но не на своём месте."
+            narrator "Сервисный терминал управления табло. Доступ закрыт четырёхзначным PIN-кодом."
+            neon "{=thoughts}Старая диагностическая прошивка сама отдаёт отклик на совпадение разрядов. Можно подобрать вручную.{/thoughts}"
+            narrator "Правила подбора: 4 уникальные цифры. «Бык» — цифра угадана и стоит на своём месте. «Корова» — цифра есть в коде, но на другой позиции."
             $ store.ch5_hop_guess_count = 0
             
             label ch5_hop_minigame:
-                $ player_guess = renpy.input(_("Введите 4 уникальные цифры (или 'exit' для выхода):"), length=4, allow="0123456789").strip()
+                $ player_guess = renpy.input(_("Введите 4 уникальные цифры (или 'exit' / пусто для выхода):"), length=4, allow="0123456789exitEXIT").strip()
                 
-                if player_guess.lower() == 'exit':
+                if player_guess == "" or player_guess.lower() == 'exit':
                     jump ch5_hop_menu
                     
                 if len(player_guess) != 4 or not player_guess.isdigit() or len(set(player_guess)) != 4:
-                    narrator "Ошибка ввода. Требуется ровно 4 УНИКАЛЬНЫЕ цифры."
+                    narrator "Ошибка ввода. Требуется ровно 4 УНИКАЛЬНЫЕ цифры (или введите 'exit' для выхода)."
                     jump ch5_hop_minigame
                     
                 $ store.ch5_hop_guess_count += 1
@@ -177,16 +192,16 @@ label ch5_hop_menu:
                     if store.ch5_hop_guess_count <= 7:
                         $ grant_achievement("seven_seven_seven_bulls")
                     # TODO: missing audio: play sound "sfx/access_granted_chime.opus"
-                    narrator "Доступ разрешен. Режим администратора активирован."
-                    narrator "Я вручную ввела свой номер талона: [store.ch5_hop_ticket]."
+                    narrator "Код принят. Открыто сервисное меню табло."
+                    narrator "Я вручную вбила номер своего талона: [store.ch5_hop_ticket]."
                     # TODO: missing audio: play sound "sfx/ding_ding.opus"
                     $ store.ch5_hop_current_ticket = store.ch5_hop_ticket
                     $ store.ch5_hop_hacked = True
-                    narrator "Табло мигнуло и высветило мой номер. По всему залу раздался приятный женский голос: 'Талон [store.ch5_hop_ticket], пройдите к окну'."
+                    narrator "Табло щёлкнуло и перекинуло номер. Из старого динамика под потолком ровно прозвучало: «Талон [store.ch5_hop_ticket], пройдите к окну»."
                     jump ch5_hop_menu
                 else:
                     # TODO: missing audio: play sound "sfx/error_buzz.opus"
-                    narrator "Результат дешифровки: Быки: [b_count], Коровы: [c_count]."
+                    narrator "Отклик: Быки: [b_count], Коровы: [c_count]."
                     jump ch5_hop_minigame
                     
         "Отойти в коридор":
