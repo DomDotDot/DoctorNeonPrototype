@@ -31,8 +31,6 @@ label oganesson_school_flashback_1:
         Учителя тоже чуяли неладное. Раз в четверть нас с опекуншей вызывали на ковер к завучу.
         """
 
-        $ oganesson_display_name = "Опекунша"
-
         scene ch01_cg24_v01 with fade
 
         headteacher """

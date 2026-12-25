@@ -378,7 +378,7 @@ label chapter4_5_classroom_intro:
 
     akari sinister "Остаешься после уроков на дополнительные занятия. Мы должны исправить этот пробел, пока он не стал... необратимым."
 
-    $ mika_display_name = "Мика Китамура"
+    $ reveal_character_name("mika")
     mika "Д-да, сенсей... Эх..."
 
     narrator """

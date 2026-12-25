@@ -253,6 +253,14 @@ init -1 python:
     def seraphina_hypnosis_on_say_end():
         restore_hypnosis()
 
+    def _after_load_restore_hypnosis():
+        """Гарантирует сброс шейдера и lowpass-фильтра гипноза после загрузки сейва."""
+        restore_hypnosis()
+        restore_hypnosis_audio()
+
+    if _after_load_restore_hypnosis not in config.after_load_callbacks:
+        config.after_load_callbacks.append(_after_load_restore_hypnosis)
+
     # Контроллер обновления времени и прогресса глитча (ATL Updater)
     class SeraphinaHypnosisUpdater(object):
         def __call__(self, trans, st, at):

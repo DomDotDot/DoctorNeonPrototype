@@ -81,7 +81,7 @@ label chapter3_breather:
 
     narrator "Я осторожно поставила рамку обратно на стол и, сжав кулаки, вышла в гостиную."
 
-    $ argon_display_name = "Аргон"
+    $ reveal_character_name("argon")
 
     scene bg chapter_3_argon-apartment-old-lounge with fade
     show argon suit_determination with dissolve

@@ -169,6 +169,7 @@ screen history(return_screen=None):
                                                     xalign 1.0
                                                     text_align 1.0
                                                     outlines [ (1, "#060e1fcc", 0, 1) ]
+                                                    substitute False
                                             else:
                                                 text "—":
                                                     font UI_FONT_BODY

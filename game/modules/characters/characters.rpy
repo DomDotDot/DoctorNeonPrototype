@@ -83,23 +83,23 @@ define neon = Character(_('Неон'),
     cb_name="neon"
 )
 
-default argon_display_name = "???"
-define argon = Character("[argon_display_name!t]", 
-    kind=base, 
-    image="argon", 
-    color=c_argon, 
-    what_slow_cps_multiplier=0.65, 
-    cb_name="argon"
+define argon = Character("resolve_character_name('argon')",
+    kind=base,
+    image="argon",
+    color=c_argon,
+    what_slow_cps_multiplier=0.65,
+    cb_name="argon",
+    dynamic=True
 )
 
-default oganesson_display_name = "Опекунша"
-define oganesson = Character("[oganesson_display_name!t]",
+define oganesson = Character("resolve_character_name('oganesson')",
     kind=base,
     image="oganesson",
-    color=c_oganesson, 
+    color=c_oganesson,
     what_slow_cps_multiplier=0.75,
     ctc="ctc_oganesson",
-    cb_name="oganesson"
+    cb_name="oganesson",
+    dynamic=True
 )
 define oganesson_young = Character(_('Тетя-гостья'),
     kind=base,
@@ -254,8 +254,7 @@ define carol = Character(_('Кэрол'), kind=base, image="carol", color=c_stud
 
 define clara = Character(_('Клара'), kind=base, image="clara", color=c_student4, cb_name="clara")
 
-default mika_display_name = "Мика"
-define mika = Character(_("[mika_display_name!t]"), kind=base, image="mika", color=c_student3, cb_name="mika")
+define mika = Character("resolve_character_name('mika')", kind=base, image="mika", color=c_student3, cb_name="mika", dynamic=True)
 
 # --- Аномик ---
 define guts = Character(_('Гатс'), kind=base, image="guts", color=c_guts, what_slow_cps_multiplier=0.70, cb_name="guts")
@@ -302,57 +301,3 @@ init python:
         return args, kwargs
 
     config.say_arguments_callback = _dynamic_say_arguments_callback
-
-    def fix_chapter_names(chap_num):
-        global argon_display_name, oganesson_display_name, mika_display_name
-        
-        if chap_num >= 4:
-            argon_display_name = "Аргон"
-        else:
-            argon_display_name = "???"
-
-        if chap_num >= 4.6:
-            mika_display_name = "Мика Китамура"
-        else:
-            mika_display_name = "Мика"
-
-        if chap_num >= 6:
-            oganesson_display_name = "Оганессон"
-        else:
-            oganesson_display_name = "Опекунша"
-
-# Fix names on loading old saves
-label after_load:
-    python:
-        if getattr(store, "restore_hypnosis", None):
-            store.restore_hypnosis()
-        elif getattr(store, "restore_hypnosis_audio", None):
-            store.restore_hypnosis_audio()
-        ret_stack = renpy.get_return_stack()
-        if "_call_chapter_5_rpy" in ret_stack:
-            fix_chapter_names(5)
-            # Отключаем rollback в главе 5, если игрок еще не зашел в серверную
-            if not getattr(store, 'ch5_entered_server_room', False):
-                store._rollback = False
-            else:
-                store._rollback = True
-        elif "_call_chapter_4_5_rpy_act2" in ret_stack:
-            fix_chapter_names(4.6)
-            store._rollback = True
-        elif "_call_chapter_4_5_rpy_act1" in ret_stack:
-            fix_chapter_names(4.5)
-            store._rollback = True
-        elif "_call_chapter_4_rpy" in ret_stack:
-            fix_chapter_names(4)
-            store._rollback = True
-        elif "_call_chapter_3_rpy" in ret_stack:
-            fix_chapter_names(3)
-            # В главе 3 rollback всегда отключен во время квеста
-            store._rollback = False
-        elif "_call_chapter_2_rpy" in ret_stack:
-            fix_chapter_names(2)
-            store._rollback = True
-        elif "_call_chapter_1_rpy" in ret_stack:
-            fix_chapter_names(1)
-            store._rollback = True
-    return

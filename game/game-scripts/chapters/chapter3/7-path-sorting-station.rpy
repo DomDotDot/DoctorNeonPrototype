@@ -73,7 +73,7 @@ label ch3_path_to_station:
     ...Аргон. Зови меня Аргон.
     """
 
-    $ argon_display_name = "Аргон"
+    $ reveal_character_name("argon")
 
     argon "Думаешь, в твоем Гелиосе поверят в твою невиновность, даже если ты докажешь, что Маркус вор?"
 
