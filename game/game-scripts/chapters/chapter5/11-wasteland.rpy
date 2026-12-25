@@ -15,12 +15,9 @@ label chapter5_wasteland:
         Потом — звук ветра. Сухой, ровный, без птичьих голосов и далёкого гула машин. Я открыла глаза.
     """
 
-    scene bg earth_wasteland_night with Dissolve(3.0)
+    scene ch05_cg108_v02 at dizzy_sway169 with Dissolve(5.0)
     # CG или Фон: Ночная пустошь. Земля черная, выжженная, потрескавшаяся. Неба нет — над головой на высоте нескольких километров висит плотный, тяжелый слой Желтого Тумана, блокирующий звезды. Здесь, внизу, воздух чист, но абсолютно мертв. Ни травинки.
     
-    show neon operative_broken at center with dissolve
-    # Спрайт: Неон в разорванном комбинезоне, грязная, в крови. Взгляд тихий, потухший, отстранённый.
-
     narrator """
         Я лежала на спине, глядя вверх.
         
@@ -63,7 +60,7 @@ label chapter5_wasteland:
 
     neon "{=thoughts}Шаттл. Наверное, посадочный маяк капсулы всё ещё пищит.{/thoughts}"
 
-    scene bg earth_wasteland_night with flash
+    scene ch05_cg108_v01 with flash
     
     # Визуальный эффект: Ослепительно белый луч бьет сверху.
     show layer master:
@@ -88,7 +85,11 @@ label chapter5_wasteland:
         С глухим гидравлическим лязгом опустилась аппарель.
     """
 
-    scene cg_mercenaries_surround with dissolve
+    scene ch05_cg109_v01 at heat_haze with dissolve
+    # Визуальный эффект: Ослепительно белый луч бьет сверху.
+    show layer master:
+        matrixcolor BrightnessMatrix(0.8)
+        ease 2.0 matrixcolor BrightnessMatrix(0.0)
     # CG: Камера снизу (от лица Неон). Вокруг неё в кольцо встают тяжело бронированные наемники "Гелиоса". У них в руках штурмовые винтовки с лазерными целеуказателями, которые красными точками сходятся на груди Неон. На заднем плане слепит прожектор шаттла.
 
     # TODO: missing audio: play music "music/BGM/Tension_Drone_Dark.opus" fadein 2.0 loop volume 0.5

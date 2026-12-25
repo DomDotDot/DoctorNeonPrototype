@@ -125,11 +125,13 @@ label dream_sequence_japan_5:
 
     # play sound "sfx/sword_stab_flesh.opus"
     stop music
-    show ch05_cg104_v04 at blur_flicker
+    show ch05_cg104_v04
+    show layer master:
+        matrixcolor BrightnessMatrix(0.8)
+        ease 2.0 matrixcolor BrightnessMatrix(0.0)
     pause 0.0625
     scene ch05_cg104_v04 with dissolve
-    pause 2.5
-    scene black with { "master" : Dissolve(10.0) }
+    scene black with { "master" : Dissolve(0.125) }
     with { "effect": dissolve }
 
     narrator """
@@ -192,7 +194,8 @@ label dream_sequence_japan_5:
         Из дыма и огня, как демон, выходит она. 'Тетя'.
     """
     
-    scene ch05_cg107_v01 with Dissolve(0.25)
+    scene ch05_cg107_v01 with { "master" : Dissolve(10.0) }
+    with { "effect": dissolve }
     narrator """
         И когда она 'нашла' меня в дыму, когда она подняла меня на руки... я не сопротивлялась.
         

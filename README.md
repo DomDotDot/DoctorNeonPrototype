@@ -18,7 +18,7 @@
 <!-- BADGES -->
 <!-- STATS_BADGES:START -->
 ![Words](https://img.shields.io/badge/Words-138.5k-blue?style=flat-square&logo=gitbook&logoColor=white)
-![Lines](https://img.shields.io/badge/Lines-6%20223-4c1?style=flat-square)
+![Lines](https://img.shields.io/badge/Lines-6%20224-4c1?style=flat-square)
 ![Chapters](https://img.shields.io/badge/Chapters-11%20-8a2be2?style=flat-square)
 ![Dialogue](https://img.shields.io/badge/Dialogue-33%25-informational?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -244,10 +244,10 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **138 488** | `100%` |
-| **Total Script Lines** | **6 223** | `100%` |
-| Narration / Description | 92 550 words / 3 287 lines | `66.8%` ███████░░░ |
-| Spoken Dialogue (Characters) | 45 938 words / 2 936 lines | `33.2%` ███░░░░░░░ |
+| **Total Words** | **138 471** | `100%` |
+| **Total Script Lines** | **6 224** | `100%` |
+| Narration / Description | 92 533 words / 3 287 lines | `66.8%` ███████░░░ |
+| Spoken Dialogue (Characters) | 45 938 words / 2 937 lines | `33.2%` ███░░░░░░░ |
 | Unique Speakers | 105 | — |
 | Script Files (.rpy) | 160 | — |
 
@@ -260,13 +260,13 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 3: Escapism** | 18 | 368 | 7 796 | `33.9%` ███░░░░░ |
 | **Chapter 4.0: Ark Aground** | 6 | 323 | 7 655 | `49.2%` ████░░░░ |
 | **Chapter 4.5: From Exile to Constellation** | 23 | 1 213 | 32 557 | `36.5%` ███░░░░░ |
-| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 061 | 18 871 | `36.9%` ███░░░░░ |
+| **Chapter 5: An Offer You Can’t Refuse** | 38 | 1 062 | 18 854 | `36.9%` ███░░░░░ |
 | **Chapter 6: First row. Fifth seat.** | 7 | 349 | 7 750 | `30.6%` ██░░░░░░ |
 | **Chapter 7: Fog of War** | 6 | 310 | 6 675 | `32.5%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
 | **Flashbacks & Memory Fragments** | 13 | 386 | 11 972 | `23.6%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 223** | **138 488** | `33.2%` |
+| **TOTAL** | **160** | **6 224** | **138 471** | `33.2%` |
 
 ### Character Dialogue Distribution
 
@@ -275,7 +275,7 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Neon** | 1 244 | 16 392 | `35.7%` ███░░░░░ |
 | **Argon** | 192 | 3 926 | `8.5%` █░░░░░░░ |
 | **Seraphina** | 175 | 3 576 | `7.8%` █░░░░░░░ |
-| **Oganesson (Guardian)** | 137 | 2 343 | `5.1%` ░░░░░░░░ |
+| **Oganesson (Guardian)** | 138 | 2 343 | `5.1%` ░░░░░░░░ |
 | **Lily** | 141 | 2 122 | `4.6%` ░░░░░░░░ |
 | **Meryl Kendrick** | 74 | 1 705 | `3.7%` ░░░░░░░░ |
 | **Celeste** | 112 | 1 680 | `3.7%` ░░░░░░░░ |

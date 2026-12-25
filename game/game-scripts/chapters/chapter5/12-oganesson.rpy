@@ -2,19 +2,18 @@ label chapter5_oganesson:
 
     # --- АКТ 4: ЯВЛЕНИЕ ОГАНЕССОН (Пространственная хирургия) ---
 
-    scene white with flash
+    scene white with Dissolve(0.0625)
+    scene ch05_cg109_v02 with Dissolve(0.0625)
+    scene black with Dissolve(0.0625)
+    # CG: Сцена застыла. Наемники стоят в позах для стрельбы. Пули висят в воздухе, окруженные легким фиолетовым искажением пространства (как стекло). У наемников... нет голов. Головы отделены от тел ровным срезом и висят в воздухе чуть выше шей. Крови нет.
     # play sound "sfx/gunshot_burst_muffled.opus"
+    # TODO: missing audio: play music "music/BGM/Oganesson_Theme_Dark_Majesty.opus" fadein 2.0 loop volume 0.7
     
     narrator """
         Вспышки выстрелов полоснули по глазам.
         
         Удара не последовало. Вместо грохота десяти стволов над степью зависла плотная тишина.
     """
-
-    scene cg_oganesson_arrival_time_stop with fade
-    # CG: Сцена застыла. Наемники стоят в позах для стрельбы. Пули висят в воздухе, окруженные легким фиолетовым искажением пространства (как стекло). У наемников... нет голов. Головы отделены от тел ровным срезом и висят в воздухе чуть выше шей. Крови нет.
-
-    # TODO: missing audio: play music "music/BGM/Oganesson_Theme_Dark_Majesty.opus" fadein 2.0 loop volume 0.7
 
     narrator """
         В сантиметрах от моего лица висели пули.
@@ -34,16 +33,14 @@ label chapter5_oganesson:
 
     narrator """
         Из темноты за границей светового пятна донёсся ровный стук каблуков по мёрзлой земле.
+
+        Она вышла на свет.
     """
 
-    show oganesson purple_dress smirk at center with dissolve
+    show ch05_cg110_v01 at gpu_parallax with dissolve
 
     narrator """
-        Она вышла на свет.
-        
         Длинное фиолетовое кожаное пальто с тонкой вышивкой змей по лацканам. Подол не касался пыльной земли.
-        
-        Левая рука лежала на рукояти катаны. Клинок остался в ножнах — лишь гарда была чуть сдвинута большим пальцем.
     """
 
     narrator """
@@ -52,7 +49,7 @@ label chapter5_oganesson:
 
     neon "Оганессон."
 
-    $ oganesson_display_name = "Оганессон"
+    $ reveal_character_name("oganesson")
 
     oganesson "Моя бедная девочка. Посмотри, во что они тебя превратили."
 
@@ -84,7 +81,7 @@ label chapter5_oganesson:
 
     neon "Нормально. Дышать легче, если не делать глубоких вдохов."
 
-    show oganesson purple_dress smile with dissolve
+    show ch05_cg111_v02 with dissolve
 
     narrator """
         Улыбка Оганессон стала шире. В фиолетовых глазах мелькнуло тихое, холодное торжество.
@@ -106,13 +103,12 @@ label chapter5_oganesson:
 
     oganesson "А этот мусор нам больше не нужен."
 
+    scene black with vpunch
     # play sound "sfx/spatial_severance_bass.opus"
-    scene bg earth_wasteland_night with vpunch
     
     narrator """
         Она чуть повела пальцами. Пространственные грани исчезли.
     """
-
     # play sound "sfx/body_drop_multiple.opus"
 
     narrator """
@@ -122,6 +118,8 @@ label chapter5_oganesson:
         
         Оганессон даже не посмотрела вниз. Она протянула мне руку.
     """
+
+    scene ch05_cg111_v01 with dissolve
 
     oganesson """
         Пойдём домой, Неон.
@@ -161,13 +159,18 @@ label chapter5_oganesson:
         Пространство скрутило в тугую фиолетовую воронку; желудок неприятно подкатило к горлу от резкого перепада давления.
     """
 
-    scene black with Dissolve(3.0)
+    show ch05_cg111_v02 with dissolve
+
+    oganesson "..."
+
+    show ch05_cg111_v03 with dissolve
     stop music fadeout 5.0
     stop ambient fadeout 3.0
 
     oganesson "...Для тебя это предложение, от которого ты не могла отказаться."
 
-    pause 3.0
+    pause 1.0
+    scene black with Dissolve(5.0)
 
     # КОНЕЦ ГЛАВЫ 5
 return
