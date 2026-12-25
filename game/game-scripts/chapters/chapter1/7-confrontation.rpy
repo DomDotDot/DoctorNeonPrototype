@@ -234,7 +234,7 @@ label chapter1_confrontation_path:
         narrator "Маленькие белые корпуса с сухим стуком ударились о плиты пола. Маркус, не сводя с меня глумливых глаз, поставил тяжелый кожаный каблук прямо на пластик и с наслаждением провернул ногу."
 
         stop music
-        play sound "sfx/sfx_metal-hit.opus" fadein 0.125 volume 1.5 # Звон в ушах вместо музыки
+        #play sound "sfx/sfx_metal-hit.opus" fadein 0.125 volume 1.5 # Звон в ушах вместо музыки
         scene black with vpunch
         play music "music/BGM/Vacuum.opus" fadein 10.0 volume 0.75
 

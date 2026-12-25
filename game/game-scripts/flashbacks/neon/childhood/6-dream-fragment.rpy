@@ -17,7 +17,7 @@ label dream_sequence_japan_6:
 
     # Плавный переход в яркий солнечный день. Контраст с мраком космоса и предыдущих снов.
     scene ch05_cg75_v01 with Fade(2.0, 2.0, 2.0)
-    play music "music/BGM/SunnyDay.opus" fadein 5.0 volume 0.5
+    play music "music/BGM/Serenity.mp3" fadein 5.0 volume 0.5
 
     neon "{=thoughts}Солнце... какое яркое. Утро того самого дня.{/thoughts}"
 
@@ -242,7 +242,7 @@ label dream_sequence_japan_6:
         Улица оказалась чужой.
     """
 
-    stop music fadeout 3.0
+    stop music fadeout 10.0
 
     narrator """
         Ни мамы, ни Тёти там не было. Только длинный узкий проход, утыканный фонарями, который тут же расходился на две шумные аллеи.
@@ -390,7 +390,7 @@ label dream_sequence_japan_6:
     """
 
     scene ch05_cg87_v01 with fade
-    play music "music/BGM/TenderHearts.opus" fadein 5.0
+    play music "music/BGM/DroppedHydrangeaOff.opus" fadein 5.0
     # Сцена 5: Вечерний ужин и спор взрослых
 
     narrator """

@@ -22,7 +22,8 @@ label dream_sequence_japan_5:
         Я тихонько выползла в коридор и выглянула в сад.
     """
 
-    scene ch05_cg103_v01 with hpunch 
+    scene ch05_cg103_v01 with hpunch
+    play music "music/BGM/HiddenTale.opus" noloop fadein 5.0
 
     akane "А-а-ах!!!"
 

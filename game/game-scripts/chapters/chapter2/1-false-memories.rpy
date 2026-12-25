@@ -1,7 +1,6 @@
 ﻿label chapter2_act1_false_memories:
 
         scene white with flash
-        play sound "sfx/sfx_metal-hit.opus" volume 1.5
         pause 0.25
         play sound "sfx/ear-ringing.opus" fadein 0.0 volume 0.2
 

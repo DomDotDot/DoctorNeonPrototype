@@ -39,7 +39,6 @@
         """
 
         scene black with Dissolve(1.0)
-        play sound "sfx/sfx_metal-hit.opus" volume 2.0
         # play sound "sfx/heavy_metal_door_slam_echo.opus"
 
         narrator """

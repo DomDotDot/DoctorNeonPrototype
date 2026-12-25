@@ -174,6 +174,7 @@
     scene ch05_cg98_v01 with { "master" : Dissolve(10.0) }
     with { "effect": dissolve } 
     $ renpy.music.set_audio_filter("ambient", None, replace=True)
+    stop music fadeout 0.1
     stop ambient fadeout 0.1
     # play sound "sfx/vacuum_silence.opus"
 
@@ -205,7 +206,7 @@
     # CG: Вид изнутри капсулы через толстое стекло иллюминатора. Аргон лежит под балкой. Вокруг него ревет пламя, рушатся конструкции. Но он не смотрит на огонь. Он смотрит прямо на Неон. Он улыбается светлой, усталой улыбкой.
 
     stop music fadeout 3.0
-    # TODO: missing audio: play music "music/BGM/Goodbye_Father.opus" fadein 2.0 volume 0.7
+    play music "music/BGM/Impatient.opus" fadein 5.0
 
     narrator """
         Я била окровавленными кулаками в толстое стекло, срывая голос в беззвучном крике.

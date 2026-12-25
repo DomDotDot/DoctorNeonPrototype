@@ -76,7 +76,10 @@ label chapter5_rescue:
         Прогоревшая стальная балка перекрытия не выдержала.
         
         С оглушительным скрежетом она обрушилась с потолка.
-        
+    """
+
+    play music "music/BGM/Detachment.opus" fadeout 2.0
+    narrator"""    
         Прямо на него.
     """
 

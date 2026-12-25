@@ -7,7 +7,7 @@ label chapter5_oganesson:
     scene black with Dissolve(0.0625)
     # CG: Сцена застыла. Наемники стоят в позах для стрельбы. Пули висят в воздухе, окруженные легким фиолетовым искажением пространства (как стекло). У наемников... нет голов. Головы отделены от тел ровным срезом и висят в воздухе чуть выше шей. Крови нет.
     # play sound "sfx/gunshot_burst_muffled.opus"
-    # TODO: missing audio: play music "music/BGM/Oganesson_Theme_Dark_Majesty.opus" fadein 2.0 loop volume 0.7
+    play music "music/ambient/Linger.mp3" fadein 2.0 loop volume 1.0
     
     narrator """
         Вспышки выстрелов полоснули по глазам.

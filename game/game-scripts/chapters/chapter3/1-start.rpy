@@ -52,8 +52,6 @@ label chapter3_part1_start:
 
     scene black with fade
     play ambient "ambient/wind-howly-ear.opus" fadein 4.0 volume 0.2
-    play sound "sfx/sfx_metal-hit.opus" volume 1.5
-
     narrator """
     Эхо захлопнувшегося шлюза еще долго вибрировало в черепе.
 

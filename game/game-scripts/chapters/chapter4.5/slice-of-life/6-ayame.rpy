@@ -114,7 +114,7 @@ label chapter4_5_ayame_rehab:
     """
 
     scene 16cg-1 with dissolve
-    play music "music/BGM/QuietAir.opus" fadein 3.0 volume 0.45
+    play music "music/BGM/FirstSteps.opus" fadein 3.0 volume 0.45
 
     narrator """
         Рядом с кроватью с грохотом пошатывается стул.

@@ -83,7 +83,6 @@
 
         scene black with Dissolve(0.2)
         stop music fadeout 0.5
-        play sound "sfx/sfx_metal-hit.opus" volume 0.5
         scene bg chapter_2_desperate_measures-hangar with Dissolve(1.5)
         play ambient "ambient/wind-howly-ear.opus" fadein 5.0 volume 0.3
 
