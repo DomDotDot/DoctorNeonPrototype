@@ -16,6 +16,8 @@
 
     neon "АРГОН!!!"
 
+    scene black with Dissolve(0.125)
+
     narrator """
         Я бросилась к нему, не замечая огня, лижущего ботинки.
         
@@ -25,6 +27,8 @@
         
         Балка не сдвинулась ни на миллиметр. Она весила тонны.
     """
+
+    scene ch05_cg97_v01 with dissolve
 
     narrator "Голос сорвался в хрип."
 
@@ -78,6 +82,8 @@
 
     argon "ДОЧЬ!"
 
+    scene ch05_cg97_v02 with Dissolve(0.125)
+
     narrator """
         Я вздрогнула. Слово ударило наотмашь — без привычной сухой усмешки, без хриплой иронии.
         
@@ -98,6 +104,7 @@
         И пол под коленями мягко поплыл в сторону.
     """
 
+    scene ch05_cg97_v03 with Dissolve(1)
     $ renpy.music.set_volume(0.3, delay=0.5, channel="ambient")
     $ renpy.music.set_audio_filter("ambient", [renpy.audio.filter.Lowpass(250)], replace=True)
 
@@ -110,6 +117,8 @@
         
         Она не ломала череп болью. Наоборот — чужие мысли текли ровно, ласково, до жути правильно:
     """
+
+    scene black with dissolve
 
     narrator """
         {=whisper}«Всё кончено... Ты сделала всё, что могла... Борьба бессмысленна... Оставь его... Отойди к двери... Так будет лучше для всех...»{/whisper}
@@ -162,6 +171,8 @@
     """
 
     scene black with Dissolve(0.125)
+    scene ch05_cg98_v01 with { "master" : Dissolve(10.0) }
+    with { "effect": dissolve } 
     $ renpy.music.set_audio_filter("ambient", None, replace=True)
     stop ambient fadeout 0.1
     # play sound "sfx/vacuum_silence.opus"
@@ -190,7 +201,7 @@
 
     # --- СЦЕНА 3: ПРОЩАНИЕ ЧЕРЕЗ СТЕКЛО ---
 
-    scene cg_argon_sacrifice_window with dissolve
+    scene ch05_cg99_v01 with dissolve
     # CG: Вид изнутри капсулы через толстое стекло иллюминатора. Аргон лежит под балкой. Вокруг него ревет пламя, рушатся конструкции. Но он не смотрит на огонь. Он смотрит прямо на Неон. Он улыбается светлой, усталой улыбкой.
 
     stop music fadeout 3.0
@@ -213,12 +224,18 @@
     neon "{=whisper}Живи...{/whisper}"
 
     # play sound "sfx/pod_launch_thrusters.opus" with vpunch
+
+    scene ch05_cg99_v02 with vpunch
+    pause 0.0625
+    stop music fadeout 0.125
+    scene black with Dissolve(0.0625)
     
     narrator "Пиропатроны сработали. Капсулу с чудовищным рывком отстрелило от станции."
 
     # --- СЦЕНА 4: ВЗРЫВ И ПАДЕНИЕ ---
 
-    scene bg space_orbit_distant_explosion with dissolve
+
+    # scene bg space_orbit_distant_explosion with dissolve
     # CG: Капсула летит прочь. На заднем плане огромная станция Орбиталь разрывается изнутри ослепительной белой вспышкой ядерного взрыва.
 
     narrator """
@@ -229,14 +246,15 @@
         Вспышка забрала всё: доки, лаборатории, мостик... и шлюз, где остался Аргон.
     """
 
-    scene black with fade
-    stop music fadeout 5.0
     
     narrator """
         Капсула летела в глухой темноте. Одна.
         
         Слёзы стекали по щекам, смешиваясь с сажей и кровью из разбитой губы; я даже не пыталась их вытирать.
     """
+
+    scene ch05_cg101_v01 with { "master" : Dissolve(30.0) }
+    with { "effect": dissolve } 
 
     neon """
         {=thoughts}Его апатия в Аномике была его защитой. Пока он никого не любил, он был жив.{/thoughts}
@@ -264,9 +282,9 @@
     
     narrator "УДАР."
     
-    scene bg space_pod_interior_red_alarm with vpunch
     # Фон: Внутренности капсулы. Загорается красное аварийное освещение.
 
+    # Визуальный эффект: жесткая тряска, имитация входа в плотные слои
     narrator """
         В вакууме нет ударной волны, но есть осколки.
         
@@ -288,13 +306,6 @@
     """
 
     # TODO: missing audio: play ambient "ambient/reentry_atmosphere_roar.opus" fadein 2.0 loop volume 0.8
-
-    # Визуальный эффект: жесткая тряска, имитация входа в плотные слои
-    show layer master:
-        ease 0.05 xoffset 10 yoffset 10
-        ease 0.05 xoffset -10 yoffset -10
-        ease 0.05 xoffset 0 yoffset 0
-        repeat
 
     narrator """
         За стеклом загудело оранжевое пламя.
@@ -331,13 +342,9 @@
     # TODO: missing audio: play music "music/BGM/Comatose.mp3" fadein 4.0 volume 0.5
 
     # play sound "sfx/memory_erase_glitch_heavy.opus"
-    scene white with flash
+    scene black with flash
     stop sound
     
-    # Сброс эффектов
-    show layer master:
-        matrixcolor IdentityMatrix()
-
     narrator """
         Рёв, боль и слёзы мгновенно оборвались, сменившись глухим, ровным гулом.
         
