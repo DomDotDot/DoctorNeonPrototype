@@ -244,10 +244,10 @@ To package a standalone release for players (Windows, Linux, macOS):
 
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
-| **Total Words** | **138 501** | `100%` |
-| **Total Script Lines** | **6 219** | `100%` |
-| Narration / Description | 92 550 words / 3 283 lines | `66.8%` ███████░░░ |
-| Spoken Dialogue (Characters) | 45 951 words / 2 936 lines | `33.2%` ███░░░░░░░ |
+| **Total Words** | **138 488** | `100%` |
+| **Total Script Lines** | **6 223** | `100%` |
+| Narration / Description | 92 550 words / 3 287 lines | `66.8%` ███████░░░ |
+| Spoken Dialogue (Characters) | 45 938 words / 2 936 lines | `33.2%` ███░░░░░░░ |
 | Unique Speakers | 105 | — |
 | Script Files (.rpy) | 160 | — |
 
@@ -265,8 +265,8 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 7: Fog of War** | 6 | 310 | 6 675 | `32.5%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
-| **Flashbacks & Memory Fragments** | 13 | 383 | 11 972 | `23.6%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 219** | **138 501** | `33.2%` |
+| **Flashbacks & Memory Fragments** | 13 | 386 | 11 972 | `23.6%` ██░░░░░░ |
+| **TOTAL** | **160** | **6 223** | **138 488** | `33.2%` |
 
 ### Character Dialogue Distribution
 
