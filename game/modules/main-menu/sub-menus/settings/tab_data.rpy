@@ -454,3 +454,78 @@ screen settings_tab_data():
                                 style "twilight_chip_btn"
                                 action Show("dev_minigame_launcher")
                                 text _("Открыть лаунчер") style "twilight_chip_text"
+
+                frame:
+                    style "twilight_card"
+                    vbox:
+                        spacing 12
+                        xfill True
+
+                        vbox:
+                            spacing 3
+                            text _("Тест системных окон (Developer)") style "danger_title_text"
+                            text _("Быстрый предпросмотр переработанных системных окон Ren'Py и HUD-оверлеев в стиле «Сумеречная гортензия».") style "danger_desc_text"
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Preference("renderer menu")
+                                text _("Выбор графики (Shift+G)") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Function(_sys_open_gamepad_hub)
+                                text _("Хаб геймпада") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Preference("accessibility menu")
+                                text _("Спецвозможности (Shift+A)") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action _console.enter
+                                text _("Консоль (Shift+O)") style "twilight_chip_text" size 17
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Show("_developer")
+                                text _("Меню разработчика") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action ToggleScreen("_performance")
+                                text _("FPS HUD (Shift+P)") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Show("_performance_warning", problem="sw", allow_continue=True, url="https://renpy.org/doc/html/problems.html", preview_mode=True)
+                                text _("Превью GPU-предупр.") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Show("_exception", preview_mode=True)
+                                text _("Превью _exception") style "twilight_chip_text" size 17
