@@ -455,13 +455,13 @@ translate english_us strings:
 
     # game/modules/achievements/achievements-setup.rpy:237
     old "Струна для Подснежников"
-    new ""
+    new "Gigli Wire for the Spring Thaw"
 
     # game/modules/achievements/achievements-setup.rpy:237
     old "Изучите логи Главврача об изоляции хирургии и расспросите СИВИЛЛУ на Нексусе о её ссылке."
-    new ""
+    new "Examine the Chief Medical Officer's logs on isolating the surgical wing and ask SIBYL on Nexus about her exile."
 
     # game/modules/achievements/achievements-setup.rpy:237
-    old "Скрытое достижение. Пока снизу, в пелене, звучали крики, но отрезан лишь был голос по ту сторону кабеля, который вслепую тянулся обратно к жизни."
-    new ""
+    old "Скрытое достижение. Пока снизу, в пелене, звучали крики, отрезан был лишь голос по ту сторону кабеля, который вслепую тянулся обратно к жизни."
+    new "Hidden achievement. While screams echoed below beneath the shroud, the only thing severed was the voice at the other end of the wire — reaching blindly back toward life."
 
