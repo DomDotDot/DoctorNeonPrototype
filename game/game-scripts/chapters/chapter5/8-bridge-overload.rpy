@@ -68,6 +68,7 @@ label chapter5_bridge_overload:
 
     # play sound "sfx/station_alarm_critical.opus" loop
     scene ch05_cg65_v02 with flash
+    play music "music/BGM/ExecutionTime.mp3" fadein 5.0
 
     fcs """
         ВНИМАНИЕ. КРИТИЧЕСКИЙ ПЕРЕГРЕВ АКТИВНОЙ ЗОНЫ.
@@ -152,6 +153,8 @@ label chapter5_bridge_overload:
 
     neon "Аргон! Ложись!"
 
+    stop music fadeout 0.25
+
     # --- СЦЕНА 3: ВЗРЫВ И РАЗГЕРМЕТИЗАЦИЯ ---
 
     # play sound "sfx/explosion_huge_near.opus" with hpunch
@@ -230,6 +233,7 @@ label chapter5_bridge_overload:
     stop ambient
     stop music
     
+    play music "music/BGM/Stargazer.mp3" fadein 2.5
     # Звук: Только биение сердца. Медленное. Глухое.
     # TODO: missing audio: play sound "sfx/heartbeat_slow.opus" loop volume 0.8
 
@@ -281,7 +285,7 @@ label chapter5_bridge_overload:
     """
 
     scene black with Fade(3.0, 1.0, 3.0)
-    stop sound
+    stop sound fadeout 5.0
 
     pause 3.0
 return

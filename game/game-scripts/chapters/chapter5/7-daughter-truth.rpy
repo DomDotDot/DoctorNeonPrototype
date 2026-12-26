@@ -241,6 +241,7 @@ label chapter5_cargo_dead_end:
     """
 
     scene ch05_cg61_v01 with dissolve
+    play music "music/BGM/Caduceus.mp3" fadein 5.0
 
     argon "Твою мать..."
 

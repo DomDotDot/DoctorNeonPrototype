@@ -6,7 +6,7 @@ label chapter5_introduction:
     
     # Звук: Гул двигателей шаттла, низкочастотная вибрация, статические помехи в наушниках.
     # TODO: missing audio: play ambient "ambient/shuttle_flight_hum.opus" loop fadein 2.0
-    play music "music/BGM/LoneMission.mp3" volume 0.4
+    play music "music/BGM/SERN.opus" volume 0.4
 
     narrator """
         Четыре года.
