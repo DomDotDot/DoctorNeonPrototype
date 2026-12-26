@@ -77,3 +77,31 @@ translate english_us strings:
     # game/modules/achievements/achievements-screens.rpy:437
     old "ДОСТИЖЕНИЕ ПОЛУЧЕНО!"
     new "ACHIEVEMENT UNLOCKED!"
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/achievements/achievements-screens.rpy:116
+    old "Коллекция наград и скрытых открытий"
+    new "Collection of awards and hidden discoveries"
+
+    # game/modules/achievements/achievements-screens.rpy:191
+    old "В этой категории пока нет достижений."
+    new "No achievements in this category yet."
+
+    # game/modules/achievements/achievements-screens.rpy:309
+    old "Нажмите на карточку для подробностей  •  ESC — Назад"
+    new "Click a card for details  •  ESC — Back"
+
+    # game/modules/achievements/achievements-screens.rpy:396
+    old "Заблокировано"
+    new "Locked"
+
+    # game/modules/achievements/achievements-screens.rpy:403
+    old "Описание / Способ получения"
+    new "Description / Unlock Requirement"
+
+    # game/modules/achievements/achievements-screens.rpy:483
+    old "ДОСТИЖЕНИЕ ПОЛУЧЕНО"
+    new "ACHIEVEMENT UNLOCKED"
+

@@ -120,7 +120,7 @@ translate english_us strings:
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:49
     old "Первые шаги на новой неизведанной территории"
-    new ""
+    new "First steps into uncharted territory"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:59
     old "1. Начало пути"
@@ -128,7 +128,7 @@ translate english_us strings:
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:59
     old "Погружение в новые тайны и подготовка плана"
-    new ""
+    new "Diving into new mysteries and preparing a plan"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:59
     old "Квест"
@@ -140,7 +140,7 @@ translate english_us strings:
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:59
     old "Информация о задании"
-    new ""
+    new "Mission briefing"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:59
     old "3. Ограбление"
@@ -404,283 +404,283 @@ translate english_us strings:
     
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "1. Запределье"
-    new ""
+    new "1. The Outskirts"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Холод алого тумана и тьма желтого"
-    new ""
+    new "Cold of the crimson mist and darkness of the yellow"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "2. Шпиль"
-    new ""
+    new "2. The Spire"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Таинственная фигура на вершине города"
-    new ""
+    new "A mysterious figure atop the city"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "3. ТЦ 'Оазис'"
-    new ""
+    new "3. 'Oasis' Mall"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Примерка новой жизни"
-    new ""
+    new "Trying on a new life"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "4. Грация..."
-    new ""
+    new "4. Grace..."
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Встреча с той, кто искал"
-    new ""
+    new "Meeting the one who was searching"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "5. Хладнокровная Месть"
-    new ""
+    new "5. Cold-Blooded Revenge"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Блюдо, которое подают холодным"
-    new ""
+    new "A dish best served cold"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "6. Скрытые Георгини"
-    new ""
+    new "6. Hidden Dahlias"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:109
     old "Запах Формалина"
-    new ""
+    new "The Scent of Formalin"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:118
     old "1. Библиотека"
-    new ""
+    new "1. The Library"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:118
     old "Не суди книгу по обложке"
-    new ""
+    new "Don't judge a book by its cover"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:118
     old "3. Распад"
-    new ""
+    new "3. Decay"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:118
     old "Самый тяжелый элемент"
-    new ""
+    new "The heaviest element"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "1. Пробуждение"
-    new ""
+    new "1. Awakening"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Шум прибоя"
-    new ""
+    new "Sound of the surf"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "2. Самое обычное Утро"
-    new ""
+    new "2. The Most Ordinary Morning"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Мир, где нет угроз"
-    new ""
+    new "A world without threats"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "3. Раздевалка"
-    new ""
+    new "3. Locker Room"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Чрезмерная Опека"
-    new ""
+    new "Overprotection"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "4. Вышибалы"
-    new ""
+    new "4. Dodgeball"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Слишком эмоциональная игра"
-    new ""
+    new "A game far too emotional"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "5. Школьный медпункт"
-    new ""
+    new "5. School Infirmary"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Поцелуй"
-    new ""
+    new "A Kiss"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "6. Поиски на Острове"
-    new ""
+    new "6. Search on the Island"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Поиски того, кого уже нет"
-    new ""
+    new "Searching for someone who is no longer there"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "7. Пещера"
-    new ""
+    new "7. The Cave"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Обещание, которого не было"
-    new ""
+    new "A promise that never was"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "8. Письмо'"
-    new ""
+    new "8. The Letter"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Оповещение постфактум"
-    new ""
+    new "Notice after the fact"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "9. Несовместимые"
-    new ""
+    new "9. Incompatible"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Её не исправить"
-    new ""
+    new "She cannot be fixed"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "10. Утреннее происшествие"
-    new ""
+    new "10. Morning Incident"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Рациональнвя логика от того, от кого её не ожидали"
-    new ""
+    new "Rational logic from the one least expected"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "11. Приглашение"
-    new ""
+    new "11. Invitation"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Музыкальный Клуб"
-    new ""
+    new "Music Club"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "12. Новый Одноклассник"
-    new ""
+    new "12. New Classmate"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "...Аристократичность"
-    new ""
+    new "...Aristocracy"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "13. Музыкальный Клуб"
-    new ""
+    new "13. Music Club"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Собрались все музыкальные люди"
-    new ""
+    new "All the musical people gathered"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "14. Нет Ключей"
-    new ""
+    new "14. Missing Keys"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Кто же их взял?"
-    new ""
+    new "Who could have taken them?"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "15. Свидание"
-    new ""
+    new "15. The Date"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Свидание под соусом 'дружбы'"
-    new ""
+    new "A date under the guise of 'friendship'"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "16. Мученичество"
-    new ""
+    new "16. Martyrdom"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Культ мученика никогда не приводит к хорошим результатам"
-    new ""
+    new "A cult of martyrdom never leads to good results"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "17. Океан Пустоты"
-    new ""
+    new "17. Ocean of Emptiness"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Никого больше нет"
-    new ""
+    new "No one is left"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "18. Океан Воспоминаний"
-    new ""
+    new "18. Ocean of Memories"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Воспоминания, которые не хотят умирать"
-    new ""
+    new "Memories that refuse to die"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "19. Океан Бездны"
-    new ""
+    new "19. Ocean of the Abyss"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Если долго смотреть в бездну, то бездна начинает смотреть на тебя"
-    new ""
+    new "Gaze long into the abyss, and the abyss gazes back into you"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "20. Гелий"
-    new ""
+    new "20. Helium"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "Самый Легкий газ"
-    new ""
+    new "The lightest gas"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "21. Сон"
-    new ""
+    new "21. A Dream"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:124
     old "То, чего не было и было одновременно"
-    new ""
+    new "What never was, and yet was, all at once"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "1. Реквием"
-    new ""
+    new "1. Requiem"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Для мечты"
-    new ""
+    new "For a dream"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "2. Красный Туман"
-    new ""
+    new "2. Red Mist"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Усилитель и Трансляция Боли"
-    new ""
+    new "Amplifier and Broadcast of Pain"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "3. Дух прошлого"
-    new ""
+    new "3. Ghost of the Past"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Разум настоящего"
-    new ""
+    new "Mind of the present"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "4. Абсолютная Тишина"
-    new ""
+    new "4. Absolute Silence"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Никто из нас не монстр"
-    new ""
+    new "None of us is a monster"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "5. Звон"
-    new ""
+    new "5. The Bell"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Слышишь звонок? Пары закончились"
-    new ""
+    new "Hear the bell? Classes are over"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "6. Упокоение"
-    new ""
+    new "6. Repose"
 
     # game/modules/main-menu/sub-menus/menu_play.rpy:148
     old "Конец для Элементов, Начало для Человечества"
-    new ""
+    new "The End for the Elements, the Beginning for Humanity"
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -701,4 +701,20 @@ translate english_us strings:
     # game/modules/main-menu/sub-menus/menu_play.rpy:162
     old "Первая встреча"
     new "First Meeting"
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:293
+    old "Переход к открытым главам истории"
+    new "Jump to unlocked story chapters"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:404
+    old "ESC — Вернуться в главное меню"
+    new "ESC — Return to Main Menu"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:407
+    old "ESC — К списку глав"
+    new "ESC — Back to Chapters"
 

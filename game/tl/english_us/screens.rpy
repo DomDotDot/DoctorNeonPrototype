@@ -390,3 +390,19 @@ translate english_us strings:
     old "Да, в меню"
     new "Yes, to Confirm"
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/screens.rpy:660
+    old "Выход из игры"
+    new "Exit Game"
+
+    # game/screens.rpy:666
+    old "Подтверждение"
+    new "Confirmation"
+
+    # game/screens.rpy:684
+    old "Несохранённый игровой прогресс будет утерян."
+    new "Unsaved game progress will be lost."
+

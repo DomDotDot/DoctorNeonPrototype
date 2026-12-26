@@ -1,0 +1,36 @@
+﻿# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:18
+    old "Раскладка клавиатуры"
+    new "Keyboard Layout"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:95
+    old "Быстрые комбинации и горячие клавиши"
+    new "Quick Shortcuts & Hotkeys"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:107
+    old "Быстрое сохр. / загр."
+    new "Quick Save / Load"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:116
+    old "Полноэкранный режим"
+    new "Fullscreen Mode"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:125
+    old "Без случайного выбора"
+    new "Advance (No Choice)"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:134
+    old "Автопропуск / Ускорение"
+    new "Toggle / Hold Skip"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:150
+    old "Интерактивная схема мыши"
+    new "Interactive Mouse Diagram"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:151
+    old "Наведите на элементы мыши или плашки"
+    new "Hover over mouse buttons or labels"
+

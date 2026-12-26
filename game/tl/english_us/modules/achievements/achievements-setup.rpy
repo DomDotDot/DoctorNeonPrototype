@@ -449,3 +449,19 @@ translate english_us strings:
     # game/modules/achievements/achievements-setup.rpy:389
     old "Скрытое достижение. Любопытство сгубило не одного сотрудника Корпорации. Нажатие на запретные объекты никогда не приводит к добру."
     new "Hidden achievement. Curiosity doomed more than one the Corporation employee. Clicking on forbidden Abnormalities never leads to good."
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/achievements/achievements-setup.rpy:237
+    old "Струна для Подснежников"
+    new ""
+
+    # game/modules/achievements/achievements-setup.rpy:237
+    old "Изучите логи Главврача об изоляции хирургии и расспросите СИВИЛЛУ на Нексусе о её ссылке."
+    new ""
+
+    # game/modules/achievements/achievements-setup.rpy:237
+    old "Скрытое достижение. Пока снизу, в пелене, звучали крики, но отрезан лишь был голос по ту сторону кабеля, который вслепую тянулся обратно к жизни."
+    new ""
+

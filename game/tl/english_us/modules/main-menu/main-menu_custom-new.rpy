@@ -27,3 +27,11 @@ translate english_us strings:
     old "Менеджер модов"
     new "Mods Manager"
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/main-menu/main-menu_custom-new.rpy:297
+    old "Уведомления ({0} новых)"
+    new "Notifications ({0} new)"
+

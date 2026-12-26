@@ -201,3 +201,11 @@ translate english_us strings:
     old "СИВИЛЛА"
     new "SIBYL"
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/characters/characters.rpy:217
+    old "Аяме"
+    new "Ayame"
+

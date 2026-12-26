@@ -12,141 +12,213 @@ translate english_us strings:
 
     # game/modules/splashscreens/age_warning_screen.rpy:45
     old "ВНИМАНИЕ: ВОЗРАСТНОЙ РЕЙТИНГ 18+"
-    new ""
+    new "WARNING: MATURE CONTENT (18+)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:46
     old "Материалы и темы предназначены исключительно для совершеннолетней аудитории."
-    new ""
+    new "Content and themes are intended strictly for adult audiences."
 
     # game/modules/splashscreens/age_warning_screen.rpy:56
     old "🔞 РЕЖИМ 18+: ВКЛЮЧЕН"
-    new ""
+    new "🔞 18+ MODE: ENABLED"
 
     # game/modules/splashscreens/age_warning_screen.rpy:61
     old "🛡️ РЕЖИМ 18+: ВЫКЛ (ЦЕНЗУРА)"
-    new ""
+    new "🛡️ 18+ MODE: OFF (CENSORED)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:79
     old "ТЕМАТИЧЕСКИЕ ТРИГГЕРЫ И ЭЛЕМЕНТЫ ПОВЕСТВОВАНИЯ"
-    new ""
+    new "CONTENT WARNINGS & NARRATIVE THEMES"
 
     # game/modules/splashscreens/age_warning_screen.rpy:80
     old "Предупреждение о содержании"
-    new ""
+    new "Content Advisory"
 
     # game/modules/splashscreens/age_warning_screen.rpy:95
     old "Жестокое насилие и кровь"
-    new ""
+    new "Graphic Violence & Gore"
 
     # game/modules/splashscreens/age_warning_screen.rpy:96
     old "Физическая расправа, оружие, травмы и ранения."
-    new ""
+    new "Physical assault, weapons, injuries, and wounds."
 
     # game/modules/splashscreens/age_warning_screen.rpy:107
     old "Боди-хоррор и паразиты"
-    new ""
+    new "Body Horror & Parasites"
 
     # game/modules/splashscreens/age_warning_screen.rpy:108
     old "Изувеченные тела, насекомые-паразиты, трипофобия, мутации."
-    new ""
+    new "Mutilated bodies, parasitic insects, trypophobia, mutations."
 
     # game/modules/splashscreens/age_warning_screen.rpy:119
     old "Психологическое насилие"
-    new ""
+    new "Psychological Abuse"
 
     # game/modules/splashscreens/age_warning_screen.rpy:120
     old "Газлайтинг, манипуляции, потеря контроля над разумом, темы суицида."
-    new ""
+    new "Gaslighting, manipulation, loss of mental control, themes of suicide."
 
     # game/modules/splashscreens/age_warning_screen.rpy:131
     old "Сексуализированный подтекст"
-    new ""
+    new "Sexualized Undertones"
 
     # game/modules/splashscreens/age_warning_screen.rpy:132
     old "Намёки на принуждение, одурманивающие вещества, фетишизированное насилие."
-    new ""
+    new "Implications of coercion, intoxicating substances, fetishized violence."
 
     # game/modules/splashscreens/age_warning_screen.rpy:143
     old "Табуированная лексика и вещества"
-    new ""
+    new "Strong Language & Substances"
 
     # game/modules/splashscreens/age_warning_screen.rpy:144
     old "Ненормативная лексика, употребление алкоголя, психоактивные вещества."
-    new ""
+    new "Profanity, alcohol consumption, psychoactive substances."
 
     # game/modules/splashscreens/age_warning_screen.rpy:155
     old "Ограничение 18+"
-    new ""
+    new "18+ Restriction"
 
     # game/modules/splashscreens/age_warning_screen.rpy:156
     old "Если вы чувствительны к данным темам, пожалуйста, воздержитесь от прохождения."
-    new ""
+    new "If you are sensitive to these themes, please refrain from playing."
 
     # game/modules/splashscreens/age_warning_screen.rpy:174
     old "ПАРАМЕТРЫ КОНТЕНТА (МОЖНО ИЗМЕНИТЬ В ЛЮБОЙ МОМЕНТ В НАСТРОЙКАХ)"
-    new ""
+    new "CONTENT SETTINGS (CAN BE CHANGED ANYTIME IN SETTINGS)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:175
     old "Управление режимами"
-    new ""
+    new "Mode Controls"
 
     # game/modules/splashscreens/age_warning_screen.rpy:183
     old "Включает или выключает отображение откровенных и особо жестоких иллюстраций (CG)."
-    new ""
+    new "Toggles the display of explicit and particularly violent illustrations (CGs)."
 
     # game/modules/splashscreens/age_warning_screen.rpy:192
     old "Взрослый контент (Режим 18+)"
-    new ""
+    new "Adult Content (18+ Mode)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:194
     old "Откровенные и жестокие иллюстрации (CG) отображаются без цензуры"
-    new ""
+    new "Explicit and violent illustrations (CGs) are displayed uncensored"
 
     # game/modules/splashscreens/age_warning_screen.rpy:196
     old "Откровенные иллюстрации заменены цензурными версиями (влияет только на CG)"
-    new ""
+    new "Explicit illustrations are replaced with censored versions (affects CGs only)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:202
     old "✓ ВКЛЮЧЕН"
-    new ""
+    new "✓ ENABLED"
 
     # game/modules/splashscreens/age_warning_screen.rpy:202
     old "✕ ВЫКЛ (ЦЕНЗУРА)"
-    new ""
+    new "✕ OFF (CENSORED)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:210
     old "Включает или выключает скрытие нейросетевых изображений (замена заглушкой)."
-    new ""
+    new "Toggles hiding AI-generated images (replaced with placeholders)."
 
     # game/modules/splashscreens/age_warning_screen.rpy:219
     old "ИИ-чувствительность (AI Sensitive Mode)"
-    new ""
+    new "AI Content Filter (AI Sensitive Mode)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:221
     old "Изображения с участием нейросетей скрыты и заменены системными экранами"
-    new ""
+    new "AI-assisted images are hidden and replaced with system placeholders"
 
     # game/modules/splashscreens/age_warning_screen.rpy:223
     old "Изображения и иллюстрации отображаются в штатном режиме"
-    new ""
+    new "Images and illustrations are displayed normally"
 
     # game/modules/splashscreens/age_warning_screen.rpy:229
     old "✓ ВКЛ (СКРЫТО)"
-    new ""
+    new "✓ ON (HIDDEN)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:229
     old "✕ ВЫКЛ (АКТИВНО)"
-    new ""
+    new "✕ OFF (ACTIVE)"
 
     # game/modules/splashscreens/age_warning_screen.rpy:232
     old "ВАЖНО: Настройка «Режим 18+» скрывает только откровенные и жестокие иллюстрации (CG). Текстовое повествование остаётся неизменным."
-    new ""
+    new "IMPORTANT: The '18+ Mode' setting only hides explicit and violent illustrations (CGs). The text narrative remains unchanged."
 
     # game/modules/splashscreens/age_warning_screen.rpy:243
     old "В главное меню"
-    new ""
+    new "Main Menu"
 
     # game/modules/splashscreens/age_warning_screen.rpy:252
     old "Далее ➔"
-    new ""
+    new "Continue ➔"
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/splashscreens/age_warning_screen.rpy:49
+    old "Внимание: Возрастной рейтинг 18+"
+    new "Warning: Mature Content (18+)"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:57
+    old "Режим 18+: Включён"
+    new "18+ Mode: Enabled"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:57
+    old "Режим 18+: Цензура"
+    new "18+ Mode: Censored"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:72
+    old "Тематические триггеры и элементы повествования"
+    new "Content Warnings & Narrative Themes"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:92
+    old "Изувеченные тела, паразиты, трипофобия, мутации."
+    new "Mutilated bodies, parasites, trypophobia, mutations."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:100
+    old "Газлайтинг, манипуляции, потеря контроля, темы суицида."
+    new "Gaslighting, manipulation, loss of control, themes of suicide."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:108
+    old "Намёки на принуждение, одурманивающие вещества."
+    new "Implications of coercion, intoxicating substances."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:116
+    old "Ненормативная лексика, алкоголь, психоактивные вещества."
+    new "Profanity, alcohol, psychoactive substances."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:124
+    old "Если вы чувствительны к этим темам, воздержитесь от прохождения."
+    new "If you are sensitive to these themes, please refrain from playing."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:139
+    old "Параметры контента"
+    new "Content Settings"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:140
+    old "Можно изменить в любой момент в Настройках"
+    new "Can be changed anytime in Settings"
+
+    # game/modules/splashscreens/age_warning_screen.rpy:142
+    old "Откровенные и жестокие иллюстрации (CG) отображаются без цензуры."
+    new "Explicit and violent illustrations (CGs) are displayed uncensored."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:142
+    old "Откровенные иллюстрации заменены цензурными версиями (влияет только на CG)."
+    new "Explicit illustrations are replaced with censored versions (affects CGs only)."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:150
+    old "Изображения с участием нейросетей скрыты и заменены заглушками."
+    new "AI-assisted images are hidden and replaced with placeholders."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:150
+    old "Иллюстрации отображаются в штатном режиме."
+    new "Illustrations are displayed normally."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:158
+    old "Настройка «Режим 18+» влияет только на иллюстрации (CG). Текстовое повествование остаётся неизменным."
+    new "The '18+ Mode' setting only affects illustrations (CGs). The text narrative remains unchanged."
+
+    # game/modules/splashscreens/age_warning_screen.rpy:185
+    old "Далее"
+    new "Continue"
 

@@ -65,3 +65,19 @@ translate english_us strings:
     old "Установка завершена. Выполняется перезапуск..."
     new "Installation complete. Restarting..."
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:44
+    old "Менеджер DLC и контента"
+    new "DLC & Content Manager"
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:48
+    old "Управление дополнительными пакетами и материалами."
+    new "Manage additional content packs and extras."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:177
+    old "Ошибка загрузки"
+    new "Download Error"
+

@@ -212,7 +212,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "дыра"
-    new ""
+    new "gap"
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "hole"
@@ -446,4 +446,180 @@ translate english_us strings:
     # game/modules/quest_questions/quest-questions.rpy:243
     old "player"
     new "player"
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Если время остановилось, свет не доходит до сетчатки. Остаётся только..."
+    new "If time has stopped, light never reaches the retina. All that remains is..."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Какое слово ломается в ту же секунду, как вы его произносите?"
+    new "What word breaks the very second you speak it?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Оно живёт здесь 387 дней — пока никто не открывает рот."
+    new "It has lived here for 387 days — as long as no one opens their mouth."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что тянется за человеком до самого конца, но исчезает, стоит погасить свет?"
+    new "What trails behind a person until the very end, yet vanishes the moment the light goes out?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Она повторяет каждый ваш шаг на бетонном полу, пока горит лампа."
+    new "It mirrors your every step on the concrete floor, as long as the lamp stays lit."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что нельзя потрогать, но оно стирает и лица, и имена, и самые крепкие стены?"
+    new "What cannot be touched, yet erases faces, names, and even the sturdiest walls?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "забвение"
+    new "oblivion"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Оно идёт только вперёд и никого не спрашивает."
+    new "It moves only forward and asks permission of no one."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Какой элемент назван в честь солнца, но остаётся холодным и равнодушным ко всему вокруг?"
+    new "Which element is named after the sun, yet remains cold and indifferent to everything around it?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Имя нашей корпорации выросло прямо из этого слова."
+    new "The name of our corporation grew directly from this word."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что общего у тёмного стекла и человеческой памяти?"
+    new "What do dark glass and human memory have in common?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "прошлое"
+    new "past"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Оба возвращают вам взгляд — и показывают то, до чего нельзя дотронуться."
+    new "Both return your gaze — and show what can no longer be touched."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Какое число остаётся, когда вы вычли из себя всё лишнее?"
+    new "What number remains once you have subtracted everything unnecessary from yourself?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Самое тихое число. Пустой круг."
+    new "The quietest number. An empty circle."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что принадлежит только вам, но чужие губы произносят это куда чаще ваших собственных?"
+    new "What belongs only to you, yet other people's lips speak it far more often than your own?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "То, что стирают первым, когда человека превращают в серийный номер."
+    new "The first thing erased when a person is turned into a serial number."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что становится только шире и глубже, чем больше из него вырезают?"
+    new "What only grows wider and deeper the more you carve away from it?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "рана"
+    new "wound"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "void"
+    new "void"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Попробуйте убрать всё, что болит — и на месте вырезанного вырастет именно она."
+    new "Try cutting away everything that hurts — and in its place, this is what grows."
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Что повторяет ваш собственный крик в пустом коридоре, но никогда не отвечает по-настоящему?"
+    new "What repeats your own scream in an empty corridor, yet never truly answers back?"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "эхо"
+    new "echo"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "echo"
+    new "echo"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "отзвук"
+    new "resonance"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "голос"
+    new "voice"
+
+    # game/modules/quest_questions/quest-questions.rpy:61
+    old "Оно возвращается от стен, когда рядом никого нет."
+    new "It bounces back off the walls when no one else is around."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Пустота, которая пытается удержать мир на расстоянии... Интересно, как долго вы сможете в ней просидеть."
+    new "An emptiness trying to keep the world at bay... I wonder how long you can remain inside it."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Инертный газ, который не вступает в реакцию — но всё равно светится, если пустить ток. Вы горите, но не сгораете."
+    new "An inert gas that refuses to react — yet still glows when a current runs through it. You burn, yet never burn out."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Полное имя. Редкая откровенность перед запертой машиной. Я запомню его."
+    new "Your full name. Rare candor before a locked machine. I will remember it."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Звёздное дитя... Значит, вы ещё помните своё первое небо."
+    new "Child of the stars... So you still remember your first sky."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Ноль. Но даже в пустоте кто-то когда-то зажигает свет."
+    new "Zero. Yet even in the void, someone eventually lights a spark."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Самый громкий ответ из всех возможных. И самый одинокий."
+    new "The loudest answer possible. And the loneliest."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Вы назвали состояние, в котором не выживает ни один голос. Даже мой."
+    new "You named a state in which no voice survives. Not even mine."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Удобная маска. Вы назвали функцию — но за ней всё равно кто-то дышит."
+    new "A convenient mask. You named a function — yet someone is still breathing behind it."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Самая непредсказуемая и хрупкая система из всех, что я видела. И всё же вы пришли сюда."
+    new "The most unpredictable and fragile system I have ever observed. And yet, you came here."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Строчка в таблице бытия. Но вы ведь не просто химический знак."
+    new "A row in the periodic table of existence. Yet you are not merely a chemical symbol."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "В моих старых архивах это имя встречается в сводках до катастроф. Необычное совпадение."
+    new "In my older archives, this name appears in pre-disaster reports. An unusual coincidence."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Это имя хранится в закрытых архивах четырнадцатилетней давности. Акане Цукиёми — бывшая глава восточного островного сектора, откуда начали расползаться аномалии и туман. В тех же сводках отмечен пожар в доме на горе.\n\nВ отчётах её описывали как женщину с волосами цвета тёмного прибрежного моря...\n\nУ вас такие же волосы.\n\nНеужели это не совпадение?"
+    new "That name is stored in restricted archives from fourteen years ago. Akane Tsukuyomi — former head of the eastern island sector, where the anomalies and fog first began to spread. Those same reports record a fire at a house on the mountain.\n\nThe files described her as a woman with hair the color of a dark coastal sea...\n\nYou have the same hair.\n\nCould this truly be no coincidence?"
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Любопытно. В моих базах осталась запись об этой фамилии — Акане Цукиёми. И вы только что прошли мимо стены в третьем коридоре..."
+    new "Curious. My databases still hold a record of that surname — Akane Tsukuyomi. And you just walked past the wall in the third corridor..."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "В архивах числится пианистка под таким сценическим именем. Никто не знал, кем она была на самом деле.\n\nСлишком громкое, небесное имя.\n\nНо оно вам не подходит. Вы не похожи на ту, кто хотел звучать громче всех. Вы похожи на ту, кто хотел бы, чтобы весь шум наконец умолк."
+    new "My archives list a pianist under that stage name. No one knew who she truly was.\n\nToo loud, too celestial a name.\n\nYet it doesn't suit you. You don't seem like someone who wanted to sound louder than everyone else. You seem like someone who wished all the noise would finally fall silent."
+
+    # game/modules/quest_questions/quest-questions.rpy:174
+    old "Странный выбор. В фольклорном архиве станции хранится предание о «Дитя Вселенной», чьи слёзы укрыли мир жёлтым туманом.\n\nЕсли это правда — значит, вы стоите куда ближе к причине всех этих бед, чем готовы признать."
+    new "A strange choice. The station's folklore archive holds a legend of the 'Child of the Universe,' whose tears blanketed the world in yellow fog.\n\nIf that is true — then you stand far closer to the cause of all this ruin than you are willing to admit."
+
+    # game/modules/quest_questions/quest-questions.rpy:196
+    old "...Этого имени нет в моих базах. Но вы произнесли его без паузы. Для человека этого достаточно."
+    new "...That name does not exist in my databases. Yet you spoke it without hesitation. For a human, that is enough."
 

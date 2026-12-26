@@ -1282,3 +1282,71 @@ translate english_us strings:
     old "Sync Progress"
     new "Sync Progress"
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # renpy/common/00accessibility.rpy:143
+    old "Screen Reader"
+    new "Screen Reader"
+
+    # renpy/common/00accessibility.rpy:183
+    old "Self-Voicing Speed"
+    new "Self-Voicing Speed"
+
+    # renpy/common/00accessibility.rpy:205
+    old "Self-Voicing Voice"
+    new "Self-Voicing Voice"
+
+    # renpy/common/00accessibility.rpy:293
+    old "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars. Press R to reset self-voicing settings to their default values and enable self-voicing."
+    new "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars. Press R to reset self-voicing settings to their default values and enable self-voicing."
+
+    # renpy/common/00accessibility.rpy:335
+    old "Press R to reset all self-voicing settings to their default values, and enable self-voicing."
+    new "Press R to reset all self-voicing settings to their default values, and enable self-voicing."
+
+    # renpy/common/00accessibility.rpy:342
+    old "Self-voicing settings reset."
+    new "Self-voicing settings reset."
+
+    # renpy/common/00keymap.rpy:355
+    old " Copied screenshot to clipboard."
+    new " Copied screenshot to clipboard."
+
+    # renpy/common/00preferences.rpy:476
+    old "screenreader voicing"
+    new "screenreader voicing"
+
+    # renpy/common/00preferences.rpy:479
+    old "screenreader voicing enable"
+    new "screenreader voicing enable"
+
+    # renpy/common/00preferences.rpy:481
+    old "screenreader voicing disable"
+    new "screenreader voicing disable"
+
+    # renpy/common/00preferences.rpy:635
+    old "self voicing voice"
+    new "self voicing voice"
+
+    # renpy/common/00preferences.rpy:637
+    old "voice [text]"
+    new "voice [text]"
+
+    # renpy/common/00preferences.rpy:640
+    old "voice "
+    new "voice "
+
+    # renpy/common/00preferences.rpy:648
+    old "self voicing speed"
+    new "self voicing speed"
+
+    # renpy/common/00preferences.rpy:651
+    old "self-voicing speed"
+    new "self-voicing speed"
+
+    # renpy/common/00preferences.rpy:761
+    old "Screen reader voicing enabled. Press 'shift+V' to disable."
+    new "Screen reader voicing enabled. Press 'shift+V' to disable."
+

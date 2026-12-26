@@ -62,3 +62,19 @@ translate english_us strings:
     new "Open Launcher"
 
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/main-menu/navigation_custom.rpy:176
+    old "ESC — вернуться во флешбек"
+    new "ESC — return to flashback"
+
+    # game/modules/main-menu/navigation_custom.rpy:176
+    old "ESC — вернуться в игру"
+    new "ESC — return to game"
+
+    # game/modules/main-menu/navigation_custom.rpy:220
+    old "Завершить флешбек"
+    new "Exit Flashback"
+

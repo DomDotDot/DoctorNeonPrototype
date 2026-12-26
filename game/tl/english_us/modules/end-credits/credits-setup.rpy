@@ -33,3 +33,11 @@ translate english_us strings:
     # game/modules/end-credits/credits-setup.rpy
     old "Вдохновление"
     new "Inspiration"
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/end-credits/credits-setup.rpy:12
+    old "Вдохновение"
+    new "Inspiration"
+
