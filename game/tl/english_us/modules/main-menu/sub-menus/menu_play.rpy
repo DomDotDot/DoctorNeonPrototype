@@ -718,3 +718,35 @@ translate english_us strings:
     old "ESC — К списку глав"
     new "ESC — Back to Chapters"
 
+    # game/modules/main-menu/sub-menus/menu_play.rpy:170
+    old "Глава 6"
+    new "Chapter 6"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:170
+    old "Первый ряд, Пятое место"
+    new "First Row, Fifth Seat"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:171
+    old "Глава 7"
+    new "Chapter 7"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:171
+    old "Туман Войны"
+    new "Fog of War"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:172
+    old "Глава 8"
+    new "Chapter 8"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:172
+    old "Школьные… дни?"
+    new "School… Days?"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:173
+    old "Глава 9"
+    new "Chapter 9"
+
+    # game/modules/main-menu/sub-menus/menu_play.rpy:173
+    old "Резонирующий Диссонанс"
+    new "Resonating Dissonance"
+

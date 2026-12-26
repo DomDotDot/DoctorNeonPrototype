@@ -30,3 +30,15 @@ translate english_us strings:
     old "{0}% переведено"
     new "{0}% translated"
 
+    # game/modules/main-menu/sub-menus/settings/tab_language.rpy:27
+    old "Выбор языка мгновенно обновляет диалоги, интерфейс и субтитры."
+    new "Selecting a language instantly updates dialogue, interface, and subtitles."
+
+    # game/modules/main-menu/sub-menus/settings/tab_language.rpy:60
+    old "Официальный перевод"
+    new "Official Translation"
+
+    # game/modules/main-menu/sub-menus/settings/tab_language.rpy:60
+    old "Коммьюнити перевод"
+    new "Community Translation"
+

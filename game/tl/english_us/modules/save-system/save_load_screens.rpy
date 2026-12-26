@@ -38,3 +38,43 @@ translate english_us strings:
     old "Удалить сохранение (Delete)"
     new "Delete Save (Delete)"
 
+    # game/modules/save-system/save_load_screens.rpy:89
+    old "Режим сохранения прогресса"
+    new "Save Progress Mode"
+
+    # game/modules/save-system/save_load_screens.rpy:89
+    old "Сохранение доступно только во время игры"
+    new "Saving is only available during gameplay"
+
+    # game/modules/save-system/save_load_screens.rpy:99
+    old "Режим загрузки сохранённой игры"
+    new "Load Saved Game Mode"
+
+    # game/modules/save-system/save_load_screens.rpy:123
+    old "Автоматические сохранения"
+    new "Automatic Saves"
+
+    # game/modules/save-system/save_load_screens.rpy:131
+    old "Быстрые"
+    new "Quick"
+
+    # game/modules/save-system/save_load_screens.rpy:137
+    old "Страница {}"
+    new "Page {}"
+
+    # game/modules/save-system/save_load_screens.rpy:281
+    old "Нажмите, чтобы сохранить"
+    new "Click to Save"
+
+    # game/modules/save-system/save_load_screens.rpy:293
+    old "{#file_time}%d.%m.%Y в %H:%M"
+    new "{#file_time}%d.%m.%Y at %H:%M"
+
+    # game/modules/save-system/save_load_screens.rpy:296
+    old "Доступно для записи"
+    new "Available to Save"
+
+    # game/modules/save-system/save_load_screens.rpy:296
+    old "Нет данных"
+    new "No Data"
+

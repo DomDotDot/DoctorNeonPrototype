@@ -30,3 +30,7 @@ translate english_us strings:
     old "В конец"
     new "Bottom"
 
+    # game/modules/dialogue-ui/history_screen.rpy:255
+    old "Вернуться в игру"
+    new "Return to Game"
+

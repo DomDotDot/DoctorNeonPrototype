@@ -94,3 +94,103 @@ translate english_us strings:
     old "Вы действительно хотите включить поддержку коммьюнити-контента?"
     new "Are you sure you want to enable Community Content support?"
 
+    # game/modules/mods/mod_manager_screens.rpy:171
+    old "Переводы"
+    new "Translations"
+
+    # game/modules/mods/mod_manager_screens.rpy:171
+    old "Ассеты"
+    new "Assets"
+
+    # game/modules/mods/mod_manager_screens.rpy:171
+    old "Модули"
+    new "Modules"
+
+    # game/modules/mods/mod_manager_screens.rpy:171
+    old "Активные"
+    new "Active"
+
+    # game/modules/mods/mod_manager_screens.rpy:180
+    old "По имени A-Z"
+    new "By Name (A-Z)"
+
+    # game/modules/mods/mod_manager_screens.rpy:180
+    old "По автору"
+    new "By Author"
+
+    # game/modules/mods/mod_manager_screens.rpy:221
+    old "Модификации не найдены."
+    new "No mods found."
+
+    # game/modules/mods/mod_manager_screens.rpy:222
+    old "Попробуйте изменить запрос поиска или выбранный фильтр."
+    new "Try changing your search query or selected filter."
+
+    # game/modules/mods/mod_manager_screens.rpy:260
+    old "Повысить приоритет"
+    new "Increase Priority"
+
+    # game/modules/mods/mod_manager_screens.rpy:276
+    old "Понизить приоритет"
+    new "Decrease Priority"
+
+    # game/modules/mods/mod_manager_screens.rpy:305
+    old "[[ПЕРЕВОД]]"
+    new "[[TRANSLATION]]"
+
+    # game/modules/mods/mod_manager_screens.rpy:307
+    old "[[МОДУЛЬ]]"
+    new "[[MODULE]]"
+
+    # game/modules/mods/mod_manager_screens.rpy:309
+    old "[[АССЕТЫ]]"
+    new "[[ASSETS]]"
+
+    # game/modules/mods/mod_manager_screens.rpy:311
+    old "[[СЦЕНАРИЙ]]"
+    new "[[SCRIPT]]"
+
+    # game/modules/mods/mod_manager_screens.rpy:313
+    old "[[МОД]]"
+    new "[[MOD]]"
+
+    # game/modules/mods/mod_manager_screens.rpy:315
+    old "Автор: "
+    new "Author: "
+
+    # game/modules/mods/mod_manager_screens.rpy:333
+    old "Настройки модификации"
+    new "Mod Settings"
+
+    # game/modules/mods/mod_manager_screens.rpy:440
+    old "Настройки: "
+    new "Settings: "
+
+    # game/modules/mods/mod_manager_screens.rpy:462
+    old "У этого мода нет доступных параметров конфигурации."
+    new "This mod has no configurable settings."
+
+    # game/modules/mods/mod_manager_screens.rpy:549
+    old "Изменить: "
+    new "Edit: "
+
+    # game/modules/mods/mod_manager_screens.rpy:567
+    old "Сбросить по умолчанию"
+    new "Reset to Defaults"
+
+    # game/modules/mods/mod_manager_screens.rpy:627
+    old "Применить"
+    new "Apply"
+
+    # game/modules/mods/mod_manager_screens.rpy:749
+    old "Модификации и коммьюнити-контент создаются сторонними авторами."
+    new "Mods and community content are created by third-party authors."
+
+    # game/modules/mods/mod_manager_screens.rpy:751
+    old "Разработчики игры не несут ответственности за работу сторонних модов."
+    new "The game developers are not responsible for the behavior of third-party mods."
+
+    # game/modules/mods/mod_manager_screens.rpy:760
+    old "Включить"
+    new "Enable"
+

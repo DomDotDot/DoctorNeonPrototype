@@ -34,3 +34,15 @@ translate english_us strings:
     old "Наведите на элементы мыши или плашки"
     new "Hover over mouse buttons or labels"
 
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:19
+    old "Подсвеченные клавиши функциональны"
+    new "Highlighted keys are interactive"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:171
+    old "Диалог / Выбор"
+    new "Advance / Select"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:174
+    old "Меню / Назад"
+    new "Menu / Back"
+

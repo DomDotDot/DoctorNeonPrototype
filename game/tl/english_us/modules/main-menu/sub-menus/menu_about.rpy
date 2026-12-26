@@ -62,3 +62,27 @@ translate english_us strings:
     old "• Единый дизайн интерфейса «Сумеречная гортензия»\n• Оптимизация и DLC-контент"
     new "• Unified 'Twilight Hydrangea' UI redesign\n• Optimization and DLC content"
 
+    # game/modules/main-menu/sub-menus/menu_about.rpy:116
+    old "ksho - Purge Protocol\n{a=https://www.youtube.com/watch?v=BecKecHBOdc}Источник{/a}"
+    new "ksho - Purge Protocol\n{a=https://www.youtube.com/watch?v=BecKecHBOdc}Source{/a}"
+
+    # game/modules/main-menu/sub-menus/menu_about.rpy:117
+    old "Factorio - Swell Pad\n{a=https://www.youtube.com/watch?v=2C8-u0IkQVk}Источник{/a}"
+    new "Factorio - Swell Pad\n{a=https://www.youtube.com/watch?v=2C8-u0IkQVk}Source{/a}"
+
+    # game/modules/main-menu/sub-menus/menu_about.rpy:118
+    old "Rewrite - Potted One\n{a=https://www.youtube.com/watch?v=2C8-u0IkQVk}Источник{/a}"
+    new "Rewrite - Potted One\n{a=https://www.youtube.com/watch?v=2C8-u0IkQVk}Source{/a}"
+
+    # game/modules/main-menu/sub-menus/menu_about.rpy:119
+    old "Rewrite - Sorrowless\n{a=https://www.youtube.com/watch?v=rIwl2cDwStw}Источник{/a}"
+    new "Rewrite - Sorrowless\n{a=https://www.youtube.com/watch?v=rIwl2cDwStw}Source{/a}"
+
+    # game/modules/main-menu/sub-menus/menu_about.rpy:122
+    old "PRESSURE - One Way Trip\n{a=https://www.youtube.com/watch?v=8yFUzUmWe4M}Источник{/a}"
+    new "PRESSURE - One Way Trip\n{a=https://www.youtube.com/watch?v=8yFUzUmWe4M}Source{/a}"
+
+    # game/modules/main-menu/sub-menus/menu_about.rpy:136
+    old "Avery Alexander - HRT\n{a=https://www.youtube.com/watch?v=7OpLRMyiueY}Источник{/a}"
+    new "Avery Alexander - HRT\n{a=https://www.youtube.com/watch?v=7OpLRMyiueY}Source{/a}"
+

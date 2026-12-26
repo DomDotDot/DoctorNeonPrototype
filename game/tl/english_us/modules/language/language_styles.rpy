@@ -6,3 +6,7 @@ translate english_us strings:
     old "ESC — Продолжить"
     new "ESC — Continue"
 
+    # game/modules/language/language_styles.rpy:42
+    old "Выбор языка / Language Selection"
+    new "Language Selection"
+

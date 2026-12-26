@@ -46,3 +46,15 @@ translate english_us strings:
     old "Калибровать геймпад"
     new "Calibrate Gamepad"
 
+    # game/modules/main-menu/sub-menus/controls/controls_gamepad.rpy:59
+    old "Откат назад"
+    new "Rollback"
+
+    # game/modules/main-menu/sub-menus/controls/controls_gamepad.rpy:62
+    old "Навигация"
+    new "Navigate"
+
+    # game/modules/main-menu/sub-menus/controls/controls_gamepad.rpy:63
+    old "Курсор / Выбор"
+    new "Cursor / Select"
+
