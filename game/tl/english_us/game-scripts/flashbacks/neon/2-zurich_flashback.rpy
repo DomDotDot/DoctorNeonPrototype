@@ -124,7 +124,7 @@ translate english_us zurich_university_flashback_2_129f2af6:
 translate english_us zurich_university_flashback_2_4b272b46:
 
     # narrator "Мир вокруг начал терять свою плотность. Шум города, гул машин, капли дождя — всё это стало... вторичным."
-    narrator "The world around her began to lose its density. The city noise, the hum of cars, the raindrops — it all became... secondary."
+    narrator "The world around her began to lose its density. The city noise, the hum of cars, the raindrops, it all became... secondary."
 
 # game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:65
 translate english_us zurich_university_flashback_2_d4d14c70:
@@ -406,7 +406,7 @@ translate english_us zurich_university_flashback_2_5f2ddd2e:
 translate english_us zurich_university_flashback_2_762d8c80:
 
     # narrator "Это выглядело как объятие — мягкое, почти материнское. Но хватка была железной. Тонкие пальцы впились в ключицы, пригвоздив Неон к месту, не давая обернуться."
-    narrator "It seemed like a hug — soft, almost maternal. But the grip was iron. Thin fingers dug into her collarbones, nailing Neon to the spot, preventing her from turning around."
+    narrator "It seemed like a hug, soft and almost maternal. Yet the grip was iron. Thin fingers dug into her collarbones, nailing Neon to the spot, preventing her from turning around."
 
 # game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:211
 translate english_us zurich_university_flashback_2_f393914f:
@@ -424,7 +424,7 @@ translate english_us zurich_university_flashback_2_4212b32d:
 translate english_us zurich_university_flashback_2_296a7dd2:
 
     # narrator "Неон не видела лица той, кто стоял сзади, но она кожей чувствовала — эта женщина улыбается. Довольно. Торжествующе."
-    narrator "Neon couldn't see the face of the one standing behind her, but she felt it with her skin — this woman was smiling. Pleased. Triumphant."
+    narrator "Neon couldn't see the face of the one standing behind her, yet she felt it against her skin: this woman was smiling. Pleased. Triumphant."
 
 # game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:219
 translate english_us zurich_university_flashback_2_ca282837:
@@ -550,7 +550,7 @@ translate english_us zurich_university_flashback_2_4b9531b3:
 translate english_us zurich_university_flashback_2_db0f9e71:
 
     # narrator "На столе лежал учебник по квантовой механике. На зеркале — стикер с её собственным почерком: 'Завтра — семинар в 8:00'."
-    narrator "On the desk lay a textbook on quantum mechanics. On the mirror — a sticky note in her own handwriting: 'Tomorrow — seminar at 8:00'."
+    narrator "On the desk lay a textbook on quantum mechanics. On the mirror sat a sticky note in her own handwriting: 'Tomorrow: seminar at 8:00'."
 
 # game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:270
 translate english_us zurich_university_flashback_2_50f5c5f5:
@@ -583,4 +583,324 @@ translate english_us zurich_university_flashback_2_2c399ad3:
 
     # narrator "Её плечи дрогнули. Она медленно обернулась. Толпа в зале будто исчезла. Существовали только они двое."
     narrator "Her shoulders trembled. She slowly turned around. The crowd in the hall seemed to vanish. Only the two of them existed."
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:11
+translate english_us zurich_university_flashback_2_7d7b1d90:
+
+    # narrator "Я замерла посреди комнаты общежития. Анна и Софи продолжали что-то говорить, но звук их голосов вдруг стал глухим, словно я с головой погрузилась под воду."
+    narrator "I froze in the middle of the dorm room. Anna and Sophie kept talking, yet their voices suddenly turned muffled, as if I had gone completely underwater."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:13
+translate english_us zurich_university_flashback_2_08563017:
+
+    # narrator "Воспоминание ударило меня, как разряд тока."
+    narrator "The memory hit me like an electric shock."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:17
+translate english_us zurich_university_flashback_2_0bd691d2:
+
+    # narrator "Я обещала. Я клялась."
+    narrator "I promised. I swore."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:22
+translate english_us zurich_university_flashback_2_14ed4f62:
+
+    # narrator "Я резко дернулась, с легкостью вырываясь из рук Анны. Взгляд на часы. 17:45. Начало в 18:00."
+    narrator "I jerked back, pulling free from Anna's hands with ease. A glance at the clock: 5:45 PM. Curtain at 6:00."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:24
+translate english_us zurich_university_flashback_2_88a20201:
+
+    # anna "Ай, больно! Ты чего?"
+    anna "Ow, hey! What's gotten into you?"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:35
+translate english_us zurich_university_flashback_2_0f04945b:
+
+    # narrator "Я не стала объяснять. Я просто не могла."
+    narrator "I didn't stop to explain. I simply couldn't."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:37
+translate english_us zurich_university_flashback_2_fe26230e:
+
+    # narrator "Я развернулась и бросилась прочь. Вниз по лестнице, перепрыгивая через ступеньки."
+    narrator "I spun around and bolted, flying down the stairwell two steps at a time."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:48
+translate english_us zurich_university_flashback_2_ab28eba0:
+
+    # narrator "Улица встретила меня холодным ветром и моросящим дождем. Но я не чувствовала холода."
+    narrator "Cold wind and drizzling rain hit me the moment I burst outside, yet I didn't feel the cold."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:50
+translate english_us zurich_university_flashback_2_93e99290:
+
+    # narrator "Я никогда не была спортсменкой. На физкультуре всегда задыхалась на втором круге, отсиживаясь на скамейке."
+    narrator "I was never athletic. Back in gym class, I always ran out of breath on the second lap and sat out on the bench."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:52
+translate english_us zurich_university_flashback_2_c3c034f5:
+
+    # narrator "Но сейчас... сейчас меня вело чистое отчаяние."
+    narrator "Right now, though... pure desperation was carrying me."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:60
+translate english_us zurich_university_flashback_2_7bbe1243:
+
+    # narrator "Бум. Бум. Они отсчитывали время до восемнадцати ноль-ноль. Вынося приговор моему обещанию."
+    narrator "Boom. Boom. Counting down to six o'clock, passing sentence on my promise."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:66
+translate english_us zurich_university_flashback_2_3631af4d:
+
+    # narrator "Мои ноги касались асфальта, но я не чувствовала ударов, не чувствовала усталости."
+    narrator "My shoes struck the asphalt, yet I felt no impact, no fatigue."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:70
+translate english_us zurich_university_flashback_2_0692c7c8:
+
+    # narrator "Я не просто бежала. Я преодолевала пространство, словно само расстояние между мной и Концертным Залом начало сжиматься, подчиняясь моей воле."
+    narrator "I wasn't merely running. I was tearing through space, as if the very distance between me and the Concert Hall had begun folding inward to obey my will."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:74
+translate english_us zurich_university_flashback_2_ec12eb86:
+
+    # narrator "Я летела сквозь тишину, которую сама же неосознанно создавала каждым своим шагом. Мир гнулся под моим отчаянием, послушно ложась под мои кеды."
+    narrator "I flew through a silence I was unconsciously carving out with every stride. The world bent under my desperation, laying itself obediently beneath my sneakers."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:88
+translate english_us zurich_university_flashback_2_42c8523a:
+
+    # narrator "Не сбавляя скорости, я оттолкнулась от мокрого асфальта."
+    narrator "Without breaking stride, I pushed off the wet pavement."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:90
+translate english_us zurich_university_flashback_2_782f3c45:
+
+    # narrator "Обычный человек не смог бы так прыгнуть. Но гравитация будто просто 'забыла' обо мне на секунду."
+    narrator "No ordinary person could ever make that leap. Yet gravity seemed to simply 'forget' about me for a second."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:92
+translate english_us zurich_university_flashback_2_11eb71cd:
+
+    # narrator "Я перемахнула через высокую ограду, мягко приземлившись на газон по ту сторону и оставив охранника в недоумении."
+    narrator "I sailed clear over the tall iron fence, landing softly on the lawn on the far side and leaving the security guard gaping in disbelief."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:96
+translate english_us zurich_university_flashback_2_53f0c0af:
+
+    # narrator "Я рванула к боковому крылу. Взбежала по открытой пожарной лестнице на балкон второго этажа, ведущий прямо к боковым дверям сцены."
+    narrator "I sprinted for the side wing and scrambled up the exterior fire escape to the second-floor balcony leading straight to the stage side doors."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:106
+translate english_us zurich_university_flashback_2_9390d982:
+
+    # narrator "Я навалилась на дверь всем телом. Дверь поддалась."
+    narrator "I threw my full weight against the door. It gave way."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:108
+translate english_us zurich_university_flashback_2_5a126328:
+
+    # narrator "Я ворвалась внутрь."
+    narrator "I burst inside."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:112
+translate english_us zurich_university_flashback_2_c139ea94:
+
+    # narrator "Я стояла в проходе, тяжело дыша. Сердце колотилось так громко, что, казалось, эхо разносится по всему залу."
+    narrator "I stood in the doorway, gasping for breath. My heart pounded so loudly it felt like the echo carried across the entire hall."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:124
+translate english_us zurich_university_flashback_2_d86c945a:
+
+    # narrator "Её плечи дрогнули. Она медленно обернулась. Толпа в зале будто исчезла. Существовали только мы двое."
+    narrator "Her shoulders trembled. Slowly, she turned around. The crowd in the hall seemed to vanish. Only the two of us existed."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:126
+translate english_us zurich_university_flashback_2_5fc96ed7:
+
+    # narrator "Наши взгляды встретились."
+    narrator "Our eyes met."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:128
+translate english_us zurich_university_flashback_2_bf464da1:
+
+    # narrator "И я увидела..."
+    narrator "And I saw..."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:139
+translate english_us zurich_university_flashback_2_c86cb5e0:
+
+    # narrator "Я увидела красные глаза. Ярко-красные, агрессивные, горящие глаза, полные слез, похожих на кровь, которые смотрели прямо на меня."
+    narrator "I saw red eyes. Blazing, vivid, violent red eyes brimming with tears like blood, staring straight into mine."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:141
+translate english_us zurich_university_flashback_2_2517ffdd:
+
+    # narrator "Эти глаза смотрели на меня не с облегчением. А с абсолютной, ледяной ненавистью преданного человека."
+    narrator "Those eyes held no relief. Only the absolute, freezing hatred of someone betrayed."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:143
+translate english_us zurich_university_flashback_2_518df9d4:
+
+    # narrator "Я напряглась. Память подводила, но инстинкт кричал: 'Неправильно'."
+    narrator "I stiffened. Memory failed me, yet instinct screamed: 'Wrong.'"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:162
+translate english_us zurich_university_flashback_2_96b6d014:
+
+    # narrator "Резкая, ослепляющая боль пронзила мои виски. Будто кто-то вогнал раскаленную иглу прямо в зрительный нерв, выжигая эту картинку."
+    narrator "A sharp, blinding pain lanced through my temples, as if someone had driven a white-hot needle straight into my optic nerve to burn that image out."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:171
+translate english_us zurich_university_flashback_2_adc58fc0:
+
+    # narrator "Я моргнула, тяжело дыша."
+    narrator "I blinked, breathing hard."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:181
+translate english_us zurich_university_flashback_2_96c622bf:
+
+    # narrator "Мне показалось, что я кого-то видела секунду назад? Или это был просто блик света на лакированной крышке рояля?"
+    narrator "Had I only imagined someone standing there a second ago? Or was it just a stray reflection across the lacquered piano lid?"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:183
+translate english_us zurich_university_flashback_2_44d68487:
+
+    # narrator "Мой собственный разум, защищаясь от невыносимой правды, услужливо подсказал ответ, заполняя пустоту удобной, логичной ложью:"
+    narrator "Shielding itself from an unbearable truth, my own mind dutifully supplied an answer, filling the gap with a neat, logical lie:"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:187
+translate english_us zurich_university_flashback_2_1f916e1f:
+
+    # narrator "Это было больно, но эта боль была знакомой. Куда более выносимой, чем то обжигающее сияние, которое я только что... предпочла забыть."
+    narrator "It hurt, yet it was a familiar hurt. Far more bearable than that searing glare I had just... chosen to forget."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:189
+translate english_us zurich_university_flashback_2_38b4602f:
+
+    # narrator "Я стояла в дверном проеме, и свет из коридора лился мне в спину, вытягивая длинную, дрожащую тень на пыльный ковер сцены."
+    narrator "I stood framed in the doorway while hallway light spilled across my back, stretching a long, trembling shadow across the dusty stage carpet."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:191
+translate english_us zurich_university_flashback_2_888f5670:
+
+    # narrator "Я чувствовала себя предательницей, хотя разум твердил, что предавать было некого."
+    narrator "I felt like a traitor, even as my mind insisted there was no one here to betray."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:196
+translate english_us zurich_university_flashback_2_9762a6f5:
+
+    # narrator "Внезапно свет за моей спиной начал меркнуть."
+    narrator "Suddenly, the light behind me began to dim."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:198
+translate english_us zurich_university_flashback_2_eb451f41:
+
+    # narrator "Чья-то массивная тень медленно накрыла меня, поглощая свет из открытой двери. Зал погрузился в абсолютный мрак."
+    narrator "A looming shadow slowly fell over me, swallowing the glow from the open door. The hall sank into pitch darkness."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:204
+translate english_us zurich_university_flashback_2_3ab383ef:
+
+    # narrator "Холодные руки легли мне на плечи."
+    narrator "Cold hands settled onto my shoulders."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:206
+translate english_us zurich_university_flashback_2_2cf76a61:
+
+    # narrator "Это выглядело как объятие — мягкое, почти материнское. Но хватка была железной. Тонкие пальцы впились в ключицы, пригвоздив меня к месту, не давая обернуться."
+    narrator "It looked like an embrace, gentle and almost maternal. Yet the grip was iron. Slender fingers dug into my collarbones, pinning me in place so I could not turn around."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:214
+translate english_us zurich_university_flashback_2_67a3f39c:
+
+    # narrator "Я не видела лица той, кто стоял сзади, но кожей чувствовала — эта женщина улыбается. Довольно. Торжествующе."
+    narrator "I couldn't see the face of the woman behind me, yet I felt it against my skin: she was smiling. Satisfied. Triumphant."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:222
+translate english_us zurich_university_flashback_2_d9db4505:
+
+    # "???" "{=whisper}Обещания — это шум, дитя. Пустые вибрации воздуха.{/whisper}"
+    "???" "{=whisper}Promises are merely noise, child. Empty vibrations in the air.{/whisper}"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:224
+translate english_us zurich_university_flashback_2_8cf98893:
+
+    # "???" "{=whisper}Ты бежала так быстро, так отчаянно... и ради чего? Ради тишины?{/whisper}"
+    "???" "{=whisper}You ran so fast, so desperately... and for what? For silence?{/whisper}"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:226
+translate english_us zurich_university_flashback_2_5f074ba0:
+
+    # "???" "{=whisper}Смотри. Вот она. Твоя тишина. Ты получила то, что хотела.{/whisper}"
+    "???" "{=whisper}Look. There it is. Your silence. You have received exactly what you wanted.{/whisper}"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:232
+translate english_us zurich_university_flashback_2_d17fbd0a:
+
+    # narrator "Я пыталась вздохнуть, но тень сзади, казалось, высасывала воздух из моих легких. Я чувствовала, как сердце бьется в груди, но не могла заставить его замедлиться."
+    narrator "I tried to breathe, yet the shadow behind me seemed to drain the oxygen straight from my lungs. I felt my heart hammering inside my ribs, unable to force it to slow down."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:234
+translate english_us zurich_university_flashback_2_28c41305:
+
+    # narrator "Этот голос... он был настолько близко, что казалось, будто он звучит прямо внутри моей головы. И в то же время он был таким чужим, таким неправильным, что вызывал отвращение."
+    narrator "That voice... it was so close it felt like it was speaking straight inside my skull, yet so alien, so wrong, that it turned my stomach."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:238
+translate english_us zurich_university_flashback_2_e7c8a6b2:
+
+    # "???" "{=whisper}Я единственная, кто здесь для тебя. Кто заботится о тебе. Кто любит тебя...{/whisper}"
+    "???" "{=whisper}I am the only one here for you. The one who cares for you. The one who loves you...{/whisper}"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:240
+translate english_us zurich_university_flashback_2_32850180:
+
+    # "???" "{=whisper}Пойдем домой. Тебе нужно учиться. Звезды не терпят тех, кто отвлекается на земные глупости.{/whisper}"
+    "???" "{=whisper}Come home. You need to study. The stars have no patience for those distracted by earthly foolishness.{/whisper}"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:257
+translate english_us zurich_university_flashback_2_e02ebda3:
+
+    # narrator "Мое сознание выключилось, как перегоревший монитор."
+    narrator "My mind shut off like a blown monitor."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:259
+translate english_us zurich_university_flashback_2_11fcc63d:
+
+    # narrator "И в этой искусственной тишине я почувствовала, как что-то внутри меня обрывается. Та самая нить, которая тянула меня сюда."
+    narrator "And inside that artificial quiet, I felt something snap within me. The very thread that had pulled me here."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:269
+translate english_us zurich_university_flashback_2_b67be19e:
+
+    # narrator "Я проснулась от звонка будильника."
+    narrator "I woke to the buzz of my alarm clock."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:273
+translate english_us zurich_university_flashback_2_118aebb9:
+
+    # narrator "Вчерашний вечер казался размытым сном. Вечеринка? Биологи? Я, кажется, решила не идти и легла спать пораньше."
+    narrator "Last night felt like a faded dream. A party? Biology majors? I must have decided not to go and turned in early."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:275
+translate english_us zurich_university_flashback_2_9578f6c4:
+
+    # narrator "На столе лежал учебник по квантовой механике. На зеркале — стикер с моим собственным почерком: 'Завтра — семинар в 8:00'."
+    narrator "On the desk lay a quantum mechanics textbook. Stuck to the mirror was a sticky note in my own handwriting: 'Tomorrow: seminar at 8:00.'"
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:277
+translate english_us zurich_university_flashback_2_dbf597c5:
+
+    # narrator "Я не помнила, когда его написала. Но это было неважно. Порядок был восстановлен."
+    narrator "I couldn't remember when I had written it, yet it didn't matter. Order had been restored."
+
+# game/game-scripts/flashbacks/neon/2-zurich_flashback.rpy:282
+translate english_us zurich_university_flashback_2_666caf56:
+
+    # narrator "Я резко открыла глаза, возвращаясь в реальность. Лицо было мокрым от слез, причину которых я не могла вспомнить."
+    narrator "My eyes snapped open, snapping me back to reality. My face was wet with tears whose cause I could no longer remember."
 

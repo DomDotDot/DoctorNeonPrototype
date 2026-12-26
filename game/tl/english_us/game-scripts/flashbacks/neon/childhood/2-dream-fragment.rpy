@@ -358,215 +358,229 @@ translate english_us dream_sequence_japan_2_74e737c2:
 translate english_us dream_sequence_japan_2_6d318ff4:
 
     # narrator "Я сижу на гладких досках коридора, прижав колени к груди."
-    narrator ""
+    narrator "I sit on the smooth wooden floorboards of the hallway, hugging my knees to my chest."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_b3f9b403:
 
     # narrator "Мама и тётя-гостья ушли во внутренние покои — в дальнюю комнату, куда мне запрещено заходить без спроса. Бумажная створка сёдзи прикрыта не плотно, оставляя тонкую полосу теплого полумрака."
-    narrator ""
+    narrator "Mom and Auntie went into the inner chambers, the far room I am forbidden to enter without permission. The paper shoji panel isn't pulled all the way shut, leaving a narrow sliver of warm dimness."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_4934deab:
 
     # narrator "Сквозь щель виден мамин силуэт. Ее пальцы плавно двигаются в воздухе, словно перебирая невидимые струны или распутывая тончайшую сияющую пряжу."
-    narrator ""
+    narrator "Through the crack, I can see Mom's silhouette. Her fingers move smoothly in the air, as if plucking invisible strings or untangling gossamer threads of light."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_bfd496c1:
 
     # narrator "Там, где касаются ее пальцы, на мгновение вспыхивают золотистые нити. Они вьются, сплетаются в мягкие живые узоры, дышат тихим светом. Но стоит половице под моим весом едва слышно скрипнуть, как мама мгновенно сжимает ладонь — и сияние гаснет, рассыпаясь без следа."
-    narrator ""
+    narrator "Wherever her fingertips brush, golden strands flare briefly into view, curling and weaving into soft living patterns that pulse with quiet light. Yet the second a floorboard gives the faintest creak beneath my weight, Mom instantly closes her hand, and the glow snuffs out without a trace."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_0f4acd00:
 
     # narrator "Она всегда так делает."
-    narrator ""
+    narrator "She always does that."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_a6a6cf3b:
 
     # narrator "Тётя-гостья стоит у низкого столика, скрестив руки на широких рукавах темного кимоно. Ее спина прямая и жесткая, как лезвие клинка."
-    narrator ""
+    narrator "Auntie stands beside the low table, arms folded across the wide sleeves of her dark kimono. Her back is straight and rigid as a sword blade."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:6
 translate english_us dream_sequence_japan_2_22a031f2:
 
     # narrator "Я прижимаю ухо к деревянной раме, прислушиваясь к глухим голосам."
-    narrator ""
+    narrator "I press my ear against the wooden frame, listening to their muffled voices."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:23
 translate english_us dream_sequence_japan_2_a62e9a34:
 
     # akane "Барьеры истончаются. За эту неделю трещины на границах поместья расширились вдвое."
-    akane ""
+    akane "The barriers are thinning. In just this past week, the fractures along the estate borders have doubled in width."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:23
 translate english_us dream_sequence_japan_2_04c2b6cf:
 
     # akane "Печати не выдерживают. Если это выплеснется за пределы сада... мы не удержим последствия."
-    akane ""
+    akane "The seals aren't holding. If this spills past the garden walls... we won't be able to contain the fallout."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:23
 translate english_us dream_sequence_japan_2_a161315c:
 
     # akane "Помоги мне их укрепить."
-    akane ""
+    akane "Help me reinforce them."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:31
 translate english_us dream_sequence_japan_2_50a94cb8:
 
     # narrator "Мама говорит ровно, но в ее интонациях сквозит глухое, сдавленное напряжение."
-    narrator ""
+    narrator "Mom keeps her tone steady, though a tight, stifled strain runs underneath every word."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:34
 translate english_us dream_sequence_japan_2_a68295c5:
 
     # oganesson_young "'Помоги'. Какое жалкое, трусливое слово, Аканэ."
-    oganesson_young ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:34
-translate english_us dream_sequence_japan_2_8f3c1be7:
-
-    # oganesson_young "Ты тратишь всю свою жизнь на возведение плотин против прилива. Пытаешься запереть первозданную стихию в бумажный ящик только потому, что боишься ее масштаба."
-    oganesson_young ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:40
-translate english_us dream_sequence_japan_2_5dd26d8a:
-
-    # akane "Это не стихия. Это разрушение ткани бытия!"
-    akane ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:40
-translate english_us dream_sequence_japan_2_d4220b87:
-
-    # akane "Один неверный шаг — и пространство распадется на лоскуты. За этими разломами нет жизни, там лишь слепая энтропия. Ты называешь это даром?!"
-    akane ""
+    oganesson_young "'Help.' What a pathetic, cowardly word, Akane."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:46
 translate english_us dream_sequence_japan_2_96a9c651:
 
     # oganesson_young young_kimono neutral "Я называю это горизонтом."
-    oganesson_young young_kimono neutral ""
+    oganesson_young young_kimono neutral "I call it a horizon."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:46
 translate english_us dream_sequence_japan_2_e5f36711:
 
     # oganesson_young young_kimono neutral "Ты привыкла мерить мир пределами своего сада, запретами и страхом перед неизвестным. А я видела, что лежит за чертой. То, что ты зовешь трещинами, для меня — чистый, необузданный потенциал."
-    oganesson_young young_kimono neutral ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:52
-translate english_us dream_sequence_japan_2_f579d2cb:
-
-    # akane "Потенциал к уничтожению всего, что нас окружает?"
-    akane ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:52
-translate english_us dream_sequence_japan_2_62c3769e:
-
-    # akane "Мой род веками оберегал равновесие от подобных прорывов. Мы хранили мир, а не поджигали его ради праздного любопытства!"
-    akane ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:52
-translate english_us dream_sequence_japan_2_222cd765:
-
-    # akane "Она... это дверь, которую нельзя распахивать. Я же тебе объясняла, что произойдет если они сойдутся... если этот резонанс замкнется — мир расколется надвое."
-    akane ""
+    oganesson_young young_kimono neutral "You have grown used to measuring the world by your garden walls, your rules, and your dread of the unknown. I have seen what lies beyond the boundary. What you call fractures are pure, untamed power to me."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:61
 translate english_us dream_sequence_japan_2_a40ca062:
 
     # oganesson_young young_kimono resentment "Твой род лишь сторожил чужие тени. Мой клан брал клинок и шел вперед."
-    oganesson_young young_kimono resentment ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:61
-translate english_us dream_sequence_japan_2_509115f9:
-
-    # oganesson_young young_kimono resentment "Мы платили кровью за каждый дюйм понимания этой силы. Мои предки сгорали дотла, пытаясь подчинить то, перед чем вы малодушно падали на колени."
-    oganesson_young young_kimono resentment ""
+    oganesson_young young_kimono resentment "Your bloodline merely stood guard over other people's shadows. My clan drew steel and marched forward."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:61
 translate english_us dream_sequence_japan_2_1ef7d64a:
 
     # oganesson_young young_kimono resentment "И теперь, когда перед нами ключ к абсолютной силе, ты требуешь выбросить его в колодец? Отступить... в небытие?"
-    oganesson_young young_kimono resentment ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:69
-translate english_us dream_sequence_japan_2_fddb02f8:
-
-    # akane "Это не отступление! Это ответственность матери! Она — моя дочь! Я не позволю тебе превратить ее жизнь в топливо для твоих амбиций!"
-    akane ""
+    oganesson_young young_kimono resentment "And now, when the key to absolute power stands right before us, you demand that we throw it down a well? Retreat... into oblivion?"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:72
 translate english_us dream_sequence_japan_2_f783d7ff:
 
     # oganesson_young young_kimono smirk "Ах, Аканэ. Ты прикрываешься ребенком, как щитом, пряча за ней собственный первобытный страх."
-    oganesson_young young_kimono smirk ""
+    oganesson_young young_kimono smirk "Ah, Akane. You hold that child up like a shield, hiding your own primal fear behind her."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:72
 translate english_us dream_sequence_japan_2_e1224940:
 
     # oganesson_young young_kimono smirk "Чему ты ее научишь? Быть такой же затворницей, вздрагивающей от каждого порыва ветра?"
-    oganesson_young young_kimono smirk ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:72
-translate english_us dream_sequence_japan_2_430f7db4:
-
-    # oganesson_young young_kimono smirk "Отдай ее мне. Я закалю ее характер. Я выращу ее той, перед кем преклонится сама реальность."
-    oganesson_young young_kimono smirk ""
+    oganesson_young young_kimono smirk "What will you teach her? To be another recluse who flinches at every gust of wind?"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:83
 translate english_us dream_sequence_japan_2_c41ea34a:
 
     # akane "Закалить?! Ты хочешь сломать ее так же, как сломала себя!"
-    akane ""
+    akane "Harden her?! You want to break her the exact same way you broke yourself!"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:83
 translate english_us dream_sequence_japan_2_b3af924d:
 
     # akane "Ты говоришь о власти, но в твоих руках все обращается в лед и пепел!"
-    akane ""
+    akane "You talk about power, yet everything in your hands turns to ice and ash!"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:83
 translate english_us dream_sequence_japan_2_fa9191ac:
 
     # akane "То, что природа лишила тебя возможности стать матерью, не дает тебе права играть в бога с моей дочерью!"
-    akane ""
+    akane "Just because nature denied you the chance to be a mother doesn't give you the right to play god with my daughter!"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:83
 translate english_us dream_sequence_japan_2_c708bc46:
 
     # akane "Мне есть что защищать. В отличие от тебя!"
-    akane ""
+    akane "I have something worth protecting. Unlike you!"
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:98
 translate english_us dream_sequence_japan_2_e48d552f:
 
     # narrator "В комнате воцарился глухой, леденящий холод."
-    narrator ""
+    narrator "A hollow, freezing chill settled over the room."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:98
 translate english_us dream_sequence_japan_2_ac132efd:
 
     # narrator "Спесивая усмешка Тёти треснула и осыпалась. В ее неподвижном взгляде отразилась такая острая, обнаженная боль, словно невидимый клинок вонзился ей прямо под ребра."
-    narrator ""
+    narrator "Auntie's haughty smirk cracked and fell away. Such sharp, raw pain surfaced in her motionless stare that it looked as if an unseen blade had slid straight beneath her ribs."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:98
 translate english_us dream_sequence_japan_2_5e4707fa:
 
     # narrator "Мамины слова ударили без пощады. Туда, где не было брони."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:106
-translate english_us dream_sequence_japan_2_2bddeddd:
-
-    # oganesson_young young_kimono hurt "Ты... не смела этого говорить."
-    oganesson_young young_kimono hurt ""
+    narrator "Mom's words struck without mercy, straight where there was no armor."
 
 # game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:108
 translate english_us dream_sequence_japan_2_c547c8f2:
 
     # narrator "Она резко развернулась, взметнув тяжелый шелк рукавов, и широкими шагами вышла прочь."
-    narrator ""
+    narrator "She pivoted sharply, sweeping the heavy silk of her sleeves behind her, and strode out of the room."
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:37
+translate english_us dream_sequence_japan_2_a8e0de13:
+
+    # oganesson_young "Ты тратишь всю свою жизнь на возведение плотин против прилива. Пытаешься запереть божество, её дар, в бумажный ящик только потому, что боишься ее масштаба."
+    oganesson_young "You waste your entire life building dikes against the tide. You try to lock a deity, and her gift, inside a paper box simply because her scale terrifies you."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:41
+translate english_us dream_sequence_japan_2_b3268e86:
+
+    # akane "Её 'дар' — это проклятие, оно убивает! Разрушает! Так какое, к черту, 'божество'?!"
+    akane "Her 'gift' is a curse! It kills, it destroys! What kind of 'deity' is that?!"
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:53
+translate english_us dream_sequence_japan_2_b05e37d0:
+
+    # akane "Мы веками оберегал равновесие от подобных прорывов. Мы хранили мир, а не поджигали его ради праздного любопытства!"
+    akane "For centuries we guarded the balance against breaches like this. We protected the world instead of setting it on fire out of idle curiosity!"
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:55
+translate english_us dream_sequence_japan_2_2f5530ff:
+
+    # akane "Я же тебе объясняла, что произойдет, если они встретятся. Если она примет свою силу, вместе с ней-"
+    akane "I already told you what happens if they meet. If she embraces her power, right along with it..."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:61
+translate english_us dream_sequence_japan_2_b9f241e5:
+
+    # oganesson_young young_kimono resentment "Я платила за каждый дюйм понимания этой силы. Мы сгорали дотла, пытаясь подчинить то, перед чем вы малодушно падали на колени."
+    oganesson_young young_kimono resentment "I paid for every inch of understanding I have of this power. We burned ourselves to ash trying to master what your kind fell to their knees before in cowardice."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:66
+translate english_us dream_sequence_japan_2_090a7212:
+
+    # akane "Что?! Путь в небытие?! Это путь ответственности! Она — моя дочь! Я не позволю тебе превратить ее жизнь в топливо для твоих амбиций!"
+    akane "What?! A path to oblivion?! It's the path of responsibility! She is my daughter! I will not let you turn her life into fuel for your ambitions!"
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:76
+translate english_us dream_sequence_japan_2_6ddd90a9:
+
+    # oganesson_young young_kimono smirk "Ещё раз прощу по хорошему: отдай ее мне. Я закалю ее характер. Я выращу ее той, перед кем преклонится сама реальность."
+    oganesson_young young_kimono smirk "I will ask you nicely one more time: give her to me. I will temper her will. I will raise her into someone before whom reality itself will bow."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:80
+translate english_us dream_sequence_japan_2_367c16f2:
+
+    # akane "За дочерью?! Я защищаю ее будущее от твоего безумия! От твоей одержимости её силой, которая тебе не по зубам!"
+    akane "Hiding behind my daughter?! I'm protecting her future from your madness! From your obsession with a power you could never handle!"
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:83
+translate english_us dream_sequence_japan_2_77f36c9e:
+
+    # oganesson_young young_kimono smirk "Мне не по зубам? Аканэ, я укротила то, что убивало женщин моего рода веками."
+    oganesson_young young_kimono smirk "Something I cannot handle? Akane, I have tamed what killed the women of my bloodline for centuries."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:85
+translate english_us dream_sequence_japan_2_580e482c:
+
+    # oganesson_young young_kimono smirk "Уж что-что, но если мне это по зубам, то она и подавно."
+    oganesson_young young_kimono smirk "If I can master that, then handling her will be effortless."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:87
+translate english_us dream_sequence_japan_2_c4f4fe03:
+
+    # oganesson_young young_kimono smirk "А чего добилась ты? Сидишь в своем идеальном саду и боишься теней. А за собой тащишь и её саму."
+    oganesson_young young_kimono smirk "And what have you achieved? You sit inside your spotless garden, afraid of shadows, dragging her down with you."
+
+# game/game-scripts/flashbacks/neon/childhood/2-dream-fragment.rpy:89
+translate english_us dream_sequence_japan_2_80ea880b:
+
+    # oganesson_young young_kimono smirk "Ты хотя бы спросила её, чего она сама хочет? Отдай её мне, и я выращу её стойкой ко всему."
+    oganesson_young young_kimono smirk "Have you even asked her what she wants for herself? Give her to me, and I will raise her strong enough to endure anything."
 

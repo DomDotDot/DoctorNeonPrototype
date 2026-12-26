@@ -28,7 +28,7 @@ translate english_us zurich_university_flashback_1_6f0f0b5f:
 translate english_us zurich_university_flashback_1_a165b9ba:
 
     # narrator "Она грызла кончик дешевой ручки, пытаясь ухватить суть. Вокруг — шум. Смех, шепот, звук перелистываемых страниц."
-    narrator "She was gnawing on the end of a cheap pen, trying to grasp the gist. All around — noise. Laughter, whispers, the sound of turning pages."
+    narrator "She was gnawing on the end of a cheap pen, trying to grasp the gist. Noise surrounded her: laughter, whispers, the rustle of turning pages."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:7
 translate english_us zurich_university_flashback_1_871900da:
@@ -82,7 +82,7 @@ translate english_us zurich_university_flashback_1_8ad33448:
 translate english_us zurich_university_flashback_1_946f3977:
 
     # narrator "Анна, рыжая бестия с вечным двигателем внутри, была в своей любимой растянутой футболке, которые, казалось, носила только ради стиля, а не пользы."
-    narrator "Anna, a redhead beast with a perpetual motion machine inside, was in her favorite stretched-out t-shirt — one she seemed to wear for style rather than practicality."
+    narrator "Anna, a redhead dynamo with a perpetual motion machine inside, wore her favorite stretched-out t-shirt, choosing it for style rather than practicality."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:53
 translate english_us zurich_university_flashback_1_c6744d70:
@@ -245,221 +245,229 @@ translate english_us zurich_university_flashback_1_a38aee71:
 translate english_us zurich_university_flashback_1_c3458761:
 
     # narrator "Пять лет назад. Цюрихский университет."
-    narrator ""
+    narrator "Five years ago. The University of Zurich."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_5a1c215e:
 
     # narrator "Старинная полукруглая аудитория, пахнущая меловой пылью, вековым дубом и сыростью осеннего дождя за стрельчатыми окнами."
-    narrator ""
+    narrator "An old semicircular lecture hall scented with chalk dust, century-old oak, and the damp autumn rain drumming against the arched windows."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_c84f282a:
 
     # narrator "Профессор Штайнер — сухой старик с профилем альпийского утеса — выводил на доске гигантские тензорные матрицы. Математика оставалась моим единственным надежным языком."
-    narrator ""
+    narrator "Professor Steiner, a gaunt old man with the profile of an Alpine cliff, was writing massive tensor matrices across the chalkboard. Mathematics remained the only language I could trust."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_a9c9c677:
 
     # narrator "Мои волосы тогда отливали густым темным индиго."
-    narrator ""
+    narrator "Back then, my hair had a deep, dark indigo sheen."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_d51ef2bf:
 
     # narrator "Я до боли сжимала зубами кончик копеечной ручки, ловя ускользающую мысль в потоке уравнений. А вокруг кипела студенческая жизнь: шелест тетрадей, чужой шепот, смешки, скрип подошв..."
-    narrator ""
+    narrator "I bit down hard on the cap of a cheap pen, chasing a slipping thought through a stream of equations while student life buzzed all around me: rustling notebooks, whispers, stifled giggles, squeaking soles..."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_f4c57df0:
 
     # narrator "Я укрывалась за стеной формул, оберегая свой персональный вакуум."
-    narrator ""
+    narrator "I hid behind a wall of formulas, guarding my personal vacuum."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_45188da6:
 
     # narrator "Казалось, страшнее приближающейся сессии нет ничего на свете. Наивные времена..."
-    narrator ""
+    narrator "It felt like nothing in the world could be scarier than finals week coming up. Naive times..."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_dd1ff0e1:
 
     # narrator "И все же иногда, в полумраке лекционного зала, сквозь гул аудитории до меня доносилось странное ощущение тепла."
-    narrator ""
+    narrator "Even so, every now and then in the dim lecture hall, a strange warmth drifted through the classroom hum."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:6
 translate english_us zurich_university_flashback_1_6c00b73a:
 
     # narrator "Словно кто-то напевал нежную, кристально чистую тему, предназначенную мне одной."
-    narrator ""
+    narrator "As if someone were humming a gentle, crystal-clear melody meant for me alone."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:31
 translate english_us zurich_university_flashback_1_77a36f09:
 
     # narrator "Порой эта хрупкая броня рушилась под напором чужих жизней."
-    narrator ""
+    narrator "Sometimes that fragile armor cracked under the weight of other people's lives."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:31
 translate english_us zurich_university_flashback_1_5e67cc9a:
 
     # narrator "Вечер. Душный, пропахший жареным луком коридор университетского общежития. Я только ввалилась с пар: плечи ломило от тяжелого рюкзака с фолиантами по квантовой механике."
-    narrator ""
+    narrator "Evening. A stuffy dorm hallway reeking of fried onions. I had just stumbled back from lectures, my shoulders aching under a backpack stuffed with heavy quantum mechanics textbooks."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:31
 translate english_us zurich_university_flashback_1_3b8112fa:
 
     # narrator "Я нагнулась, пытаясь распутать мокрый узел на старом кеде. Окоченевшие пальцы с трудом слушались."
-    narrator ""
+    narrator "I bent down to wrestle with a wet knot on my worn sneaker. My numb fingers barely cooperated."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:31
 translate english_us zurich_university_flashback_1_4635dc2d:
 
     # narrator "И тут соседняя дверь с грохотом распахнулась. На пороге возникли Анна и Софи."
-    narrator ""
+    narrator "Right then, the door next to mine banged open. Anna and Sophie appeared in the doorway."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:44
 translate english_us zurich_university_flashback_1_e1ab2c35:
 
     # narrator "Анна — вихрастая, рыжая фурия в безразмерной футболке панк-группы — буквально фонтанировала энергией."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:46
-translate english_us zurich_university_flashback_1_6e28de9e:
-
-    # anna "Неон! Ну наконец-то! Мы тебя битый час под дверью караулим!"
-    anna ""
+    narrator "Anna, a messy-haired redhead whirlwind in an oversized punk band tee, was practically bursting with energy."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:50
 translate english_us zurich_university_flashback_1_487fc158:
 
     # narrator "Не успела я выпрямиться, как ее цепкие пальцы впились мне в плечи."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:54
-translate english_us zurich_university_flashback_1_79d32c37:
-
-    # anna "Хватит плесневеть над конспектами! Сегодня у биологов грандиозная тусовка! Там будет Юлик с параллельного потока, он весь день про тебя выспрашивал!"
-    anna ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:54
-translate english_us zurich_university_flashback_1_2a4c234d:
-
-    # anna "Короче: ты идешь с нами. Возражения не принимаются!"
-    anna ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:60
-translate english_us zurich_university_flashback_1_8c39d668:
-
-    # neon "Анна, я же просила... не хватай меня так внезапно...{nw}"
-    neon ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:62
-translate english_us zurich_university_flashback_1_6e1cb278:
-
-    # sophie "Да брось, Неон! Ты всю неделю безвылазно торчишь у своих телескопов. Тебе на свежий воздух пора!"
-    sophie ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:62
-translate english_us zurich_university_flashback_1_f7287033:
-
-    # sophie "В зеркало на себя глянь — бледная как смерть! Если не выберешься к людям, так и засохнешь в обнимку со штативом!"
-    sophie ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:68
-translate english_us zurich_university_flashback_1_24c8fed4:
-
-    # narrator "Они тараторили наперебой, захлебываясь собственным восторгом."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:68
-translate english_us zurich_university_flashback_1_00b67596:
-
-    # narrator "Для них это было искренней дружеской заботой."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:68
-translate english_us zurich_university_flashback_1_b8d3d35c:
-
-    # narrator "Но для меня, вжатой в угол узкого коридора, их голоса гремели артиллерийской канонадой. Слишком шумно. Слишком напористо. Слишком много чужого дыхания и требований."
-    narrator ""
+    narrator "Before I could even straighten up, her grip clamped down on my shoulders."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:68
 translate english_us zurich_university_flashback_1_3b5912d3:
 
     # narrator "Мне хотелось раствориться в воздухе, стать невидимкой, укрыться за надежным плечом того, кто мог бы отвести эту лавину..."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:78
-translate english_us zurich_university_flashback_1_8e52c34e:
-
-    # neon "{=whisper}Девочки... пожалуйста... я не могу сегодня. Мне нужно досчитать..."
-    neon ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:80
-translate english_us zurich_university_flashback_1_83775754:
-
-    # anna "Да брось ты свои расчеты! Звезды твои миллион лет висели и еще повисят, а молодость проходит прямо сейчас!"
-    anna ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:82
-translate english_us zurich_university_flashback_1_476cf02d:
-
-    # sophie "Вот именно! Мы же добра тебе желаем! Пошли, будет весело!"
-    sophie ""
+    narrator "I wanted to vanish into thin air, turn invisible, hide behind the steady shoulder of someone who could hold back this avalanche..."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:84
 translate english_us zurich_university_flashback_1_6d08710c:
 
     # narrator "Анна потянула меня за рукав куртки, пытаясь силой вытащить наружу."
-    narrator ""
+    narrator "Anna tugged at my jacket sleeve, trying to drag me out the door by force."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:84
 translate english_us zurich_university_flashback_1_d667ec04:
 
     # narrator "Горло перехватило спазмом, к вискам подкатила дурнота."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:84
-translate english_us zurich_university_flashback_1_afcbac01:
-
-    # narrator "'Толпа'. 'Танцы'. 'Орущая колонка'. Каждое слово отдавалось физической тошнотой."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:92
-translate english_us zurich_university_flashback_1_6ab5ec8c:
-
-    # neon "{=thoughts}Нет... пустите... там слишком душно... я задохнусь..."
-    neon ""
+    narrator "My throat constricted in a tight spasm as dizziness surged behind my temples."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:96
 translate english_us zurich_university_flashback_1_6d4cbf92:
 
     # narrator "И вдруг сквозь эту суматоху и назойливый гам подруг... внутри щелкнул невидимый тумблер."
-    narrator ""
+    narrator "Then, right through all the commotion and their relentless chatter... an invisible switch clicked inside me."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:96
 translate english_us zurich_university_flashback_1_8ef67d24:
 
     # narrator "Словно кто-то нажал клавишу воспроизведения на старом магнитофоне."
-    narrator ""
+    narrator "As if someone had pressed play on an old tape recorder."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:105
 translate english_us zurich_university_flashback_1_d8bc36e6:
 
     # narrator "Тихий, невероятно чистый шепот прорезал гам, донесясь из солнечного прошлого."
-    narrator ""
-
-# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:109
-translate english_us zurich_university_flashback_1_5cd8db61:
-
-    # neon "{=thoughts}Что...?"
-    neon ""
+    narrator "A quiet, impossibly clear whisper cut through the noise, drifting in from a sunlit past."
 
 # game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:119
 translate english_us zurich_university_flashback_1_995c5986:
 
     # narrator "Голоса Анны и Софи растаяли без следа, уступив место строгой прохладе библиотеки 'Гелиоса'. Аромат общежития сменился сухим духом книжного переплета."
-    narrator ""
+    narrator "Anna and Sophie's voices dissolved without a trace, giving way to the austere chill of the Helios library. The dorm hallway's smell faded into the dry scent of bound paper."
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:60
+translate english_us zurich_university_flashback_1_b96f1be5:
+
+    # neon "Я же просила так меня не трогать, Анна...{nw}"
+    neon "I asked you not to grab me like that, Anna...{nw}"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:62
+translate english_us zurich_university_flashback_1_f00824e3:
+
+    # narrator "Не слушая возражений, Анна раздраженно дернула меня за рукав безразмерной кофты и окинула критическим взглядом с головы до ног — за полгода в одной секции общаги они обе давно изучили весь мой нехитрый гардероб."
+    narrator "Ignoring my protest, Anna gave my oversized sweater sleeve an impatient tug and looked me critically up and down. After six months sharing a dorm suite, both of them knew every piece of my minimal wardrobe by heart."
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:65
+translate english_us zurich_university_flashback_1_c9b7e6dc:
+
+    # anna "Господи, Неон, ты опять в этом мешке! И я готова поспорить, что под ним снова тот самый вылинявший серый хлопок без косточек!"
+    anna "God, Neon, you're wearing that potato sack again! And I'm willing to bet you've got that same faded gray wireless cotton underneath it too!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:67
+translate english_us zurich_university_flashback_1_77960ad9:
+
+    # anna "У тебя же фигура — хоть на обложку снимай! Грудь высокая, талия в обхват ладони, ноги от ушей, а ты прячешь всё это в бесформенные кофты и закрытые трусы, как престарелая монашка!"
+    anna "You've got a magazine-cover figure! Full chest, tiny waist, legs for days, and you bury all of it under shapeless sweaters and granny panties like an elderly nun!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:71
+translate english_us zurich_university_flashback_1_8c6404d2:
+
+    # sophie "Ага! Честное слово, просто преступление против природы!"
+    sophie "Right?! Honestly, it's a crime against nature!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:73
+translate english_us zurich_university_flashback_1_91dd78eb:
+
+    # sophie "Другие девчонки с курса на пуш-апы и зал месяцами работают, чтобы хотя бы на миллиметр к твоим пропорциям подобраться, а ты своим телом только табуретки в обсерватории протираешь! Ну не по назначению же ты им пользуешься, Неон! Хи-хи!"
+    sophie "Other girls in our year spend months living at the gym and buying push-ups just to get anywhere close to your proportions, and you just use that body to polish stools in the observatory! That is definitely not what it was made for, Neon! Hee-hee!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:76
+translate english_us zurich_university_flashback_1_05cf42e3:
+
+    # anna "Вот именно! Сняла бы хоть раз этот свой панцирь — у Марка бы челюсть до пола отвалилась. Давай, натягивай нормальное кружево и юбку покороче, сегодня ты у нас будешь ловить взгляды, а не фотоны!"
+    anna "Exactly! Take off that armor for once and Mark's jaw would hit the floor. Come on, put on some actual lace and a shorter skirt. Tonight you're catching eyes instead of photons!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:79
+translate english_us zurich_university_flashback_1_a7061701:
+
+    # narrator "Они перебивали друг друга, бесцеремонно тянули меня за рукава и тараторили наперебой, захлебываясь собственным восторгом."
+    narrator "They talked over each other, shamelessly tugging at my sleeves and chattering nonstop, swept up in their own excitement."
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:81
+translate english_us zurich_university_flashback_1_68a10ab2:
+
+    # narrator "Для них это было искренней дружеской заботой и безобидной женской болтовнёй."
+    narrator "To them, it was genuine friendly concern and harmless girl talk."
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:83
+translate english_us zurich_university_flashback_1_5615aa2e:
+
+    # narrator "Но для меня, вжатой в угол узкого коридора, их голоса гремели артиллерийской канонадой, а эти беспардонные разговоры о моём теле и белье обжигали липким, удушающим стыдом. Слишком шумно. Слишком напористо. Слишком много чужого дыхания и требований."
+    narrator "Yet for me, backed into the corner of the narrow hallway, their voices boomed like artillery fire, and their blunt talk about my body and underwear burned with clammy, suffocating shame. Too loud. Too pushy. Too much breath, too many demands."
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:88
+translate english_us zurich_university_flashback_1_e00d7316:
+
+    # neon "{=whisper}Девочки... я... я не могу сегодня. У меня...{/whisper}{nw}"
+    neon "{=whisper}Girls... I... I can't tonight. I have...{/whisper}{nw}"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:90
+translate english_us zurich_university_flashback_1_10f58924:
+
+    # anna "Что у тебя? Опять 'важные наблюдения'? Неон, звезды никуда не денутся! А молодость и такое тело без дела прокисают!"
+    anna "You have what? More 'important observations'? Neon, the stars aren't going anywhere! Your youth and a body like that are going to waste!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:92
+translate english_us zurich_university_flashback_1_d72407bf:
+
+    # sophie "Анна права. Хватит закапывать себя живьём. Мы просто хотим помочь. Пошли, будет весело!"
+    sophie "Anna's right. Stop burying yourself alive. We just want to help. Come on, it'll be fun!"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:99
+translate english_us zurich_university_flashback_1_8652fe2e:
+
+    # narrator "'Толпа'. 'Чужие оценивающие взгляды'. 'Танцы'. 'Орущая колонка'. Каждое слово отдавалось физической тошнотой."
+    narrator "'Crowd.' 'Staring eyes sizing me up.' 'Dancing.' 'Blasting speakers.' Every word hit my stomach like physical nausea."
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:102
+translate english_us zurich_university_flashback_1_5a22fd70:
+
+    # neon "{=thoughts}Нет... Я не хочу... Там громко... Там люди...{/thoughts}"
+    neon "{=thoughts}No... I don't want to... It's too loud... There are people there...{/thoughts}"
+
+# game/game-scripts/flashbacks/neon/1-zurich_flashback.rpy:120
+translate english_us zurich_university_flashback_1_a1055ad7:
+
+    # neon "{=thoughts}Что?{/thoughts}"
+    neon "{=thoughts}What?{/thoughts}"
 

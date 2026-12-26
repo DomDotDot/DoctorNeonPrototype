@@ -92,65 +92,67 @@ translate english_us chapter1_krypton_baddream_26c57e1d:
 translate english_us chapter1_krypton_baddream_f99dfc45:
 
     # narrator "Тьма под сомкнутыми веками дышала весенней оттепелью: сырой землей, первыми цветами, нагретым солнцем гранитом."
-    narrator ""
+    narrator "The darkness behind my closed eyelids breathed of a spring thaw: damp earth, the first blossoms, sun-warmed granite."
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:6
 translate english_us chapter1_krypton_baddream_a5a0f0ac:
 
     # narrator "Сквозь темноту проступили мягкие акварельные пятна, собираясь в до боли знакомый силуэт."
-    narrator ""
+    narrator "Soft watercolor blurs bled through the dark, gathering into an achingly familiar silhouette."
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:6
 translate english_us chapter1_krypton_baddream_f8729335:
 
     # narrator "Пышные пряди — черные и ослепительно белые, переплетенные, словно клавиши рояля. Снег и полночь."
-    narrator ""
+    narrator "Thick locks of hair, black and dazzling white, woven together like piano keys. Snow and midnight."
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:6
 translate english_us chapter1_krypton_baddream_b4b1ac50:
 
     # narrator "Она обернулась ко мне."
-    narrator ""
+    narrator "She turned toward me."
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:19
 translate english_us chapter1_krypton_baddream_ff520b95:
 
     # "???" "Неон! Ну где ты ходишь?"
-    "???" ""
+    "???" "Neon! Where have you been?"
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:21
 translate english_us chapter1_krypton_baddream_eef06ce9:
 
     # narrator "Ее голос звучал кристально чисто, без единой помехи."
-    narrator ""
+    narrator "Her voice rang out crystal clear, without a trace of static."
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:23
 translate english_us chapter1_krypton_baddream_2b735d51:
 
     # "???" "Слышишь колокола? Лекции закончились! Идем в парк, пожалуйста?"
-    "???" ""
+    "???" "Hear the bells? Classes are over! Come to the park with me, please?"
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:25
 translate english_us chapter1_krypton_baddream_862f595c:
 
     # neon "{=thoughts}В парк... С тобой — хоть на край света.{/thoughts}"
-    neon ""
-
-# game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:29
-translate english_us chapter1_krypton_baddream_3abf5ade:
-
-    # "???" "На улице такое солнце... Я так тебя ждала."
-    "???" ""
-
-# game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:31
-translate english_us chapter1_krypton_baddream_d3d634d2:
-
-    # narrator "Она протянула мне раскрытую ладонь."
-    narrator ""
+    neon "{=thoughts}The park... With you, I'd go to the ends of the earth.{/thoughts}"
 
 # game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:31
 translate english_us chapter1_krypton_baddream_e64b9ee8:
 
     # narrator "Я подалась вперед, пальцы почти коснулись её тепла..."
-    narrator ""
+    narrator "I leaned forward, my fingers almost brushing her warmth..."
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:29
+translate english_us chapter1_krypton_baddream_38876139:
+
+    # "???" "На улице такое классное солнце..."
+    "???" "The sun feels so amazing out there..."
+
+# game/game-scripts/flashbacks/krypton/krypton_baddream.rpy:32
+translate english_us chapter1_krypton_baddream_12a5f6c5:
+
+    # narrator "Она протянула мне раскрытую ладонь, позволяя вести себя так по-детски только лишь при мне."
+    narrator "She held out her open hand, letting herself be this childlike only around me."
 

@@ -34,7 +34,7 @@ translate english_us dream_sequence_japan_4_9ac6bf8f:
 translate english_us dream_sequence_japan_4_55eb780b:
 
     # narrator "Я — маленькая, восьмилетняя — плачу, забившись в угол комнаты. Меня окутывает дым, и я больше не могу дышать."
-    narrator "I—small, eight years old—am crying, huddled in the corner of the room. Smoke envelops me, and I can no longer breathe."
+    narrator "I am small, eight years old, crying and huddled in the corner of the room. Smoke closes in around me, and I can no longer breathe."
 
 # game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:26
 translate english_us dream_sequence_japan_4_63001967:
@@ -130,7 +130,7 @@ translate english_us dream_sequence_japan_4_517793cb:
 translate english_us dream_sequence_japan_4_c4364fcb:
 
     # narrator "Я вижу её лицо. Лицо 17-летней девушки. И на нем — не сочувствие. И не облегчение спасителя."
-    narrator "I see her face. The face of a 17-year-old girl. And on it—not sympathy. And not the relief of a savior."
+    narrator "I see her face. The face of a 17-year-old girl. And on it is no sympathy. Not the relief of a savior."
 
 # game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:85
 translate english_us dream_sequence_japan_4_84046eaa:
@@ -310,7 +310,7 @@ translate english_us dream_sequence_japan_4_9d6e024a:
 translate english_us dream_sequence_japan_4_146e7e74:
 
     # narrator "'Твоя мать... она пользуется тобой неправильно...', - с фанатичным блеском в глазах сказала Тетя."
-    narrator "'Your mother... she is using you incorrectly...', Aunt said with a fanatical glint in her eyes."
+    narrator "'Your mother... she is using you incorrectly...', Auntie said, her eyes burning with fanaticism."
 
 # game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:178
 translate english_us dream_sequence_japan_4_7946aae2:
@@ -450,7 +450,7 @@ translate english_us dream_sequence_japan_4_8448ffd8:
 translate english_us dream_sequence_japan_4_b9dc6327:
 
     # narrator "'Твоя мать... она пользуется тобой неправильно...', — с фанатичным блеском в глазах сказала Тетя."
-    narrator "'Your mother... she is using you incorrectly...', Aunt said with a fanatical glint in her eyes."
+    narrator "'Your mother... she is using you incorrectly...', Auntie said, her eyes burning with fanaticism."
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -458,17 +458,79 @@ translate english_us dream_sequence_japan_4_b9dc6327:
 translate english_us dream_sequence_japan_4_e605d458:
 
     # narrator "Я — маленькая, восьмилетняя — плачу, забившись в угол комнаты. ...И мир вокруг сжимается до едкого, темного облака, в котором нет воздуха..."
-    narrator ""
+    narrator "I am small, eight years old, crying and huddled in the corner of the room. ...And the world around me shrinks into a bitter, dark cloud with nothing left to breathe..."
 
 # game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:26
 translate english_us dream_sequence_japan_4_7816b3ed:
 
     # narrator "Я чувствую, как её железная хватка возносит меня над удушливым дымом."
-    narrator ""
+    narrator "I feel her iron grip lift me up above the choking smoke."
 
 # game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:85
 translate english_us dream_sequence_japan_4_d8f69406:
 
     # narrator "Я вижу её лицо. Лицо 17-летней девушки. И на нем — не сочувствие. И не облегчение спасителя."
-    narrator ""
+    narrator "I see her face. The face of a 17-year-old girl. And on it is no sympathy, nor the relief of a savior."
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:160
+translate english_us dream_sequence_japan_4_e3f07ecc_1:
+
+    # narrator "..."
+    narrator "..."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:191
+translate english_us dream_sequence_japan_4_a20ad609:
+
+    # narrator "Но они ошиблись. Я не пустой сосуд."
+    narrator "They were wrong, though. I am not an empty vessel."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:193
+translate english_us dream_sequence_japan_4_1f455b6c:
+
+    # narrator "Во мне нечего заполнять — внутри и так глухая, холодная пустота."
+    narrator "There is nothing left inside me to fill. It's already a hollow, freezing void."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:203
+translate english_us dream_sequence_japan_4_1a6765b2:
+
+    # narrator "Ты был прав, Аргон. Люди не меняются. Они остаются тем, чем были — и я не могу их переделать, как не могу переделать себя."
+    narrator "You were right, Argon. People don't change. They stay what they've always been, and I can't remake them any more than I can remake myself."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:205
+translate english_us dream_sequence_japan_4_bf2d305c:
+
+    # narrator "В груди поднялась чужая, пугающе холодная злость — резкая, как синее пламя, смывающее страх и сомнения."
+    narrator "An unfamiliar, chilling anger rose in my chest, sharp as a blue flame sweeping away all fear and doubt."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:209
+translate english_us dream_sequence_japan_4_dadb8f06:
+
+    # narrator "Вокруг слишком много шума, хаоса и фальши. Я всю жизнь пыталась спрятаться от них за формулами и наушниками."
+    narrator "There is too much noise, chaos, and hypocrisy everywhere around me. I spent my whole life trying to hide from it behind equations and headphones."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:211
+translate english_us dream_sequence_japan_4_f6204166:
+
+    # narrator "Но прятаться больше некуда."
+    narrator "There is nowhere left to hide."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:213
+translate english_us dream_sequence_japan_4_b9e3c51c:
+
+    # narrator "Я просто хочу, чтобы всё это враньё исчезло. Чтобы здесь наконец стало тихо."
+    narrator "I just want all these lies gone. I just want it to finally be quiet."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:215
+translate english_us dream_sequence_japan_4_d80f2a41:
+
+    # narrator "Даже если от этого холода внутри мне самой становится страшно — я больше не отступлю."
+    narrator "Even if this cold inside me scares me too, I won't back down anymore."
+
+# game/game-scripts/flashbacks/neon/childhood/4-dream-fragment.rpy:222
+translate english_us dream_sequence_japan_4_d1baa571:
+
+    # neon "Хватит. Больше никакой лжи."
+    neon "Enough. No more lies."
 

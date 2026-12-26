@@ -16,7 +16,7 @@ translate english_us krypton_concert_flashback_ac2df5b2:
 translate english_us krypton_concert_flashback_d2145ee0:
 
     # narrator "Огромный концертный зал, чьи своды терялись во тьме. Судя по размаху — одна из главных площадок какого-то большого города."
-    narrator "A huge concert hall, its vaults lost in the darkness. Judging by the scale — one of the main venues of some big city."
+    narrator "A huge concert hall, its vaults lost in the darkness. Judging by the scale, it was one of the main venues of some big city."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_2df3d8fc:
@@ -28,7 +28,7 @@ translate english_us krypton_concert_flashback_2df3d8fc:
 translate english_us krypton_concert_flashback_19c36b55:
 
     # narrator "В центре сцены, под безжалостным, ослепительно белым лучом софита, стоял рояль. А за ним — девушка, сжавшись руками."
-    narrator "In the center of the stage, under a ruthless, blindingly white spotlight, stood a grand piano. And behind it — a girl, clutching her arms."
+    narrator "In the center of the stage, under a ruthless, blindingly white spotlight, stood a grand piano. Behind it sat a girl, hugging her arms."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_2b2ea654:
@@ -142,7 +142,7 @@ translate english_us krypton_concert_flashback_7abbd6b4:
 translate english_us krypton_concert_flashback_b843b118:
 
     # narrator "Это было больше, чем просто исполнение — это было общение на глубочайшем уровне."
-    narrator "It was more than just a performance — it was communication on the deepest level."
+    narrator "It was more than just a performance; it was communication on the deepest level."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:54
 translate english_us krypton_concert_flashback_43cff1f9:
@@ -184,7 +184,7 @@ translate english_us krypton_concert_flashback_bc5e3ebe:
 translate english_us krypton_concert_flashback_e994c0fe:
 
     # narrator "Вдруг — сбой. Она бросила взгляд на первый ряд. Кресло все еще было пустым."
-    narrator "Suddenly — a glitch. She cast a glance at the front row. The seat was still empty."
+    narrator "Suddenly, a glitch. She cast a glance at the front row. The seat was still empty."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:92
 translate english_us krypton_concert_flashback_fa758f43:
@@ -433,335 +433,331 @@ translate english_us krypton_concert_flashback_d9917d12:
 translate english_us krypton_concert_flashback_3eeb7ade:
 
     # narrator "Изображение тонуло в тяжелой зернистости и косых полосах помех — сигнал словно пробивался сквозь миллионы световых лет космической пыли."
-    narrator ""
+    narrator "The image drowned in heavy grain and diagonal bands of static, as if the signal had forced its way through millions of light-years of cosmic dust."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_7d142ecc:
 
     # narrator "Архивная видеозапись."
-    narrator ""
+    narrator "Archival video footage."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_8678e6df:
 
     # narrator "Академический зал подавлял величием: резные своды уходили в бархатный полумрак, партер и ложи заполнили тысячи слушателей в вечерних нарядах."
-    narrator ""
+    narrator "The grand philharmonic hall was overwhelming in scale: carved vaults vanished into soft, dim shadows, while thousands of listeners in evening wear filled the orchestra floor and boxes."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_a6be1583:
 
     # narrator "В луче прожектора посреди сцены застыл черный рояль. За клавиатурой сидела хрупкая девушка, вцепившись пальцами в подол платья."
-    narrator ""
+    narrator "A black grand piano stood frozen inside a pool of spotlight at center stage. At the bench sat a fragile girl, her fingers clutching the hem of her dress."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_a9efa002:
 
     # narrator "Шелковые белые волосы сияли в свете софита, подчеркивая ее беззащитность посреди безбрежного океана кресел."
-    narrator ""
+    narrator "Her silky white hair glowed under the beam, sharpening how defenseless she looked in the middle of that endless sea of seats."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_d2631759:
 
     # narrator "Зал замер в благоговейном ожидании: приглушенный шепот, отблески объективов, затаенное дыхание толпы."
-    narrator ""
+    narrator "The hall fell hushed in reverent expectation: murmured whispers, camera lenses flashing softly, a whole crowd holding still."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_009c3441:
 
     # narrator "Она была признанным виртуозом, но сейчас выглядела ребенком, застигнутым грозой на открытом поле."
-    narrator ""
+    narrator "She was a celebrated virtuoso, yet right now she looked like a child caught out in an open field during a thunderstorm."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:13
 translate english_us krypton_concert_flashback_1e452e79:
 
     # narrator "Она смотрела сквозь публику, воспринимая нарядный зал лишь как бессмысленную серую стену."
-    narrator ""
+    narrator "She stared straight through the audience, seeing the dressed-up hall as nothing more than a meaningless gray wall."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:32
 translate english_us krypton_concert_flashback_779ae2ac:
 
     # narrator "Ее взгляд лихорадочно метался по первому ряду партера."
-    narrator ""
+    narrator "Her eyes darted feverishly down the front row of the orchestra section."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:32
 translate english_us krypton_concert_flashback_c20a2db6:
 
     # narrator "Среди критиков и почетных гостей зияло пустое кресло с темно-бордовой бархатной обивкой — единственное свободное место во всем огромном зале."
-    narrator ""
+    narrator "Among the critics and guests of honor gaped an empty seat upholstered in deep burgundy plush, the only vacant chair in the entire cavernous hall."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:38
 translate english_us krypton_concert_flashback_eb544066:
 
     # "???" "{=whisper}Ну где же ты... Ты же клялась, что придешь."
-    "???" ""
+    "???" "{=whisper}Where are you... You swore you'd come."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:40
 translate english_us krypton_concert_flashback_248c9b46:
 
     # narrator "Она прерывисто вздохнула; узкие плечи мелко дрожали. Пальцы опустились на клавиши с тихой обреченностью узника."
-    narrator ""
+    narrator "She let out a ragged sigh, her narrow shoulders trembling. Her fingers settled onto the keys with the quiet resignation of a prisoner."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:42
 translate english_us krypton_concert_flashback_62045be7:
 
     # neon "{=thoughts}Она окружена тысячами людей... но от нее веет космическим, леденящим холодом."
-    neon ""
+    neon "{=thoughts}She's surrounded by thousands of people... yet a freezing, cosmic chill radiates off her."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:42
 translate english_us krypton_concert_flashback_a9cffe80:
 
     # neon "{=thoughts}И почему у меня так сжимается сердце при взгляде на нее...?{/thoughts}"
-    neon ""
+    neon "{=thoughts}And why does my chest ache so much just looking at her...?{/thoughts}"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_c82a2e3b:
 
     # narrator "Она коснулась клавиш — полилась та самая мелодия, что звучала в моих наушниках."
-    narrator ""
+    narrator "Her fingers touched the keys, and the very same melody that had played through my headphones poured forth."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_31b82088:
 
     # narrator "Хрустальный, чистый звук заставил зал благоговейно онеметь."
-    narrator ""
+    narrator "The crystalline, pure sound silenced the entire hall in awe."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_66df5fd5:
 
     # narrator "Каждый пассаж был безмолвной мольбой, обращенной исключительно к пустому бархатному креслу в первом ряду."
-    narrator ""
+    narrator "Every phrase was a wordless plea aimed solely at that empty burgundy chair in the front row."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_321f891e:
 
     # narrator "Интимная исповедь, брошенная на растерзание тысячеголовой толпе."
-    narrator ""
+    narrator "An intimate confession thrown to the mercy of a thousand-headed crowd."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_439a480c:
 
     # narrator "С каждым тактом музыка становилась пронзительнее: пианистка вкладывала в звук последние крохи дыхания, заставляя струны кровоточить."
-    narrator ""
+    narrator "With every measure, the music grew sharper and more piercing: the pianist poured her last shreds of strength into every note, making the strings bleed."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:50
 translate english_us krypton_concert_flashback_37dcfea3:
 
     # narrator "Совершенное мастерство, сплетенное с черным отчаянием — у меня перехватило горло."
-    narrator ""
+    narrator "Flawless technique braided into black despair. My throat tightened."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:66
 translate english_us krypton_concert_flashback_a185fbcf:
 
     # "???" "{=thoughts}Услышь меня... Умоляю, переступи порог... Я держу этот ритм только ради тебя... ради той, кто верил мне..."
-    "???" ""
-
-# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:66
-translate english_us krypton_concert_flashback_cc0835a4:
-
-    # "???" "{=thoughts}Без твоего взгляда чужой гул разорвет меня на части...{/thoughts}"
-    "???" ""
+    "???" "{=thoughts}Hear me... Please, just walk through that door... I'm only holding this tempo for you... for the one person who believed in me..."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:73
 translate english_us krypton_concert_flashback_b46a944f:
 
     # narrator "Темп лихорадочно ускорялся. По виску девушки скользнула капля пота."
-    narrator ""
+    narrator "The tempo sped up frantically. A bead of sweat slipped down her temple."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:73
 translate english_us krypton_concert_flashback_f8ac32b6:
 
     # narrator "Она отчаянно усложняла гармонии, рассыпала вариации, цепляясь за призрачную надежду увидеть в дверях знакомый силуэт."
-    narrator ""
+    narrator "She piled on harder harmonies, scattering frantic variations, clinging to the fading hope of spotting a familiar figure in the doorway."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:82
 translate english_us krypton_concert_flashback_28724632:
 
     # narrator "Короткий взгляд на первый ряд — бархат кресла всё так же пуст."
-    narrator ""
+    narrator "A quick glance at the front row. The burgundy chair was still empty."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:82
 translate english_us krypton_concert_flashback_5717a74b:
 
     # narrator "Пальцы дрогнули. Ритм сломался."
-    narrator ""
+    narrator "Her fingers faltered. The rhythm shattered."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:82
 translate english_us krypton_concert_flashback_fa40524b:
 
     # narrator "Смазанный полутон, режущий диссонанс ударил по нервам. Девушка дернулась, словно от удара хлыстом."
-    narrator ""
+    narrator "A botched semitone, a razor-sharp dissonance tore across the hall. She flinched as if struck by a whip."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:99
 translate english_us krypton_concert_flashback_fd1a0590:
 
     # narrator "Она с яростью обрушила тяжелую лакированную крышку инструмента. Громоподобный грохот эхом раскатился под сводами, заставив публику вздрогнуть."
-    narrator ""
+    narrator "In a surge of fury, she slammed the heavy lacquered fallboard shut. The thunderous bang echoed across the vaulted ceiling, jolting the audience."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:99
 translate english_us krypton_concert_flashback_a5269804:
 
     # narrator "Нотные листы вихрем взметнулись в воздух и осыпались на паркет."
-    narrator ""
+    narrator "Sheet music whipped into the air and fluttered down across the parquet stage."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:99
 translate english_us krypton_concert_flashback_10d38c9c:
 
     # narrator "Зал онемел, а затем наполнился испуганным ропотом. Пианистка слышала лишь звенящую тишину на месте той, которую звала."
-    narrator ""
+    narrator "The hall went dead silent, then broke into frightened murmurs. All the pianist heard was the ringing void where the person she had been calling should have been."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:99
 translate english_us krypton_concert_flashback_dcf6c7ca:
 
     # narrator "Она вцепилась в белые пряди, с силой зажимая уши ладонями — звук собственного срыва вонзился в мозг осколком стекла."
-    narrator ""
+    narrator "She tangled her fingers in her white hair, clamping her palms hard over her ears as the sound of her own collapse stabbed into her brain like broken glass."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:112
 translate english_us krypton_concert_flashback_fcfe2e30:
 
     # "???" "{=thoughts}Нет... умоляю, прекратите!"
-    "???" ""
+    "???" "{=thoughts}No... please, make it stop!"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:112
 translate english_us krypton_concert_flashback_2543f518:
 
     # "???" "{=thoughts}Они смотрят... они дышат... их шепот, их взгляды впиваются в кожу! Это невыносимо громко!"
-    "???" ""
-
-# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:112
-translate english_us krypton_concert_flashback_3c52ffd8:
-
-    # "???" "{=thoughts}Всё прахом... Всё рухнуло..."
-    "???" ""
+    "???" "{=thoughts}They're staring... they're breathing... their whispers, their eyes are digging into my skin! It's unbearably loud!"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:112
 translate english_us krypton_concert_flashback_1180c4c9:
 
     # "???" "{=thoughts}Где же ты?! Зачем бросила меня в этом аду?! Ты обещала!{/thoughts}"
-    "???" ""
+    "???" "{=thoughts}Where are you?! Why did you leave me in this hell?! You promised!{/thoughts}"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:122
 translate english_us krypton_concert_flashback_e53d3435:
 
     # narrator "Я кожей ощутила этот леденящий ужас. Ощущение человека, выставленного на мороз с обнаженными нервами."
-    narrator ""
+    narrator "I felt that freezing terror right against my own skin. The sensation of being stripped out in the bitter cold with every nerve exposed."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:122
 translate english_us krypton_concert_flashback_d5aca8cf:
 
     # narrator "Знакомая агония: я каждое утро видела в зеркале ту же неспособность выдерживать скрежет окружающего мира без щита."
-    narrator ""
+    narrator "A familiar agony. Every single morning, I saw that same inability in the mirror, unable to endure the grating roar of the world without a shield."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:122
 translate english_us krypton_concert_flashback_0f5a2deb:
 
     # narrator "Виски сдавило, в ушах зазвенело."
-    narrator ""
+    narrator "Pressure clamped my temples, and a shrill ring filled my ears."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:122
 translate english_us krypton_concert_flashback_a95bd9e1:
 
     # narrator "Скрип мела по доске, монотонный вой ламп, белый шум на пределе громкости — одно проклятие на двоих, общая гиперчувствительность."
-    narrator ""
+    narrator "Chalk screeching on slate, the droning whine of fluorescent bulbs, white noise cranked to max volume. One curse shared between two people, the same raw hypersensitivity."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:122
 translate english_us krypton_concert_flashback_51110839:
 
     # narrator "Девушка сжалась в комок посреди сцены под перекрестным огнем чужих глаз, корчась от физической боли."
-    narrator ""
-
-# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:136
-translate english_us krypton_concert_flashback_dd838640:
-
-    # "???" "{=whisper}Я сломалась..."
-    "???" ""
-
-# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:136
-translate english_us krypton_concert_flashback_fdcfafdb:
-
-    # "???" "ХВАТИТ С МЕНЯ!"
-    "???" ""
+    narrator "The girl curled in on herself in the middle of the stage under the crossfire of hundreds of stares, writhing in physical agony."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:142
 translate english_us krypton_concert_flashback_65d84e56:
 
     # narrator "Она сорвалась с места и в слезах бросилась прочь со сцены, не кланяясь залу и спотыкаясь на ступенях. Прочь от рояля и музыки."
-    narrator ""
+    narrator "She bolted from the bench and fled the stage in tears without bowing, stumbling down the steps. Away from the grand piano and the music."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:142
 translate english_us krypton_concert_flashback_2cbecc9b:
 
     # narrator "Концерт обратился в пепел: единственный слушатель, ради которого стоило жить, так и остался по ту сторону дверей."
-    narrator ""
+    narrator "The recital had burned to ash. The one listener worth living for had stayed on the other side of those doors."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:148
 translate english_us krypton_concert_flashback_ddb18836:
 
     # "???" "{=thoughts}Почему ты опоздала?! Я играла только для тебя! Слышишь, только для тебя!{/thoughts}"
-    "???" ""
+    "???" "{=thoughts}Why were you late?! I was playing only for you! Do you hear me, only for you!{/thoughts}"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:153
 translate english_us krypton_concert_flashback_463d0049:
 
     # narrator "У самого входа в кулисы она на мгновение замерла."
-    narrator ""
+    narrator "Right at the entrance to the wings, she froze for a split second."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:153
 translate english_us krypton_concert_flashback_6ff8025a:
 
     # narrator "Тяжелая створка пожарного выхода с грохотом распахнулась. Сбивчивое дыхание, дробный топот бегущих шагов человека, несшегося изо всех сил и застывшего на пороге катастрофы."
-    narrator ""
+    narrator "The heavy fire exit burst open with a bang. Ragged panting, the rapid pounding of footsteps from someone who had sprinted with everything she had, only to stop dead at the threshold of disaster."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:153
 translate english_us krypton_concert_flashback_b0293238:
 
     # narrator "Она пришла."
-    narrator ""
+    narrator "She had come."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:161
 translate english_us krypton_concert_flashback_828dd808:
 
     # neon "{=thoughts}Я помню этот слепящий прямоугольник света у бокового яруса... Я помню, как задыхалась от бега, врываясь в этот проем.{/thoughts}"
-    neon ""
+    neon "{=thoughts}I remember that blinding rectangle of light by the side balcony... I remember gasping for air as I threw myself through that doorway.{/thoughts}"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:163
 translate english_us krypton_concert_flashback_01b8cb17:
 
     # "???" "{=whisper}Неон...?{/whisper}"
-    "???" ""
+    "???" "{=whisper}Neon...?{/whisper}"
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:167
 translate english_us krypton_concert_flashback_af23d763:
 
     # narrator "Девушка впилась взглядом в силуэт в дверном проеме."
-    narrator ""
+    narrator "The girl locked her stare onto the silhouette framed in the doorway."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:167
 translate english_us krypton_concert_flashback_e04abf4d:
 
     # narrator "Помощь подоспела слишком поздно — когда мелодия уже захлебнулась кровью, а спасительный якорь потерял всякий смысл."
-    narrator ""
+    narrator "Help had arrived too late, after the melody had already choked on blood and her lifeline no longer meant a thing."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:175
 translate english_us krypton_concert_flashback_cb38e602:
 
     # narrator "Заплаканные глаза полыхали вымороженной болью."
-    narrator ""
+    narrator "Her tear-reddened eyes burned with a frostbitten agony."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:175
 translate english_us krypton_concert_flashback_d0d720c2:
 
     # narrator "Слезы текли по бледным щекам; ее горящий взгляд смотрел прямо в объектив камеры — прямо в мою душу."
-    narrator ""
+    narrator "Tears streamed down her pale cheeks. Her blazing gaze stared straight into the camera lens, straight into my soul."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:175
 translate english_us krypton_concert_flashback_f1550487:
 
     # narrator "Губы беззвучно разомкнулись. Одно-единственное слово обожгло меня каленым железом."
-    narrator ""
+    narrator "Her lips parted silently. One single word branded me like white-hot iron."
 
 # game/game-scripts/flashbacks/krypton/celeste_concert.rpy:185
 translate english_us krypton_concert_flashback_1471a3a5:
 
     # "???" "{=whisper}Обманщица...{/whisper}"
-    "???" ""
+    "???" "{=whisper}Liar...{/whisper}"
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:69
+translate english_us krypton_concert_flashback_2ade63f3:
+
+    # "???" "{=thoughts}Без твоего взгляда они все разорвут меня на части!{/thoughts}"
+    "???" "{=thoughts}Without your eyes on me, they're all going to tear me apart!{/thoughts}"
+
+# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:117
+translate english_us krypton_concert_flashback_45b4ccfd:
+
+    # "???" "{=thoughts}Всё зря... Всё зря...{/thoughts}"
+    "???" "{=thoughts}All for nothing... All for nothing...{/thoughts}"
+
+# game/game-scripts/flashbacks/krypton/celeste_concert.rpy:137
+translate english_us krypton_concert_flashback_6ed60d52:
+
+    # "???" "{=whisper}Я больше так не могу...{/whisper}"
+    "???" "{=whisper}I can't take this anymore...{/whisper}"
 
