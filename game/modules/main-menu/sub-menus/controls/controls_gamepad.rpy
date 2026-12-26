@@ -89,15 +89,16 @@ screen gamepad_visual(cur_key):
 
                 button:
                     style "twilight_mini_btn"
-                    action GamepadCalibrate()
+                    action Function(_sys_open_gamepad_hub)
                     xalign 0.5
                     ypos 430
                     padding (18, 8)
+                    tooltip _("Открыть хаб геймпада: выбор раскладки Xbox/PS/Switch, live-тестер и пошаговая калибровка")
                     hbox:
                         spacing 8
                         yalign 0.5
-                        add "gui/icons/ic_settings.png" at ui_icon_interactive(18)
-                        text _("Калибровать геймпад") style "twilight_mini_btn_text"
+                        add "gui/icons/ic_gamepad.png" at ui_icon_interactive(18)
+                        text _("Хаб и калибровка геймпада") style "twilight_mini_btn_text"
 
 
 screen gamepad_btn_card(kid, badge_text, desc_text, w, h, cur_key):
