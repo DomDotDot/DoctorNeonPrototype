@@ -102,26 +102,14 @@ style frame:
 
 ## Экран ввода #################################################################
 ##
-## Этот экран используется, чтобы показывать renpy.input. Это параметр запроса,
-## используемый для того, чтобы дать игроку ввести в него текст.
-##
-## Этот экран должен создать наложение ввода с id "input", чтобы принять
-## различные вводимые параметры.
+## Реализация экрана текстового ввода (screen input) вынесена в модуль
+## системных окон («Сумеречная гортензия»):
+## game/modules/system-ui/system_dialogs.rpy
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#input
 
-screen input(prompt):
-    style_prefix "input"
-
-    window:
-
-        vbox:
-            xalign 0.5
-            yalign 0.5
-            xsize gui.dialogue_width
-
-            text prompt style "input_prompt"
-            input id "input"
+# screen input(prompt):
+#     ...
 
 style input_prompt is default
 
