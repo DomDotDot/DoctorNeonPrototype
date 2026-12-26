@@ -40,4 +40,29 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.3.0-medbay.rpy:52
     old "Выйти"
-    new "Exit"
+    new "Exit"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.0-medbay.rpy:27
+translate english_us ch5_level3_medbay_5df2186a:
+
+    # narrator "Вход в Медицинский блок."
+    narrator "Entrance to the Medical Bay."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.0-medbay.rpy:29
+translate english_us ch5_level3_medbay_7c7b45de:
+
+    # narrator "Тихий зал ожидания с рядами потёртых кресел под тонким слоем пыли."
+    narrator "A quiet waiting room lined with rows of worn chairs under a thin coat of dust."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.0-medbay.rpy:31
+translate english_us ch5_level3_medbay_3c3db7f6:
+
+    # narrator "Над внутренней створкой молча мигал жёлтый карантинный фонарь, но сам магнитный замок был снят — проход оставался приоткрыт."
+    narrator "Above the inner doorway, a yellow quarantine beacon blinked silently, yet the magnetic lock itself was disengaged, leaving the passage cracked open."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.0-medbay.rpy:34
+translate english_us ch5_level3_medbay_1ee54c02:
+
+    # neon "{=thoughts}Лампа карантина горит, а замок отключён. Будто тревогу включили только для вида — чтобы распугать обычный персонал.{/thoughts}"
+    neon "{=thoughts}The quarantine light is flashing, yet the lock is off. Almost like someone tripped the alarm purely for show, just to clear out the regular staff.{/thoughts}"
+

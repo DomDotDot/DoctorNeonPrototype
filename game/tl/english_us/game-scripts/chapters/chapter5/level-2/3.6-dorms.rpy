@@ -434,4 +434,419 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:109
     old "Выйти в коридор"
-    new "Step out into the hallway"
+    new "Step out into the hallway"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:9
+translate english_us ch5_level2_dorms_e0fc91b8:
+
+    # narrator "Рядом зияла тёмная ниша старой прачечной — стиральные баки давно вывезли, остались только пустые пластиковые корзины и гул вытяжки."
+    narrator "Beside the hall gaped the dark alcove of an old laundry room. The washing tanks had been hauled out long ago, leaving only empty plastic baskets and the hum of the exhaust fan."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:16
+translate english_us ch5_level2_dorms_menu_82c737e2:
+
+    # narrator "Дормы опустели. Я уже забрала здесь всё, что было нужно."
+    narrator "The dorms were empty. I'd already taken everything I needed here."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:24
+translate english_us ch5_level2_dorms_menu_938af420:
+
+    # narrator "В узком коридоре было три двери. Две заперты на электронные замки с красными индикаторами. Третья осталась приоткрыта."
+    narrator "Three doors lined the narrow corridor. Two were sealed with electronic locks glowing red. The third stood slightly ajar."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:31
+translate english_us ch5_level2_dorms_menu_b927befe:
+
+    # narrator "За переборкой глухо. Либо внутри пусто, либо обшивка держит звук лучше, чем кажется."
+    narrator "Dead quiet behind the bulkhead. Either nobody's inside, or the paneling blocks sound better than it looks."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:42
+translate english_us ch5_level2_dorms_room_f177483f:
+
+    # narrator "Типичная каюта младшего персонала. Узкая койка, вмонтированная в стену, крашеный металлический стол, тесный шкаф."
+    narrator "A standard junior-staff cabin. A narrow bunk built into the wall, a painted metal desk, and a cramped locker."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:44
+translate english_us ch5_level2_dorms_room_7110990d:
+
+    # narrator "На столе тускло светились старые электронные часы."
+    narrator "An old digital clock glowed dimly on the desk."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:59
+translate english_us ch5_level2_dorms_room_menu_1518a297:
+
+    # narrator "Зелёные цифры на часах показывали, что прошло уже [ch5_dorms_time] мин. с моего прихода."
+    narrator "The green digits on the clock showed [ch5_dorms_time] min. had passed since I walked in."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:66
+translate english_us ch5_level2_dorms_room_menu_f80f5cb2:
+
+    # neon "{=thoughts}Спартанская коробка. «Гелиос» явно экономит на тех, кто крутит гайки внизу.{/thoughts}"
+    neon "{=thoughts}A bare-bones box. 'Helios' sure loves cutting corners on the people turning wrenches down here.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:68
+translate english_us ch5_level2_dorms_room_menu_d2563ebe:
+
+    # neon "{=thoughts}Стены выкрашены в унылый серо-зелёный цвет. Говорят, он должен успокаивать. На деле только давит на глаза.{/thoughts}"
+    neon "{=thoughts}The walls are painted a dreary gray-green. They say it's supposed to be calming. Really it just strains your eyes.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:70
+translate english_us ch5_level2_dorms_room_menu_e697906d:
+
+    # neon "{=thoughts}Мебель прикручена к полу болтами. На случай разгерметизации или на случай пьяных драк? Скорее второе.{/thoughts}"
+    neon "{=thoughts}The furniture is bolted to the floor. In case of depressurization, or drunken brawls? My money's on the second one.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:72
+translate english_us ch5_level2_dorms_room_menu_d3d2913d:
+
+    # neon "{=thoughts}Вентиляционная решётка под потолком — сквозная. Ведёт прямо в соседнюю закрытую каюту.{/thoughts}"
+    neon "{=thoughts}The vent grille up near the ceiling runs straight through. It leads directly into the locked cabin next door.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:74
+translate english_us ch5_level2_dorms_room_menu_cfdfaa48:
+
+    # neon "{=thoughts}Если не шевелиться, через решётку тянет гул вытяжки... и редкие глухие шорохи за стеной.{/thoughts}"
+    neon "{=thoughts}If I hold still, the hum of the exhaust drifts through the grille... along with faint, muffled rustling behind the wall.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:76
+translate english_us ch5_level2_dorms_room_menu_8b9b853a:
+
+    # neon "{=thoughts}Настольные часы отстают. Здесь под искусственным светом вообще легко потерять счёт времени.{/thoughts}"
+    neon "{=thoughts}The desk clock runs slow. Under artificial light like this, it's way too easy to lose track of time.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:78
+translate english_us ch5_level2_dorms_room_menu_068fac74:
+
+    # neon "{=thoughts}Десять минут в пустой каюте. Аргон бы уже дважды поднял тревогу, узнай он, чем я тут занимаюсь.{/thoughts}"
+    neon "{=thoughts}Ten minutes inside an empty cabin. Argon would've sounded the alarm twice over if he knew what I was doing in here.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:80
+translate english_us ch5_level2_dorms_room_menu_16da8150:
+
+    # neon "{=thoughts}Я пялюсь на одни и те же крашеные стены уже [ch5_dorms_time] минут. Пора двигаться дальше.{/thoughts}"
+    neon "{=thoughts}I've been staring at the same painted walls for [ch5_dorms_time] minutes now. Time to move on.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:95
+translate english_us ch5_level2_dorms_room_menu_117e310c:
+
+    # narrator "Я перерыла шкаф, заглянула под тонкий матрас и проверила все ящики стола."
+    narrator "I rifled through the locker, checked under the thin mattress, and pulled open every desk drawer."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:97
+translate english_us ch5_level2_dorms_room_menu_9860c599:
+
+    # narrator "Пусто. Ни заначек, ни документов, ни забытой карты. Либо здесь жил педант, либо съезжал в большой спешке."
+    narrator "Nothing. No hidden stashes, no documents, not even a forgotten keycard. Either a neat freak lived here, or they cleared out in a hurry."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:99
+translate english_us ch5_level2_dorms_room_menu_5ef53b56:
+
+    # narrator "Зато за задней стенкой прикроватной тумбочки пальцы нащупали скомканный бумажный обрывок."
+    narrator "Behind the back panel of the nightstand, though, my fingers brushed a crumpled scrap of paper."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:104
+translate english_us ch5_level2_dorms_room_menu_11992194:
+
+    # neon "Так... Что тут нацарапано? «Архив Орбитали: Корпоративная сводка 2042-2046. Артикул: 4246»."
+    neon "Alright... What's scribbled here? 'Orbital Archive: Corporate Brief 2042-2046. Article code: 4246'."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:106
+translate english_us ch5_level2_dorms_room_menu_eeb39094:
+
+    # narrator "Артикул найден: 4246. Теперь этот документ можно открыть в библиотечном терминале."
+    narrator "Article code found: 4246. This document can now be opened at the library terminal."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:109
+translate english_us ch5_level2_dorms_room_menu_a3462e9a:
+
+    # neon "Потратила несколько минут, но хотя бы зацепку нашла."
+    neon "Cost me a few minutes, but at least I got a lead out of it."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:111
+translate english_us ch5_level2_dorms_room_menu_20ca67a1:
+
+    # narrator "Все ящики уже перевёрнуты. Больше в этой каюте искать нечего."
+    narrator "Every drawer has already been turned inside out. There's nothing left to find in this cabin."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:117
+translate english_us ch5_level2_dorms_room_menu_7f1fc2fe:
+
+    # narrator "Я присела на край жёсткой койки, сверяя в голове план и слушая, как за стеной мерно ворочается работник бара. На часах набежало ещё три минуты."
+    narrator "I perched on the edge of the stiff bunk, running through the plan in my head while listening to the bar worker shift restlessly behind the wall. Another three minutes ticked by on the clock."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:125
+translate english_us ch5_level2_dorms_room_menu_ac0a2fc2:
+
+    # neon "{=thoughts}Время не ждёт.{/thoughts}"
+    neon "{=thoughts}Time won't wait.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:132
+translate english_us ch5_level2_dorms_eavesdrop_b740f8e9:
+
+    # narrator "Я глянула на часы. Семь минут. Ровно семь минут я торчу в этой пустой коробке."
+    narrator "I glanced at the clock. Seven minutes. I'd been sitting around in this empty box for seven minutes straight."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:136
+translate english_us ch5_level2_dorms_eavesdrop_7c32b540:
+
+    # neon "{=thoughts}Ладно, пора ухо...{/thoughts}{nw}"
+    neon "{=thoughts}Alright, time to leav...{/thoughts}{nw}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:142
+translate english_us ch5_level2_dorms_eavesdrop_6e5336f5:
+
+    # narrator "Резкий лязг двери в соседней каюте заставил меня замереть."
+    narrator "The sharp clang of a door in the next cabin stopped me cold."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:144
+translate english_us ch5_level2_dorms_eavesdrop_c7552ee7:
+
+    # narrator "Я подняла глаза к вентиляционной решётке под потолком — оттуда доносился приглушённый, злой голос."
+    narrator "I looked up at the vent grille near the ceiling. A muffled, angry voice carried right through it."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:153
+translate english_us ch5_level2_dorms_eavesdrop_82a5bbda:
+
+    # "???" "...Да пошли они к чёрту! Я сказал, пошли они оба!"
+    "???" "...Screw 'em! I said screw both of 'em!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:161
+translate english_us ch5_level2_dorms_eavesdrop_b351184c:
+
+    # "Работник бара" "Ещё и харкнул в меня, гнида! Теперь униформу свою стирать, чёрт... Как же мне хочется ему вдарить."
+    "Bar Worker" "Even spat right on me, the piece of trash! Now I gotta wash my uniform, damn it... Man, I want to deck him so bad."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:170
+translate english_us ch5_level2_dorms_eavesdrop_8dffe569:
+
+    # narrator "Глухой удар кулака о металлический шкаф заставил решётку чуть дребезжать."
+    narrator "The dull thud of a fist slamming a metal locker made the vent grille rattle."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:177
+translate english_us ch5_level2_dorms_eavesdrop_03b3427e:
+
+    # narrator "Короткий писк отбоя связи."
+    narrator "A short beep as the comm cut off."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:179
+translate english_us ch5_level2_dorms_eavesdrop_aeb28feb:
+
+    # narrator "Усталый выдох, скрип пружин матраса."
+    narrator "A tired exhale, followed by the creak of mattress springs."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:185
+translate english_us ch5_level2_dorms_eavesdrop_de2d4526:
+
+    # neon "{=thoughts}Он заперся и лёг спать. Ломать дверь — поднять весь коридор.{/thoughts}"
+    neon "{=thoughts}He locked himself in and went to sleep. Forcing the door would wake the whole corridor.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:187
+translate english_us ch5_level2_dorms_eavesdrop_8229e3e2:
+
+    # neon "{=thoughts}Но у него в каюте рабочая униформа бара — единственное, что пропустит меня к подсобке.{/thoughts}"
+    neon "{=thoughts}Still, his bar uniform is in that cabin, and it's the only thing that'll get me past the backroom door.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:189
+translate english_us ch5_level2_dorms_eavesdrop_ddb134b0:
+
+    # neon "{=thoughts}Если нельзя войти, придётся сделать так, чтобы он сам открыл дверь.{/thoughts}"
+    neon "{=thoughts}If I can't go in, I'll have to make him open the door himself.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:191
+translate english_us ch5_level2_dorms_eavesdrop_28e67c9e:
+
+    # neon "{=thoughts}Тот старик в очках наверняка ещё сидит в баре. Если задеть его самолюбие, он сам притащится сюда.{/thoughts}"
+    neon "{=thoughts}That old guy in glasses is probably still sitting in the bar. Poke his pride hard enough, and he'll march right down here on his own.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:203
+translate english_us ch5_level2_dorms_fight_5a55bec9:
+
+    # narrator "Мы со стариком и его собутыльниками свернули в коридор дормов."
+    narrator "The old man, his drinking buddies, and I turned into the dorm corridor."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:205
+translate english_us ch5_level2_dorms_fight_10cfd96e:
+
+    # narrator "Он тяжело сопел, сжимая кулаки — выпивка раздула в нём тупую, злобную храбрость."
+    narrator "He wheezed heavily, balling his fists as the booze swelled him with dumb, mean courage."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:208
+translate english_us ch5_level2_dorms_fight_b555a19c:
+
+    # "Старик" "Ну, где эта крыса?! Чья это конура?!"
+    "Strange Man" "Alright, where's that rat?! Which kennel is his?!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:210
+translate english_us ch5_level2_dorms_fight_51a2faee:
+
+    # narrator "Я молча кивнула на центральную закрытую дверь."
+    narrator "I gave a silent nod toward the locked middle door."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:218
+translate english_us ch5_level2_dorms_fight_9fa414d8:
+
+    # narrator "Он со всей дури ударил тяжёлым ботинком в металлическую створку."
+    narrator "He drove his heavy boot into the metal door with everything he had."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:225
+translate english_us ch5_level2_dorms_fight_2d77e7e3:
+
+    # narrator "Из-за двери — ни звука. Старик пнул ещё раз, и, не дождавшись ответа, резко развернулся ко мне с побагровевшим от злости лицом."
+    narrator "Not a sound from behind the door. The old man kicked it again, and when nobody answered, he whipped around to face me, his skin purple with fury."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:227
+translate english_us ch5_level2_dorms_fight_56febec0:
+
+    # narrator "Он шагнул вперёд, замахиваясь."
+    narrator "He stepped in, cocking his arm back to swing."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:233
+translate english_us ch5_level2_dorms_fight_34424914:
+
+    # narrator "Инстинкт ударил раньше, чем я успела подумать. Вокруг на долю секунды глухо провалился звук, а давление в тесном коридоре резко пошло вниз — в ушах неприятно заложило."
+    narrator "Instinct fired before I could think. For a split second, every sound around us dropped out dull and hollow while pressure plummeted in the tight hallway, plugging our ears."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:236
+translate english_us ch5_level2_dorms_fight_e687b98a:
+
+    # neon "{=thoughts}Нет. Не здесь. Остановись, не выпускай это...{/thoughts}"
+    neon "{=thoughts}No. Not here. Stop it, don't let it out...{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:239
+translate english_us ch5_level2_dorms_fight_840ddd78:
+
+    # narrator "Его жёсткая, шершавая лапища впилась мне в предплечье и рванула вперёд, впечатывая в бетонную стену."
+    narrator "His rough, heavy paw clamped onto my forearm and yanked me forward, slamming me against the concrete wall."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:241
+translate english_us ch5_level2_dorms_fight_cd3dc879:
+
+    # narrator "В лицо ударил кислый перегар и запах нестиранной робы. Другой рукой старик навалился сбоку, пальцами вдавливая край ткани у моих рёбер, пока его мутные глаза жадно уставились в вырез натянувшегося ворота."
+    narrator "Sour booze breath and the stench of unwashed work clothes hit my face. Leaning in with his other hand, he dug his fingers into the fabric along my ribs while his bleary eyes leered down into my stretched collar."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:244
+translate english_us ch5_level2_dorms_fight_9856ab14:
+
+    # "Старик" "Щас научу тебя, сучка, как со старшими разговаривать... и зачем девкам длинный язык."
+    "Strange Man" "I'm gonna teach you how to talk to your elders, bitch... and what a girl's mouth is really good for."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:247
+translate english_us ch5_level2_dorms_fight_782e4687:
+
+    # narrator "Я стиснула зубы и силой задавила рвущийся наружу холод, пока ни у кого не лопнули барабанные перепонки — но резкий перепад уже успел ударить по коридору."
+    narrator "I gritted my teeth and forced the surging cold back down before anyone's eardrums blew, though the sharp drop had already swept through the corridor."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:249
+translate english_us ch5_level2_dorms_fight_01c7692f:
+
+    # narrator "Собутыльники старика растерянно моргнули, схватившись за уши от странного глухого хлопка."
+    narrator "His drinking buddies blinked in confusion, clapping hands to their ears at the strange, hollow pop."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:251
+translate english_us ch5_level2_dorms_fight_9b11fbdb:
+
+    # narrator "Старик сам инстинктивно разжал пальцы и шатнулся назад, не понимая, отчего в голове вдруг зазвенело."
+    narrator "Even the old man loosened his grip on reflex and staggered back, baffled by the sudden ringing in his skull."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:253
+translate english_us ch5_level2_dorms_fight_7ebd6cae:
+
+    # narrator "Он уже снова потянулся замахнуться, но в эту секунду дверь каюты с лязгом отъехала в сторону."
+    narrator "He raised his hand to swing again, only for the cabin door to rattle open right at that moment."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:258
+translate english_us ch5_level2_dorms_fight_871b9770:
+
+    # narrator "На пороге стоял работник бара — заспанный, злой, без униформы, в одной помятой футболке."
+    narrator "Standing in the doorway was the bar worker, bleary-eyed and furious, out of uniform in nothing but a crumpled T-shirt."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:260
+translate english_us ch5_level2_dorms_fight_d3092556:
+
+    # narrator "Увидев старика прямо перед собой, он на секунду остолбенел, а потом пошёл пятнами от злости."
+    narrator "Seeing the old man standing right in front of him, he froze for a second before his face blotched red with rage."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:265
+translate english_us ch5_level2_dorms_fight_b24925dc:
+
+    # narrator "Старик резко обернулся, мгновенно забыв обо мне, и уставился на парня."
+    narrator "The old man spun around, forgetting about me instantly, and locked onto the guy."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:271
+translate english_us ch5_level2_dorms_fight_008cee83:
+
+    # "Работник бара" "Ты... ты сам припёрся? Чё, по беспределу наехать хочешь?!"
+    "Bar Worker" "You... you actually dragged your ass down here? Think you can just roll up on me like that?!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:276
+translate english_us ch5_level2_dorms_fight_fcf8cc8f:
+
+    # narrator "В тесном коридоре вспыхнул тупой, грязный пьяный мордобой. Собутыльники кинулись следом, сбившись в орущую кучу."
+    narrator "A dumb, ugly drunken brawl erupted in the narrow hallway. His buddies piled in right behind him, tangling into a shouting heap."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:278
+translate english_us ch5_level2_dorms_fight_5e4bb067:
+
+    # neon "{=thoughts}Вот и выход. Прости, парень... но иначе мне туда не попасть.{/thoughts}"
+    neon "{=thoughts}There's my opening. Sorry, pal... no other way I'm getting in there.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:281
+translate english_us ch5_level2_dorms_fight_60d2067f:
+
+    # narrator "Пока они катались по полу, я скользнула в открытую дверь каюты."
+    narrator "While they rolled around on the floor, I slipped through the open cabin door."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:283
+translate english_us ch5_level2_dorms_fight_b8f34d8b:
+
+    # narrator "Униформа бара — заляпанная чем-то липким, но вполне узнаваемая — была брошена на спинку стула."
+    narrator "The bar uniform, stained with something sticky yet instantly recognizable, lay draped over the back of a chair."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:292
+translate english_us ch5_level2_dorms_fight_7fda7214:
+
+    # narrator "Я сгребла её в охапку и выскользнула обратно в коридор, перешагнув через хрипящего на полу старика."
+    narrator "I bundled it into my arms and darted back into the corridor, stepping right over the wheezing old man on the floor."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:294
+translate english_us ch5_level2_dorms_fight_457ed3ae:
+
+    # narrator "За поворотом уже стучали тяжёлые ботинки патруля СБ. Нужно было переодеться немедленно."
+    narrator "Heavy boots of a security patrol were already pounding around the corner. I had to change right now."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:300
+translate english_us ch5_level2_dorms_fight_9bff565e:
+
+    # narrator "Я нырнула в холодную, тёмную нишу заброшенной прачечной, пока шаги охраны мерно простучали мимо по соседнему переходу."
+    narrator "I ducked into the cold, dark alcove of the abandoned laundry room as the guards' steady footsteps marched past down the adjoining passage."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:302
+translate english_us ch5_level2_dorms_fight_1c1fce29:
+
+    # narrator "Натягивать чужую форму поверх собственной куртки бессмысленно — силуэт раздует, и любой охранник сразу поймёт, что под робой что-то спрятано."
+    narrator "Pulling someone else's uniform over my own jacket was pointless. It would bulk out my silhouette, and any guard would tell at a glance I was hiding something underneath."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:304
+translate english_us ch5_level2_dorms_fight_98fc6a7b:
+
+    # narrator "Скривившись от отвращения, я расстегнула и стянула верх комбинезона, оставшись в одном тёмном базовом белье под холодной струёй вентиляции. Кожа на спине и груди мгновенно покрылась мурашками."
+    narrator "Wincing in disgust, I unzipped and peeled off the top of my jumpsuit, left in nothing but dark base underwear beneath the cold draft of the vent. Goosebumps broke out instantly across my back and chest."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:306
+translate english_us ch5_level2_dorms_fight_a4b5bcff:
+
+    # narrator "Я втиснулась в мятую униформу бармена прямо на голое тело. Липкая, влажная от чужого пота и дешёвого виски синтетика скользнула по плечам, впилась швами в лопатки и холодным краем легла вдоль груди. Верхняя пуговица у ворота оказалась вырвана с корнем."
+    narrator "I squeezed into the crumpled bartender uniform right against bare skin. Damp with someone else's sweat and cheap whiskey, the sticky synthetic fabric slid over my shoulders, dug its seams into my shoulder blades, and pressed a clammy edge along my chest. The top collar button had been ripped clean off."
+
+# game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:309
+translate english_us ch5_level2_dorms_fight_76b627e1:
+
+    # neon "{=thoughts}Мерзость... Пахнет чужим перегаром и старым потом. Но в полумраке бара сойдёт. Свою куртку сверну и спрячу в пустой корзине за баками — заберу сразу после подсобки.{/thoughts}"
+    neon "{=thoughts}Disgusting... Reeks of stale booze and old sweat. Still, in the dim lighting of the bar it'll pass. I'll roll up my jacket and stash it in an empty basket behind the tanks, then grab it right after the backroom.{/thoughts}"
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-2/3.6-dorms.rpy:115
+    old "Переждать ещё немного в тишине"
+    new "Wait a little longer in silence"
+

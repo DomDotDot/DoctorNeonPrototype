@@ -166,4 +166,125 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:103
     old "Вернуться в Главный холл"
-    new "Return to the Main Hall"
+    new "Return to the Main Hall"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:6
+translate english_us ch5_level3_medbay_left_corridor_a9468d9f:
+
+    # narrator "Левый коридор. На стенах висят потёртые таблички к кабинету Главного Врача и Химлаборатории."
+    narrator "Left corridor. Worn signs on the walls point toward the Chief Medical Officer's office and the Chemlab."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:14
+translate english_us ch5_level3_medbay_left_menu_db49ad9e:
+
+    # narrator "Швабра прочно расклинила приоткрытую дверь лаборатории. Пройти внутрь можно без труда."
+    narrator "The mop is wedged tight in the half-open lab door. I can slip inside easily."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:22
+translate english_us ch5_level3_medbay_left_menu_6a4bfeac:
+
+    # narrator "За толстым смотровым стеклом стоит лабораторный химический синтезатор. Дотянуться до него снаружи нельзя."
+    narrator "Behind the thick observation glass sits a chemical lab synthesizer. No way to reach it from out here."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:24
+translate english_us ch5_level3_medbay_left_menu_dd8c532c:
+
+    # narrator "Сама дверь химлаборатории дёргается в судорожном сбое: раз в несколько секунд створка отходит на пару сантиметров и тут же с глухим лязгом захлопывается обратно."
+    narrator "The Chemlab door itself is twitching in a jerky malfunction: every few seconds, the panel slides back an inch or two, then slams shut again with a dull clank."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:26
+translate english_us ch5_level3_medbay_left_menu_b023973a:
+
+    # narrator "Протиснуться в такую щель невозможно."
+    narrator "There's no squeezing through a gap that narrow."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:31
+translate english_us ch5_level3_medbay_left_menu_8814d67a:
+
+    # neon "{=thoughts}Внутри синтезатор, на котором можно собрать биомаркер. Но привод двери заклинило. Если загнать в щель что-то длинное и железное, пока она приоткрывается...{/thoughts}"
+    neon "{=thoughts}Inside is the synthesizer I need to build the Bio-marker, yet the door actuator is busted. If I shove something long and metal into the gap right as it cracks open...{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:36
+translate english_us ch5_level3_medbay_left_menu_b92c9fdc:
+
+    # narrator "Я выждала момент, когда створка дёрнулась в сторону, и с размаху вогнала металлическую ручку швабры в щель."
+    narrator "I waited for the door to jerk open, then jammed the metal mop handle straight into the gap with all my weight."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:40
+translate english_us ch5_level3_medbay_left_menu_db687574:
+
+    # narrator "Привод с противным скрежетом вжался в трубу, слегка согнул её, затрещал реле — и встал намертво. Образовался проём, в который можно протиснуться боком."
+    narrator "With a harsh screech, the motor drove into the pipe, bent it slightly, sparked through its relay, and seized dead. It left an opening wide enough to squeeze through sideways."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:43
+translate english_us ch5_level3_medbay_left_menu_887dcf59:
+
+    # neon "Сработало. Теперь можно пройти внутрь."
+    neon "That did it. Now I can get inside."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:48
+translate english_us ch5_level3_medbay_left_menu_ff74fb70:
+
+    # narrator "Я приложила Чип Администратора к считывателю. Панель сухо пискнула красным, а дверь продолжила дёргаться."
+    narrator "I tapped the Admin Chip against the card reader. The panel let out a dry red beep while the door kept twitching."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:49
+translate english_us ch5_level3_medbay_left_menu_40256956:
+
+    # neon "Чистая механика — привод замкнуло, электронный пропуск не поможет."
+    neon "Purely mechanical. The actuator's shorted out, so an electronic pass won't help."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:55
+translate english_us ch5_level3_medbay_left_menu_5b2e9699:
+
+    # neon "{=thoughts}Привод двери неисправен, но ломиться внутрь без конкретной цели незачем.{/thoughts}"
+    neon "{=thoughts}The door drive is broken, though there's no point forcing my way in without a clear reason.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:65
+translate english_us ch5_level3_medbay_left_menu_4936c9dd:
+
+    # narrator "Настенный автомат выдачи медицинских ампул. На тусклом зелёном экране мигает перечень реагентов и катализаторов."
+    narrator "A wall-mounted medical ampoule dispenser. A list of reagents and catalysts flickers across its dim green screen."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:67
+translate english_us ch5_level3_medbay_left_menu_5ec4f534:
+
+    # neon "{=thoughts}Диспенсер реактивов. Пока не знаю, что именно мне здесь нужно.{/thoughts}"
+    neon "{=thoughts}A reagent dispenser. I don't know which compound I actually need from it yet.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:71
+translate english_us ch5_level3_medbay_left_menu_d0f8066b:
+
+    # narrator "Настенный автомат выдачи медицинских ампул. Для выдачи требуется рабочая карта с ненулевым служебным лимитом."
+    narrator "A wall-mounted medical ampoule dispenser. Dispensing requires an active staff card with remaining credit."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:75
+translate english_us ch5_level3_medbay_left_menu_e5c9cdcc:
+
+    # neon "{=thoughts}Моя поддельная карта к слоту подходит, но лимита на ней хватит ровно на одну ампулу. Брать вслепую — глупо, сначала нужно точно знать нужный катализатор.{/thoughts}"
+    neon "{=thoughts}My forged card fits the slot, though the allowance on it is only good for a single ampoule. Guessing blind would be stupid; I need to know the exact catalyst first.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:79
+translate english_us ch5_level3_medbay_left_menu_dbe4a7be:
+
+    # narrator "Лоток пуст. Нужную ампулу я уже забрала."
+    narrator "The chute is empty. I already took the ampoule I needed."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:82
+translate english_us ch5_level3_medbay_left_menu_e340fdd5:
+
+    # narrator "По инструкции из МРТ, для стабильной сборки образца нужен именно «Реагент-D»."
+    narrator "According to the memo from the MRI room, 'Reagent D' is the exact compound needed to stabilize the sample."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:86
+translate english_us ch5_level3_medbay_left_menu_d3063974:
+
+    # narrator "Автомат глухо проскрипел, списал остаток лимита с карты и уронил в металлический лоток герметичную фиолетовую ампулу."
+    narrator "The dispenser gave a dull mechanical rasp, drained the remaining credit from my card, and dropped a sealed purple ampoule into the metal tray."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.2-medbay-left.rpy:89
+translate english_us ch5_level3_medbay_left_menu_96a0807c:
+
+    # neon "Есть. Баланс на карте обнулился, зато нужный катализатор у меня."
+    neon "Got it. My card's tapped out now, though at least I've got the right catalyst."
+

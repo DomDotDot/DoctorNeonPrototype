@@ -102,9 +102,95 @@ translate english_us strings:
 
 # TODO: Translation updated at 2026-07-08 01:40
 
-# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:19
-translate english_us ch5_level2_cargo_1cfc5d0b:
+# TODO: Translation updated at 2026-12-26 03:11
 
-    # narrator "Зона Карго. Горы ящиков, шум экзоскелетов и ругань грузчиков."
-    narrator ""
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:5
+translate english_us ch5_level2_cargo_38974659:
+
+    # narrator "В Карго гремят погрузчики. Аргон где-то там, держит на глазу док с «Эребом». Не стоит маячить рядом."
+    narrator "Loaders rattle across the Cargo bay. Argon is out there somewhere, keeping an eye on the 'Erebus' dock. Better not hang around in plain sight."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:13
+translate english_us ch5_level2_cargo_f859639e:
+
+    # narrator "Только я свернула в грузовой коридор, как мимо прошли двое рабочих в тяжёлых монтажных жилетах, шумно споря на ходу."
+    narrator "The moment I turned into the freight corridor, two workers in heavy utility vests walked past me, arguing loudly as they went."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:14
+translate english_us ch5_level2_cargo_052e9d33:
+
+    # "Рабочий 1" "Да я тебе говорю, почитай ты новый мануал по транзиту! Артикул — TL-15."
+    "Worker 1" "I'm telling you, go read the new transit manual! Article code TL-15."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:15
+translate english_us ch5_level2_cargo_9c27eaa9:
+
+    # "Рабочий 2" "На черта он мне сдался? Я погрузчик и без их бумажек вожу."
+    "Worker 2" "What the hell do I need that for? I drive a loader just fine without their paperwork."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:16
+translate english_us ch5_level2_cargo_f7a97269:
+
+    # "Рабочий 1" "При чём тут погрузчик, идиот?! Прошлая смена на шаттле не запустила термическую продувку при входе в плотный Туман. И всё — борт накрыло перепадом и сожгло к чертям, даже до посадочного поля не дотянули!"
+    "Worker 1" "Who's talking about loaders, you idiot?! The last shuttle crew didn't trigger the thermal purge before hitting dense Fog. That was it, the pressure drop crushed the hull and burned them to hell before they even reached the landing field!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:17
+translate english_us ch5_level2_cargo_cab4cb44:
+
+    # "Рабочий 2" "Твою мать... Ладно, запишу. Арт. TL-15, говоришь? Гляну на перерыве..."
+    "Worker 2" "Jesus... Alright, I'll jot it down. Code TL-15, right? I'll pull it up on break..."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:18
+translate english_us ch5_level2_cargo_60fc5e9e:
+
+    # narrator "Их голоса затихли между штабелями контейнеров."
+    narrator "Their voices faded between the stacks of cargo containers."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:19
+translate english_us ch5_level2_cargo_c6de2345:
+
+    # neon "{=thoughts}Артикул TL-15... Мануал по транзитной логистике. Стоит пробить по архиву.{/thoughts}"
+    neon "{=thoughts}Article code TL-15... Transit logistics manual. Worth pulling up in the archive.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:22
+translate english_us ch5_level2_cargo_9816ee67:
+
+    # narrator "Зона Карго. Штабеля опечатанных контейнеров, лязг гидравлических погрузчиков и хриплая перебранка грузчиков."
+    narrator "The Cargo zone. Stacks of sealed containers, the clang of hydraulic loaders, and the hoarse cursing of dockworkers."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:29
+translate english_us ch5_level2_cargo_menu_f97f2bd5:
+
+    # narrator "Замок на техническом шкафчике оказался старым и разболтанным — крышка клеммника держалась на одном винте."
+    narrator "The lock on the maintenance locker was old and loose, its terminal cover hanging on by a single screw."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:30
+translate english_us ch5_level2_cargo_menu_d2447660:
+
+    # neon "Снять кожух, замкнуть управляющую пару напрямую... и реле отпустит."
+    neon "Pop the cover, bridge the control pair directly... and the relay should release."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:32
+translate english_us ch5_level2_cargo_menu_30f0716e:
+
+    # narrator "Короткий щелчок — дверца приоткрылась."
+    narrator "With a sharp click, the door popped ajar."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:33
+translate english_us ch5_level2_cargo_menu_5432033e:
+
+    # narrator "В карманах спецовки оказалось пусто, но на самом дне шкафчика, под мотком изоленты, нашлась забытая карта."
+    narrator "The jumpsuit pockets were empty, but buried at the bottom of the locker under a roll of electrical tape sat a forgotten keycard."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:39
+translate english_us ch5_level2_cargo_menu_fd80e77a:
+
+    # narrator "Слишком много людей и рядов одинаковых шкафчиков. Ковыряться в них наугад — верный способ нарваться на патруль."
+    narrator "Too many people and endless rows of identical lockers. Prying into them at random is a sure way to run straight into a patrol."
+
+# game/game-scripts/chapters/chapter5/level-2/3.5-cargo.rpy:40
+translate english_us ch5_level2_cargo_menu_8f60a8dc:
+
+    # neon "{=thoughts}Сначала нужно понять, что именно и где искать. Может, в баре или холле кто-то проговорится.{/thoughts}"
+    neon "{=thoughts}First I need to know what I'm looking for and where. Maybe someone in the bar or the main hall will let something slip.{/thoughts}"
 

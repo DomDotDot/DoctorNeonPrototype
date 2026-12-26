@@ -172,4 +172,215 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:135
     old "Вернуться в главный коридор 3 Уровня"
-    new "Return to the Level 3 main corridor"
+    new "Return to the Level 3 main corridor"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:29
+translate english_us ch5_level3_main_hall_0305266f:
+
+    # narrator "Уровень 3. Тусклые белые коридоры, сухой больничный свет и ни одного живого человека."
+    narrator "Level 3. Dim white corridors, dry hospital lighting, and not a living soul in sight."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:31
+translate english_us ch5_level3_main_hall_d977c533:
+
+    # narrator "Сюда пускали только научный персонал уровня «Бета» и выше — но сейчас палуба казалась вымершей."
+    narrator "Only Beta-level research staff and above were cleared for this deck, yet right now the whole floor felt deserted."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:48
+translate english_us ch5_level3_main_hall_menu_062fd1e0:
+
+    # narrator "Наушник резко дёрнулся сухим треском. На частоте «Омега» снова вышел Аргон — голос звучал напряжённо и срывался на хрип."
+    narrator "My earpiece burst with dry static. Argon came back on the Omega frequency, his voice tight and cracking into a rasp."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:49
+translate english_us ch5_level3_main_hall_menu_7abfe212:
+
+    # argon "{=whisper}Неон! Чёрт возьми, ты на третьем? На пульте лифта горит тихий карантин! Весь научный этаж пустой!{/whisper}"
+    argon "{=whisper}Neon! Dammit, are you on Level 3? The elevator panel is flashing a silent quarantine! The entire science deck is empty!{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:51
+translate english_us ch5_level3_main_hall_menu_3327c823:
+
+    # neon "{=whisper}Тише, Аргон. Карантин в Медблоке — липовый. Они прятали тут следы «Улья»... тела из опытов. И отключили главный ИИ.{/whisper}"
+    neon "{=whisper}Keep it down, Argon. The quarantine in the Medbay is a fake. They were hiding traces of the Hive up here... test subjects' bodies. And they cut off the main AI.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:53
+translate english_us ch5_level3_main_hall_menu_df28f54e:
+
+    # neon "{=whisper}Тише, Аргон. Персонал вывели в спешке, но Серверная заперта карантинным протоколом. Мне нужно добраться до узла связи ИИ.{/whisper}"
+    neon "{=whisper}Keep it down, Argon. They pulled the staff out in a hurry, and the Server Room is sealed under a quarantine protocol. I need to reach the AI comm node.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:54
+translate english_us ch5_level3_main_hall_menu_4e8cf4e8:
+
+    # argon "{=whisper}Какого чёрта?! Всё, сворачивайся! Спускайся к лифту, прямо сейчас! Мэрил сидит в тепле на Земле и рисует стрелки на картах, а ты одна ходишь по мёртвому этажу! Я сказал — уходи оттуда!{/whisper}"
+    argon "{=whisper}What the hell?! That's it, pack it up! Get back to the elevator right now! Meryl's sitting safe and warm down on Earth drawing arrows on maps while you're wandering a dead floor all alone! I said get out of there!{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:55
+translate english_us ch5_level3_main_hall_menu_e86ec7a7:
+
+    # neon "{=whisper}Нет.{/whisper}"
+    neon "{=whisper}No.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:56
+translate english_us ch5_level3_main_hall_menu_298df3e2:
+
+    # narrator "Слово вылетело сухим и резким — чужим, будто за меня ответила сама Мэрил. Я сжала ремень сумки, сдерживая упрямое желание всё закончить самой, пока никто больше не пострадал."
+    narrator "The word came out dry and sharp, almost foreign, as if Meryl herself had answered for me. I gripped the strap of my bag, fighting the stubborn urge to finish all of this myself before anyone else got hurt."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:57
+translate english_us ch5_level3_main_hall_menu_93704661:
+
+    # neon "{=whisper}Если я сейчас уйду, мы не откроем Серверную, не выйдем на Мэрил и не узнаем, что на «Эребе». Не ломай план, Аргон. Я сама закрою этот этаж.{/whisper}"
+    neon "{=whisper}If I walk away now, we don't open the Server Room, we don't reach Meryl, and we never find out what's on the 'Erebus'. Don't wreck the plan, Argon. I'll handle this deck myself.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:58
+translate english_us ch5_level3_main_hall_menu_79a43470:
+
+    # argon "{=whisper}Ты упрямая до дури... Точь-в-точь как она...{/whisper}"
+    argon "{=whisper}You're stubborn as hell... Just like her...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:59
+translate english_us ch5_level3_main_hall_menu_ffa64a1f:
+
+    # narrator "Канал оборвался. Я медленно выдохнула и оглядела пустой коридор."
+    narrator "The channel went dead. I let out a slow breath and looked over the empty corridor."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:64
+translate english_us ch5_level3_main_hall_menu_9cd9bfb9:
+
+    # narrator "Прямо по курсу — «Отдел Исследований» за толстыми стеклянными створками."
+    narrator "Straight ahead sits the Research Department behind thick sliding glass doors."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:66
+translate english_us ch5_level3_main_hall_menu_3c0eddfb:
+
+    # narrator "Слева — Травматология и неприметная дверь Отдела Кадров."
+    narrator "To the left are the Trauma Ward and the plain door to Human Resources."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:68
+translate english_us ch5_level3_main_hall_menu_4ec32012:
+
+    # narrator "Справа — Медицинский блок. Судя по табличкам, изнутри можно пройти в Радиологию, Операционные и Отдел Генетики."
+    narrator "To the right is the Medical Bay. Judging by the signs, it leads inside to Radiology, the Operating Theaters, and the Genetics Department."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:70
+translate english_us ch5_level3_main_hall_menu_38658b49:
+
+    # narrator "Дальше за Отделом Исследований тянется дальний холл — туда ведут указатели к Серверной и цеху Робототехники."
+    narrator "Beyond the Research Department stretches the far hall, where signs point toward the Server Room and the Robotics Workshop."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:76
+translate english_us ch5_level3_main_hall_menu_98dd7fc2:
+
+    # narrator "На стене молча мигает жёлтая сигнальная лампа. Указатель к шлюзу Монорельса ведёт за Отдел Исследований, в противоположную от Серверной сторону."
+    narrator "A yellow warning lamp blinks silently on the wall. The sign for the Monorail airlock points past the Research Department, in the opposite direction from the Server Room."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:86
+translate english_us ch5_level3_main_hall_menu_708010ed:
+
+    # neon "Створка заперта изнутри на механическую защёлку. По схеме туда можно пройти в обход, через Медицинский блок."
+    neon "The door is bolted from the inside with a mechanical latch. According to the map, there's a way around through the Medical Bay."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:108
+translate english_us ch5_level3_inner_hall_fe286443:
+
+    # narrator "Освещение здесь было тусклее. В глубине коридора темнела массивная клёпаная дверь Серверной."
+    narrator "The lighting was dimmer here. At the far end of the corridor loomed the heavy riveted door to the Server Room."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:121
+translate english_us ch5_level3_inner_hall_menu_310caba8:
+
+    # neon "Раньше прошла мимо и не обратила внимания. А сейчас стальная ручка этой швабры как раз выдержит заевшую дверь химлаборатории."
+    neon "I walked right past it before without a second thought. Now that steel mop handle looks sturdy enough to jam the malfunctioning Chemlab door."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:123
+translate english_us ch5_level3_inner_hall_menu_ecdd39e7:
+
+    # neon "Крепкая металлическая ручка. Как раз хватит, чтобы заклинить хлопающую дверь в химлаборатории."
+    neon "Solid metal handle. Just strong enough to wedge open that slamming door in the Chemlab."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:130
+translate english_us ch5_level3_inner_hall_menu_f0f3e321:
+
+    # narrator "Замок Серверной отпущен. Жёлтый огонёк над рамой сменился ровным зелёным. Можно выходить на связь с Мэрил."
+    narrator "The Server Room lock has disengaged. The yellow light above the frame has switched to a steady green. I can finally contact Meryl."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:138
+translate english_us ch5_level3_inner_hall_menu_b7aea52f:
+
+    # narrator "Тяжёлая стальная переборка. Я приложила свой поддельный ID к считывателю."
+    narrator "A heavy steel bulkhead. I tapped my forged ID against the card reader."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:143
+translate english_us ch5_level3_inner_hall_menu_a0cf0a22:
+
+    # narrator "Индикатор сухо мигнул жёлтым. На потёртом экране высветилось сообщение:"
+    narrator "The indicator flashed yellow with a dry click. A message appeared on the worn display:"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:145
+translate english_us ch5_level3_inner_hall_menu_7a795fe1:
+
+    # narrator "«ВНИМАНИЕ. Станция переведена в режим ТИХОЙ ЖЁЛТОЙ ТРЕВОГИ (Код: Карантин-7)."
+    narrator "\"WARNING. Station placed under SILENT YELLOW ALERT (Code Quarantine 7)."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:147
+translate english_us ch5_level3_inner_hall_menu_784220ee:
+
+    # narrator "Доступ к критическим узлам заблокирован по протоколу безопасности."
+    narrator "Access to critical nodes is locked under security protocol."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:149
+translate english_us ch5_level3_inner_hall_menu_9231f60e:
+
+    # narrator "Стыковка внешних бортов запрещена до снятия тревоги."
+    narrator "Docking of external vessels is prohibited until the alert is lifted."
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:151
+translate english_us ch5_level3_inner_hall_menu_27f41f49:
+
+    # narrator "Для экстренного пересмотра обратитесь к Ядру Коммуникации ИИ.»"
+    narrator "For emergency override review, contact the AI Comm Core.\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:157
+translate english_us ch5_level3_inner_hall_menu_84e97475:
+
+    # neon "{=thoughts}Тихая жёлтая тревога... Карантин. Вот почему «Эреб» висит снаружи и не может пристыковаться.{/thoughts}"
+    neon "{=thoughts}Silent yellow alert... Quarantine. That's why the 'Erebus' is hanging outside unable to dock.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:159
+translate english_us ch5_level3_inner_hall_menu_6cadb604:
+
+    # neon "{=thoughts}И Серверную закрыл бортовой ИИ — мультитулом такой замок не снять.{/thoughts}"
+    neon "{=thoughts}And the station's onboard AI sealed the Server Room. No multitool is cracking that lock.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:161
+translate english_us ch5_level3_inner_hall_menu_b5c1c8d9:
+
+    # neon "{=thoughts}«Ядро Коммуникации ИИ»... Надо проверить терминал СИВИЛЛЫ в Отделе Исследований.{/thoughts}"
+    neon "{=thoughts}'AI Comm Core'... I need to check SIBYL's terminal in the Research Department.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:165
+translate english_us ch5_level3_inner_hall_menu_ef452496:
+
+    # narrator "Серверная всё ещё держит жёлтую блокировку. Нужно добраться до Ядра Коммуникации СИВИЛЛЫ."
+    narrator "The Server Room is still holding its yellow lockdown. I need to reach SIBYL's Comm Core."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:7
+    old "Промышленный охладитель из автоматона. Подойдёт для термостабилизации в синтезаторе."
+    new "Industrial coolant extracted from an automaton. Suitable for thermal stabilization in the synthesizer."
+
+    # game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:8
+    old "Синтезированный аэрозоль на основе образца Главврача. Обманет ДНК-сканер монорельса."
+    new "Synthesized aerosol based on the Chief Medical Officer's sample. Will fool the Monorail DNA scanner."
+
+    # game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:12
+    old "Распылитель и пробирка CMO"
+    new "Sprayer and CMO Vial"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.0-quest-hub-level3.rpy:12
+    old "Пустой лабораторный аэрозоль и калибровочная пробирка с образцом крови Главврача."
+    new "An empty lab sprayer and a calibration vial holding a sample of the Chief Medical Officer's blood."
+

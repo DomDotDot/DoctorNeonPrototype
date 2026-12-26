@@ -224,4 +224,195 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:100
     old "Осмотреть капсулу МРТ"
-    new "Inspect the MRI pod"
+    new "Inspect the MRI pod"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:10
+translate english_us ch5_level3_medbay_right_corridor_ad6d2ad5:
+
+    # neon "Я здесь уже проходила, хожу кругами..."
+    neon "I've already been through here. I'm going in circles..."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:16
+translate english_us ch5_level3_medbay_right_corridor_9bb7e98e:
+
+    # neon "Сюда можно было выйти напрямую из холла."
+    neon "Turns out I could've walked straight here from the main hall."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:20
+translate english_us ch5_level3_medbay_right_corridor_8df19eec:
+
+    # narrator "Правый коридор Медбея. Отделение радиологии. Тусклые потолочные лампы, указатели к кабинетам КТ, МРТ, УЗИ и ординаторским."
+    narrator "Right corridor of the Medbay. Radiology Department. Dim overhead lights, signs pointing to CT, MRI, Ultrasound, and the doctors' offices."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:36
+translate english_us ch5_level3_medbay_right_menu_582cccc0:
+
+    # narrator "Узкие ординаторские с рядами одинаковых столов и вывернутыми ящиками. Персонал уходил в такой спешке, что на краю стола остыла недопитая кружка с рыжим ободком кофе, а у двери валялся выроненный стетоскоп."
+    narrator "Narrow staff offices lined with identical desks and rifled drawers. The doctors left in such a rush that a half-empty mug with a brown ring of cold coffee sat on the edge of a desk, and a dropped stethoscope lay by the doorway."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:38
+translate english_us ch5_level3_medbay_right_menu_ce99cade:
+
+    # narrator "В открытом журнале дежурств последняя страница была вырвана с корнем — остался лишь обрывок на корешке: «...пациентки без личных карт, перевод из третьего оперблока строго после полуночи. С вопросами не...»"
+    narrator "In an open shift log, the final page had been ripped out by the roots, leaving only a ragged stub in the binding: \"...female patients without personal charts, transfer from Operating Unit 3 strictly after midnight. Do not ask...\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:40
+translate english_us ch5_level3_medbay_right_menu_7c3597c4:
+
+    # neon "{=thoughts}Обычным врачам просто заткнули рты и выгнали с этажа, когда всё пошло наперекосяк.{/thoughts}"
+    neon "{=thoughts}They just shut the regular doctors up and cleared them off the deck the moment things went south.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:53
+translate english_us ch5_level3_medbay_ct_room_df6f6a1f:
+
+    # narrator "Кабинет компьютерной томографии. За стеклом операторской возвышалось массивное кольцо сканера; на пульте до сих пор висел последний недозакрытый снимок."
+    narrator "The CT scan room. Beyond the control room glass towered the massive ring of the scanner, and the last unclosed scan still sat open on the console."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:59
+translate english_us ch5_level3_medbay_ct_menu_52538c3f:
+
+    # narrator "Кольцо томографа тяжело раскрутилось, на старом мониторе мигнул прошлый архивный срез черепа — с тонкими металлическими нитями, уходящими от затылка к вискам."
+    narrator "The scanner ring groaned as it spun up, and the old monitor flashed the previous archived cranial cross-section, showing thin metallic filaments threading from the back of the skull to the temples."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:60
+translate english_us ch5_level3_medbay_ct_menu_90e397d5:
+
+    # neon "{=thoughts}Снимок головы с имплантами... Это точно не обычная медкомиссия для грузчиков.{/thoughts}"
+    neon "{=thoughts}A head scan full of implants... That's definitely no routine physical for cargo haulers.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:64
+translate english_us ch5_level3_medbay_ct_menu_0c3ef107:
+
+    # narrator "На краю выдвижной платформы сохранились следы от жёстких кожаных ремней-фиксаторов, каких обычно не держат в мирной клинике. Внутри самого кольца пусто."
+    narrator "Scuff marks from heavy leather restraint straps lined the edges of the sliding table, the kind you never see in a civilian clinic. The ring itself was empty."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:73
+translate english_us ch5_level3_medbay_ultrasound_room_5c140d14:
+
+    # narrator "Тесный кабинет УЗИ. Передвижной аппарат, смятая одноразовая пелёнка на кушетке и пролитый прозрачный гель на полу — будто приём оборвали посреди процедуры."
+    narrator "A cramped Ultrasound room. A rolling cart, a crumpled paper sheet on the exam table, and clear gel spilled across the floor, as if an exam had been cut short mid-procedure."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:78
+translate english_us ch5_level3_medbay_ultrasound_menu_b3ad3555:
+
+    # narrator "Монитор зашумел серой рябью. В уголке экрана осталась нестёртая дата: три дня назад — ровно перед тем, как на станции загорелся тихий карантин."
+    narrator "The monitor buzzed with gray static. In the corner sat an uncleared timestamp from three days ago, right before the station went into silent quarantine."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:79
+translate english_us ch5_level3_medbay_ultrasound_menu_050ba5a6:
+
+    # neon "{=thoughts}Три дня назад здесь ещё шла обычная смена. А потом этаж вычистили за час.{/thoughts}"
+    neon "{=thoughts}Three days ago, they were still running a normal shift. Then they swept the whole deck clean in an hour.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:88
+translate english_us ch5_level3_medbay_mri_room_15794863:
+
+    # narrator "Кабинет МРТ. Почти всю стену занимал массивный цилиндр томографа с тускло горящим красным индикатором блокировки."
+    narrator "The MRI room. Nearly the entire wall was filled by the massive cylinder of the scanner, its red lockout indicator glowing dimly."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:94
+translate english_us ch5_level3_medbay_mri_menu_a1b0aaf8:
+
+    # narrator "Монитор выдал сухое предупреждение: «ВНИМАНИЕ. Посторонний ферромагнитный предмет в контуре! Запуск заблокирован во избежание повреждения обмоток»."
+    narrator "The monitor displayed a blunt warning: \"WARNING. Foreign ferromagnetic object detected in scan field! Startup locked to prevent coil damage.\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:95
+translate english_us ch5_level3_medbay_mri_menu_8a9edf4c:
+
+    # neon "Обычный металлический биндер-зажим сорвал всю работу аппарата."
+    neon "An ordinary metal binder clip shut down the entire machine."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:98
+translate english_us ch5_level3_medbay_mri_menu_8467ef0b:
+
+    # narrator "Я нажала пуск на консоли. Привод глухо щёлкнул, и на экране вылезла ошибка:"
+    narrator "I hit start on the console. The mechanism gave a dull click, and an error popped up on the screen:"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:99
+translate english_us ch5_level3_medbay_mri_menu_f23e748e:
+
+    # narrator "«ОШИБКА ИНИЦИАЛИЗАЦИИ: КАПСУЛА ЗАБЛОКИРОВАНА. Аварийный замок активен. Снятие блокировки — с терминала Главного Врача»."
+    narrator "\"INITIALIZATION ERROR: POD LOCKED. Emergency lock active. Release lock via the Chief Medical Officer's terminal.\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:100
+translate english_us ch5_level3_medbay_mri_menu_9bc90cad:
+
+    # neon "{=thoughts}Просто так не открыть. Блокировку придётся снимать из кабинета Главного Врача.{/thoughts}"
+    neon "{=thoughts}No opening this from here. I'll have to lift the lockout from the Chief Medical Officer's office.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:105
+translate english_us ch5_level3_medbay_mri_menu_8b1dcb21:
+
+    # narrator "Тяжёлая створка томографа сидит наглухо — механический рычаг держит электромагнитный фиксатор."
+    narrator "The heavy hatch of the scanner won't budge. An electromagnetic catch is holding the manual lever in place."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:106
+translate english_us ch5_level3_medbay_mri_menu_65c40dc1:
+
+    # neon "{=thoughts}Заперто намертво. Без терминала Главврача туда не залезть.{/thoughts}"
+    neon "{=thoughts}Locked solid. No getting inside without the Chief Medical Officer's terminal.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:111
+translate english_us ch5_level3_medbay_mri_menu_6ba3b0fa:
+
+    # narrator "Магнитный замок снят. Я дёрнула рычаг, и створка с тяжёлым шипением отошла в сторону."
+    narrator "The magnetic lock is off. I pulled the lever, and the hatch slid open with a heavy hiss."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:116
+translate english_us ch5_level3_medbay_mri_menu_8d95c5bb:
+
+    # narrator "Внутри открытой капсулы валялись сбитые в кучу бумаги. Взгляд сразу зацепился за раскрытую папку у внутренней стенки."
+    narrator "Bunched-up papers lay scattered inside the open pod. My eyes went straight to an open folder pinned against the inner wall."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:119
+translate english_us ch5_level3_medbay_mri_menu_6bbb5294:
+
+    # narrator "Папку намертво притянул к остаточному полю магнита обычный металлический зажим-биндер."
+    narrator "An ordinary metal binder clip had locked the folder tight against the scanner's residual magnetic field."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:120
+translate english_us ch5_level3_medbay_mri_menu_6ee56ebd:
+
+    # narrator "Оторвать её руками не вышло, но нужный лист лежал прямо сверху — текст читался отчётливо."
+    narrator "I couldn't pry it free by hand, though the relevant page was right on top, every line legible."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:122
+translate english_us ch5_level3_medbay_mri_menu_40ea30f8:
+
+    # narrator "Выдержка из лабораторной памятки:"
+    narrator "Excerpt from a lab memo:"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:124
+translate english_us ch5_level3_medbay_mri_menu_a2a6bb7f:
+
+    # narrator "«...ВНИМАНИЕ ПЕРСОНАЛУ. При стабилизации белкового коннектора “Ген-Связь” и основы “Цито-В” в химическом синтезаторе КАТЕГОРИЧЕСКИ запрещено применять стандартные солевые растворы."
+    narrator "\"...ATTENTION STAFF. When stabilizing the 'Gene Link' protein connector and the 'Cyto-V' base in the chemical synthesizer, standard saline solutions are STRICTLY prohibited."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:126
+translate english_us ch5_level3_medbay_mri_menu_406cab87:
+
+    # narrator "Единственным совместимым связующим катализатором является Реагент-D, выдаваемый в настенных диспенсерах по коду допуска 04.»"
+    narrator "The only compatible binding catalyst is Reagent D, available from the wall dispensers under clearance code 04.\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:129
+translate english_us ch5_level3_medbay_mri_menu_e5e2b20c:
+
+    # neon "{=thoughts}Вот почему томограф встал — кто-то уронил папку с железным зажимом. Зато теперь ясно, что брать в автомате в левом коридоре: Реагент-D.{/thoughts}"
+    neon "{=thoughts}So that's why the scanner jammed: someone dropped a folder with a metal clip on it. At least now I know what to pull from the dispenser in the left corridor: Reagent D.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:132
+translate english_us ch5_level3_medbay_mri_menu_4ce092ef:
+
+    # narrator "В открытой капсуле всё так же держится на магните раскрытая папка с инструкцией про Реагент-D."
+    narrator "Inside the open pod, the folder with the Reagent D memo is still held fast to the magnet."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:58
+    old "Проверить компьютер и запустить диагностику КТ"
+    new "Check the computer and run CT diagnostics"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.3.3-medbay-right.rpy:63
+    old "Осмотреть стол и кольцо КТ"
+    new "Inspect the CT table and ring"
+

@@ -26,4 +26,33 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:15
     old "Пройти в Отдел Генетики"
-    new "Go to the Genetics Department"
+    new "Go to the Genetics Department"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:6
+translate english_us ch5_level3_medbay_fwd_corridor_6c7b7e0b:
+
+    # narrator "Центральный проход Медбея. Здесь особенно тихо — слышно только далёкий гул холодильных установок. Таблички ведут к Операционным залам, Секции хранения (Моргу), Генетике и Травматологии."
+    narrator "The Medbay's central hallway. It's especially quiet here, with only the distant hum of refrigeration units breaking the stillness. Signs point toward the Operating Theaters, the Storage Section (Morgue), Genetics, and the Trauma Ward."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:11
+translate english_us ch5_level3_medbay_fwd_menu_6faa55dc:
+
+    # narrator "Ряд просторных операционных за раздвижными дверями. Стальные столы, погашенные бестеневые лампы, пустые штативы."
+    narrator "A row of spacious operating rooms behind sliding doors. Steel tables, switched-off surgical lamps, empty IV stands."
+
+# game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:12
+translate english_us ch5_level3_medbay_fwd_menu_2393deff:
+
+    # narrator "Но кое-что сразу режет глаз: под потолком над столами с мясом вырваны кабели центральной телеметрии, а настенные мониторы переключены на глухие автономные блоки без выхода в сеть станции."
+    narrator "One detail jumps out immediately: overhead, above the tables, the central telemetry cables have been ripped straight out of their mounts, and the wall monitors have been rerouted to isolated standalone units cut off from the station network."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:10
+    old "Осмотреть Операционные залы"
+    new "Inspect the Operating Theaters"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.3.4-medbay-forward.rpy:15
+    old "Войти в Морг (перед Отделом Генетики)"
+    new "Enter the Morgue (before the Genetics Department)"
+

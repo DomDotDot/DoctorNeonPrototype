@@ -141,4 +141,113 @@ translate english_us strings:
     new "PULL MAIN SWITCH"
 
     old "ВЕРНУТЬСЯ В РЕСЕПШЕН"
-    new "RETURN TO RECEPTION"
+    new "RETURN TO RECEPTION"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:185
+translate english_us ch5_corridor_beta_40df1ee2:
+
+    # narrator "Стойка B гудит ровно. Рубильники зафиксированы в нужных положениях."
+    narrator "Rack B hums steadily. The breaker switches are locked in the right positions."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:191
+translate english_us ch5_corridor_beta_c0584bf6:
+
+    # narrator "Низкий технический проход с ржавым распределительным щитком на стене и тремя тяжёлыми рубильниками."
+    narrator "A low maintenance passage with a rusted breaker box bolted to the wall and three heavy switches."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:193
+translate english_us ch5_corridor_beta_432e78c8:
+
+    # narrator "Рядом на металлической пластине выбита схема разводки:"
+    narrator "Stamped into a metal plate beside it is a wiring diagram:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:197
+translate english_us ch5_corridor_beta_c098e9ab:
+
+    # narrator "Схема реле:"
+    narrator "Relay diagram:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:199
+translate english_us ch5_corridor_beta_c22248fc:
+
+    # narrator "Три управляющих рубильника и один главный."
+    narrator "Three control switches and one main switch."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:201
+translate english_us ch5_corridor_beta_90e062e1:
+
+    # narrator "Красный рубильник: переключает затворы I и III. Синий рубильник: переключает затвор II. Жёлтый рубильник: переключает затворы I и II."
+    narrator "Red switch: toggles gates I and III. Blue switch: toggles gate II. Yellow switch: toggles gates I and II."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:205
+translate english_us ch5_corridor_beta_e260d221:
+
+    # narrator "ВНИМАНИЕ. ИНДИКАТОРЫ ЗАТВОРОВ НЕИСПРАВНЫ. Исходное положение: все 3 затвора ЗАКРЫТЫ."
+    narrator "WARNING. GATE INDICATORS OUT OF ORDER. Initial state: all 3 gates CLOSED."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:208
+translate english_us ch5_corridor_beta_75e88f18:
+
+    # narrator "Задача: ОТКРЫТЬ ВСЕ ТРИ ЗАТВОРА и подтвердить главным рубильником. При ошибке — механический сброс."
+    narrator "Objective: OPEN ALL THREE GATES and confirm with the main switch. On error, a mechanical reset triggers."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:213
+translate english_us ch5_corridor_beta_d48a4a46:
+
+    # neon "{=thoughts}Схема простая, но датчики мертвы, а после первого щелчка пойдёт таймер. Лучше сложить комбинацию в голове сразу.{/thoughts}"
+    neon "{=thoughts}The wiring is simple, but the sensors are dead, and the timer starts the second I flip a switch. Better work out the combination in my head first.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:234
+translate english_us ch5_corridor_beta_puzzle_6a69ab78:
+
+    # narrator "Под потолком замигала красная лампа, а на узком индикаторе побежали цифры обратного отсчёта: «АВАРИЙНЫЙ КОНТУР АКТИВИРОВАН. ПЕРЕГРУЗКА ЧЕРЕЗ 90 СЕКУНД. ЗАМКНИТЕ СТОЙКИ B И C.»"
+    narrator "A red lamp began flashing overhead as countdown digits raced across a narrow readout: 'EMERGENCY CIRCUIT ACTIVATED. OVERLOAD IN 90 SECONDS. CLOSE RACKS B AND C.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:237
+translate english_us ch5_corridor_beta_puzzle_7bd5d44d:
+
+    # neon "Девяносто секунд пошло! Быстро!"
+    neon "Ninety seconds on the clock! Move!"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:244
+translate english_us ch5_corridor_beta_puzzle_cc5eee57:
+
+    # narrator "За стеной тяжело лязгнули все три затвора. Стойка B дёрнулась и ровно набрала обороты."
+    narrator "Behind the wall, all three gates clanked open with a heavy thud. Rack B shuddered and spun up to a steady hum."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:246
+translate english_us ch5_corridor_beta_puzzle_baf06667:
+
+    # narrator "Лампа сменилась на зелёную: «СТОЙКА B — В СЕТИ»."
+    narrator "The lamp switched to green: 'RACK B: ONLINE.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:250
+translate english_us ch5_corridor_beta_puzzle_36328ced:
+
+    # neon "Вторая есть! Остался коридор C — бегом, пока держится таймер!"
+    neon "Second one's up! Only Corridor C left. Run, before the timer runs out!"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:255
+translate english_us ch5_corridor_beta_puzzle_e6bdbf29:
+
+    # narrator "«ОШИБКА КОНФИГУРАЦИИ. СБРОС.» Затворы с грохотом захлопнулись обратно, рубильники отщёлкнулись вниз."
+    narrator "'CONFIGURATION ERROR. RESET.' The gates slammed shut with a crash, and the switches snapped back down."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:72
+    old "РАСПРЕДЕЛИТЕЛЬНЫЙ ЩИТОК: КОРИДОР B"
+    new "BREAKER BOX: CORRIDOR B"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:73
+    old "СТАТУС: ТРЕБУЕТСЯ ОТКРЫТИЕ ВСЕХ ТРЁХ ЗАТВОРОВ"
+    new "STATUS: ALL THREE GATES MUST BE OPENED"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:87
+    old "СХЕМА РАЗВОДКИ РЕЛЕ ЗАТВОРОВ:"
+    new "GATE RELAY WIRING DIAGRAM:"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:178
+    old "ВЕРНУТЬСЯ В ПРИЁМНЫЙ ОТСЕК"
+    new "RETURN TO RECEPTION BAY"
+

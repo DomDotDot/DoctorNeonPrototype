@@ -179,3 +179,129 @@ translate english_us strings:
     # game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:73
     old "Есть подсказки по серверам на спутнике?"
     new "Any clues on the servers at the satellite?"
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:5
+translate english_us ch5_level3_research_942ffc17:
+
+    # narrator "Отдел исследований пустовал. Над центральным проектором, дрожа и сыпля редкими горизонтальными помехами, держалась тусклая проекция бортового ИИ."
+    narrator "The Research Department was empty. Above the central projector, a dim hologram of the station's onboard AI flickered, breaking up with occasional horizontal static."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:14
+translate english_us ch5_level3_research_65248ce1:
+
+    # sibyl "Отказ. Код Жёлтый. Отсутствует чип Администратора. Канал ограничен."
+    sibyl "Denied. Code Yellow. Admin Chip missing. Channel restricted."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:15
+translate english_us ch5_level3_research_404bc3e7:
+
+    # neon "{=thoughts}Без чипа Администратора этот терминал даже не пустит к справке. Нужно поискать, где на этаже выдают или хранят пропуска такого уровня.{/thoughts}"
+    neon "{=thoughts}Without an Admin Chip, this terminal won't even give me basic info. I need to find where clearance passes at that level are issued or stored on this deck.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:19
+translate english_us ch5_level3_research_3b813e51:
+
+    # sibyl "Чип Администратора принят. Прокси-канал «СИВИЛЛА» нестабилен, полоса пропускания ограничена. Жду прямой запрос."
+    sibyl "Admin Chip accepted. Proxy channel 'SIBYL' is unstable, bandwidth restricted. Awaiting direct query."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:36
+translate english_us ch5_level3_research_menu_5811f343:
+
+    # sibyl "Причина: нераспознанный биологический агент в грузовом контейнере, прибывшем с поверхности."
+    sibyl "Cause: unrecognized biological agent inside a cargo container arriving from the surface."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:38
+translate english_us ch5_level3_research_menu_8413f3f5:
+
+    # sibyl "Действие протокола: блокировка Серверной, внешних шлюзов и внешней связи."
+    sibyl "Protocol action: lockdown of the Server Room, external airlocks, and external communications."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:40
+translate english_us ch5_level3_research_menu_a1b8f03f:
+
+    # sibyl "Пересмотр блокировки возможен только через прямое обращение к Ядру Коммуникации."
+    sibyl "Review of the lockdown is possible only through a direct request to the Comm Core."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:46
+translate english_us ch5_level3_research_menu_05b02472:
+
+    # sibyl "Координаты: изолированный выносной модуль «Нексус»."
+    sibyl "Coordinates: isolated remote module 'Nexus'."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:48
+translate english_us ch5_level3_research_menu_a0deeb58:
+
+    # sibyl "Транзит: станционный монорельс, шлюз на этом уровне, сектор B."
+    sibyl "Transit: station Monorail, airlock on this deck, Sector B."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:50
+translate english_us ch5_level3_research_menu_2d9dd02c:
+
+    # sibyl "Требование допуска «Омега»: чип Администратора и подтверждение ДНК руководителя медицинского отдела."
+    sibyl "Omega clearance requirement: an Admin Chip and DNA verification from the Chief Medical Officer."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:57
+translate english_us ch5_level3_research_menu_134325de:
+
+    # sibyl "Объект «Нексус» — автономный изолированный спутник-ретранслятор в трёхстах метрах от кольца."
+    sibyl "Facility 'Nexus' is an autonomous isolated relay satellite located three hundred meters from the ring."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:59
+translate english_us ch5_level3_research_menu_17791a2e:
+
+    # sibyl "Техническое обслуживание не проводилось 387 дней. Износ узлов критический — вероятность отказа систем 42 процента."
+    sibyl "Maintenance has not been performed for 387 days. Component wear is critical, with a 42 percent probability of system failure."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:61
+translate english_us ch5_level3_research_menu_9b17b65f:
+
+    # sibyl "Внутри расположен приёмный отсек и три технических коридора."
+    sibyl "The interior consists of a reception bay and three maintenance corridors."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:63
+translate english_us ch5_level3_research_menu_80937c80:
+
+    # sibyl "Проход к Ядру закрыт силовой переборкой. Чтобы снять питание с замка, нужно поочерёдно перезапустить периферийные стойки в коридорах."
+    sibyl "Access to the Core is sealed by a powered bulkhead. To cut power to the lock, you must sequentially restart the peripheral racks in the corridors."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:65
+translate english_us ch5_level3_research_menu_71076e4a:
+
+    # neon "{=thoughts}Заброшенный модуль, который год никто не чинил. Придётся поднимать всё вручную.{/thoughts}"
+    neon "{=thoughts}An abandoned module nobody has serviced in over a year. Looks like I'll have to bring it all back online by hand.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:70
+translate english_us ch5_level3_research_menu_5e691681:
+
+    # sibyl "Последовательность перезапуска: коридоры A -> B -> C. После восстановления питания замок коридора D откроется."
+    sibyl "Restart sequence: corridors A -> B -> C. Once power is restored, the lock for corridor D will open."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:72
+translate english_us ch5_level3_research_menu_c9d76cd2:
+
+    # sibyl "Предупреждение: контур нестабилен. Как только вы переключите реле во втором коридоре (B), запустится аварийный таймер на 90 секунд."
+    sibyl "Warning: the circuit is unstable. As soon as you flip the relay in the second corridor (B), a 90-second emergency timer will start."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:74
+translate english_us ch5_level3_research_menu_173d217d:
+
+    # sibyl "Если не успеете замкнуть цепь в третьем коридоре до истечения срока, автоматика сбросит реле во избежание перегрузки."
+    sibyl "If you do not close the circuit in the third corridor before the timer expires, the automation will reset the relays to prevent an overload."
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:76
+translate english_us ch5_level3_research_menu_560a6849:
+
+    # sibyl "Электронные схемы утрачены. Ищите бумажные записи инженеров на месте."
+    sibyl "Digital schematics have been lost. Look for the engineers' paper notes on site."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:56
+    old "Расскажи о модуле «Нексус»"
+    new "Tell me about the 'Nexus' Module"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:69
+    old "Есть подсказки по стойкам на «Нексусе»?"
+    new "Any tips on the racks inside 'Nexus'?"
+

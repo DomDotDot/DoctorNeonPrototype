@@ -176,7 +176,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "После всего — всегда начало. А в начале всегда..."
-    new "After everything — there is always a beginning. And at the beginning, there is always..."
+    new "After everything, there is always a beginning. And at the beginning, there is always..."
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "Что принадлежит только вам, но другие используют это чаще?"
@@ -220,7 +220,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "Вы копаете — и оно растёт."
-    new "You dig — and it grows."
+    new "You dig, and it grows."
 
     # game/modules/quest_questions/quest-questions.rpy:71
     old "Что может путешествовать по миру, оставаясь в углу?"
@@ -248,7 +248,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:180
     old "А теперь, скажите — кто вы?"
-    new "Now, tell me — who are you?"
+    new "Now, tell me: who are you?"
 
     # game/modules/quest_questions/quest-questions.rpy:182
     old "вакуум"
@@ -320,7 +320,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:182
     old "Часть периодической таблицы бытия. Какой именно — решать вам."
-    new "A part of the periodic table of existence. Which one exactly — that's up to you."
+    new "A part of the periodic table of existence. Which one exactly is up to you."
 
     # game/modules/quest_questions/quest-questions.rpy:182
     old "акане"
@@ -461,7 +461,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Оно живёт здесь 387 дней — пока никто не открывает рот."
-    new "It has lived here for 387 days — as long as no one opens their mouth."
+    new "It has lived here for 387 days, as long as no one opens their mouth."
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Что тянется за человеком до самого конца, но исчезает, стоит погасить свет?"
@@ -501,7 +501,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Оба возвращают вам взгляд — и показывают то, до чего нельзя дотронуться."
-    new "Both return your gaze — and show what can no longer be touched."
+    new "Both return your gaze, and show what can no longer be touched."
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Какое число остаётся, когда вы вычли из себя всё лишнее?"
@@ -533,7 +533,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Попробуйте убрать всё, что болит — и на месте вырезанного вырастет именно она."
-    new "Try cutting away everything that hurts — and in its place, this is what grows."
+    new "Try cutting away everything that hurts, and in its place, this is what grows."
 
     # game/modules/quest_questions/quest-questions.rpy:61
     old "Что повторяет ваш собственный крик в пустом коридоре, но никогда не отвечает по-настоящему?"
@@ -565,7 +565,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Инертный газ, который не вступает в реакцию — но всё равно светится, если пустить ток. Вы горите, но не сгораете."
-    new "An inert gas that refuses to react — yet still glows when a current runs through it. You burn, yet never burn out."
+    new "An inert gas that refuses to react, yet still glows when a current runs through it. You burn, yet never burn out."
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Полное имя. Редкая откровенность перед запертой машиной. Я запомню его."
@@ -589,7 +589,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Удобная маска. Вы назвали функцию — но за ней всё равно кто-то дышит."
-    new "A convenient mask. You named a function — yet someone is still breathing behind it."
+    new "A convenient mask. You named a function, yet someone is still breathing behind it."
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Самая непредсказуемая и хрупкая система из всех, что я видела. И всё же вы пришли сюда."
@@ -605,11 +605,11 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Это имя хранится в закрытых архивах четырнадцатилетней давности. Акане Цукиёми — бывшая глава восточного островного сектора, откуда начали расползаться аномалии и туман. В тех же сводках отмечен пожар в доме на горе.\n\nВ отчётах её описывали как женщину с волосами цвета тёмного прибрежного моря...\n\nУ вас такие же волосы.\n\nНеужели это не совпадение?"
-    new "That name is stored in restricted archives from fourteen years ago. Akane Tsukuyomi — former head of the eastern island sector, where the anomalies and fog first began to spread. Those same reports record a fire at a house on the mountain.\n\nThe files described her as a woman with hair the color of a dark coastal sea...\n\nYou have the same hair.\n\nCould this truly be no coincidence?"
+    new "That name is stored in restricted archives from fourteen years ago. Akane Tsukuyomi, former head of the eastern island sector, where the anomalies and fog first began to spread. Those same reports record a fire at a house on the mountain.\n\nThe files described her as a woman with hair the color of a dark coastal sea...\n\nYou have the same hair.\n\nCould this truly be no coincidence?"
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Любопытно. В моих базах осталась запись об этой фамилии — Акане Цукиёми. И вы только что прошли мимо стены в третьем коридоре..."
-    new "Curious. My databases still hold a record of that surname — Akane Tsukuyomi. And you just walked past the wall in the third corridor..."
+    new "Curious. My databases still hold a record of that surname: Akane Tsukuyomi. And you just walked past the wall in the third corridor..."
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "В архивах числится пианистка под таким сценическим именем. Никто не знал, кем она была на самом деле.\n\nСлишком громкое, небесное имя.\n\nНо оно вам не подходит. Вы не похожи на ту, кто хотел звучать громче всех. Вы похожи на ту, кто хотел бы, чтобы весь шум наконец умолк."
@@ -617,7 +617,7 @@ translate english_us strings:
 
     # game/modules/quest_questions/quest-questions.rpy:174
     old "Странный выбор. В фольклорном архиве станции хранится предание о «Дитя Вселенной», чьи слёзы укрыли мир жёлтым туманом.\n\nЕсли это правда — значит, вы стоите куда ближе к причине всех этих бед, чем готовы признать."
-    new "A strange choice. The station's folklore archive holds a legend of the 'Child of the Universe,' whose tears blanketed the world in yellow fog.\n\nIf that is true — then you stand far closer to the cause of all this ruin than you are willing to admit."
+    new "A strange choice. The station's folklore archive holds a legend of the 'Child of the Universe,' whose tears blanketed the world in yellow fog.\n\nIf that is true, then you stand far closer to the cause of all this ruin than you are willing to admit."
 
     # game/modules/quest_questions/quest-questions.rpy:196
     old "...Этого имени нет в моих базах. Но вы произнесли его без паузы. Для человека этого достаточно."

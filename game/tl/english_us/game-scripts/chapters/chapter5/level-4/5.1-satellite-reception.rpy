@@ -128,4 +128,115 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:106
     old "Вернуться к монорельсу"
-    new "Return to the monorail"
+    new "Return to the monorail"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:35
+translate english_us ch5_satellite_reception_b2e573a1:
+
+    # narrator "Приёмный отсек «Нексуса»."
+    narrator "The Nexus reception bay."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:37
+translate english_us ch5_satellite_reception_3a58515a:
+
+    # narrator "Пыльная круглая камера под тусклым светом аварийных ламп. На решётчатом полу скопился серый налёт металлической пыли; дышать здесь было сыро и холодно."
+    narrator "A dusty circular chamber under the dim glare of emergency lamps. A gray film of metal dust coated the grated floor; every breath felt damp and cold."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:39
+translate english_us ch5_satellite_reception_ce736fd4:
+
+    # narrator "По центру стояла старая стойка дежурного с треснувшим монитором. На стенах выцвели трафаретные указатели."
+    narrator "In the center stood an old duty desk with a cracked monitor. Faded stenciled signs lined the walls."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:47
+translate english_us ch5_satellite_reception_menu_8fe057a8:
+
+    # narrator "Экран на стойке лениво мигал строкой загрузки и тут же зависал."
+    narrator "The monitor on the desk blinked sluggishly with a boot prompt, then froze on the spot."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:49
+translate english_us ch5_satellite_reception_menu_78fedf46:
+
+    # narrator "Рядом под слоем пыли лежал служебный планшет техника. Половина памяти осыпалась, но последняя заметка уцелела:"
+    narrator "Beside it, buried under a layer of dust, lay a technician's service tablet. Half its memory was corrupted, but the last note survived:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:53
+translate english_us ch5_satellite_reception_menu_9a9df995:
+
+    # narrator "Запись инженера Такахаши (дата повреждена):"
+    narrator "Entry by Engineer Takahashi (date corrupted):"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:55
+translate english_us ch5_satellite_reception_menu_24c73eaf:
+
+    # narrator "«Памятка по перезапуску стоек “Нексуса”: Стойки в коридорах A, B и C держат силовую переборку Ядра. Поднимать строго по порядку: A -> B -> C."
+    narrator "'Nexus Rack Restart Memo: The racks in Corridors A, B, and C power the Core's security bulkhead. Bring them online strictly in order: A -> B -> C."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:58
+translate english_us ch5_satellite_reception_menu_4d2ac837:
+
+    # narrator "ВНИМАНИЕ: как только перекинете первый рубильник в коридоре B, пойдёт аварийный отсчёт — 90 секунд до перегрузки контура. Этого хватит, чтобы выставить затворы в B, добежать до C и запустить там пусковой генератор."
+    narrator "WARNING: the moment you throw the first breaker in Corridor B, an emergency countdown starts, giving you 90 seconds before circuit overload. That is enough time to set the gates in B, sprint to C, and crank up the starter generator there."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:60
+translate english_us ch5_satellite_reception_menu_ae578af8:
+
+    # narrator "Не успеете — реле B и C выбьет обратно, придётся начинать со второго коридора заново.»"
+    narrator "Miss the window, and the B and C relays will trip back offline, forcing you to start over from the second corridor.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:65
+translate english_us ch5_satellite_reception_menu_eda4ef54:
+
+    # neon "{=thoughts}По порядку: A, B, C. И девяносто секунд, как только трону рычаги во втором коридоре. Лучше не медлить.{/thoughts}"
+    neon "{=thoughts}In order: A, B, C. And ninety seconds the instant I touch the switches in the second corridor. Better not waste time.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:70
+translate english_us ch5_satellite_reception_menu_642606ba:
+
+    # narrator "Облупившиеся трафареты на переборках:"
+    narrator "Peeling stencils along the bulkheads:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:72
+translate english_us ch5_satellite_reception_menu_6f105841:
+
+    # narrator "← Коридор A — «Модуль Паттернов» ↑ Коридор B — «Модуль Логики» → Коридор C — «Силовой Модуль» ↓ Коридор D — «Ядро Коммуникации»"
+    narrator "← Corridor A: 'Pattern Module' ↑ Corridor B: 'Logic Module' → Corridor C: 'Power Module' ↓ Corridor D: 'Comm Core'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:81
+translate english_us ch5_satellite_reception_menu_2349d69e:
+
+    # narrator "Рядом со стойкой висела старая пробковая доска со списками смен годичной давности. К углу кнопкой была приколота пожелтевшая памятка, написанная от руки:"
+    narrator "Next to the desk hung an old corkboard covered in year-old shift rosters. Pinned to one corner with a thumbtack was a yellowed handwritten memo:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:83
+translate english_us ch5_satellite_reception_menu_6866edbe:
+
+    # narrator "«Сменам обслуживания: в коридоре C верхний свет давно сгорел, проводка мертва. Пока не пришлют запчасти с кольца, мы поставили там пару строительных прожекторов и вывели ручной пусковой генератор у входа."
+    narrator "'To maintenance crews: the overhead lights in Corridor C burned out ages ago, and the wiring is dead. Until the ring sends replacement parts, we set up a pair of work floodlights in there and wired a manual starter generator by the entrance."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:85
+translate english_us ch5_satellite_reception_menu_e6c68558:
+
+    # narrator "Без запуска генератора в C даже замок двери не проснётся. Жмите контакт ровно в зелёном секторе шкалы — иначе выбьет искрой.»"
+    narrator "Without starting the generator in C, even the door lock won't wake up. Close the contact right inside the green zone on the gauge, or it'll arc and blow out.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:88
+translate english_us ch5_satellite_reception_menu_5302b2a2:
+
+    # neon "{=thoughts}Обесточенный коридор и ручной пусковой генератор. Хорошо, что предупредили до того, как пойдёт таймер.{/thoughts}"
+    neon "{=thoughts}A dead corridor and a manual starter generator. Good thing I read that before starting the clock.{/thoughts}"
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:46
+    old "Осмотреть стойку дежурного"
+    new "Inspect the duty desk"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:80
+    old "Осмотреть доску объявлений на стене"
+    new "Inspect the bulletin board on the wall"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:97
+    old "Пойти в Коридор C (Силовой Модуль)"
+    new "Go to Corridor C (Power Module)"
+

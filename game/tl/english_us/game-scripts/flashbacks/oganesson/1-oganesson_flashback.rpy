@@ -657,3 +657,11 @@ translate english_us oganesson_school_flashback_1_2996e2ef:
     # unknown_f "Неон? Неон, ты слышишь меня?! Очнись!"
     unknown_f ""
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/flashbacks/oganesson/1-oganesson_flashback.rpy:58
+translate english_us oganesson_school_flashback_1_995fe08d:
+
+    # headteacher "Что?! Я говорю о психологическом комфорте девочки!"
+    headteacher "What?! I'm talking about the girl's psychological well-being!"
+

@@ -294,4 +294,285 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:183
     old "Отойти в коридор"
-    new "Step out into the corridor"
+    new "Step out into the corridor"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:23
+translate english_us ch5_level3_coolant_receive_da6c569c:
+
+    # neon "{=thoughts}Просто так ломать старую железку смысла нет.{/thoughts}"
+    neon "{=thoughts}No point smashing up an old hunk of metal for nothing.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:26
+translate english_us ch5_level3_coolant_receive_9fcae8e7:
+
+    # neon "{=thoughts}В его гидравлике та же зелёная охлаждающая жидкость, что вытекла из разбитого медробота в Травматологии. Без неё синтезатор в Медбее не запустится... Проверить, можно ли открутить трубку на его руке прямо через прорезь стойки.{/thoughts}"
+    neon "{=thoughts}Its hydraulics run on the same green coolant that leaked out of the smashed medbot in the Trauma Ward. The Medbay synthesizer won't run without it... Let's see if I can unscrew the hose on its arm right through the counter slot.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:29
+translate english_us ch5_level3_coolant_receive_2aefdc70:
+
+    # narrator "Я наклонилась к пыльной щели под перегородкой, потянувшись к резиновому шлангу на ржавом суставе манипулятора."
+    narrator "I leaned down to the dusty slot beneath the partition, reaching for the rubber hose along the rusted joint of its manipulator arm."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:31
+translate english_us ch5_level3_coolant_receive_65913b2a:
+
+    # "Автоматон" "ВНИМАНИЕ. НАРУШЕНИЕ ПЕРИМЕТРА ОКНА. ПРОТОКОЛ СОХРАННОСТИ ИМУЩЕСТВА..."
+    "Automaton" "WARNING. WINDOW PERIMETER BREACH. PROPERTY PROTECTION PROTOCOL..."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:33
+translate english_us ch5_level3_coolant_receive_cf0185f7:
+
+    # narrator "Синяя линза резко налилась красным. Ржавая клешня дёрнулась быстрее, чем я успела отдёрнуть руку, и с металлическим лязгом сомкнулась у меня на рукаве, зажимая запястье о край стола."
+    narrator "Its blue lens snapped red. The rusted pincer shot forward faster than I could yank my hand back and clamped onto my sleeve with a metallic clack, pinning my wrist against the edge of the desk."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:35
+translate english_us ch5_level3_coolant_receive_9366b9bc:
+
+    # narrator "Приводы завыли, подтягивая меня к стеклу."
+    narrator "Its actuators whined, dragging me toward the glass."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:40
+translate english_us ch5_level3_coolant_receive_82ac8190:
+
+    # narrator "Свободной рукой я вслепую нащупала тяжёлую металлическую ножку опрокинутого стула и с размаху ударила по мутному стеклу и корпусу — раз, второй, прямо в красную линзу."
+    narrator "With my free hand, I groped blindly for the heavy metal leg of an overturned chair and swung hard into the grimy glass and chassis, once, then twice, straight into the red lens."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:44
+translate english_us ch5_level3_coolant_receive_04c6c80f:
+
+    # narrator "Треснувшее стекло осыпалось на папки. Внутри коробки что-то хрустнуло; я с усилием вывернула заклинивший локтевой сустав, выдирая перебитую трубку вместе с куском клешни, чтобы освободить рукав."
+    narrator "Cracked glass rained down over the folders. Something crunched inside its boxy frame; straining against the jammed elbow joint, I wrenched the severed hose free along with half the pincer to tear my sleeve loose."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:46
+translate english_us ch5_level3_coolant_receive_62e874b9:
+
+    # narrator "Автоматон дёрнулся, сыпанул искрами и тяжело осел на старый офисный стул с тонким затихающим писком."
+    narrator "The Automaton twitched, threw a shower of sparks, and slumped heavily onto the old office chair with a thin, dying whine."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:48
+translate english_us ch5_level3_coolant_receive_5f8aba48:
+
+    # narrator "Я торопливо подставила пустую пробирку под тёплую зелёную струю, заливающую пыльный стол."
+    narrator "I hurried to hold an empty vial under the warm green stream pouring across the dusty desk."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:56
+translate english_us ch5_level3_coolant_receive_c5302883:
+
+    # narrator "Я закрыла крышку пробирки, вытерла ладонь о куртку и секунду молча смотрела на разбитую линзу и оборванные провода. Во рту остался неприятный сухой привкус."
+    narrator "I capped the vial, wiped my palm on my jacket, and stood quietly for a moment staring at the shattered lens and torn wires. A dry, bitter taste sat in my mouth."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:57
+translate english_us ch5_level3_coolant_receive_0f30a592:
+
+    # neon "{=whisper}Прости... но другого выхода не было.{/whisper}"
+    neon "{=whisper}Sorry... I didn't have another choice.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:59
+translate english_us ch5_level3_coolant_receive_29bccca4:
+
+    # neon "{=thoughts}Пока не буду лезть к нему.{/thoughts}"
+    neon "{=thoughts}I'll leave it alone for now.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:65
+translate english_us ch5_level3_hop_office_e37ce303:
+
+    # narrator "Отдел Кадров. Просторный пыльный зал с рядами пустых кресел ожидания. В глубине, за мутной стеклянной перегородкой среди стопок бумажных папок, неподвижно сидел ржавый коробчатый силуэт."
+    narrator "Human Resources. A wide, dusty hall filled with rows of empty waiting chairs. At the far end, behind a cloudy glass partition surrounded by stacks of paper folders, sat a motionless, rusted boxy silhouette."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:76
+translate english_us ch5_level3_hop_office_e18d8a22:
+
+    # narrator "За разбитой перегородкой на стуле застыл разбитый Автоматон в луже зелёного охладителя. Больше он никого не примет."
+    narrator "Behind the shattered partition, the wrecked Automaton sat slumped in its chair amid a puddle of green coolant. It won't be taking any more visitors."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:86
+translate english_us ch5_hop_menu_d897a608:
+
+    # narrator "Над окном тускло горело электронное табло. Текущий талон: [store.ch5_hop_current_ticket]."
+    narrator "An electronic queue board glowed dimly above the window. Now serving: [store.ch5_hop_current_ticket]."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:91
+translate english_us ch5_hop_menu_f741a843:
+
+    # narrator "Он окончательно сломан."
+    narrator "It's completely wrecked."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:94
+translate english_us ch5_hop_menu_0e1f760a:
+
+    # narrator "За грязным стеклом сидел сервисный Автоматон старой модели. Его одинокий стеклянный глаз ровно и безучастно смотрел сквозь меня."
+    narrator "Behind the smudged glass sat an older-model service Automaton. Its lone glass eye stared straight through me with blank indifference."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:100
+translate english_us ch5_hop_menu_13891762:
+
+    # "Автоматон" "Ваш запрос закрыт. Следующий."
+    "Automaton" "Your request is closed. Next."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:102
+translate english_us ch5_hop_menu_d0ef94e8:
+
+    # "Автоматон" "Талон [store.ch5_hop_ticket]. Пройдите к окну. Цель обращения?"
+    "Automaton" "Ticket [store.ch5_hop_ticket]. Approach the window. Purpose of your visit?"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:103
+translate english_us ch5_hop_menu_05b3f72d:
+
+    # neon "Выдача Чипа Администратора. Повышение уровня допуска."
+    neon "Issuance of an Admin Chip. Clearance level upgrade."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:109
+translate english_us ch5_hop_menu_027c8b73:
+
+    # "Автоматон" "Несоответствие кода обращения теме выданного талона. В обслуживании отказано. Возьмите новый талон."
+    "Automaton" "Request code does not match the category of the issued ticket. Service denied. Please take a new ticket."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:110
+translate english_us ch5_hop_menu_6e72631d:
+
+    # neon "Здесь же ни души нет... ты серьёзно?"
+    neon "There isn't another soul in here... Are you serious?"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:112
+translate english_us ch5_hop_menu_2a3d0eed:
+
+    # "Автоматон" "Регламент един для всех смен. Следующий."
+    "Automaton" "Regulations apply uniformly across all shifts. Next."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:113
+translate english_us ch5_hop_menu_20d886b5:
+
+    # narrator "Придётся брать правильный талон и перепрошивать табло заново."
+    narrator "I'll have to pull the right ticket and override the queue board all over again."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:119
+translate english_us ch5_hop_menu_6ba0c502:
+
+    # "Автоматон" "Обработка... Подождите."
+    "Automaton" "Processing... Please wait."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:121
+translate english_us ch5_hop_menu_6ed4422a:
+
+    # narrator "Из узкой прорези под стеклом с сухим щелчком выкатился тяжёлый Чип Администратора с маркировкой «Омега»."
+    narrator "With a dry click, a heavy Admin Chip stamped with 'Omega' clearance slid out of the narrow slot beneath the glass."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:125
+translate english_us ch5_hop_menu_65d9cf90:
+
+    # neon "{=thoughts}Чип Администратора у меня. Теперь откроются и закрытые двери Медбея, и терминал СИВИЛЛЫ.{/thoughts}"
+    neon "{=thoughts}I've got the Admin Chip. Now both the locked Medbay doors and SIBYL's terminal will open for me.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:127
+translate english_us ch5_hop_menu_0226ec65:
+
+    # neon "{=thoughts}Чип Администратора с допуском «Омега» у меня. Теперь можно проверить закрытые терминалы и двери на этаже.{/thoughts}"
+    neon "{=thoughts}I've got an Omega-clearance Admin Chip. Time to check the locked terminals and doors on this deck.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:133
+translate english_us ch5_hop_menu_d4fa52bf:
+
+    # "Автоматон" "Возьмите талон в терминале и ожидайте вызова."
+    "Automaton" "Take a ticket from the kiosk and wait until your number is called."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:134
+translate english_us ch5_hop_menu_7e97a004:
+
+    # neon "Зал пустой. Тут никого нет."
+    neon "The room is empty. Nobody else is here."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:135
+translate english_us ch5_hop_menu_cc1c67df:
+
+    # "Автоматон" "Корпорация «Гелиос» соблюдает порядок учёта. Отсутствие сотрудников не отменяет регламент."
+    "Automaton" "Helios Corporation maintains strict record-keeping standards. The absence of personnel does not suspend regulations."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:141
+translate english_us ch5_hop_menu_67a6a6fe:
+
+    # narrator "Талоны мне больше не нужны."
+    narrator "I don't need any more tickets."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:144
+translate english_us ch5_hop_menu_2aaf13da:
+
+    # narrator "Потёртый экран терминала выдал пять строк стандартных корпоративных обращений."
+    narrator "The worn kiosk screen listed five standard corporate request categories."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:159
+translate english_us ch5_hop_menu_5b5dbf58:
+
+    # narrator "Принтер коротко прожужжал и выплюнул тонкую бумажную ленту."
+    narrator "The printer gave a brief whir and spat out a thin strip of paper."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:160
+translate english_us ch5_hop_menu_9aa9c548:
+
+    # narrator "На талоне пропечаталось: «[store.ch5_hop_ticket]»."
+    narrator "Printed on the ticket: \"[store.ch5_hop_ticket]\"."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:161
+translate english_us ch5_hop_menu_c8f81019:
+
+    # neon "{=thoughts}Если на табло застрял чужой номер, ждать можно до конца света. Нужно перебить очередь прямо на контроллере табло.{/thoughts}"
+    neon "{=thoughts}With someone else's number stuck on the board, I'll be waiting until the end of time. I need to override the queue directly from the display controller.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:170
+translate english_us ch5_hop_menu_ee8955d9:
+
+    # narrator "Сервисный терминал управления табло. Доступ закрыт четырёхзначным PIN-кодом."
+    narrator "The queue board's service terminal. Access is locked behind a four-digit PIN."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:171
+translate english_us ch5_hop_menu_9c8e2c5b:
+
+    # neon "{=thoughts}Старая диагностическая прошивка сама отдаёт отклик на совпадение разрядов. Можно подобрать вручную.{/thoughts}"
+    neon "{=thoughts}This old diagnostic firmware actually feeds back digit match counts. I can crack it by hand.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:172
+translate english_us ch5_hop_menu_3d3c79ce:
+
+    # narrator "Правила подбора: 4 уникальные цифры. «Бык» — цифра угадана и стоит на своём месте. «Корова» — цифра есть в коде, но на другой позиции."
+    narrator "Decryption rules: 4 unique digits. A 'Bull' means the digit is correct and in the right position. A 'Cow' means the digit is in the code, just in a different position."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:182
+translate english_us ch5_hop_minigame_aff0d2c6:
+
+    # narrator "Ошибка ввода. Требуется ровно 4 УНИКАЛЬНЫЕ цифры (или введите 'exit' для выхода)."
+    narrator "Input error. Exactly 4 UNIQUE digits are required (or enter 'exit' to quit)."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:195
+translate english_us ch5_hop_minigame_6990ccac:
+
+    # narrator "Код принят. Открыто сервисное меню табло."
+    narrator "Code accepted. Queue board service menu unlocked."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:196
+translate english_us ch5_hop_minigame_fbbcc4cd:
+
+    # narrator "Я вручную вбила номер своего талона: [store.ch5_hop_ticket]."
+    narrator "I manually typed in my ticket number: [store.ch5_hop_ticket]."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:200
+translate english_us ch5_hop_minigame_0f2618b1:
+
+    # narrator "Табло щёлкнуло и перекинуло номер. Из старого динамика под потолком ровно прозвучало: «Талон [store.ch5_hop_ticket], пройдите к окну»."
+    narrator "The board clicked and flipped to my number. An old ceiling speaker announced evenly: \"Ticket [store.ch5_hop_ticket], please approach the window.\""
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:204
+translate english_us ch5_hop_minigame_60988f08:
+
+    # narrator "Отклик: Быки: [b_count], Коровы: [c_count]."
+    narrator "Response: Bulls: [b_count], Cows: [c_count]."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:28
+    old "Попытаться дотянуться до трубки охладителя у Автоматона"
+    new "Try to reach the Automaton's coolant hose"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:176
+    old "Введите 4 уникальные цифры (или 'exit' / пусто для выхода):"
+    new "Enter 4 unique digits (or 'exit' / leave blank to quit):"
+

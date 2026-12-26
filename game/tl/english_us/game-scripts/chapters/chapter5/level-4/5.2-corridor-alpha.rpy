@@ -236,4 +236,101 @@ translate english_us strings:
     new "Interval decreased: 4-3-2-1"
 
     old "Не было определенного интервала"
-    new "There was no specific interval"
+    new "There was no specific interval"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:76
+translate english_us ch5_corridor_alpha_63a1a405:
+
+    # narrator "Стойка A гудит ровно. Монитор погашен — здесь больше ничего не требуется."
+    narrator "Rack A hums steadily. The monitor is dark; nothing else needs to be done here."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:82
+translate english_us ch5_corridor_alpha_ad413364:
+
+    # narrator "Тесный проход в тусклом красном свете аварийных фонарей. По полу тянутся толстые пучки кабелей; в железной стойке светится старый встроенный ЭЛТ-терминал."
+    narrator "A tight passage bathed in the dim red glow of emergency lamps. Thick bundles of cables snake across the floor, and an old built-in CRT terminal glows inside an iron rack."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:85
+translate english_us ch5_corridor_alpha_ad2bace9:
+
+    # neon "{=thoughts}Один пульт — и просит ручную калибровку по таблице символов.{/thoughts}"
+    neon "{=thoughts}Just one console, asking for a manual calibration off a symbol chart.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:88
+translate english_us ch5_corridor_alpha_20ca56af:
+
+    # narrator "На жёлто-зелёном экране горит строка: «КАЛИБРОВКА СИНХРОНИЗАЦИИ КОНТУРА»."
+    narrator "A line glows across the yellow-green screen: 'CIRCUIT SYNCHRONIZATION CALIBRATION.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:90
+translate english_us ch5_corridor_alpha_45843000:
+
+    # narrator "Ниже выведена справочная строка: (Справка: Альфа, Бета, Гамма, Дельта, Эпсилон, Дзета, Эта, Тета, Йота, Каппа, Лямбда, Мю, Ню, Кси, Омикрон, Пи, Ро, Сигма, Тау, Ипсилон, Фи, Хи, Пси, Омега)"
+    narrator "A reference line sits just below it: (Reference: Alpha, Beta, Gamma, Delta, Epsilon, Zeta, Eta, Theta, Iota, Kappa, Lambda, Mu, Nu, Xi, Omicron, Pi, Rho, Sigma, Tau, Upsilon, Phi, Chi, Psi, Omega)"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:93
+translate english_us ch5_corridor_alpha_883801c5:
+
+    # narrator "Под ней мигает инструкция: «Выберите из предложенных ту букву, которая идёт первой по алфавиту, УЧИТЫВАЯ ваш предыдущий выбор»."
+    narrator "Beneath it flashes an instruction: 'From the options shown, select the letter that comes first in alphabetical order, CONSIDERING your previous selection.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:110
+translate english_us ch5_corridor_alpha_puzzle_loop_575cd5ef:
+
+    # narrator "Шаг [ch5_alpha_current_round + 1] из 5. На экране четыре варианта:"
+    narrator "Step [ch5_alpha_current_round + 1] of 5. Four options appear on the screen:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:126
+translate english_us ch5_corridor_alpha_puzzle_loop_f4aa7c13:
+
+    # narrator "Символ принят. Строка сдвинулась к следующему шагу."
+    narrator "Symbol accepted. The prompt advanced to the next step."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:131
+translate english_us ch5_corridor_alpha_puzzle_loop_8f311256:
+
+    # narrator "ОШИБКА СИНХРОНИЗАЦИИ. Последовательность нарушена. Полный сброс таблицы."
+    narrator "SYNCHRONIZATION ERROR. Sequence broken. Full table reset."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:138
+translate english_us ch5_corridor_alpha_final_question_4e2ea4d6:
+
+    # narrator "Все пять символов введены."
+    narrator "All five symbols entered."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:140
+translate english_us ch5_corridor_alpha_final_question_7c56e387:
+
+    # narrator "На экране появилась контрольная строка: «Подтвердите шаг введённой последовательности»."
+    narrator "A verification prompt appeared on the screen: 'Confirm the interval of the entered sequence.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:161
+translate english_us ch5_corridor_alpha_final_question_12689895:
+
+    # narrator "Реле внутри стойки тяжело щёлкнуло. Сервер A ожил с ровным, глухим гулом вентиляторов."
+    narrator "A relay inside the rack clicked heavily. Server A came alive with the steady, muffled hum of cooling fans."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:163
+translate english_us ch5_corridor_alpha_final_question_10838ec3:
+
+    # narrator "Над рамой зажёгся зелёный огонёк: «СТОЙКА A — В СЕТИ»."
+    narrator "A green indicator lit up above the frame: 'RACK A: ONLINE.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:167
+translate english_us ch5_corridor_alpha_final_question_ee9e73c2:
+
+    # neon "Первая стойка поднялась. Дальше — коридор B."
+    neon "First rack is up. Next stop, Corridor B."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:171
+translate english_us ch5_corridor_alpha_final_question_d8afba05:
+
+    # narrator "ОШИБКА ПОДТВЕРЖДЕНИЯ. Неверный шаг последовательности. Полный сброс."
+    narrator "CONFIRMATION ERROR. Incorrect sequence interval. Full reset."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:121
+    old "Вернуться в приёмный отсек"
+    new "Return to the reception bay"
+
