@@ -58,3 +58,7 @@ translate english_us strings:
     old "Курсор / Выбор"
     new "Cursor / Select"
 
+    # game/modules/main-menu/sub-menus/controls/controls_gamepad.rpy:96
+    old "Открыть хаб геймпада: выбор раскладки Xbox/PS/Switch, live-тестер и пошаговая калибровка"
+    new "Open the Gamepad Hub: Xbox/PS/Switch button layout, live tester, and step-by-step calibration"
+
