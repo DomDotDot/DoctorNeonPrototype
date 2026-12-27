@@ -81,3 +81,20 @@ translate english_us strings:
     old "Ошибка загрузки"
     new "Download Error"
 
+    # game/modules/dlc-download/dlc-screens-new.rpy:115
+    old "Требуется обновление"
+    new "Update Required"
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:175
+    old "Повторное подключение..."
+    new "Reconnecting..."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:181
+    old "Проверка целостности архива..."
+    new "Verifying archive integrity..."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:187
+    old "Отменено"
+    new "Canceled"
+
+
