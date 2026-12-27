@@ -6,6 +6,7 @@ label chapter_8_rpy:
     call chapter8_drown from _call_chapter8_drown
 
     call chapter8_school_days from _call_chapter8_school_days
+    call chapter8_locker_room
     call chapter8_basketball from _call_chapter8_basketball
     call chapter8_infirmary from _call_chapter8_infirmary
 
