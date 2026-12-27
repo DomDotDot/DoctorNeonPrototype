@@ -46,3 +46,23 @@ translate english_us strings:
     old "Меню / Назад"
     new "Menu / Back"
 
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:171
+    old "ЛКМ"
+    new "LMB"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:172
+    old "Колесо ↑"
+    new "Wheel ↑"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:174
+    old "ПКМ"
+    new "RMB"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:175
+    old "СКМ"
+    new "MMB"
+
+    # game/modules/main-menu/sub-menus/controls/controls_keyboard.rpy:176
+    old "Колесо ↓"
+    new "Wheel ↓"
+

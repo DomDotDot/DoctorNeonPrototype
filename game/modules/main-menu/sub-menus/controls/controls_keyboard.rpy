@@ -168,12 +168,12 @@ screen mouse_visual(cur_key):
                 elif cur_key == "wheeldown":
                     add "gui/controls/mouse_glow_wheeldown.png"
 
-                use controls_callout_chip("lmb", "ЛКМ", _("Диалог / Выбор"), 14, 84, 260, 42, cur_key)
-                use controls_callout_chip("wheelup", "Колесо ↑", _("Откат назад"), 14, 204, 260, 42, cur_key)
+                use controls_callout_chip("lmb", _("ЛКМ"), _("Диалог / Выбор"), 14, 84, 260, 42, cur_key)
+                use controls_callout_chip("wheelup", _("Колесо ↑"), _("Откат назад"), 14, 204, 260, 42, cur_key)
 
-                use controls_callout_chip("rmb", "ПКМ", _("Меню / Назад"), 706, 84, 260, 42, cur_key)
-                use controls_callout_chip("mmb", "СКМ", _("Скрыть UI"), 706, 184, 260, 42, cur_key)
-                use controls_callout_chip("wheeldown", "Колесо ↓", _("Вперёд"), 706, 274, 260, 42, cur_key)
+                use controls_callout_chip("rmb", _("ПКМ"), _("Меню / Назад"), 706, 84, 260, 42, cur_key)
+                use controls_callout_chip("mmb", _("СКМ"), _("Скрыть UI"), 706, 184, 260, 42, cur_key)
+                use controls_callout_chip("wheeldown", _("Колесо ↓"), _("Вперёд"), 706, 274, 260, 42, cur_key)
 
                 use controls_hotspot("lmb", 400, 80, 75, 120)
                 use controls_hotspot("rmb", 505, 80, 75, 120)
@@ -196,10 +196,11 @@ screen keycap_button(kid, label_text, w, h, cur_key, is_functional):
             action [SetVariable("selected_control_key", kid), SetVariable("hovered_control_key", kid)]
             hovered SetVariable("hovered_control_key", kid)
             unhovered SetVariable("hovered_control_key", "")
-            text label_text substitute False:
+            $ _key_label = __(label_text)
+            text _key_label substitute False:
                 align (0.5, 0.5)
                 font UI_FONT_BOLD
-                size (13 if len(label_text) > 5 else 15)
+                size (13 if len(_key_label) > 5 else 15)
                 color ("#091326" if is_active else UI_ACCENT_ICE)
         else:
             background Solid("#0c172e99")

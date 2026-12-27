@@ -100,10 +100,10 @@ init 5 python:
             x, y, w, h = self.rectangle
             if w or h:
                 txt = repr((x, y, w, h))
-                self.clipboard = _("Прямоугольник {} скопирован в буфер").format(txt)
+                self.clipboard = __("Прямоугольник {} скопирован в буфер").format(txt)
             else:
                 txt = repr((x, y))
-                self.clipboard = _("Координаты {} скопированы в буфер").format(txt)
+                self.clipboard = __("Координаты {} скопированы в буфер").format(txt)
             sys_copy_to_clipboard(txt, self.clipboard)
             renpy.restart_interaction()
 
@@ -397,12 +397,12 @@ screen _variable_viewer(title, all_entries, deleted_entries):
                             yalign 0.5
                             null width 34
                             add "gui/icons/ic_database.png" at ui_icon_tf(26, UI_ACCENT_ICE)
-                            text "[title]" style "twilight_title_text" size 30 text_align 0.0
+                            text "[title!tq]" style "twilight_title_text" size 30 text_align 0.0
                         hbox:
                             xalign 1.0
                             yalign 0.5
                             spacing 10
-                            use sys_status_pill(_("Показано: {} из {}").format(len(_entries), len(all_entries)), tone="info", text_size=14)
+                            use sys_status_pill(__("Показано: {} из {}").format(len(_entries), len(all_entries)), tone="info", text_size=14)
                             if all_entries and _del_set:
                                 button:
                                     style "sys_terminal_toolbar_btn"
@@ -714,7 +714,7 @@ screen _image_location_picker(image_files):
                             null width 34
                             add "gui/icons/ic_search.png" at ui_icon_tf(26, UI_ACCENT_ICE)
                             text _("Выбор координат на изображении") style "twilight_title_text" size 30 text_align 0.0
-                        use sys_status_pill(_("Файлов: {} из {}").format(len(_matched), len(image_files)), tone="info", text_size=14)
+                        use sys_status_pill(__("Файлов: {} из {}").format(len(_matched), len(image_files)), tone="info", text_size=14)
 
                     hbox:
                         xfill True
@@ -801,9 +801,9 @@ screen _image_location_picker_image(image_name):
             spacing 4
             text "[image_name!q]" font UI_FONT_BOLD size 15 color UI_ACCENT_ICE
             if ilpd.position:
-                text _("Курсор: {}").format(repr(ilpd.position)) font "DejaVuSans.woff2" size 14 color UI_TEXT_PRIMARY
+                text __("Курсор: {}").format(repr(ilpd.position)) font "DejaVuSans.woff2" size 14 color UI_TEXT_PRIMARY
             if ilpd.rectangle and (ilpd.rectangle[2] or ilpd.rectangle[3]):
-                text _("Прямоугольник (x, y, w, h): {}").format(repr(ilpd.rectangle)) font "DejaVuSans.woff2" size 14 color UI_STATUS_OK
+                text __("Прямоугольник (x, y, w, h): {}").format(repr(ilpd.rectangle)) font "DejaVuSans.woff2" size 14 color UI_STATUS_OK
             if ilpd.clipboard:
                 text "[ilpd.clipboard!q]" font UI_FONT_MEDIUM size 14 color UI_STATUS_OK
             text _("ЛКМ / выделение — копировать  •  ПКМ / ESC — назад") font UI_FONT_BODY size 13 color UI_TEXT_MUTED
@@ -858,7 +858,7 @@ screen _inspector(tree=None):
                             null width 34
                             add "gui/icons/ic_eye.png" at ui_icon_tf(26, UI_ACCENT_ICE)
                             text _("Инспектор отображаемых элементов (Displayables)") style "twilight_title_text" size 28 text_align 0.0
-                        use sys_status_pill(_("Узлов: {}").format(len(_tree_list)), tone="info", text_size=14)
+                        use sys_status_pill(__("Узлов: {}").format(len(_tree_list)), tone="info", text_size=14)
 
                     hbox:
                         xfill True

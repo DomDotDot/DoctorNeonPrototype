@@ -294,7 +294,7 @@ screen main_menu():
         spacing 14
 
         # Уведомления (с ярким контрастным бейджем непрочитанных)
-        $ _notif_tip = (_("Уведомления ({0} новых)").format(_unread_count) if _unread_count > 0 else _("Центр уведомлений"))
+        $ _notif_tip = (__("Уведомления ({0} новых)").format(_unread_count) if _unread_count > 0 else _("Центр уведомлений"))
         use ui_utility_icon_btn("gui/icons/ic_bell.png", ShowMenu("notification_center"), _notif_tip, badge_count=_unread_count)
 
         # Достижения (быстрый доступ)

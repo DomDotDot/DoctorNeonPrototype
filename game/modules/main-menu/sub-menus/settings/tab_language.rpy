@@ -57,7 +57,7 @@ screen settings_tab_language(viewport_height=588, card_width=610):
                     $ is_official = lang.get("official", True)
                     $ flag_path = lang.get("flag", "")
                     $ native_title = lang.get("native_name") or lang.get("name", "Language")
-                    $ sub_title = lang.get("sub_name") or (_("Официальный перевод") if is_official else (f"Автор: {lang.get('author')}" if lang.get("author") else _("Коммьюнити перевод")))
+                    $ sub_title = __(lang.get("sub_name")) if lang.get("sub_name") else (__("Официальный перевод") if is_official else (__("Автор: {0}").format(lang.get("author")) if lang.get("author") else __("Коммьюнити перевод")))
 
                     button:
                         xsize card_width
@@ -114,7 +114,7 @@ screen settings_tab_language(viewport_height=588, card_width=610):
 
                                 text sub_title font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
 
-                                text (_("100% переведено") if percent >= 100 else _("{0}% переведено").format(percent)):
+                                text (__("100% переведено") if percent >= 100 else __("{0}% переведено").format(percent)):
                                     font UI_FONT_MEDIUM
                                     size 17
                                     color (UI_STATUS_OK if percent >= 100 else UI_ACCENT_ICE)

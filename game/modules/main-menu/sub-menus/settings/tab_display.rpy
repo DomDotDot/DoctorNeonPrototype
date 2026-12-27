@@ -126,7 +126,7 @@ screen settings_tab_display():
                                             sensitive (cur_disp_mode == "window")
                                             selected (cur_disp_mode == "window" and cur_res_preset == (_rw, _rh))
                                             action Function(set_window_resolution_preset, _rw, _rh)
-                                            tooltip (_("Установить размер окна {0}×{1}").format(_rw, _rh))
+                                            tooltip (__("Установить размер окна {0}×{1}").format(_rw, _rh))
                                             text "{0}×{1}".format(_rw, _rh) style "twilight_chip_text" size 18
 
                                 $ is_restore_pos = bool(getattr(_preferences, "restore_window_position", True))

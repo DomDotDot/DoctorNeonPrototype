@@ -6,3 +6,7 @@ translate english_us strings:
     old "Неизвестный автор"
     new "Unknown Author"
 
+    # game/modules/mods/mod_loader.rpy:123
+    old "Мод: {0}"
+    new "Mod: {0}"
+

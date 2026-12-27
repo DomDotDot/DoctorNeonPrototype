@@ -116,8 +116,8 @@ screen gamepad_btn_card(kid, badge_text, desc_text, w, h, cur_key):
         hbox:
             align (0.5, 0.5)
             spacing 6
-            text badge_text substitute False font UI_FONT_BOLD size 15 color ("#ffffff" if is_sel else UI_ACCENT_ICE)
-            text desc_text substitute False font UI_FONT_BODY size 14 color ("#e8f3ff" if is_sel else UI_TEXT_SECONDARY)
+            text __(badge_text) substitute False font UI_FONT_BOLD size 15 color ("#ffffff" if is_sel else UI_ACCENT_ICE)
+            text __(desc_text) substitute False font UI_FONT_BODY size 14 color ("#e8f3ff" if is_sel else UI_TEXT_SECONDARY)
 
 
 screen gamepad_action_btn(kid, badge_text, desc_text, tag_color, cur_key):
@@ -135,5 +135,5 @@ screen gamepad_action_btn(kid, badge_text, desc_text, tag_color, cur_key):
         vbox:
             align (0.5, 0.5)
             spacing 1
-            text badge_text substitute False font UI_FONT_BOLD size 15 color ("#ffffff" if is_sel else tag_color) xalign 0.5
-            text desc_text substitute False font UI_FONT_BODY size 14 color ("#e8f3ff" if is_sel else UI_TEXT_SECONDARY) xalign 0.5
+            text __(badge_text) substitute False font UI_FONT_BOLD size 15 color ("#ffffff" if is_sel else tag_color) xalign 0.5
+            text __(desc_text) substitute False font UI_FONT_BODY size 14 color ("#e8f3ff" if is_sel else UI_TEXT_SECONDARY) xalign 0.5

@@ -42,9 +42,9 @@ init 5 python:
         return {
             "active_code": active_code,
             "pref_code": pref_code,
-            "gpu_vendor": str(info.get("gpu_vendor") or _("Не определено")),
-            "gpu_name": str(info.get("gpu_name") or _("Стандартный адаптер")),
-            "gpu_driver": str(info.get("gpu_driver_version") or _("Н/Д")),
+            "gpu_vendor": str(info.get("gpu_vendor") or __("Не определено")),
+            "gpu_name": str(info.get("gpu_name") or __("Стандартный адаптер")),
+            "gpu_driver": str(info.get("gpu_driver_version") or __("Н/Д")),
             "resizable": bool(info.get("resizable", True)),
             "additive": bool(info.get("additive", True)),
             "model": bool(info.get("model", False)),
@@ -61,17 +61,17 @@ init 5 python:
 
     def sys_renderer_human_name(code):
         names = {
-            "auto": _("Автовыбор"),
+            "auto": __("Автовыбор"),
             "gl2": "OpenGL 2 (GL2)",
             "angle2": "DirectX / ANGLE 2",
             "gles2": "OpenGL ES 2 (GLES2)",
-            "sw": _("Программный (Software)"),
+            "sw": __("Программный (Software)"),
         }
         return names.get(str(code), str(code).upper())
 
     def sys_format_renderer_diagnostics_report():
         d = sys_get_renderer_diagnostics()
-        refresh_str = _("{} Гц").format(int(round(d["refresh"]))) if d["refresh"] else "N/A"
+        refresh_str = __("{} Гц").format(int(round(d["refresh"]))) if d["refresh"] else "N/A"
         lines = [
             "```",
             "=== Semitone Resonance Graphics Diagnostics ===",
@@ -136,10 +136,10 @@ init 5 python:
                     with open(p, "r", encoding="utf-8", errors="replace") as fh:
                         all_lines = fh.read().splitlines()
                     tail = all_lines[-max_lines:] if len(all_lines) > max_lines else all_lines
-                    return "\n".join(tail) if tail else _("Файл log.txt пуст.")
+                    return "\n".join(tail) if tail else __("Файл log.txt пуст.")
             except Exception:
                 continue
-        return _("Файл log.txt пока не найден в папке игры.")
+        return __("Файл log.txt пока не найден в папке игры.")
 
 
 # ==============================================================================
@@ -186,7 +186,7 @@ screen _choose_renderer():
         _cur_powersave = getattr(_preferences, "gl_powersave", "auto")
         _cur_tearing = bool(getattr(_preferences, "gl_tearing", False))
         _cur_pad = getattr(_preferences, "pad_enabled", True)
-        _refresh_txt = (_("{} Гц").format(int(round(_diag["refresh"]))) if _diag["refresh"] else "—")
+        _refresh_txt = (__("{} Гц").format(int(round(_diag["refresh"]))) if _diag["refresh"] else "—")
 
     use sys_backdrop(dim_alpha=0.74, safe_fallback=True)
 
@@ -641,11 +641,11 @@ screen _choose_renderer():
                     use _sys_diag_row(_("Производитель GPU"), _diag["gpu_vendor"])
                     use _sys_diag_row(_("Версия драйвера"), _diag["gpu_driver"])
                     use _sys_diag_row(_("Окно и частота"), "{}×{}  •  {}".format(_diag["phys_w"], _diag["phys_h"], _refresh_txt))
-                    use _sys_diag_row(_("Текстуры в памяти"), _("{} шт. ({:.1f} МБ)").format(_diag["tex_count"], _diag["tex_mb"]))
-                    use _sys_diag_row(_("Возможности GL2"), _("Модели: {}  •  Аддитивный бленд: {}  •  Ресайз: {}").format(
-                        _("Да") if _diag["model"] else _("Нет"),
-                        _("Да") if _diag["additive"] else _("Нет"),
-                        _("Да") if _diag["resizable"] else _("Нет")
+                    use _sys_diag_row(_("Текстуры в памяти"), __("{} шт. ({:.1f} МБ)").format(_diag["tex_count"], _diag["tex_mb"]))
+                    use _sys_diag_row(_("Возможности GL2"), __("Модели: {}  •  Аддитивный бленд: {}  •  Ресайз: {}").format(
+                        __("Да") if _diag["model"] else __("Нет"),
+                        __("Да") if _diag["additive"] else __("Нет"),
+                        __("Да") if _diag["resizable"] else __("Нет")
                     ))
                     use _sys_diag_row(_("Версия игры / Ren'Py"), "{}  •  Ren'Py {} ({})".format(_diag["game_ver"], _diag["renpy_ver"], _diag["platform"]))
 

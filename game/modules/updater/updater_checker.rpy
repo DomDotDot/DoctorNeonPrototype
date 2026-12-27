@@ -85,15 +85,15 @@ init -995 python:
                     # Формируем ID, чтобы не добавлять одно и то же 100 раз
                     notif_id = f"update_{remote_tag}"
 
-                    title = f"Доступно обновление: {remote_tag}"
-                    message = "Вышла новая версия игры!\n\n" + body_text[:200]
+                    title = __("Доступно обновление: {0}").format(remote_tag)
+                    message = __("Вышла новая версия игры!") + "\n\n" + body_text[:200]
                     if len(body_text) > 200: message += "..."
                     
                     # Проверяем, игнорировал ли игрок эту версию
                     should_popup = True
                     if persistent.ignored_version == remote_tag:
                         should_popup = False
-                        title += _(" (Скрыто)")
+                        title += __(" (Скрыто)")
                         print("UpdateCheck: Версия в игноре, только добавляем в список.")
 
                     if hasattr(renpy, "invoke_in_main_thread"):

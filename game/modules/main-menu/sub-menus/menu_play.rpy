@@ -341,7 +341,7 @@ screen chapter_select():
                             xfill True
                             spacing 14
 
-                            text "[selected_chapter.title] — [selected_chapter.subtitle]" style "twilight_title_text" xalign 0.5
+                            text "[selected_chapter.title!t] — [selected_chapter.subtitle!t]" style "twilight_title_text" xalign 0.5
                             use ui_section_divider()
 
                         hbox:

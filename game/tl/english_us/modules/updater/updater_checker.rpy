@@ -6,3 +6,11 @@ translate english_us strings:
     old " (Скрыто)"
     new " (Hidden)"
 
+    # game/modules/updater/updater_checker.rpy:88
+    old "Доступно обновление: {0}"
+    new "Update available: {0}"
+
+    # game/modules/updater/updater_checker.rpy:89
+    old "Вышла новая версия игры!"
+    new "A new version of the game is out!"
+

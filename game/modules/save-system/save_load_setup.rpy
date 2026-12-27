@@ -30,10 +30,10 @@ init -1 python:
         """
         page = FileCurrentPage()
         if page == "auto":
-            return _("АВТО #{}").format(slot)
+            return __("АВТО #{}").format(slot)
         elif page == "quick":
-            return _("БЫСТРОЕ #{}").format(slot)
-        return _("СЛОТ {}-{}").format(page, slot)
+            return __("БЫСТРОЕ #{}").format(slot)
+        return __("СЛОТ {}-{}").format(page, slot)
 
     def format_save_slot_chapter(raw_name, max_len=38):
         """
@@ -41,7 +41,12 @@ init -1 python:
         """
         text_val = str(raw_name).strip() if raw_name else ""
         if not text_val:
-            return _("Сюжетное сохранение")
+            return __("Сюжетное сохранение")
+        if " — " in text_val:
+            parts = [renpy.translate_string(p.strip()) for p in text_val.split(" — ")]
+            text_val = " — ".join(parts)
+        else:
+            text_val = renpy.translate_string(text_val)
         if len(text_val) > max_len:
             return text_val[:max_len - 1].rstrip() + "…"
         return text_val

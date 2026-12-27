@@ -17,7 +17,7 @@ init 5 python:
     def sys_tts_parse_voice(raw_voice):
         """Разбирает имя голоса формата 'lang: Name' (Prism) или обычное имя ОС."""
         if not raw_voice:
-            return "", _("Системный по умолчанию")
+            return "", __("Системный по умолчанию")
         s = str(raw_voice)
         if ":" in s:
             lang, _sep, name = s.partition(":")
@@ -26,7 +26,7 @@ init 5 python:
 
     def sys_tts_speak_test(voice_override=None):
         """Озвучивает тестовую фразу с текущим или указанным голосом (даже если TTS выключен)."""
-        phrase = str(_("Привет. Это проверка синтезатора речи в Semitone Resonance."))
+        phrase = str(__("Привет. Это проверка синтезатора речи в Semitone Resonance."))
         try:
             if voice_override:
                 tagged = "{{voice={}}}{}".format(voice_override, phrase)
@@ -321,7 +321,7 @@ screen _accessibility():
             width=920,
             height=680,
             close_action=SetScreenVariable("_a11y_popup", None),
-            subtitle=_("Найдено голосов: {} (показано: {})").format(len(_all_voices), len(_filtered_voices))
+            subtitle=__("Найдено голосов: {} (показано: {})").format(len(_all_voices), len(_filtered_voices))
         ):
             # Строка поиска голоса
             hbox:
@@ -779,7 +779,7 @@ screen _accessibility_audio():
                             align (0.5, 0.5)
                             spacing 10
                             add "gui/icons/ic_search.png" at ui_icon_tf(19, "#ffffff")
-                            text _("Выбрать голос ОС ({})").format(len(sys_tts_get_voices_safe())) style "twilight_button_text" size 18
+                            text __("Выбрать голос ОС ({})").format(len(sys_tts_get_voices_safe())) style "twilight_button_text" size 18
 
                     use ui_section_divider()
 

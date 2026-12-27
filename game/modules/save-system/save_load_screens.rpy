@@ -134,7 +134,7 @@ screen save_load_screen(mode="load", return_screen=None):
                                     button:
                                         style "saveload_page_num_btn"
                                         action FilePage(page)
-                                        tooltip (_("Страница {}").format(page))
+                                        tooltip (__("Страница {}").format(page))
                                         text "[page]" style "saveload_page_btn_text"
 
                                 button:

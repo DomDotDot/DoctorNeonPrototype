@@ -310,3 +310,15 @@ translate english_us strings:
     old "Нажимайте на клавиши схемы или выбирайте действия из каталога справа для просмотра описания."
     new "Click keys on the diagram or select actions from the directory on the right to view details."
 
+    # game/modules/main-menu/sub-menus/controls_screen.rpy:122
+    old "Колесо вверх"
+    new "Scroll Up"
+
+    # game/modules/main-menu/sub-menus/controls_screen.rpy:129
+    old "Колесо вниз"
+    new "Scroll Down"
+
+    # game/modules/main-menu/sub-menus/controls_screen.rpy:291
+    old "Space (Пробел)"
+    new "Space"
+

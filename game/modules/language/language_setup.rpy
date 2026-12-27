@@ -8,7 +8,7 @@ init -1 python:
         {
             "name": "Русский",
             "native_name": "Русский",
-            "sub_name": "Russian (Оригинал)",
+            "sub_name": _("Russian (Оригинал)"),
             "code": None, 
             "flag": "gui/flags/ru.png", 
             "font": "fonts/WDXLLubrifontTC-Regular.ttf",

@@ -12,7 +12,7 @@ init python:
         if store.ch5_satellite_timer_active:
             elapsed = renpy.time.time() - store.ch5_satellite_timer_start
             remaining = max(0.0, store.ch5_satellite_timer_duration - elapsed)
-            return Text("ВРЕМЯ ДО ПЕРЕГРУЗКИ: {} сек.".format(int(remaining)), color="#e85c48", size=28, outlines=[(2, "#000000", 0, 0)], bold=True), 0.1
+            return Text(__("ВРЕМЯ ДО ПЕРЕГРУЗКИ: {} сек.").format(int(remaining)), color="#e85c48", size=28, outlines=[(2, "#000000", 0, 0)], bold=True), 0.1
         return Text(""), None
 
 screen global_satellite_timer_screen():

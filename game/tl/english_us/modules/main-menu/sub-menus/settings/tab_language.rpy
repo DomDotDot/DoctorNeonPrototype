@@ -42,3 +42,11 @@ translate english_us strings:
     old "Коммьюнити перевод"
     new "Community Translation"
 
+    # game/modules/main-menu/sub-menus/settings/tab_language.rpy:60
+    old "Автор: {0}"
+    new "Author: {0}"
+
+    # game/modules/language/language_setup.rpy:11
+    old "Russian (Оригинал)"
+    new "Russian (Original)"
+

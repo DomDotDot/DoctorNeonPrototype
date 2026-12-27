@@ -279,7 +279,7 @@ screen settings_tab_sound():
                                             selected (_cur_sfx_theme == _pack_id)
                                             activate_sound None
                                             action Function(set_ui_sfx_theme, _pack_id)
-                                            tooltip (_("Звуковой профиль интерфейса: {0}").format(_pack_title))
+                                            tooltip (__("Звуковой профиль интерфейса: {0}").format(__(_pack_title)))
                                             text _pack_title style "twilight_mini_btn_text" size 17
 
                                 hbox:

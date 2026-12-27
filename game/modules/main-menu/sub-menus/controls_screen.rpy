@@ -54,7 +54,7 @@ init -1 python:
         },
         "arrows": {
             "title": _("Навигация по интерфейсу"),
-            "badge": "Стрелки",
+            "badge": _("Стрелки"),
             "category": _("Интерфейс и меню"),
             "desc": _("Перемещение курсора и фокуса между кнопками, меню и вариантами сюжетных выборов."),
             "device": "keyboard"
@@ -98,35 +98,35 @@ init -1 python:
         # --- МЫШЬ ---
         "lmb": {
             "title": _("Левый клик (ЛКМ)"),
-            "badge": "ЛКМ",
+            "badge": _("ЛКМ"),
             "category": _("Мышь"),
             "desc": _("Основное действие: продвижение текста диалога, активация кнопок интерфейса и выбор ответов."),
             "device": "mouse"
         },
         "rmb": {
             "title": _("Правый клик (ПКМ)"),
-            "badge": "ПКМ",
+            "badge": _("ПКМ"),
             "category": _("Мышь"),
             "desc": _("Открытие меню паузы во время игры или возврат назад из настроек и подменю."),
             "device": "mouse"
         },
         "mmb": {
             "title": _("Клик колёсиком (СКМ)"),
-            "badge": "СКМ",
+            "badge": _("СКМ"),
             "category": _("Мышь"),
             "desc": _("Быстро скрывает диалоговое окно и все элементы пользовательского интерфейса."),
             "device": "mouse"
         },
         "wheelup": {
             "title": _("Колёсико вверх"),
-            "badge": "Колесо вверх",
+            "badge": _("Колесо вверх"),
             "category": _("Мышь"),
             "desc": _("Откат диалога назад: просмотр предыдущих прочитанных реплик сюжета."),
             "device": "mouse"
         },
         "wheeldown": {
             "title": _("Колёсико вниз"),
-            "badge": "Колесо вниз",
+            "badge": _("Колесо вниз"),
             "category": _("Мышь"),
             "desc": _("Возврат вперёд по диалогу после выполненного отката назад."),
             "device": "mouse"
@@ -288,7 +288,7 @@ init -1 python:
         ("ctrl", "Ctrl", 68, True),
         ("win", "Win", 46, False),
         ("alt", "Alt", 46, False),
-        ("space", "Space (Пробел)", 270, True),
+        ("space", _("Space (Пробел)"), 270, True),
         ("alt_r", "Alt", 46, False),
         ("win_r", "Win", 46, False),
         ("ctrl_r", "Ctrl", 68, True)
@@ -495,7 +495,7 @@ screen help(return_screen=None):
                                                                 yalign 0.5
                                                                 spacing 10
 
-                                                                text item["title"] substitute False:
+                                                                text __(item["title"]) substitute False:
                                                                     font UI_FONT_SEMIBOLD
                                                                     size 18
                                                                     color ("#ffffff" if is_sel else UI_TEXT_PRIMARY)
@@ -506,7 +506,7 @@ screen help(return_screen=None):
                                                                     yalign 0.5
                                                                     background (Solid(UI_ACCENT_ICE) if is_sel else Solid("#0d1a34"))
                                                                     padding (10, 4)
-                                                                    text item["badge"] substitute False:
+                                                                    text __(item["badge"]) substitute False:
                                                                         font UI_FONT_BOLD
                                                                         size 16
                                                                         color ("#091326" if is_sel else UI_ACCENT_ICE)
@@ -557,7 +557,7 @@ screen key_inspector_card(cur_key):
                 frame:
                     background Solid(UI_STATUS_INFO_BG)
                     padding (14, 5)
-                    text cur_info["badge"] substitute False:
+                    text __(cur_info["badge"]) substitute False:
                         font UI_FONT_BOLD
                         size 19
                         color UI_ACCENT_ICE
@@ -565,7 +565,7 @@ screen key_inspector_card(cur_key):
                 frame:
                     background Solid("#0e1d3acc")
                     padding (12, 5)
-                    text cur_info["category"] substitute False:
+                    text __(cur_info["category"]) substitute False:
                         font UI_FONT_MEDIUM
                         size 17
                         color UI_TEXT_SECONDARY
@@ -574,17 +574,17 @@ screen key_inspector_card(cur_key):
                 frame:
                     background Solid("#091326cc")
                     padding (12, 5)
-                    text dev_name substitute False:
+                    text __(dev_name) substitute False:
                         font UI_FONT_MEDIUM
                         size 17
                         color UI_TEXT_MUTED
 
-            text cur_info["title"] substitute False:
+            text __(cur_info["title"]) substitute False:
                 font UI_FONT_BOLD
                 size 22
                 color UI_TEXT_PRIMARY
 
-            text cur_info["desc"] substitute False:
+            text __(cur_info["desc"]) substitute False:
                 font UI_FONT_BODY
                 size 18
                 color UI_TEXT_SECONDARY
@@ -612,12 +612,12 @@ screen controls_callout_chip(kid, badge_text, desc_text, x_pos, y_pos, w, h, cur
         hbox:
             align (0.5, 0.5)
             spacing 6
-            text badge_text substitute False:
+            text __(badge_text) substitute False:
                 font UI_FONT_BOLD
                 size 14
                 color ("#ffffff" if is_sel else UI_ACCENT_ICE)
                 yalign 0.5
-            text desc_text substitute False:
+            text __(desc_text) substitute False:
                 font UI_FONT_BODY
                 size 14
                 color ("#e8f3ff" if is_sel else UI_TEXT_SECONDARY)

@@ -293,7 +293,7 @@ screen sys_inline_toast():
                 else:
                     add "gui/icons/ic_info.png" at ui_icon_tf(18, _t_fg)
 
-                text "[_toast_txt!q]":
+                text "[_toast_txt!tq]":
                     font UI_FONT_MEDIUM
                     size 18
                     color UI_TEXT_PRIMARY
@@ -306,7 +306,7 @@ screen sys_status_pill(label_text, tone="info", text_size=16):
         background Solid(_p_bg)
         padding (12, 5)
         yalign 0.5
-        text label_text substitute False:
+        text __(label_text) substitute False:
             font UI_FONT_BOLD
             size text_size
             color _p_fg
@@ -386,12 +386,12 @@ screen sys_modal_popup(
                         vbox:
                             spacing 2
                             yalign 0.5
-                            text title substitute False:
+                            text __(title) substitute False:
                                 font UI_FONT_DISPLAY_BOLD
                                 size 28
                                 color (_mp_fg if tone in ("warn", "danger") else UI_TEXT_PRIMARY)
                             if subtitle:
-                                text subtitle substitute False:
+                                text __(subtitle) substitute False:
                                     font UI_FONT_BODY
                                     size 16
                                     color UI_TEXT_MUTED

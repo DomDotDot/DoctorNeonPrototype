@@ -7,9 +7,9 @@ screen settings_tab_text():
     on "replace" action Function(restart_text_preview)
 
     $ cps_val = int(preferences.text_cps)
-    $ cps_text = _("{0} зн/с").format(cps_val) if cps_val > 0 else _("Мгновенно")
+    $ cps_text = __("{0} зн/с").format(cps_val) if cps_val > 0 else __("Мгновенно")
     $ afm_val = int(preferences.afm_time) if getattr(preferences, "afm_time", 0) > 0 else 0
-    $ afm_text = _("{0} сек").format(afm_val) if afm_val > 0 else _("Выкл")
+    $ afm_text = __("{0} сек").format(afm_val) if afm_val > 0 else __("Выкл")
 
     $ cur_font_lvl = get_dialogue_font_size_level()
     $ cur_font_char_px = get_dialogue_font_preset(cur_font_lvl)[0]

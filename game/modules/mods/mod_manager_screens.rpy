@@ -189,7 +189,7 @@ screen mod_manager_screen():
                             hbox:
                                 xfill True
                                 yalign 0.5
-                                text _("Показано: {0} из {1}  •  Активно: {2}").format(len(filtered_mods), len(all_mods), enabled_count):
+                                text __("Показано: {0} из {1}  •  Активно: {2}").format(len(filtered_mods), len(all_mods), enabled_count):
                                     style "twilight_hint_text"
                                     yalign 0.5
 
@@ -302,17 +302,17 @@ screen mod_manager_screen():
                                                         text ("v" + mod["version"]) font UI_FONT_MEDIUM size 17 color UI_TEXT_MUTED yalign 0.5
 
                                                         if mod_type == "translation":
-                                                            text _("[[ПЕРЕВОД]]") substitute False font UI_FONT_BOLD size 15 color UI_ACCENT_ICE yalign 0.5
+                                                            text _("[[ПЕРЕВОД]]") font UI_FONT_BOLD size 15 color UI_ACCENT_ICE yalign 0.5
                                                         elif mod_type == "modular":
-                                                            text _("[[МОДУЛЬ]]") substitute False font UI_FONT_BOLD size 15 color UI_STATUS_OK yalign 0.5
+                                                            text _("[[МОДУЛЬ]]") font UI_FONT_BOLD size 15 color UI_STATUS_OK yalign 0.5
                                                         elif mod_type == "asset_replacement":
-                                                            text _("[[АССЕТЫ]]") substitute False font UI_FONT_BOLD size 15 color UI_STATUS_WARN yalign 0.5
+                                                            text _("[[АССЕТЫ]]") font UI_FONT_BOLD size 15 color UI_STATUS_WARN yalign 0.5
                                                         elif mod_type == "script":
-                                                            text _("[[СЦЕНАРИЙ]]") substitute False font UI_FONT_BOLD size 15 color "#d8b4fe" yalign 0.5
+                                                            text _("[[СЦЕНАРИЙ]]") font UI_FONT_BOLD size 15 color "#d8b4fe" yalign 0.5
                                                         else:
-                                                            text _("[[МОД]]") substitute False font UI_FONT_BOLD size 15 color UI_TEXT_MUTED yalign 0.5
+                                                            text _("[[МОД]]") font UI_FONT_BOLD size 15 color UI_TEXT_MUTED yalign 0.5
 
-                                                    text (_("Автор: ") + mod["author"]) font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
+                                                    text (__("Автор: ") + mod["author"]) font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
 
                                                     if mod.get("description"):
                                                         text mod["description"] font UI_FONT_BODY size 17 color UI_TEXT_MUTED
@@ -437,7 +437,7 @@ screen mod_settings_screen(mod):
                                 spacing 12
                                 yalign 0.5
                                 add "gui/icons/ic_settings.png" at ui_icon_tf(26, UI_ACCENT_ICE)
-                                text (_("Настройки: ") + mod["name"]) font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY yalign 0.5
+                                text (__("Настройки: ") + mod["name"]) font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY yalign 0.5
 
                         if _has_mod_desc:
                             text schema["description"] font UI_FONT_BODY size 18 color UI_TEXT_SECONDARY
@@ -546,7 +546,7 @@ screen mod_settings_screen(mod):
                                                 elif opt_type == "input":
                                                     $ safe_input_val = str(cur_val).replace("{", "{{").replace("}", "}}").replace("[", "[[").replace("]", "]]")
                                                     textbutton ("« " + safe_input_val + " »"):
-                                                        action Show("mod_text_input_modal", title=_("Изменить: ") + opt_name, current_val=str(cur_val), mod_id=mod["id"], opt_id=opt_id)
+                                                        action Show("mod_text_input_modal", title=__("Изменить: ") + opt_name, current_val=str(cur_val), mod_id=mod["id"], opt_id=opt_id)
                                                         style "twilight_mini_btn"
                                                         text_style "twilight_mini_btn_text"
 

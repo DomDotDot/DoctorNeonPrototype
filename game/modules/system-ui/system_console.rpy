@@ -157,7 +157,7 @@ init 5 python:
             renpy.python.py_compile(s, "eval")
         except Exception as e:
             sys_play_sfx("danger")
-            sys_show_toast(_("Синтаксическая ошибка: {}").format(e), tone="danger", duration=3.5)
+            sys_show_toast(__("Синтаксическая ошибка: {}").format(e), tone="danger", duration=3.5)
             return False
 
         if s not in _console.traced_expressions:
@@ -648,7 +648,7 @@ screen _console(lines, default, history):
                 xfill True
                 yalign 0.5
                 spacing 10
-                text _("Активные выражения ({})").format(len(_console.traced_expressions)) style "twilight_section_title" size 17
+                text __("Активные выражения ({})").format(len(_console.traced_expressions)) style "twilight_section_title" size 17
                 hbox:
                     xalign 1.0
                     spacing 8
@@ -715,7 +715,7 @@ screen _console(lines, default, history):
             width=660,
             close_action=SetScreenVariable("_c_popup", None)
         ):
-            text _("В журнале сейчас {} записей. Очистить историю вывода? История введённых команд (стрелки ↑ / ↓) сохранится.").format(len(history)):
+            text __("В журнале сейчас {} записей. Очистить историю вывода? История введённых команд (стрелки ↑ / ↓) сохранится.").format(len(history)):
                 font UI_FONT_BODY
                 size 18
                 color UI_TEXT_SECONDARY

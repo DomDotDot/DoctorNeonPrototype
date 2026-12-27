@@ -136,7 +136,7 @@ screen ch5_dbd_generator_screen():
                     $ _nx = int(752 * store.ch5_dbd_cursor)
                     add Solid("#ffdf7a", xsize=8, ysize=60) xpos _nx yalign 0.5
 
-            text "[store.ch5_dbd_feedback]" color store.ch5_dbd_feedback_color size 16 bold True xalign 0.5
+            text "[store.ch5_dbd_feedback!t]" color store.ch5_dbd_feedback_color size 16 bold True xalign 0.5
 
             hbox:
                 xalign 0.5

@@ -240,3 +240,7 @@ translate english_us strings:
     old "Пойти в Коридор C (Силовой Модуль)"
     new "Go to Corridor C (Power Module)"
 
+    # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:15
+    old "ВРЕМЯ ДО ПЕРЕГРУЗКИ: {} сек."
+    new "TIME UNTIL OVERLOAD: {} sec."
+

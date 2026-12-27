@@ -94,10 +94,10 @@ init -1 python:
         if level is None:
             level = get_dialogue_font_size_level()
         labels = (
-            _("Компактный"),
-            _("Обычный"),
-            _("Крупный"),
-            _("Макс."),
+            __("Компактный"),
+            __("Обычный"),
+            __("Крупный"),
+            __("Макс."),
         )
         idx = max(0, min(len(labels) - 1, int(level)))
         return labels[idx]
@@ -234,7 +234,7 @@ init -1 python:
     def text_preview_dynamic(st, at):
         cps = int(getattr(preferences, "text_cps", 0))
         use_punct = bool(getattr(persistent, "slow_punctuation", True))
-        sample = str(_("Привет. Это Доктор Неон, и вы играете в Semitone Resonance — игру от DomDot."))
+        sample = str(__("Привет. Это Доктор Неон, и вы играете в Semitone Resonance — игру от DomDot."))
 
         font_path = get_dialogue_font_path()
         preview_size = get_dialogue_font_preset()[3]

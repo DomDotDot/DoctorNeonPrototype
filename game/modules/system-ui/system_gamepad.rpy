@@ -200,7 +200,7 @@ init 5 python:
         meta = SYS_GP_STEPS.get(control)
         if not meta:
             return str(control).upper()
-        return meta["glyphs"].get(sys_gp_get_glyph_style(), str(control).upper())
+        return __(meta["glyphs"].get(sys_gp_get_glyph_style(), str(control).upper()))
 
     def sys_gp_db_path():
         return _sys_gp_os.path.join(renpy.config.renpy_base, "gamecontrollerdb.txt")
@@ -255,7 +255,7 @@ init 5 python:
             return True
         except Exception as e:
             sys_play_sfx("danger")
-            sys_show_toast(_("Не удалось обновить gamecontrollerdb.txt: {}").format(e), tone="danger")
+            sys_show_toast(__("Не удалось обновить gamecontrollerdb.txt: {}").format(e), tone="danger")
             return False
 
     def sys_gp_scan_joysticks():
@@ -319,7 +319,7 @@ init 5 python:
 
             owner = self.reverse_map.get(binding, "?")
             owner_lbl = sys_gp_glyph(owner)
-            _sys_gp_rt["conflict"] = _("Ввод {} уже привязан к «{}» — нажмите другую кнопку или «Пропустить».").format(binding, owner_lbl)
+            _sys_gp_rt["conflict"] = __("Ввод {} уже привязан к «{}» — нажмите другую кнопку или «Пропустить».").format(binding, owner_lbl)
             sys_play_sfx("locked")
             renpy.restart_interaction()
             return None
@@ -332,7 +332,7 @@ init 5 python:
             self.index = index
             self.ctrl = None
             self.joy = None
-            self.name = _("Геймпад #{}").format(index)
+            self.name = __("Геймпад #{}").format(index)
             self.is_mapped = False
             self._pg = _pg
 
@@ -358,7 +358,7 @@ init 5 python:
                     self.joy = None
 
             _sys_gp_rt["tester_is_mapped"] = self.is_mapped
-            _sys_gp_rt["tester_last_event"] = _("Нажимайте кнопки и двигайте стики для проверки")
+            _sys_gp_rt["tester_last_event"] = __("Нажимайте кнопки и двигайте стики для проверки")
             self.poll()
 
         def poll(self):
@@ -445,7 +445,7 @@ init 5 python:
             _sys_gp_rt["tester_axes"] = axes
             _sys_gp_rt["tester_drift"] = drift
             if raw_btns:
-                _sys_gp_rt["tester_last_event"] = _("Активные кнопки: {}").format(", ".join(raw_btns))
+                _sys_gp_rt["tester_last_event"] = __("Активные кнопки: {}").format(", ".join(raw_btns))
             renpy.restart_interaction()
 
         def stop(self):
@@ -509,7 +509,7 @@ init 5 python:
             return
 
         joy.init()
-        name = joy.get_name() or _("Геймпад #{}").format(index)
+        name = joy.get_name() or __("Геймпад #{}").format(index)
         renpy.config.pass_joystick_events = True
         _sys_gp_rt["conflict"] = None
 
@@ -812,7 +812,7 @@ screen _gamepad_select(joysticks):
                                                     add "gui/icons/ic_refresh.png" at ui_icon_tf(19, "#ffffff")
                                                     text _("Обновить список") style "twilight_button_text" size 19
                                 else:
-                                    text _("Обнаруженные устройства ({})").format(len(joysticks)) style "twilight_section_title"
+                                    text __("Обнаруженные устройства ({})").format(len(joysticks)) style "twilight_section_title"
 
                                     for idx, jname in joysticks:
                                         $ _guid = sys_gp_get_guid(idx)
@@ -1026,8 +1026,8 @@ screen _gamepad_control(name, control, kind, mappings, back, i, total):
                                 xalign 1.0
                                 yalign 0.5
                                 spacing 12
-                                use sys_status_pill(_("Шаг {} из {}").format(i, total), tone="info", text_size=16)
-                                use sys_status_pill(_("Назначено: {}").format(len(mappings)), tone="ok", text_size=16)
+                                use sys_status_pill(__("Шаг {} из {}").format(i, total), tone="info", text_size=16)
+                                use sys_status_pill(__("Назначено: {}").format(len(mappings)), tone="ok", text_size=16)
 
                         bar:
                             value (i - 1)
@@ -1417,7 +1417,7 @@ screen _sys_gamepad_tester(session):
                                     align (0.5, 0.96)
                                     background Solid("#071022e0")
                                     padding (18, 8)
-                                    text "[_last_ev!q]" font UI_FONT_MEDIUM size 17 color UI_ACCENT_ICE
+                                    text "[_last_ev!tq]" font UI_FONT_MEDIUM size 17 color UI_ACCENT_ICE
 
                         # Правая колонка: живые оси, триггеры и кнопки
                         vbox:

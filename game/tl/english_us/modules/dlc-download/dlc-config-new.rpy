@@ -12,7 +12,7 @@ translate english_us strings:
 
     # game/modules/dlc-download/dlc-config-new.rpy:15
     old "Звуки окружения (~15 МБ)"
-    new "Ambience (~15 МБ)"
+    new "Ambience (~15 MB)"
 
 # TODO: Translation updated at 2026-03-07 22:47
 
