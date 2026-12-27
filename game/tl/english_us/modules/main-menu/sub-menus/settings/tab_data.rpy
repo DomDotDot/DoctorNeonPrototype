@@ -35,3 +35,12 @@ translate english_us strings:
     # game/modules/main-menu/sub-menus/settings/tab_data.rpy:531
     old "Превью _exception"
     new "Error Screen Preview"
+
+    old "Консоль Ren'Py (Shift+O)"
+    new "Ren'Py Console (Shift+O)"
+
+    old "Открывает встроенную консоль для ввода команд и выражений Python (разблокировано кодом Konami)."
+    new "Opens the built-in console for running commands and Python expressions (unlocked via the Konami Code)."
+
+    old "Открыть консоль"
+    new "Open Console"

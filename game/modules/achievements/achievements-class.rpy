@@ -52,6 +52,14 @@ init -2 python:
         except:
             pass
 
+    def _sync_console_access_safe():
+        fn = getattr(store, "sync_konami_console_access", None)
+        if callable(fn):
+            try:
+                fn()
+            except Exception:
+                pass
+
     # =========================================================================
     # КЛАСС ДОСТИЖЕНИЯ
     # =========================================================================
@@ -125,6 +133,9 @@ init -2 python:
             }
             persistent.achievements_progress[self.id] = self.max_progress
             renpy.save_persistent()
+
+            if self.id == "konami_code":
+                _sync_console_access_safe()
 
             if notify:
                 show_achievement_notification(self)
@@ -205,6 +216,8 @@ init -2 python:
                 "timestamp": time.time()
             }
             renpy.save_persistent()
+            if str(ach_id) == "konami_code":
+                _sync_console_access_safe()
             if notify and not getattr(persistent, "hide_achievement_notifications", True):
                 prefix = renpy.translate_string(_("Достижение получено: {}"))
                 renpy.notify(prefix.format(ach_id))
@@ -307,6 +320,7 @@ init -2 python:
         _persistent_initialized = False
         renpy.save_persistent()
         _safe_init_achievements_persistent()
+        _sync_console_access_safe()
         renpy.notify(_("Прогресс достижений сброшен."))
         _safe_restart_interaction()
         return None

@@ -44,6 +44,60 @@ style sys_console_sys_text is text:
     color UI_TEXT_MUTED
 
 init 5 python:
+    def is_console_unlocked():
+        """Разрешает консоль в dev-режиме или при наличии ачивки 'konami_code'."""
+        if config.developer:
+            return True
+        try:
+            if callable(getattr(store, "has_achievement", None)):
+                return bool(has_achievement("konami_code"))
+            ach_map = getattr(persistent, "achievements", None)
+            return bool(isinstance(ach_map, dict) and "konami_code" in ach_map)
+        except Exception:
+            return False
+
+    def sync_konami_console_access():
+        """
+        Синхронизирует config.console и экземпляр _console.console с наличием
+        ачивки 'konami_code' (работает как на старте до init 1701, так и в рантайме
+        сразу после ввода кода Konami без перезапуска игры).
+        """
+        unlocked = is_console_unlocked()
+        if unlocked:
+            config.console = True
+            if not renpy.is_init_phase():
+                try:
+                    if getattr(_console, "console", None) is None:
+                        _console.console = _console.DebugConsole()
+                except Exception:
+                    pass
+        elif not config.developer:
+            config.console = False
+            if not renpy.is_init_phase():
+                try:
+                    _console.console = None
+                    if getattr(_console, "traced_expressions", None):
+                        _console.traced_expressions[:] = []
+                    if "_trace_screen" in config.always_shown_screens:
+                        config.always_shown_screens.remove("_trace_screen")
+                    if renpy.get_screen("_trace_screen"):
+                        renpy.hide_screen("_trace_screen")
+                except Exception:
+                    pass
+        return unlocked
+
+    def _sys_console_watch_after_load():
+        try:
+            if is_console_unlocked() and getattr(_console, "traced_expressions", None):
+                renpy.show_screen("_trace_screen")
+        except Exception:
+            pass
+
+    if _sys_console_watch_after_load not in config.after_load_callbacks:
+        config.after_load_callbacks.append(_sys_console_watch_after_load)
+
+    sync_konami_console_access()
+
     def sys_console_toggle_compact():
         persistent._sys_console_compact = not bool(getattr(persistent, "_sys_console_compact", False))
         renpy.save_persistent()
@@ -118,6 +172,13 @@ init 5 python:
 
     def sys_console_get_snippets():
         """Готовые быстрые сниппеты для отладки Semitone Resonance."""
+        mgmt_items = [
+            (_("Справка по командам"), "help", _("Вывести встроенную справку Ren'Py")),
+            (_("Снять все watch"), "unwatchall", _("Очистить список отслеживаемых выражений")),
+        ]
+        if config.developer:
+            mgmt_items.insert(0, (_("Перезагрузить скрипты"), "reload", _("Мгновенный reload (Shift+R)")))
+
         return [
             (
                 _("Состояние сцены и аудио"),
@@ -140,11 +201,7 @@ init 5 python:
             ),
             (
                 _("Управление и перезагрузка"),
-                [
-                    (_("Перезагрузить скрипты"), "reload", _("Мгновенный reload (Shift+R)")),
-                    (_("Справка по командам"), "help", _("Вывести встроенную справку Ren'Py")),
-                    (_("Снять все watch"), "unwatchall", _("Очистить список отслеживаемых выражений")),
-                ],
+                mgmt_items,
             ),
         ]
 
@@ -190,7 +247,9 @@ init 5 python:
         renpy.restart_interaction()
 
     def sys_console_open_dev_screen(screen_name):
-        """Открывает вспомогательный dev-экран из консоли."""
+        """Открывает вспомогательный dev-экран из консоли (строго в dev-режиме)."""
+        if not config.developer:
+            return
         renpy.show_screen(screen_name)
         renpy.jump("_console_return")
 
@@ -608,10 +667,11 @@ screen _console(lines, default, history):
             hbox:
                 xalign 0.5
                 spacing 12
-                textbutton _("Меню разработчика"):
-                    style "twilight_mini_btn"
-                    ysize 42
-                    action Function(sys_console_open_dev_screen, "_developer")
+                if config.developer:
+                    textbutton _("Меню разработчика"):
+                        style "twilight_mini_btn"
+                        ysize 42
+                        action Function(sys_console_open_dev_screen, "_developer")
                 textbutton _("Закрыть"):
                     style "twilight_button_secondary"
                     xsize 160

@@ -23,6 +23,9 @@ translate english_us strings:
     old "Код Konami принят! Читы в управлении данными разблокированы."
     new "Konami Code accepted! Cheats in Data Management are unlocked."
 
+    old "Код Konami принят! Читы в управлении данными и консоль (Shift+O) разблокированы."
+    new "Konami Code accepted! Data Management cheats and the console (Shift+O) are now unlocked."
+
     # game/modules/main-menu/main-menu_custom-new.rpy:224
     old "Менеджер модов"
     new "Mods Manager"

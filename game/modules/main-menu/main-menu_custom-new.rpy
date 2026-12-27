@@ -33,6 +33,10 @@ init python:
 
         renpy.save_persistent()
 
+        # 2.1. Мгновенная разблокировка консоли Ren'Py (Shift+O) по ачивке Konami
+        if callable(getattr(store, "sync_konami_console_access", None)):
+            sync_konami_console_access()
+
         # 3. Звуковой отклик
         try:
             sound_file = "audio/sfx/keycard-accepted.opus"
@@ -42,7 +46,7 @@ init python:
             pass
 
         # 4. Всплывающее уведомление
-        renpy.notify(_("Код Konami принят! Читы в управлении данными разблокированы."))
+        renpy.notify(_("Код Konami принят! Читы в управлении данными и консоль (Shift+O) разблокированы."))
         _safe_restart_interaction()
 
     class KonamiCodeListener(renpy.Displayable):

@@ -174,7 +174,7 @@ screen settings_tab_data():
                         action Confirm(_("Обнулить все открытые достижения?"), yes=Function(reset_all_achievements))
 
             # --- СЕКЦИЯ: РАЗБЛОКИРОВКА КОНТЕНТА (ЧИТЫ / ТЕСТЫ) ---
-            if config.developer or getattr(persistent, "cheats_unlocked", False):
+            if config.developer or getattr(persistent, "cheats_unlocked", False) or has_achievement("konami_code"):
                 null height 6
                 text _("Разблокировка контента (Чит-коды / Тестирование)") font UI_FONT_BOLD size 20 color UI_STATUS_OK
 
@@ -231,6 +231,25 @@ screen settings_tab_data():
                             style "safe_button"
                             text_style "twilight_button_ok_text"
                             action Confirm(_("Разблокировать все достижения?"), yes=Function(unlock_all_achievements))
+
+                if is_console_unlocked():
+                    frame:
+                        style "twilight_card_ok"
+                        hbox:
+                            yalign 0.5
+                            xfill True
+                            spacing 20
+
+                            vbox:
+                                yalign 0.5
+                                spacing 3
+                                text _("Консоль Ren'Py (Shift+O)") style "danger_title_text" color "#d1fae5"
+                                text _("Открывает встроенную консоль для ввода команд и выражений Python (разблокировано кодом Konami).") style "danger_desc_text"
+
+                            textbutton _("Открыть консоль"):
+                                style "safe_button"
+                                text_style "twilight_button_ok_text"
+                                action [Function(sync_konami_console_access), _console.enter]
 
             # --- СЕКЦИЯ: ОТЛАДКА СЕЗОННЫХ ИВЕНТОВ (ТОЛЬКО DEVELOPER) ---
             if config.developer:
