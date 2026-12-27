@@ -522,3 +522,59 @@ translate english_us chapter5_cargo_dead_end_e7fba709:
     # neon "Идём."
     neon "Let's go."
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:70
+translate english_us chapter5_cargo_dead_end_75350f75:
+
+    # neon "Гххх... Давай же..."
+    neon "Ghhh... Come on..."
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:104
+translate english_us chapter5_cargo_dead_end_c81d840a:
+
+    # argon "{=whisper}Неон. Не хорони нас раньше времени.{/whisper}"
+    argon "{=whisper}Neon. Don't bury us before we're dead.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:108
+translate english_us chapter5_cargo_dead_end_0ac81163:
+
+    # neon "НЕТ! Послушай меня!"
+    neon "NO! Listen to me!"
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:112
+translate english_us chapter5_cargo_dead_end_b590f9d6:
+
+    # neon "{=whisper}Пожалуйста...{/whisper}"
+    neon "{=whisper}Please...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:164
+translate english_us chapter5_cargo_dead_end_02708f89:
+
+    # neon "{=whisper}Но я даже не попыталась...{/whisper}"
+    neon "{=whisper}I didn't even try...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:167
+translate english_us chapter5_cargo_dead_end_baa60c66:
+
+    # argon "Мы оба облажались, Неон."
+    argon "We both messed up, Neon."
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:187
+translate english_us chapter5_cargo_dead_end_898a1458:
+
+    # neon "{=whisper}Спасибо... Папа...{/whisper}"
+    neon "{=whisper}Thank you... Dad...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:195
+translate english_us chapter5_cargo_dead_end_e82c572a:
+
+    # narrator "Я медленно поднялась на ноги."
+    narrator "I slowly climbed to my feet."
+
+# game/game-scripts/chapters/chapter5/7-daughter-truth.rpy:246
+translate english_us chapter5_cargo_dead_end_1aeecd3d:
+
+    # argon "Твою мать..."
+    argon "Son of a bitch..."
+

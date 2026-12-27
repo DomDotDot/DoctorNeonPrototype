@@ -114,3 +114,23 @@ translate english_us chapter5_rescue_94fde8a7:
     # narrator "С оглушительным скрежетом она обрушилась с потолка."
     narrator "With a deafening screech of tearing metal, it came crashing down from the ceiling."
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/9-rescue.rpy:7
+translate english_us chapter5_rescue_1f57a228:
+
+    # neon "Кхх... Гх-ха!"
+    neon "Khh... Gh-ah!"
+
+# game/game-scripts/chapters/chapter5/9-rescue.rpy:45
+translate english_us chapter5_rescue_83c8a978:
+
+    # neon "К-куда... мы...?"
+    neon "W-where... are we...?"
+
+# game/game-scripts/chapters/chapter5/9-rescue.rpy:83
+translate english_us chapter5_rescue_eed2d9b8:
+
+    # narrator "Прямо на него."
+    narrator "Straight toward him."
+

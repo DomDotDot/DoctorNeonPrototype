@@ -174,3 +174,17 @@ translate english_us chapter5_wasteland_44e2fc03:
     # "Командир Наёмников" "Огонь!"
     "Mercenary Commander" "Fire!"
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/11-wasteland.rpy:13
+translate english_us chapter5_wasteland_53520fdb:
+
+    # narrator "Темнота."
+    narrator "Darkness."
+
+# game/game-scripts/chapters/chapter5/11-wasteland.rpy:22
+translate english_us chapter5_wasteland_ee8fc555:
+
+    # narrator "Я лежала на спине, глядя вверх."
+    narrator "I lay on my back, staring up."
+

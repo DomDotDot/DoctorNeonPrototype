@@ -516,3 +516,107 @@ translate english_us chapter5_finale_sacrifice_5f9f23b7:
     # narrator "Я закрыла глаза — и снова провалилась в свой самый старый кошмар."
     narrator "I closed my eyes and fell straight back into my oldest nightmare."
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:8
+translate english_us chapter5_finale_sacrifice_46a21894:
+
+    # narrator "Скрежет разрываемого металла оглушил меня."
+    narrator "The screech of tearing metal deafened me."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:15
+translate english_us chapter5_finale_sacrifice_c3ece00f:
+
+    # argon "АГХХХ!!!"
+    argon "AGHHH!!!"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:17
+translate english_us chapter5_finale_sacrifice_ecdb6939:
+
+    # neon "АРГОН!!!"
+    neon "ARGON!!!"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:67
+translate english_us chapter5_finale_sacrifice_a4952824:
+
+    # argon "Уходи... Ты не поднимешь."
+    argon "Go... You can't lift it."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:79
+translate english_us chapter5_finale_sacrifice_db6f37f3:
+
+    # argon "Неон. Посмотри на меня."
+    argon "Neon. Look at me."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:83
+translate english_us chapter5_finale_sacrifice_83c97df5:
+
+    # argon "ДОЧЬ!"
+    argon "DAUGHTER!"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:102
+translate english_us chapter5_finale_sacrifice_878e748a:
+
+    # narrator "Его взгляд впился в мои глаза."
+    narrator "His eyes locked straight onto mine."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:111
+translate english_us chapter5_finale_sacrifice_13b543b2:
+
+    # argon "{=whisper}Отойди. Сделай шаг назад. Зайди в шлюз.{/whisper}"
+    argon "{=whisper}Step away. Take a step back. Get inside the airlock.{/whisper}"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:124
+translate english_us chapter5_finale_sacrifice_b0bf3c03:
+
+    # narrator "{=whisper}«Всё кончено... Ты сделала всё, что могла... Борьба бессмысленна... Оставь его... Отойди к двери... Так будет лучше для всех...»{/whisper}"
+    narrator "{=whisper}'It's over... You did everything you could... Fighting is pointless... Leave him... Step back to the door... It'll be better for everyone...'{/whisper}"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:156
+translate english_us chapter5_finale_sacrifice_b94a0dde:
+
+    # narrator "Меня швырнуло назад."
+    narrator "I was thrown backward."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:170
+translate english_us chapter5_finale_sacrifice_a9fde3f7:
+
+    # narrator "БАМ."
+    narrator "BAM."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:197
+translate english_us chapter5_finale_sacrifice_6bf23a29:
+
+    # neon "{=thoughts}Что... что я сделала?!{/thoughts}"
+    neon "{=thoughts}What... what have I done?!{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:220
+translate english_us chapter5_finale_sacrifice_c25e4f4d:
+
+    # narrator "Его губы шевельнулись."
+    narrator "His lips moved."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:225
+translate english_us chapter5_finale_sacrifice_e506df22:
+
+    # neon "{=whisper}Живи...{/whisper}"
+    neon "{=whisper}Live...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:284
+translate english_us chapter5_finale_sacrifice_526f9a33:
+
+    # narrator "УДАР."
+    narrator "IMPACT."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:298
+translate english_us chapter5_finale_sacrifice_6e990417:
+
+    # fcs "КРИТИЧЕСКОЕ ПОВРЕЖДЕНИЕ."
+    fcs "CRITICAL DAMAGE."
+
+# game/game-scripts/chapters/chapter5/10-father-sacrifice.rpy:300
+translate english_us chapter5_finale_sacrifice_ffec9ec2:
+
+    # fcs "ОТКАЗ МАРШЕВЫХ ДВИГАТЕЛЕЙ. ПОТЕРЯ НАВИГАЦИОННОГО КОНТУРА."
+    fcs "MAIN THRUSTER FAILURE. NAVIGATION CIRCUIT LOST."
+

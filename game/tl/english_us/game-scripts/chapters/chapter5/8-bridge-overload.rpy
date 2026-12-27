@@ -384,3 +384,59 @@ translate english_us chapter5_bridge_overload_9af6c867:
     # narrator "Холод вокруг внезапно оборвался. Пустота сомкнулась тонкой, беззвучной скорлупой, выталкивая из меня последние секунды этой смерти — и внутри неё я просто провалилась в сон."
     narrator "All at once, the cold broke off. Emptiness folded around me like a thin, soundless shell, pushing those final seconds of death right out of me, and inside it I simply slipped into sleep."
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:27
+translate english_us chapter5_bridge_overload_cbcc1f33:
+
+    # neon "{=whisper}Здесь то же самое...{/whisper}"
+    neon "{=whisper}Same thing here...{/whisper}"
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:57
+translate english_us chapter5_bridge_overload_d04121b6:
+
+    # argon "Жги, Неон."
+    argon "Give it hell, Neon."
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:66
+translate english_us chapter5_bridge_overload_c9527f23:
+
+    # narrator "А затем..."
+    narrator "And then..."
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:108
+translate english_us chapter5_bridge_overload_5112ae9f:
+
+    # neon "Сюда! Обопрись на меня!"
+    neon "Over here! Lean on me!"
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:154
+translate english_us chapter5_bridge_overload_0b4b6449:
+
+    # neon "Аргон! Ложись!"
+    neon "Argon! Get down!"
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:192
+translate english_us chapter5_bridge_overload_13a51b1e:
+
+    # argon "НЕОН!"
+    argon "NEON!"
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:204
+translate english_us chapter5_bridge_overload_a01431a5:
+
+    # neon "АРГОН!"
+    neon "ARGON!"
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:209
+translate english_us chapter5_bridge_overload_bece7ce2:
+
+    # narrator "Не хватило миллиметра."
+    narrator "Missed by a millimeter."
+
+# game/game-scripts/chapters/chapter5/8-bridge-overload.rpy:257
+translate english_us chapter5_bridge_overload_3ed4a3be:
+
+    # narrator "Я закрыла глаза."
+    narrator "I closed my eyes."
+
