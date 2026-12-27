@@ -34,7 +34,7 @@ translate english_us chapter2_act3_facing_reality_f90df6e2:
 translate english_us chapter2_act3_facing_reality_38d2b29a:
 
     # narrator "Она посмотрела на свой красный автомобиль – разбитый, грязный, бесполезный. Последний символ ее прошлой жизни."
-    narrator "She looked at her red car—wrecked, dirty, useless. The last symbol of her former life."
+    narrator "She looked at her red car: wrecked, dirty, useless. The last symbol of her former life."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:7
 translate english_us chapter2_act3_facing_reality_c333fe38:
@@ -156,7 +156,7 @@ translate english_us chapter2_act3_facing_reality_a8ed4c2a:
 translate english_us chapter2_act3_facing_reality_e7fc0946:
 
     # narrator "Пахло сырой землей, дымом из печных труб и чем-то еще – прелым запахом маленького, увядающего городка. Воздух был неподвижен."
-    narrator "It smelled of damp earth, smoke from chimneys, and something else—the musty scent of a small, fading town. The air was still."
+    narrator "It smelled of damp earth, chimney smoke, and the musty staleness of a small, fading town. The streets lay completely still."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:60
 translate english_us chapter2_act3_facing_reality_8f0df7cf:
@@ -174,7 +174,7 @@ translate english_us chapter2_act3_facing_reality_535662a9:
 translate english_us chapter2_act3_facing_reality_ce38f2ab:
 
     # narrator "Люди, которые встречались ей – редкие ранние пташки, идущие на работу – казались размытыми фигурами. Они косились на нее, на ее грязную, потрепанную одежду, но туман скрадывал детали, даруя ей временную анонимность."
-    narrator "The people she passed—the few early birds heading to work—were blurred figures. They glanced at her, at her dirty, tattered clothes, but the fog obscured the details, granting her temporary anonymity."
+    narrator "The people she passed, the few early risers heading to work, were blurred figures. They glanced at her, at her dirty, tattered clothes, but the fog obscured the details, granting her temporary anonymity."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:60
 translate english_us chapter2_act3_facing_reality_de07a9f3:
@@ -204,7 +204,7 @@ translate english_us chapter2_act3_facing_reality_b86e3a46:
 translate english_us chapter2_act3_facing_reality_eca04620:
 
     # narrator "На экране появилось ее лицо – фотография из личного дела. А рядом – фоторобот."
-    narrator "Her face appeared on the screen—a photo from her personnel file. Next to it was the composite sketch."
+    narrator "Her face appeared on the screen, a photo from her personnel file. Next to it was the composite sketch."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:84
 translate english_us chapter2_act3_facing_reality_d797e51f:
@@ -228,7 +228,7 @@ translate english_us chapter2_act3_facing_reality_250c948d:
 translate english_us chapter2_act3_facing_reality_e6bf3679:
 
     # narrator "Алекс. Александра Вайт. Имя ударило по ней, как разряд тока. Туман в ее голове не просто рассеялся — он взорвался, высвободив лавину воспоминаний."
-    narrator "Alex. Alexandra White. The name hit her like an electric shock. The fog in her head didn't just dissipate—it exploded, unleashing an avalanche of memories."
+    narrator "Alex. Alexandra White. The name hit her like an electric shock. The fog in her head didn't just dissipate; it shattered, unleashing an avalanche of memories."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:95
 translate english_us chapter2_act3_facing_reality_fad1439d:
@@ -342,7 +342,7 @@ translate english_us chapter2_act3_facing_reality_d60e8885:
 translate english_us chapter2_act3_facing_reality_557d3396:
 
     # narrator "Она цеплялась за эту мысль, как утопающий за бревно. Образ Алекс — ее смех, ее энергия, ее поддержка — стал единственным маяком в этом тумане."
-    narrator "She clung to this thought like a drowning person to a log. The image of Alex—her laughter, her energy, her support—became the only beacon in this fog."
+    narrator "She clung to this thought like a drowning person to a log. The image of Alex, her laughter, her energy, her support, became the only beacon in this fog."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:156
 translate english_us chapter2_act3_facing_reality_43322ef5:
@@ -366,7 +366,7 @@ translate english_us chapter2_act3_facing_reality_b57f0e3d:
 translate english_us chapter2_act3_facing_reality_77a517a4:
 
     # narrator "Алекс, ее смех, ее забота — все это возвращалось волнами, сталкиваясь с ужасом осознания, что этот образ был забыт. Забыты последние часы их общения. Она помнила предательство Маркуса, но не помнила, как бросила Алекс."
-    narrator "Alex, her laugh, her kindness—it all came back in waves, crashing against the horrific realization that this image had been forgotten. The last hours they'd spent together, forgotten. She remembered Marcus's betrayal, but not abandoning Alex."
+    narrator "Alex, her laugh, her kindness, it all came back in waves, crashing against the horrific realization that this image had been forgotten. The last hours they'd spent together, forgotten. She remembered Marcus's betrayal, but not abandoning Alex."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:164
 translate english_us chapter2_act3_facing_reality_6bc75309:
@@ -384,7 +384,7 @@ translate english_us chapter2_act3_facing_reality_18eade0c:
 translate english_us chapter2_act3_facing_reality_19032989:
 
     # narrator "Резкая, колющая боль в висках. Перед глазами на мгновение мелькнул чужой образ — черно-белые волосы, пианино, ощущение легкости...? И тут же исчез, вытесненный пустотой."
-    narrator "A sharp, stabbing pain in her temples. For a moment, a strange image flashed before her eyes—black and white hair, a piano, a feeling of weightlessness...? Then it vanished, replaced by emptiness."
+    narrator "A sharp, stabbing pain in her temples. For a moment, a strange image flashed before her eyes: black and white hair, a piano, a feeling of weightlessness...? Then it vanished, replaced by emptiness."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:173
 translate english_us chapter2_act3_facing_reality_3fb6a007:
@@ -402,7 +402,7 @@ translate english_us chapter2_act3_facing_reality_afd5b761:
 translate english_us chapter2_act3_facing_reality_2b0e0c15:
 
     # narrator "Маркус, совет директоров, полиция — все это были внешние враги. Но это... это было предательство изнутри. Ее собственный разум стер ее лучшую подругу."
-    narrator "Marcus, the board of directors, the police—they were all external enemies. But this... this was a betrayal from within. Her own mind had erased her best friend."
+    narrator "Marcus, the board of directors, the police, they were all external enemies. But this... this was a betrayal from within. Her own mind had erased her best friend."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:182
 translate english_us chapter2_act3_facing_reality_4b0917ca:
@@ -580,17 +580,11 @@ translate english_us chapter2_act3_facing_reality_d41d8cd9:
 
 # TODO: Translation updated at 2026-06-25 22:09
 
-# game/game-scripts/chapters/chapter2/4-facing-reality.rpy:81
-translate english_us chapter2_act3_facing_reality_6573707e:
-
-    # "Диктор" "...повторяем, полиция кантона продолжает поиски доктора Неон, подозреваемой в жестоком нападении на коллегу в научном комплексе 'Гелиос'..."
-    "Диктор" ""
-
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:88
 translate english_us chapter2_act3_facing_reality_450a5821:
 
     # "Диктор" "Последний раз ее видели, когда она... ...оказывала сопротивление службе безопасности."
-    "Диктор" "She was last seen... ...resisting security personnel."
+    "Announcer" "She was last seen... ...resisting security personnel."
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -598,275 +592,289 @@ translate english_us chapter2_act3_facing_reality_450a5821:
 translate english_us chapter2_act3_facing_reality_b855397c:
 
     # narrator "Слепящая белизна туннеля мягко схлынула, уступая место холодному дневному свету."
-    narrator ""
+    narrator "The blinding whiteness of the tunnel softly receded, giving way to cold daylight."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:7
 translate english_us chapter2_act3_facing_reality_72f27317:
 
     # narrator "Я прищурилась, привыкая к внезапной яркости, и застыла на месте."
-    narrator ""
+    narrator "I squinted against the sudden brightness and froze in my tracks."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:7
 translate english_us chapter2_act3_facing_reality_0b9b62b7:
 
     # narrator "Под ногами исчезли скользкие шпалы. Скальный массив растворился, словно его стерли ластиком."
-    narrator ""
+    narrator "The wet railroad ties vanished beneath my feet. The granite massif dissolved as if wiped away with an eraser."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:7
 translate english_us chapter2_act3_facing_reality_efd8a21f:
 
     # narrator "Вокруг раскинулся гигантский, серый грузовой порт."
-    narrator ""
+    narrator "A colossal gray cargo port stretched out all around me."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:17
 translate english_us chapter2_act3_facing_reality_96586a1d:
 
     # narrator "Вдоль береговой линии тянулись ряды бесконечных металлических складов, потемневшие от соленой сырости бетонные пирсы и замершие стрелы циклопических портовых кранов, вонзающиеся в низкое небо."
-    narrator ""
+    narrator "Endless rows of metal warehouses lined the waterfront alongside salt-darkened concrete piers and the frozen booms of towering dock cranes stabbing into a low sky."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:17
 translate english_us chapter2_act3_facing_reality_c60ba965:
 
     # narrator "Сквозь муть слоистых облаков едва проглядывал бледный диск холодного светила."
-    narrator ""
+    narrator "A pale, frigid sun barely glimmered through dense layers of overcast cloud."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:17
 translate english_us chapter2_act3_facing_reality_2487df0d:
 
     # narrator "Но главным было другое."
-    narrator ""
+    narrator "Yet something else stood out even more."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:17
 translate english_us chapter2_act3_facing_reality_8d46bec3:
 
     # narrator "Воздух. Он пах йодом, подгнившими бурыми водорослями, сырой ржавчиной и мазутной пленкой. Сверху донесся пронзительный, скрипучий крик кружащей чайки, а снизу, тяжело ворочаясь меж замшелых свай, дышала большая вода."
-    narrator ""
+    narrator "The sea wind. It carried the tang of iodine, rotting kelp, damp rust, and fuel oil. Overhead, a circling gull let out a harsh, grating cry, while down below, deep water heaved heavily between moss-covered pilings."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:27
 translate english_us chapter2_act3_facing_reality_7d99e42a:
 
     # neon "{=thoughts}Порт...? Морской порт посреди Альп?! Этого не может существовать... Это бред, географический абсурд!{/thoughts}"
-    neon ""
+    neon "{=thoughts}A harbor...? A seaport in the middle of the Alps?! This can't exist... It's absurd, geographically impossible!{/thoughts}"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:29
 translate english_us chapter2_act3_facing_reality_b9dd130f:
 
     # narrator "Вся моя научная логика восставала против увиденного. Швейцария заперта в центре материка, со всех сторон отгорожена хребтами и сотнями километров суши. Здесь вообще не могло быть прибоя."
-    narrator ""
+    narrator "Every ounce of my scientific logic rebelled against what I was seeing. Switzerland is landlocked in the heart of a continent, walled in by mountain ranges and hundreds of miles of dry land. There couldn't be ocean surf here."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:29
 translate english_us chapter2_act3_facing_reality_2bbf82db:
 
     # narrator "Однако волны с тяжелым, гулким шлепком разбивались о гранитный парапет прямо у моих подошв."
-    narrator ""
+    narrator "Yet waves slapped heavily against the granite seawall right beneath my bare feet."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:29
 translate english_us chapter2_act3_facing_reality_0f415ab6:
 
     # narrator "Я медленно ступила на широкий дощатый настил пирса. Мокрые, скользкие от тины доски глухо пружинили под шагами."
-    narrator ""
+    narrator "Slowly, I stepped out onto the wide timber decking of the pier. The wet, algae-coated planks flexed dully under my weight."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:29
 translate english_us chapter2_act3_facing_reality_84b33275:
 
     # narrator "У дальнего края причала покачивался старый баркас, ударяясь бортом о свисающие резиновые скаты."
-    narrator ""
+    narrator "At the far edge of the wharf, an old tugboat rocked gently, thumping its hull against hanging rubber tire bumpers."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:39
 translate english_us chapter2_act3_facing_reality_b43bc5ca:
 
     # narrator "А у самого края пирса, спиной ко мне, стоял человек."
-    narrator ""
+    narrator "And right at the end of the pier, standing with her back to me, was someone."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:39
 translate english_us chapter2_act3_facing_reality_93620fd3:
 
     # narrator "Она смотрела в серую даль открытой воды, глубоко засунув ладони в карманы куртки."
-    narrator ""
+    narrator "She stared out across the gray expanse of open water, hands buried deep in her jacket pockets."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:39
 translate english_us chapter2_act3_facing_reality_56a8060e:
 
     # narrator "Знакомая чуть сутулая осанка, упрямый наклон головы, золотистые светлые завитки волос, которые трепал влажный бриз..."
-    narrator ""
+    narrator "That familiar slight slouch, the stubborn tilt of her head, golden-blonde curls tossing in the damp breeze..."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:39
 translate english_us chapter2_act3_facing_reality_9a425451:
 
     # narrator "Она"
-    narrator ""
+    narrator "Her."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:49
 translate english_us chapter2_act3_facing_reality_bc6ba38e:
 
     # neon "Алекс?!{nw}"
-    neon ""
+    neon "Alex?!{nw}"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:51
 translate english_us chapter2_act3_facing_reality_2e68df60:
 
     # narrator "В груди оборвалась тугая струна. На глаза навернулись жгучие слезы ошеломления."
-    narrator ""
+    narrator "A taut cord snapped inside my chest. Hot, stunned tears welled in my eyes."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:51
 translate english_us chapter2_act3_facing_reality_0b56ffe2:
 
     # narrator "Она здесь! Вырвалась, спаслась, обогнала облаву!"
-    narrator ""
+    narrator "She's here! She broke free, made it out, beat the manhunt!"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:57
 translate english_us chapter2_act3_facing_reality_b6f92e54:
 
     # neon "Алекс! Это я! Посмотри на меня!"
-    neon ""
+    neon "Alex! It's me! Look at me!"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:59
 translate english_us chapter2_act3_facing_reality_1eccda44:
 
     # narrator "Фигура оставалась неподвижной. Даже не вздрогнула, будто шум волн начисто поглощал мой крик."
-    narrator ""
+    narrator "The figure didn't move. She didn't even flinch, as if the roar of the waves had swallowed my shout completely."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:59
 translate english_us chapter2_act3_facing_reality_4d95b1b9:
 
     # narrator "Я сорвалась на бег. Мокрые деревянные плахи гулко стучали под ногами."
-    narrator ""
+    narrator "I broke into a sprint, wet planks thudding hollowly beneath my soles."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:59
 translate english_us chapter2_act3_facing_reality_d1bdbd6a:
 
     # narrator "Три шага. Два шага."
-    narrator ""
+    narrator "Three steps. Two steps."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:59
 translate english_us chapter2_act3_facing_reality_f4a14a1f:
 
     # narrator "Я выбросила руку вперед и изо всех сил ухватилась за ее плечо."
-    narrator ""
+    narrator "I threw my hand out and grabbed hard onto her shoulder."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:72
 translate english_us chapter2_act3_facing_reality_39c3c071:
 
     # narrator "ЦК!"
-    narrator ""
+    narrator "ZAP!"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:74
 translate english_us chapter2_act3_facing_reality_d7d11b94:
 
     # neon "{=yell}Ай! Больно же!..{/yell}"
-    neon ""
+    neon "{=yell}Ow! That hurts!..{/yell}"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:76
 translate english_us chapter2_act3_facing_reality_ca9518b2:
 
     # narrator "Колючая, злая синяя искра с сухим щелчком ударила прямо в подушечки пальцев."
-    narrator ""
+    narrator "A sharp, vicious blue spark snapped straight into my fingertips."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:76
 translate english_us chapter2_act3_facing_reality_00c81449:
 
     # narrator "Острая электрическая боль прошила нервы до самого локтевого сустава, заставив меня вскрикнуть и резко отдернуть кисть."
-    narrator ""
+    narrator "Stinging electric pain shot up my nerves all the way to my elbow, making me cry out and jerk my hand back."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:76
 translate english_us chapter2_act3_facing_reality_8431c088:
 
     # narrator "Я зажмурилась, судорожно прижимая пульсирующую ладонь к ребрам..."
-    narrator ""
+    narrator "I squeezed my eyes shut, clutching my throbbing hand tight against my ribs..."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:90
 translate english_us chapter2_act3_facing_reality_0467ede6:
 
     # narrator "И наваждение лопнуло."
-    narrator ""
+    narrator "And the mirage burst."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:90
 translate english_us chapter2_act3_facing_reality_b7a85ba1:
 
     # narrator "Растворились седые волны, крики чаек, соленый бриз и дощатый причал. Исчезла светлая макушка Алекс."
-    narrator ""
+    narrator "The gray waves, gull cries, salt breeze, and wooden pier vanished. Alex's blonde hair disappeared."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:90
 translate english_us chapter2_act3_facing_reality_9eda21e0:
 
     # narrator "Я стояла в мертвом, промерзшем полумраке заброшенного заводского ангара. Мои содранные костяшки упирались в пыльный лист ржавого профнастила — глухую техническую переборку в тупике цеха."
-    narrator ""
+    narrator "I was standing in the dead, freezing dimness of an abandoned factory hangar. My scraped knuckles pressed against a dusty sheet of rusted corrugated metal, a solid utility bulkhead at a dead end of the workshop."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:98
 translate english_us chapter2_act3_facing_reality_63a59e10:
 
     # narrator "Реальность ударила в лицо запахом мышиного помета, лежалого цемента и холодной металлической окалины."
-    narrator ""
+    narrator "Reality hit me in the face with the smell of mouse droppings, stale cement, and cold iron scale."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:98
 translate english_us chapter2_act3_facing_reality_ee832814:
 
     # narrator "Сквозь пробоины в высокой кровле просачивались унылые сумерки раннего рассвета. Ветер шевелил свисающие клочья рубероида."
-    narrator ""
+    narrator "Dreary predawn light filtered through holes in the high roof. Wind rustled hanging strips of tar paper."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:98
 translate english_us chapter2_act3_facing_reality_d43064f9:
 
     # narrator "Никого. Пустая бетонная коробка, продуваемая всеми ветрами."
-    narrator ""
+    narrator "Nobody. An empty concrete shell, swept by every draft."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:106
 translate english_us chapter2_act3_facing_reality_87fa9e28:
 
     # neon "{=thoughts}Я... окончательно схожу с ума?{/thoughts}"
-    neon ""
+    neon "{=thoughts}Am I... finally losing my mind?{/thoughts}"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:108
 translate english_us chapter2_act3_facing_reality_66c988c0:
 
     # narrator "В ногах появилась ватная слабость. Желудок свело дурнотой."
-    narrator ""
+    narrator "My legs turned weak and unsteady. Nausea twisted my stomach."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:108
 translate english_us chapter2_act3_facing_reality_b40f68ae:
 
     # narrator "Провалы в памяти случались со мной и прежде. Бывало, я обнаруживала себя за столом глубокой ночью с раскрытой монографией, начисто забыв, как выключила свет в спальне и спустилась вниз."
-    narrator ""
+    narrator "I had experienced blackouts before. More than once, I'd found myself sitting at my desk in the dead of night with an open monograph, having completely forgotten turning off my bedroom light or walking downstairs."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:108
 translate english_us chapter2_act3_facing_reality_d7531544:
 
     # narrator "Но галлюцинация такой силы... С соленым привкусом на губах, с запахом морской воды, с осязаемой текстурой древесины..."
-    narrator ""
+    narrator "Yet a hallucination this vivid... With salt on my lips, the smell of seawater, the grain of wet wood beneath my feet..."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:108
 translate english_us chapter2_act3_facing_reality_71e6a131:
 
     # narrator "Это распад личности? Сомнамбулизм? Шизофрения?"
-    narrator ""
+    narrator "Was my mind fracturing? Sleepwalking? Schizophrenia?"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:118
 translate english_us chapter2_act3_facing_reality_fa8ce02f:
 
     # neon "{=thoughts}Вот почему она так смотрела на меня... Вот почему мать без колебаний отдала меня ей...{/thoughts}"
-    neon ""
+    neon "{=thoughts}That's why she always looked at me like that... That's why my mother handed me over to her without a second thought...{/thoughts}"
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:120
 translate english_us chapter2_act3_facing_reality_26e5a872:
 
     # narrator "Детские годы в памяти всегда казались выцветшим, изорванным негативом. Ни родных улыбок, ни домашнего уюта — лишь силуэт высокой, строгой родственницы, оформившей опекунство."
-    narrator ""
+    narrator "My childhood memories had always felt like a faded, shredded photo negative. No warm smiles, no cozy home, only the silhouette of the tall, severe relative who took legal guardianship of me."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:120
 translate english_us chapter2_act3_facing_reality_caf4f61f:
 
     # narrator "Она никогда не позволяла называть себя по имени. Для меня она была просто 'тётей' — безупречной, ледяной надзирательницей, словно приставленной следить за бракованным биологическим экспериментом."
-    narrator ""
+    narrator "She never let me call her by name. To me, she was simply 'Auntie,' an immaculate, frigid warden assigned to keep watch over a defective biological experiment."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:120
 translate english_us chapter2_act3_facing_reality_c4a48209:
 
     # narrator "Я не помнила истоков собственной жизни и не владела собственным восприятием."
-    narrator ""
+    narrator "I couldn't remember where my own life began, and I couldn't even trust my own senses."
 
 # game/game-scripts/chapters/chapter2/4-facing-reality.rpy:120
 translate english_us chapter2_act3_facing_reality_89242d19:
 
     # narrator "И сейчас, в пыльном мертвом ангаре, животный ужас перед собственным мозгом пугал куда сильнее вооруженных патрулей службы безопасности."
-    narrator ""
+    narrator "Right now, inside that dusty, dead hangar, primal terror of my own mind frightened me far more than armed security patrols."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter2/4-facing-reality.rpy:124
+translate english_us chapter2_act3_facing_reality_d27a28f4:
+
+    # narrator "И самое страшное: прямо сейчас, после того как галлюцинация с портом лопнула, в самой глубине моего затылка шевельнулось знакомое, колючее, до омерзения чужое ощущение. Будто кто-то холодный и немигающий не просто остался в моих детских воспоминаниях, а был намертво запечатан внутри моего собственного разума — и тихо, оценивающе смотрел сквозь мои глаза, дожидаясь своего часа."
+    narrator "And the worst part: right now, the instant that harbor mirage broke, a familiar, prickly, sickeningly alien sensation stirred deep at the base of my skull. As if someone cold and unblinking hadn't merely lingered in my childhood memories, but had been sealed tight inside my own mind, quietly watching through my eyes and waiting for her moment."
+
+# game/game-scripts/chapters/chapter2/4-facing-reality.rpy:126
+translate english_us chapter2_act3_facing_reality_21ff88b0:
+
+    # narrator "Я мотнула головой, прогоняя озноб. Бред. Обычный стресс и переутомление."
+    narrator "I shook my head to fight off the chill. Nonsense. Just stress and exhaustion."
 
