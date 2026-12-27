@@ -34,13 +34,13 @@ translate english_us chapter4_5_dorm_way_93c09740:
 translate english_us chapter4_5_dorm_way_d1a19f6e:
 
     # "Директор Акад." "Кай был одним из наших лучших учеников. Отличник, душа компании, у него было множество друзей. Мы все шокированы этой трагедией."
-    "Aсad. Director" "Kai was one of our best students. An honors student, the life of the party, he had many friends. We are all shocked by this tragedy."
+    "Acad. Director" "Kai was one of our best students. An honors student, the life of the party, he had many friends. We are all shocked by this tragedy."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:20
 translate english_us chapter4_5_dorm_way_cd613d59:
 
     # "Директор Акад." "Вероятно, это связано с какими-то личными, семейными проблемами, о которых мы не знали..."
-    "Aсad. Director" "It is likely related to some personal, family issues we were unaware of..."
+    "Acad. Director" "It is likely related to some personal, family issues we were unaware of..."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:28
 translate english_us chapter4_5_dorm_way_2b65e61c:
@@ -286,7 +286,7 @@ translate english_us chapter4_5_dorm_investigation_c1f5ff19:
 translate english_us chapter4_5_dorm_investigation_d9ff3977:
 
     # narrator "То, что я увидела, заставило меня отшатнуться назад. Я споткнулась, из горла вырвался сдавленный, похожий на хрип вскрик. Я врезалась спиной во что-то твердое — в грудь Аргона."
-    narrator "What I saw made me recoil. I stumbled, a choked, rasping cry escaping my throat. I slammed back into something solid—Argon's chest."
+    narrator "What I saw made me recoil. I stumbled, a choked, rasping cry escaping my throat. I slammed back into something solid: Argon's chest."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:147
 translate english_us chapter4_5_dorm_investigation_bf8ed780:
@@ -550,7 +550,7 @@ translate english_us chapter4_5_dorm_investigation_ae1e9337:
 translate english_us chapter4_5_dorm_investigation_0f8b9533:
 
     # narrator "Я решительно посмотрела на Аргона. А затем — на тело Сары."
-    narrator "I looked resolutely at Argon. And then—at Sarah's body."
+    narrator "I looked resolutely at Argon. And then at Sarah's body."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:250
 translate english_us chapter4_5_dorm_investigation_3675f18a:
@@ -568,7 +568,7 @@ translate english_us chapter4_5_dorm_investigation_9a1c8cdb:
 translate english_us chapter4_5_dorm_investigation_0a13e63e:
 
     # narrator "Аргон понял меня без слов. Его лицо исказилось смесью ужаса и сочувствия."
-    narrator "Argon understood me without words. His face twisted in a mix of horror and pity."
+    narrator "Argon understood me without words. His face twisted with horror and pity."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:256
 translate english_us chapter4_5_dorm_investigation_c387e087:
@@ -740,219 +740,275 @@ translate english_us chapter4_5_dorm_investigation_3cc910e1:
 
 # TODO: Translation updated at 2026-10-21 01:27
 
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:149
-translate english_us chapter4_5_dorm_investigation_92e9ef24:
-
-    # narrator "Я щелкнула фонариком на телефоне. Тонкий белый луч рассек пыльный полумрак комнаты."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:153
-translate english_us chapter4_5_dorm_investigation_5756b53d:
-
-    # narrator "На диване, запрокинув голову на мягкую спинку, сидела девушка. Сара Кендрик."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:153
-translate english_us chapter4_5_dorm_investigation_3ea74bc9:
-
-    # narrator "Ее поза казалась неестественно безмятежной, словно она просто присела перевести дух между парами и задремала."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:153
-translate english_us chapter4_5_dorm_investigation_0876051e:
-
-    # narrator "Но сухая кожа на ее лице обтягивала скулы с желтизной старого парафина. Широко распахнутые глаза тускло отражали свет моего фонаря, глядя в побелку потолка. Никаких следов борьбы. Ни капли крови. Ни единой раны на запястьях."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:153
-translate english_us chapter4_5_dorm_investigation_21b4862b:
-
-    # narrator "Она не дышала. Она просто высохла изнутри."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:165
-translate english_us chapter4_5_dorm_investigation_20610625:
-
-    # narrator "И тут тишину разорвал звук. Не снаружи — внутри моего собственного черепа."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:167
-translate english_us chapter4_5_dorm_investigation_bf4577dc:
-
-    # narrator "Тот самый тонкий, вибрирующий комариный писк, от которого сводило челюсть в кабинете Серафины. Только теперь он звучал не в отдалении, а набатом, усиленный в тысячи раз. Невидимый, безжалостный гул сверлил барабанные перепонки, отдаваясь тягучей тошнотой под ребрами."
-    narrator ""
-
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:169
 translate english_us chapter4_5_dorm_investigation_f86878cc:
 
     # narrator "Я стиснула зубы, невольно прижав ладонь к уху."
-    narrator ""
+    narrator "I gritted my teeth and pressed a hand over my ear without thinking."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:171
 translate english_us chapter4_5_dorm_investigation_cfcea056:
 
     # argon "Что... что это вокруг нее...?!"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:171
-translate english_us chapter4_5_dorm_investigation_a3e638b4:
-
-    # argon "Белые крылья с черной каймой... Бабочки... Они... они роятся прямо над ней, Неон..."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:177
-translate english_us chapter4_5_dorm_investigation_c670e64d:
-
-    # narrator "Я резко повернула луч фонаря к лицу и плечам Сары. Но воздух над ней был совершенно пуст. Никаких бабочек. Ни пчел. Ни единой живой тени в луче."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:179
-translate english_us chapter4_5_dorm_investigation_f1e923c7:
-
-    # narrator "Лишь этот невыносимый звон мошкары, ввинчивающийся в мозг, пока Аргон в ужасе отступал к дверному проему, закрывая рот ладонью."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:181
-translate english_us chapter4_5_dorm_investigation_2bd35b50:
-
-    # argon "Господи... Кто... кто мог сотворить такое с девчонкой?"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:181
-translate english_us chapter4_5_dorm_investigation_a265533f:
-
-    # argon "С ней... с Лили могли сделать то же самое..."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:189
-translate english_us chapter4_5_dorm_investigation_08ab0218:
-
-    # neon "Окно открыто настежь. Запах уличной сырости и пыльцы перебивал все остальное... Никто не почувствовал."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:191
-translate english_us chapter4_5_dorm_investigation_6a4bacc5:
-
-    # narrator "Я заставила себя сделать вдох через рот и подошла к дивану. Меня бил внутренний озноб, но пальцы действовали быстрее мыслей. Телефон Сары лежал у меня в кармане."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:193
-translate english_us chapter4_5_dorm_investigation_fa71a53d:
-
-    # narrator "Банковское приложение на экране мигнуло запросом отпечатка пальца."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:193
-translate english_us chapter4_5_dorm_investigation_ea03c43b:
-
-    # narrator "Я присела рядом с диваном, стараясь не смотреть в пустые остекленевшие глаза девушки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:193
-translate english_us chapter4_5_dorm_investigation_e2656c3b:
-
-    # narrator "Ее запястье было жестким и ледяным, как дерево. Я осторожно взяла кончик ее указательного пальца и прижала к стеклу сенсора на корпусе."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:193
-translate english_us chapter4_5_dorm_investigation_d309daea:
-
-    # narrator "Тихий щелчок разблокировки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:203
-translate english_us chapter4_5_dorm_investigation_7a8862e6:
-
-    # neon "Аргон, смотри. Транзакции. С самого дня ее исчезновения."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:203
-translate english_us chapter4_5_dorm_investigation_7c932209:
-
-    # neon "Десятки списаний. И все — кондитерские. 'Сахарная Комета', 'Клубничная Галактика'... Чеки на огромные суммы. Словно кто-то заказывал горы десертов на целую компанию."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:203
-translate english_us chapter4_5_dorm_investigation_53f308b7:
-
-    # neon "И последняя строчка... Двадцать пять минут назад. Снова выпечка и сиропы. Оплата прошла в павильоне на Бульваре Мечтателей."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:211
-translate english_us chapter4_5_dorm_investigation_2b9f765f:
-
-    # argon "Кто-то тратит ее сбережения прямо сейчас? Но ее нового смартфона, про который говорила мать, здесь нет?"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:213
-translate english_us chapter4_5_dorm_investigation_fcb1fafc:
-
-    # neon "В комнате чисто. Тот, кто забрал телефон, сейчас там, среди ярмарочных рядов."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:215
-translate english_us chapter4_5_dorm_investigation_03c266bb:
-
-    # argon "Значит, нам нужно на этот бульвар. Немедленно."
-    argon ""
+    argon "What... what is that all around her...?!"
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:217
 translate english_us chapter4_5_dorm_investigation_70eea75c:
 
     # narrator "Луч фонарика соскользнул с дивана на пол. И там, возле ножки журнального столика, я увидела ее."
-    narrator ""
+    narrator "The flashlight beam slipped off the couch onto the floor. And there, beside the leg of the coffee table, I saw it."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:219
 translate english_us chapter4_5_dorm_investigation_91292ee3:
 
     # narrator "Светло-голубая сумка с лаконичным тиснением Академии Веритас. Плотная экокожа, серебристая фурнитура. Точно такую же сумочку я видела у Кэрол у ограды стадиона. И точно такую же на рассвете несла в руке Серафина в Ботаническом саду."
-    narrator ""
+    narrator "A pale blue bag stamped with the clean Veritas Academy emblem. Thick faux leather, silver hardware. The exact same bag Carol had carried by the stadium fence. The exact same one Seraphina had held at dawn in the Botanical Garden."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:221
 translate english_us chapter4_5_dorm_investigation_7980dcfd:
 
     # narrator "Я шагнула к столику, подняла сумку и потянула застежку-молнию."
-    narrator ""
+    narrator "I stepped over to the table, picked up the bag, and pulled the zipper open."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:223
 translate english_us chapter4_5_dorm_investigation_468131ef:
 
     # narrator "Внутри не было мусора или личных записей. Там лежал аккуратно сложенный, нетронутый запасной комплект формы Академии: темный форменный пиджак с шевроном, плиссированная юбка, чистая белая рубашка и галстук. Ткань еще сохраняла фабричную гладкость и запах прачечной."
-    narrator ""
+    narrator "There was no clutter or personal notebooks inside. Just a neatly folded, untouched spare Academy uniform: a dark blazer with the crest, a pleated skirt, a crisp white button-up shirt, and a tie. The fabric still had its fresh press and the faint scent of laundry detergent."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:225
 translate english_us chapter4_5_dorm_investigation_777bd73c:
 
     # neon "У нас есть прикрытие. В Академию и к павильонам бульвара так просто не пройти — патрули не пропустят чужих."
-    neon ""
+    neon "We've got cover. We can't just waltz onto the Academy grounds or into the boulevard pavilions; patrols won't let outsiders near them."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:227
 translate english_us chapter4_5_dorm_investigation_c259a70c:
 
     # argon "{=whisper}Ты... возьмешь форму?{/whisper}"
-    argon ""
+    argon "{=whisper}You're... taking the uniform?{/whisper}"
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:229
 translate english_us chapter4_5_dorm_investigation_4e559f3f:
 
     # neon "Она чистая, сменная. Лежала в сумке. Это единственный способ не привлекать внимания охраны."
-    neon ""
+    neon "It's clean, a spare. It was sitting right in the bag. It's the only way to keep security off our backs."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:231
 translate english_us chapter4_5_dorm_investigation_c2e3387e:
 
     # narrator "Аргон тяжело вздохнул, но спорить не стал. Я перекинула ремень голубой сумки через плечо, спрятав в нее телефон Сары."
-    narrator ""
+    narrator "Argon let out a heavy sigh, though he didn't argue. I slung the strap of the blue bag over my shoulder and tucked Sarah's phone inside."
 
 # game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:235
 translate english_us chapter4_5_dorm_investigation_47080e48:
 
     # neon "Пора. Бульвар Мечтателей."
-    neon ""
+    neon "Time to move. Dreamers Boulevard."
 
-# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:239
-translate english_us chapter4_5_dorm_investigation_593d5888:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # narrator "Мы выскользнули из общежития обратно в холодную тьму веритасовских переулков, оставив за спиной пустую комнату и немой призрак Сары."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:15
+translate english_us chapter4_5_dorm_way_b673f010:
+
+    # "Ведущая новостей" "Сегодня в своей квартире был найден мертвым студент второго курса, Кай Ито. По предварительной версии следствия, причиной смерти стало самоубийство."
+    "News Anchor" "Today, second-year student Kai Ito was found dead in his apartment. Preliminary findings from the investigation point to suicide as the cause of death."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:140
+translate english_us chapter4_5_dorm_investigation_920fbe26:
+
+    # narrator "После того как ветер стих, я почувствовала запахи. Сырой воздух с улицы смешивался с приторным, удушливым ароматом цветов, пыльцы и теплого забродившего меда — и под этой липкой сладостью едва уловимо тянуло кислым тленом. Запах шел из центра комнаты. От дивана."
+    narrator "Once the wind died down, the smells hit me. Damp night drafts from outside blended with the cloying, suffocating reek of flowers, pollen, and warm fermented honey, while beneath that sticky sweetness lurked the faint sour tang of rot. It was coming from the center of the room. From the couch."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:149
+translate english_us chapter4_5_dorm_investigation_70d9a9e0:
+
+    # narrator "Я щелкнула фонариком на телефоне. Тонкий белый луч рассек пыльный полумрак комнаты — и вырвал из темноты сцену, которая навсегда выжжется у меня под веками."
+    narrator "I tapped the flashlight on the phone. A narrow white beam cut through the dusty dark and carved out a sight that will stay burned behind my eyelids forever."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:154
+translate english_us chapter4_5_dorm_investigation_260b2034:
+
+    # narrator "На диване, запрокинув голову на мягкую спинку в расслабленной, почти ленивой позе, сидела девушка в форме Академии. Сара Кендрик."
+    narrator "Sitting on the couch with her head tipped back against the cushions in a loose, almost lazy slouch was a girl in an Academy uniform. Sarah Kendrick."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:158
+translate english_us chapter4_5_dorm_investigation_8228b81f:
+
+    # narrator "Ее сухая кожа, туго натянутая на кости, имела восковой, полупрозрачный желтоватый оттенок, как старый пергамент. И прямо под ней, в резком луче фонаря, я видела, как что-то медленно, мерзко... шевелится, перекатываясь буграми под тонкой пленкой щек и шеи."
+    narrator "Her dry skin, pulled taut over bone, had a waxy, translucent yellow cast like old parchment. Right underneath it, in the harsh beam of the light, I could see something slowly, revoltingly moving, rolling in shifting lumps beneath the thin membrane of her cheeks and neck."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:160
+translate english_us chapter4_5_dorm_investigation_4fcad3d3:
+
+    # narrator "Широко распахнутые глаза безжизненно смотрели в потолок. Никаких следов борьбы. Ни капли крови. Она просто... высохла изнутри."
+    narrator "Her wide-open eyes stared dead at the ceiling. No sign of a struggle. Not a single drop of blood. She had simply... dried out from the inside."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:162
+translate english_us chapter4_5_dorm_investigation_3f76fda3:
+
+    # narrator "Ее рот был приоткрыт в беззвучном крике. И оттуда, одна за другой, медленно выползали взрослые пчелы, лениво счищая лапками вязкую, тянущуюся янтарную слизь, которой было набито ее горло."
+    narrator "Her mouth hung open in a silent scream. Out of it, one after another, full-grown bees were crawling slowly, lazily wiping their legs clean of the thick, stringy amber slime packed into her throat."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:164
+translate english_us chapter4_5_dorm_investigation_126f8858:
+
+    # narrator "Десятки, сотни маленьких темных жужжащих тел. Они выбирались из ее приоткрытого рта, из ноздрей, из ушей — будто из разломанных сот."
+    narrator "Dozens, hundreds of tiny dark buzzing bodies. They crawled out from her parted lips, her nostrils, her ears, as if emerging from a cracked honeycomb."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:166
+translate english_us chapter4_5_dorm_investigation_db3c3a2d:
+
+    # narrator "Они ползали по ее восковому лицу, по неподвижным пальцам, густой шевелящейся массой заползали под белый воротник блузки и снова исчезали внутри."
+    narrator "They crawled over her waxy face, across her motionless fingers, streaming in a dense, writhing mass beneath the white collar of her blouse before vanishing back inside."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:173
+translate english_us chapter4_5_dorm_investigation_01b6e46f:
+
+    # narrator "И в ту же секунду тишину разорвал звук — не только в комнате, но и глубоко внутри моего собственного черепа."
+    narrator "At that exact second, a sound ripped through the quiet, not just across the room, but deep inside my own skull."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:175
+translate english_us chapter4_5_dorm_investigation_1d576adb:
+
+    # narrator "Тот самый тонкий, вибрирующий писк, от которого сводило челюсть в кабинете Серафины. Только теперь он сливался с живым, плотным, шевелящимся хором сотен крыльев, усиленный в тысячи раз. Безжалостный гул сверлил барабанные перепонки, отдаваясь тягучей тошнотой под ребрами."
+    narrator "That exact same thin, vibrating whine that had set my teeth on edge in Seraphina's office. Only now it merged with a living, dense chorus of hundreds of beating wings, amplified a thousandfold. The relentless drone bored into my eardrums, sinking as a heavy wave of nausea beneath my ribs."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:182
+translate english_us chapter4_5_dorm_investigation_bbc3a7fa:
+
+    # argon "Белые крылья с черной каймой... Бабочки... Они... они вылетают прямо из нее, Неон..."
+    argon "White wings with black trim... Butterflies... They're... they're flying right out of her, Neon..."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:186
+translate english_us chapter4_5_dorm_investigation_3e27dd62:
+
+    # narrator "Я резко перевела взгляд с побелевшего лица Аргона обратно в белый луч фонаря."
+    narrator "I whipped my gaze from Argon's pale face back into the stark white beam of the flashlight."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:188
+translate english_us chapter4_5_dorm_investigation_00d06d52:
+
+    # narrator "Бабочки?! В комнате не было ни одной бабочки."
+    narrator "Butterflies?! There wasn't a single butterfly in the room."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:190
+translate english_us chapter4_5_dorm_investigation_7cbcbb46:
+
+    # narrator "Я видела жирных темных пчел, вылезающих из почерневших губ и ноздрей Сары, вымазанных липким медовым секретом. А разум Аргона прямо сейчас услужливо подменял это гниющее копошение красивой, стерильной галлюцинацией — белыми бабочками."
+    narrator "I was staring at fat, dark bees crawling out of Sarah's blackened lips and nostrils, smeared with sticky honey secretion. Meanwhile, Argon's mind was obligingly replacing that rotting swarm with a clean, pretty hallucination: white butterflies."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:192
+translate english_us chapter4_5_dorm_investigation_d89f9c0e:
+
+    # narrator "От этого несоответствия по затылку пробежал ледяной, парализующий ужас. Мой Вакуум не давал иллюзии закрыть мне глаза. Я видела реальность без фильтра — пока Аргон, ослепленный чужим наваждением, в ужасе пятился к дверному проему, зажимая рот ладонью."
+    narrator "That mismatch sent a freezing, paralyzing dread right up the back of my neck. My Vacuum kept the illusion from blinding me. I was seeing reality unfiltered, while Argon, trapped in someone else's mirage, backed toward the doorway in horror with a hand clamped over his mouth."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:201
+translate english_us chapter4_5_dorm_investigation_4fd2e870:
+
+    # narrator "Он смотрел на высушенное тело девушки, и я видела, как его лицо исказилось от боли. Он видел не Сару. Он видел Лили."
+    narrator "He stared at the girl's desiccated body, and I watched his face twist in agony. He wasn't seeing Sarah. He was seeing Lily."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:207
+translate english_us chapter4_5_dorm_investigation_823d399c:
+
+    # narrator "Эта мысль, произнесенная им вслух, ударила по мне как физический удар. Лили. Селестия. Я представила их такими же — опустошенными, с чем-то ползущим под восковой кожей. К горлу подступила горячая тошнота."
+    narrator "Hearing him say it aloud hit me like a physical blow. Lily. Celestia. I pictured them like this, hollowed out with things crawling beneath waxy skin. Hot nausea surged up my throat."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:213
+translate english_us chapter4_5_dorm_investigation_21da0367:
+
+    # neon "Окно. Его открыли настежь, чтобы трупный запах выветривался, а сладкий запах пыльцы и меда перебивал гниль. Все было продумано."
+    neon "The window. It was left wide open so the smell of decay would vent out, while the sweet smell of pollen and honey masked the rot. Everything here was deliberate."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:217
+translate english_us chapter4_5_dorm_investigation_52a419d8:
+
+    # argon "Пчел?.. Неон, о чем ты говоришь? Это же были белые бабочки... Ты сама их видела..."
+    argon "Bees?.. Neon, what are you talking about? Those were white butterflies... You saw them yourself..."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:220
+translate english_us chapter4_5_dorm_investigation_73ce5480:
+
+    # neon "Бабочки...?"
+    neon "Butterflies...?"
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:222
+translate english_us chapter4_5_dorm_investigation_a7064036:
+
+    # neon "На концерте. В офисе у Серафины. Этот писк, это жужжание... Оно преследовало меня. Это точно не бабочки..."
+    neon "At the concert. In Seraphina's office. That whine, that buzzing... It's been following me. Those sure as hell aren't butterflies..."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:225
+translate english_us chapter4_5_dorm_investigation_5402f922:
+
+    # narrator "Я заставила себя сделать короткий вдох через рот и шагнула обратно к дивану. Меня бил мелкий озноб, но разум цеплялся за единственную зацепку. Телефон Сары лежал у меня в кармане. Мне нужны были данные."
+    narrator "I forced myself to take a shallow breath through my mouth and stepped back toward the couch. A fine tremor ran through my hands, yet my mind clung to our only lead. Sarah's phone was right there in my pocket. I needed data."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:228
+translate english_us chapter4_5_dorm_investigation_ae80a2a0:
+
+    # narrator "Банковское приложение на экране мигнуло запросом биометрии."
+    narrator "The banking app blinked on the screen with a biometric prompt."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:230
+translate english_us chapter4_5_dorm_investigation_fbb1b47c:
+
+    # narrator "Я сглотнула вязкую слюну и присела на корточки рядом с телом, изо всех сил стараясь не смотреть ни в ее пустые остекленевшие глаза, ни на пчел, лениво перебирающих лапками по краю ее воротника."
+    narrator "I swallowed thick saliva and crouched beside the body, doing everything I could not to look at her blank, glassy eyes or the bees lazily working their legs along the edge of her collar."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:232
+translate english_us chapter4_5_dorm_investigation_1a680cf8:
+
+    # narrator "Запах приторного меда, воска и кислой гнили ударил в лицо с новой силой. Когда я взялась за ее запястье, меня едва не вывернуло: рука оказалась пугающе легкой, почти невесомой, а кожа — холодной, липкой и сухой одновременно, словно сырая вощеная бумага, натянутая на ломкие ветки. Я боялась сжать пальцы чуть сильнее — казалось, тонкая оболочка хрустнет и продавится внутрь."
+    narrator "The smell of cloying honey, wax, and sour decay slammed into my face all over again. When I took hold of her wrist, I nearly threw up: her arm was horrifyingly light, almost weightless, and her skin felt cold, tacky, and dry all at once, like damp wax paper stretched over brittle twigs. I was terrified to press any harder, afraid the thin shell would crack and cave inward."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:234
+translate english_us chapter4_5_dorm_investigation_5455b1c8:
+
+    # narrator "С трудом подавив резкий рвотный позыв, я обхватила ее окоченевший, ледяной указательный палец и прижала подушечку к стеклу сканера на корпусе телефона."
+    narrator "Fighting down a sharp gag reflex, I gripped her stiff, freezing index finger and pressed the pad against the scanner glass on the phone."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:236
+translate english_us chapter4_5_dorm_investigation_f4fc69b7:
+
+    # narrator "Тихий щелчок. Приложение открылось."
+    narrator "A soft click. The app unlocked."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:242
+translate english_us chapter4_5_dorm_investigation_ccf7758a:
+
+    # neon "Десятки покупок. И все — в кондитерских. 'Сахарная Комета', 'Клубничная Галактика'... Огромные суммы. Такое заказывают на целую компанию. И... вот. Моя покупка в кафе."
+    neon "Dozens of charges. Every single one at dessert shops. 'Sugar Comet', 'Strawberry Galaxy'... Massive totals. The kind of orders you place for a whole group. And... there. My breakfast at the cafe."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:244
+translate english_us chapter4_5_dorm_investigation_7a83b86b:
+
+    # neon "Но самое странное... смотри. Последняя транзакция. Двадцать пять минут назад. Снова сладости, на огромную сумму. Оплата прошла в павильоне на 'Бульваре Мечтателей'."
+    neon "Here's the craziest part, look. The latest transaction. Twenty-five minutes ago. Sweets again, for a huge amount. Charged at a stall on 'Dreamers Boulevard'."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:249
+translate english_us chapter4_5_dorm_investigation_3363ab42:
+
+    # neon "Я уже огляделась — в комнате чисто. Его украли. Убийца... или тот, кто ее нашел."
+    neon "I already checked around; the room's clean. Someone took it. The killer... or whoever found her first."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:254
+translate english_us chapter4_5_dorm_investigation_518dba3f:
+
+    # neon "Это не просто убийство ради денег, Аргон. Тут что-то большее. Пчелы, этот гул, сладости, пропавшие студентки..."
+    neon "This isn't just a robbery-homicide, Argon. Something much bigger is going on here. The bees, that buzzing, the sweets, the missing students..."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:256
+translate english_us chapter4_5_dorm_investigation_ee2d7237:
+
+    # neon "Но у нас есть след. Нам нужно на этот бульвар. Немедленно."
+    neon "At least we have a live trail. We need to get to that boulevard right now."
+
+# game/game-scripts/chapters/chapter4.5/5-dormitory-nest.rpy:281
+translate english_us chapter4_5_dorm_investigation_963409f1:
+
+    # narrator "Мы выскользнули из общежития обратно в холодную тьму веритасовских переулков, оставив за спиной темную, тихо гудящую комнату и опустошенную оболочку Сары."
+    narrator "We slipped out of the dorm back into the cold dark of Veritas's backstreets, leaving behind the shadowy, softly buzzing room and the hollowed-out husk of Sarah."
 

@@ -70,7 +70,7 @@ translate english_us chapter4_5_garden_aftermath_c1e3b57c:
 translate english_us chapter4_5_garden_aftermath_85d9d7fe:
 
     # narrator "Даже об Аргоне. Я... просто забыла о нем. Будто его и не было. Был только этот призрак, эта новая, острая, как осколок стекла, надежда."
-    narrator "Even Argon. I... just forgot about him. As if he didn't exist. There was only this ghost, this new hope—sharp as a shard of glass."
+    narrator "Even Argon. I... just forgot about him. As if he didn't exist. There was only this ghost, this new hope, sharp as a shard of glass."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
 translate english_us chapter4_5_garden_aftermath_7aa0c1da:
@@ -106,7 +106,7 @@ translate english_us chapter4_5_garden_aftermath_7ffbe529:
 translate english_us chapter4_5_garden_aftermath_d5e3e361:
 
     # narrator "Осознание, где я, ударило как разряд тока. Зрачки расширились, а на лице, до этого безжизненном, как у куклы, проступило изумление."
-    narrator "Realizing where I was hit me like an electric shock. My pupils dilated, and amazement washed over my face, which had been as lifeless as a doll's a moment before."
+    narrator "Realizing where I was hit me like an electric shock. My eyes went wide, and astonishment broke across my face, which had been as lifeless as a doll's a moment before."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:49
 translate english_us chapter4_5_garden_aftermath_54c4f4b8:
@@ -502,7 +502,7 @@ translate english_us chapter4_5_garden_aftermath_ef219222:
 translate english_us chapter4_5_garden_aftermath_0a967c72:
 
     # narrator "Он произнес это слово — 'неучтенная' — так, будто говорил о вирусе или бракованной детали. Смесь страха и отвращения."
-    narrator "He said that word—'unregistered'—like he was talking about a virus or a defective part. A mix of fear and disgust."
+    narrator "He said that word, 'unregistered', like he was talking about a virus or a defective part. Equal parts fear and disgust."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:213
 translate english_us chapter4_5_garden_aftermath_ae52b7a1:
@@ -538,7 +538,7 @@ translate english_us chapter4_5_garden_aftermath_bcdac3a0:
 translate english_us chapter4_5_garden_aftermath_aad43690:
 
     # "Garden Worker" "Да, мэм. Я провёл гражданс-"
-    "Garden Worker" "Yes, ma'am. I performed a citi-"
+    "Garden Worker" "Yes, ma'am. I'm making a citizen's arr..."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:227
 translate english_us chapter4_5_garden_aftermath_2fec8d77:
@@ -604,257 +604,217 @@ translate english_us chapter4_5_garden_aftermath_2897db1a:
 translate english_us chapter4_5_garden_aftermath_3ca2000c:
 
     # narrator "Стеклянный свод над головой побелел."
-    narrator ""
+    narrator "The glass dome overhead had turned pale white."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
 translate english_us chapter4_5_garden_aftermath_e845cef0:
 
     # narrator "Я не знала точно, сколько просидела на деревянной скамье — четыре часа или пять. В оранжерее не было часов, только влажное тепло, сырой запах прелых листьев и навязчивый дух орхидей."
-    narrator ""
+    narrator "I didn't know for sure how long I'd been sitting on the wooden bench, four hours or five. There were no clocks in the greenhouse, just humid warmth, the damp smell of decaying leaves, and the heavy scent of orchids."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
 translate english_us chapter4_5_garden_aftermath_5e89d1cb:
 
     # narrator "Пальцы правой руки затекли. Я пошевелила ими — кожу стянуло холодом, словно тонкие кристаллические трещины, оставшиеся после сна о синей гортензии, никуда не исчезли. Они пульсировали под кожей глухой тупой болью."
-    narrator ""
+    narrator "The fingers of my right hand had gone stiff. When I flexed them, the skin pulled tight with cold, as if the fine crystalline cracks left from the dream of the blue hydrangea had never faded. They throbbed beneath the skin with a dull, persistent ache."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
 translate english_us chapter4_5_garden_aftermath_d79c4278:
 
     # narrator "Селестия."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
-translate english_us chapter4_5_garden_aftermath_36723a0e:
-
-    # narrator "Мысли о ней впивались в виски с каждым ударом пульса. Аргон остался где-то позади, в грязном полумраке своей конуры, а здесь, под искусственным куполом, оставалось только эхо чужих слов и билет на концерт в кармане."
-    narrator ""
+    narrator "Celestia."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:6
 translate english_us chapter4_5_garden_aftermath_4e6380ee:
 
     # narrator "Шаги на гравии прозвучали слишком близко."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:20
-translate english_us chapter4_5_garden_aftermath_e66a561a:
-
-    # narrator "Тяжелая ладонь в рабочей перчатке опустилась мне на плечо."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:22
-translate english_us chapter4_5_garden_aftermath_bc8d7715:
-
-    # "Сотрудник Сада" "Эй, девушка? Вы в порядке? Ответьте."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:24
-translate english_us chapter4_5_garden_aftermath_1cd6ab1d:
-
-    # narrator "Я вздрогнула и подняла голову. Передо мной стоял мужчина в зеленой спецовке парковой службы, держа в руке пластиковые грабли."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:28
-translate english_us chapter4_5_garden_aftermath_eeb5fbd9:
-
-    # neon "Да... Простите. Я задремала. Воздух здесь слишком тяжелый."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:32
-translate english_us chapter4_5_garden_aftermath_9cf299e4:
-
-    # "Сотрудник Сада" "Задремала? Вы сидите здесь ни жива ни мертва, бледная как мел. Я уже собирался вызывать дежурный патруль."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:34
-translate english_us chapter4_5_garden_aftermath_8e1f7d40:
-
-    # narrator "Я торопливо опустила ладонь на скамью, нащупав жесткий корпус телефона Сары, который отдала мне Мэрил. Аппарат лежал на месте."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:38
-translate english_us chapter4_5_garden_aftermath_239a8854:
-
-    # neon "Не нужно патруль. Со мной все нормально, просто не рассчитала силы."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:42
-translate english_us chapter4_5_garden_aftermath_958a9c40:
-
-    # "Сотрудник Сада" "Точно? Воды бы вам. На нижнем ярусе у выхода стоит автомат. Идемте, провожу, а то еще свалитесь на ступеньках."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:44
-translate english_us chapter4_5_garden_aftermath_ebdcd95b:
-
-    # neon "Спасибо. К выходу я и сама не откажусь выйти... Немного запуталась в переходах."
-    neon ""
+    narrator "Footsteps crunched on the gravel, much too close."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:50
 translate english_us chapter4_5_garden_aftermath_3f2c6bd1:
 
     # narrator "Мы спустились по винтовым металлическим лестницам мимо террас с пальмами. Четвертый ярус оранжереи остался вверху, затянутый утренней испариной."
-    narrator ""
+    narrator "We went down spiral metal stairs past terraces lined with palms. The fourth tier of the greenhouse stayed above us, clouded in morning mist."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:50
 translate english_us chapter4_5_garden_aftermath_1ca1c324:
 
     # narrator "У массивных стеклянных дверей выхода тускло светились индикаторы турникетов."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:59
-translate english_us chapter4_5_garden_aftermath_74e4a131:
-
-    # "Сотрудник Сада" "Постойте-ка. А вода?"
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:61
-translate english_us chapter4_5_garden_aftermath_3f12c141:
-
-    # narrator "Я уже взялась за хромированную дугу вертушки, когда садовник окликнул меня снова."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:63
-translate english_us chapter4_5_garden_aftermath_8f8bee72:
-
-    # neon "Обойдусь, спасибо. У меня все равно нет с собой наличных."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:67
-translate english_us chapter4_5_garden_aftermath_a1dd9d96:
-
-    # "Сотрудник Сада" "Наличных? Вы из какой глуши вылезли? Телефон к сканеру приложите. Приложение госуслуг само спишет по социальному идентификатору."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:69
-translate english_us chapter4_5_garden_aftermath_e67db9b7:
-
-    # neon "У меня нет счета в Веритасе."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:71
-translate english_us chapter4_5_garden_aftermath_2201d9ce:
-
-    # "Сотрудник Сада" "Как это нет счета? Рабочий аккаунт оформляется автоматически при распределении. Вам куратор не объяснял базовые правила?"
-    "Сотрудник Сада" ""
+    narrator "By the massive glass exit doors, the turnstile indicator lights glowed dimly."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:75
 translate english_us chapter4_5_garden_aftermath_91793489:
 
     # narrator "Куратор. Идентификатор. Чистая, вылизанная сетка, в которой у каждого есть номер ячейки."
-    narrator ""
+    narrator "Curator. Identifier. A clean, spotless grid where everyone gets an assigned slot."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:75
 translate english_us chapter4_5_garden_aftermath_3d8cef29:
 
     # narrator "Я сделала шаг назад, готовясь проскользнуть в приоткрытую створку."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:81
-translate english_us chapter4_5_garden_aftermath_b6251418:
-
-    # neon "Я не работаю здесь. И я не студентка. Мне пора."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:83
-translate english_us chapter4_5_garden_aftermath_d735de7c:
-
-    # "Сотрудник Сада" "Стоять!"
-    "Сотрудник Сада" ""
+    narrator "I took a step back, ready to slip through the half-open door."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:85
 translate english_us chapter4_5_garden_aftermath_26c15c35:
 
     # narrator "Мужчина шагнул вперед и перехватил мое запястье. Пальцы сжались жестко, по-хозяйски."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:87
-translate english_us chapter4_5_garden_aftermath_d181bf24:
-
-    # "Сотрудник Сада" "Не работаешь и не учишься? Откуда тогда терминал последней модели? Украла?"
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:89
-translate english_us chapter4_5_garden_aftermath_b37744bb:
-
-    # neon "Мне его отдали! Отпустите руку!"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:93
-translate english_us chapter4_5_garden_aftermath_c387d085:
-
-    # "Сотрудник Сада" "Имя. Назови свое имя для протокола."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:95
-translate english_us chapter4_5_garden_aftermath_74515c56:
-
-    # neon "Неон! Отпустите сейчас же!"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:99
-translate english_us chapter4_5_garden_aftermath_0c3a065e:
-
-    # "Сотрудник Сада" "Неучтенная бродяжка. Ночует в общественном саду, пользуется чужим устройством... Я задерживаю тебя до приезда муниципальной службы. Посидишь в изоляторе, живо научат регламенту."
-    "Сотрудник Сада" ""
+    narrator "The man stepped forward and caught my wrist. His fingers closed around it hard, possessive."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:103
 translate english_us chapter4_5_garden_aftermath_b3675b55:
 
     # narrator "Он вытащил из кармана рацию и начал нажимать кнопки вызова."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:105
-translate english_us chapter4_5_garden_aftermath_d2442af5:
-
-    # "Сотрудник Сада" "Центральный пульт? На контрольно-пропускном пункте оранжереи обнаружен неучтенный субъект. Признаки хищения имущества... Девушка, синие волосы..."
-    "Сотрудник Сада" ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:109
-translate english_us chapter4_5_garden_aftermath_4439a14f:
-
-    # narrator "Снова. Чужие ярлыки, чужие приказы. Тот же тон, каким в школе отчитывали за цвет волос и непокорный взгляд."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:113
-translate english_us chapter4_5_garden_aftermath_d875a0a4:
-
-    # neon "{=thoughts}Хватит с меня изоляторов и чужих протоколов.{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:115
-translate english_us chapter4_5_garden_aftermath_7f50a472:
-
-    # "Сотрудник Сада" "Да, удерживаю до прибытия группы-"
-    "Сотрудник Сада" ""
+    narrator "He pulled a radio from his pocket and started pressing the call buttons."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:117
 translate english_us chapter4_5_garden_aftermath_6efb6898:
 
     # narrator "Я не стала слушать дальше."
-    narrator ""
+    narrator "I didn't stick around to hear the rest."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:117
 translate english_us chapter4_5_garden_aftermath_90037cdc:
 
     # narrator "Короткий, резкий удар носком тяжелого ботинка пришелся ему точно в пах."
-    narrator ""
+    narrator "A short, sharp kick with the toe of my heavy boot caught him square in the groin."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:117
 translate english_us chapter4_5_garden_aftermath_455ab45f:
 
     # narrator "Мужчина захлебнулся собственным вдохом, согнулся пополам и рухнул на кафель. Рация выскользнула из его разжавшихся пальцев и затрещала помехами об пол."
-    narrator ""
+    narrator "The man choked on his own breath, doubled over, and collapsed onto the tile. The radio slipped from his slack fingers and crackled with static on the floor."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:125
 translate english_us chapter4_5_garden_aftermath_4b7ea826:
 
     # narrator "Я рванула стеклянную дверь на себя и выскочила на холодный утренний воздух."
-    narrator ""
+    narrator "I yanked the glass door open and bolted out into the cold morning air."
 
 # game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:125
 translate english_us chapter4_5_garden_aftermath_2258160e:
 
     # narrator "В этом городе ты либо подчиняешься конвейеру, либо тебя вычеркивают из списков живых."
-    narrator ""
+    narrator "In this city, you either fall in line on the assembly belt, or you get crossed off the list of the living."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:15
+translate english_us chapter4_5_garden_aftermath_8ac04510:
+
+    # narrator "Мысли о ней впивались в виски с каждым ударом пульса. Аргон остался где-то позади, в полумраке своей заброшенной мастерской, а здесь, под искусственным куполом, оставалось только эхо чужих слов и билет на концерт в кармане."
+    narrator "Thoughts of her hammered at my temples with every beat of my pulse. Argon was somewhere behind me in the dim light of his abandoned workshop, while here, under the artificial dome, all that remained were echoes of someone else's words and a concert ticket in my pocket."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:20
+translate english_us chapter4_5_garden_aftermath_d21c7f9e:
+
+    # narrator "Тяжелая ладонь в рабочей перчатке опустилась мне на плечо и осторожно потрясла."
+    narrator "A heavy, gloved hand landed on my shoulder and gave me a gentle shake."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:22
+translate english_us chapter4_5_garden_aftermath_caa689f5:
+
+    # "Сотрудник Сада" "Эй?.. Мэм, вы в порядке? Пожалуйста, ответьте."
+    "Garden Worker" "Hey?.. Ma'am, are you alright? Please answer me."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:25
+translate english_us chapter4_5_garden_aftermath_d119b364:
+
+    # narrator "Я вздрогнула и подняла голову. Передо мной стоял мужчина в зеленой спецовке парковой службы, держа в руке пластиковые грабли. Он смотрел на меня с искренним беспокойством."
+    narrator "I flinched and lifted my head. A man in a green parks-service jumpsuit stood over me, holding a plastic rake. He was looking down at me with genuine concern."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:31
+translate english_us chapter4_5_garden_aftermath_35d8c118:
+
+    # neon "Просто... здесь так прекрасно, что я, кажется, задремала."
+    neon "It's just... it's so peaceful here, I think I must have dozed off."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:37
+translate english_us chapter4_5_garden_aftermath_ea860df2:
+
+    # narrator "'Позвонить'. Это слово мгновенно вернуло меня в реальность. Я торопливо опустила ладонь на скамью, нащупав жесткий корпус телефона Сары, который отдала мне Мэрил. Аппарат лежал на месте."
+    narrator "'Call'. That single word snapped me back to reality. I dropped my hand hastily onto the bench, feeling for the solid casing of Sarah's phone, the one Meryl had given me. It was still right there."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:46
+translate english_us chapter4_5_garden_aftermath_12bd3f15:
+
+    # "Сотрудник Сада" "Точно? Выглядите бледной. Может, хотя бы воды? На нижнем ярусе у выхода стоит торговый автомат, я могу вас проводить."
+    "Garden Worker" "You sure? You look pale. Maybe some water, at least? There's a vending machine on the lower tier by the exit, I can walk you down."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:55
+translate english_us chapter4_5_garden_aftermath_58990b86:
+
+    # narrator "В голове на мгновение всплыл образ того сада из сна — мокрая трава, бамбуковая изгородь, синие гортензии... Я встряхнула головой, отгоняя наваждение, и тут же ухватилась за предложение садовника."
+    narrator "For a split second, the garden from my dream flashed through my head: wet grass, a bamboo fence, blue hydrangeas... I shook it off and immediately latched onto the gardener's offer."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:63
+translate english_us chapter4_5_garden_aftermath_658e2706:
+
+    # neon "Да... неловко... хе-хе..."
+    neon "Yeah... awkward... heh..."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:81
+translate english_us chapter4_5_garden_aftermath_b233fd5d:
+
+    # narrator "Я уже взялась за хромированную дугу вертушки, но замерла и обернулась. Его дружелюбное лицо сменилось легким недоумением."
+    narrator "My hand was already on the chrome bar of the turnstile when I froze and turned back. His friendly expression had shifted to mild confusion."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:95
+translate english_us chapter4_5_garden_aftermath_702f789d:
+
+    # "Сотрудник Сада" "Нет денег?.. А телефон? Он же у вас."
+    "Garden Worker" "No money?.. What about your phone? You've got it right there."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:106
+translate english_us chapter4_5_garden_aftermath_109311a8:
+
+    # "Сотрудник Сада" "При приеме на работу вам открывают рабочий счет, привязанный к нему. Это стандартная процедура. Ваш куратор должен был это объяснить!"
+    "Garden Worker" "When you get hired, they open a work account linked to it. It's standard procedure. Your curator should have explained all this!"
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:115
+translate english_us chapter4_5_garden_aftermath_7ace9c8e:
+
+    # neon "Работа? Ха-ха... не... нет... У меня нет работы, пока что. Я... лучше пойду."
+    neon "A job? Haha... n-no... I don't have a job yet. I... I should really get going."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:148
+translate english_us chapter4_5_garden_aftermath_e819ef3b:
+
+    # narrator "'Нарушение социального протокола'. Даже его гнев был системным."
+    narrator "'Violation of social protocol'. Even his anger ran on the system's script."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:153
+translate english_us chapter4_5_garden_aftermath_626b63cb:
+
+    # neon "З-за что?.."
+    neon "W-what for?.."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:172
+translate english_us chapter4_5_garden_aftermath_c75e24cc:
+
+    # "Сотрудник Сада" "Департамент правопорядка? У меня здесь неучтенный элемент. Подозрение на кражу..."
+    "Garden Worker" "Law Enforcement Department? I've got an unregistered element here. Suspected theft..."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:177
+translate english_us chapter4_5_garden_aftermath_9bcea4f1:
+
+    # narrator "Он произнес это слово — 'неучтенный' — так, будто говорил о вирусе или бракованной детали."
+    narrator "He said that word, 'unregistered', like he was talking about a virus or a defective part."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:182
+translate english_us chapter4_5_garden_aftermath_fc2192c6:
+
+    # narrator "'Синие волосы', 'маленькая'... Снова. Чужие ярлыки, чужие приказы. Тот же тон, каким в школе отчитывали за цвет волос и непокорный взгляд."
+    narrator "'Blue hair', 'small'... Again. Other people's labels, other people's orders. The exact same tone they used back in school to lecture me about my hair color and my defiant stare."
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:185
+translate english_us chapter4_5_garden_aftermath_efa9ecc2:
+
+    # neon "{=thoughts}Опять... Снова... Хватит с меня чужих протоколов.{/thoughts}"
+    neon "{=thoughts}Again... Over and over... I've had enough of everyone else's protocols.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/1-garden-aftermath.rpy:187
+translate english_us chapter4_5_garden_aftermath_0b53b22f:
+
+    # "Сотрудник Сада" "Да, мэм. Я провел гражданс-"
+    "Garden Worker" "Yes, ma'am. I'm making a citizen's arr..."
 

@@ -622,7 +622,7 @@ translate english_us chapter4_5_concert_end_33c88c94:
 translate english_us chapter4_5_concert_end_e9ab4781:
 
     # seraphina "Мне очень хочется твоего т- {nw}"
-    seraphina "I really want your b- {nw}"
+    seraphina "I really want your b...{nw}"
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:306
 translate english_us chapter4_5_concert_end_9f326a5b:
@@ -712,7 +712,7 @@ translate english_us chapter4_5_concert_end_14e5b2a7:
 translate english_us chapter4_5_concert_end_2df96607:
 
     # seraphina "Больн-{nw}"
-    seraphina "It hur-{nw}"
+    seraphina "It hur...{nw}"
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:347
 translate english_us chapter4_5_concert_end_aa35695c:
@@ -1108,7 +1108,7 @@ translate english_us chapter4_5_concert_end_e8ab5ca8:
 translate english_us chapter4_5_concert_end_d0efdf1d:
 
     # narrator "Я уже была у двери. И тогда она сделала злой, последний, отчаянный ход. Ее голос изменился, стал низким, бархатным, неуместно соблазнительным."
-    narrator "I was already at the door. And then she made a vicious, final, desperate move. Her voice changed, becoming low, velvety, inappropriately seductive."
+    narrator "I was already at the door. And then she made a vicious, final, desperate move. Her voice changed, becoming low, smooth, inappropriately seductive."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:511
 translate english_us chapter4_5_concert_end_b7b03a6b:
@@ -1219,1142 +1219,700 @@ translate english_us chapter4_5_concert_end_6c00f015:
 # TODO: Translation updated at 2026-10-21 01:27
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:4
-translate english_us chapter4_5_concert_end_83b81a52:
-
-    # narrator "Серафина увлекла меня за собой, цепко держа за запястье. Ее тонкие пальцы были пугающе холодными, точно мрамор."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:4
 translate english_us chapter4_5_concert_end_5cc12f12:
 
     # narrator "Мы углублялись в чрево выставочного комплекса. Вокруг расстилались сумеречные, покинутые толпой павильоны."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:4
-translate english_us chapter4_5_concert_end_56bf905b:
-
-    # narrator "Цоканье ее каблуков гулким эхом металось под высокими фермами потолка. Она шла торопливо, почти тащила меня, словно опасаясь, что я вырвусь и растворюсь в переходах."
-    narrator ""
+    narrator "We went deeper into the belly of the exhibition complex. Dim, deserted pavilions stretched out on either side of us."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:4
 translate english_us chapter4_5_concert_end_4ec179cb:
 
     # narrator "Миновав стеклянные витрины, мы свернули в глухой технический коридор."
-    narrator ""
+    narrator "Passing rows of glass display cases, we turned down a windowless service corridor."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:18
 translate english_us chapter4_5_concert_end_bf3b6d3f:
 
     # narrator "Она притормозила у глухой металлической двери без таблички. Короткое касание магнитной карты к считывателю — зуммер тихо пискнул."
-    narrator ""
+    narrator "She slowed at a plain metal door with no nameplate. A quick tap of her keycard against the reader brought a soft beep from the buzzer."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:18
 translate english_us chapter4_5_concert_end_15ee5bd7:
 
     # narrator "Замок щелкнул, створка подалась внутрь."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:24
-translate english_us chapter4_5_concert_end_9df0d2a2:
-
-    # seraphina "Сюда! Прошу, заходи скорее!"
-    seraphina ""
+    narrator "The lock clicked, and the door swung inward."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:28
 translate english_us chapter4_5_concert_end_21d4a469:
 
     # narrator "Я переступила порог."
-    narrator ""
+    narrator "I stepped over the threshold."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:30
 translate english_us chapter4_5_concert_end_1748169b:
 
     # narrator "Серафина юркнула следом, и за нашими спинами тут же захлопнулась тяжелая звукоизолирующая дверь."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:35
-translate english_us chapter4_5_concert_end_4998ffcd:
-
-    # narrator "Тяжелый засов встал на место. Серафина прижалась спиной к полотну и прерывисто, с облегчением выдохнула."
-    narrator ""
+    narrator "Seraphina slipped in right behind me, and the heavy soundproof door swung shut at our backs."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:47
 translate english_us chapter4_5_concert_end_24cbca05:
 
     # narrator "Она прикрыла глаза тыльной стороной ладони."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:47
-translate english_us chapter4_5_concert_end_35ea868c:
-
-    # narrator "Глянцевая, выверенная до миллиметра маска национального кумира осыпалась, уступив место капризной, преувеличенной усталости."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:47
-translate english_us chapter4_5_concert_end_f812fbb7:
-
-    # narrator "В следующую секунду она уже подскочила ко мне, бесцеремонно перехватила мои ладони и заглянула снизу вверх с виноватой улыбкой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_e9d0a3eb:
-
-    # seraphina "Я такая дура перед тобой!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_c9bece15:
-
-    # seraphina "Я сразу заметила тебя у ограждения, но не могла даже подмигнуть! Пришлось стоять с каменным лицом!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_f9762ee1:
-
-    # seraphina "Контракт обязывает держать дистанцию..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_abccf5b7:
-
-    # seraphina "Эта чертова автограф-сессия... вспышки, давка... все это часть гребаной витрины."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_b8a81790:
-
-    # seraphina "Ты даже не представляешь, как тошно изо дня в день соответствовать этим... человеческим ожиданиям."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_4eaa03c7:
-
-    # seraphina "Когда на тебя пялятся тысячи голодных глаз, и ты обязана быть святой, желанной и недосягаемой одновременно..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:55
-translate english_us chapter4_5_concert_end_2c279bf7:
-
-    # seraphina "Меня от этого просто выворачивает..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:75
-translate english_us chapter4_5_concert_end_e54d6d3e:
-
-    # narrator "Она отпустила мои руки и плавной походкой направилась к угловому мини-бару, расправляя пышные белые оборки на подоле."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:75
-translate english_us chapter4_5_concert_end_5277a116:
-
-    # narrator "Офис выглядел подчеркнуто стерильно. Панорамная стена с видом на неоновые шпили центра, глубокий кожаный диван, пара кресел и кофейный столик с электрическим чайником. Все безликое, дорогое, снятое на пару часов."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:81
-translate english_us chapter4_5_concert_end_aef30118:
-
-    # seraphina "Хотя... ладно. Извини меня. Я слишком много болтаю."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:81
-translate english_us chapter4_5_concert_end_f412070c:
-
-    # seraphina "Может, Чаю~?"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:81
-translate english_us chapter4_5_concert_end_30c7dab5:
-
-    # seraphina "Я заварю что-нибудь с травами."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:81
-translate english_us chapter4_5_concert_end_905e632c:
-
-    # seraphina "Нам обеим нужно сбросить это напряжение~"
-    seraphina ""
+    narrator "She covered her eyes with the back of her hand."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:91
 translate english_us chapter4_5_concert_end_06986155:
 
     # narrator "Ее голос звучал мягко, с приторной, обволакивающей заботой. Но внутри этой сладости чудилось странное, давящее покалывание."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:91
-translate english_us chapter4_5_concert_end_d19bf106:
-
-    # narrator "Легкий, зудящий звон на границе слуха, словно кто-то нашептывал прямо под череп: 'Согласись... выпей... присядь...'"
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:97
-translate english_us chapter4_5_concert_end_d7043641:
-
-    # neon "{=thoughts}Нервы шалят после бессонной ночи в низине."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:97
-translate english_us chapter4_5_concert_end_b1314a89:
-
-    # neon "Да, спасибо. Не откажусь."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:105
-translate english_us chapter4_5_concert_end_fe68f49b:
-
-    # narrator "Я согласилась не из-за этого навязчивого морока, а чтобы не тянуть время и поскорее перейти к сути."
-    narrator ""
+    narrator "Her voice came out soft, syrupy with enveloping warmth. Yet beneath that sweetness lay a strange, pressing prickle."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:105
 translate english_us chapter4_5_concert_end_1b433330:
 
     # narrator "Серафина оживилась и зашуршала фарфоровыми чашками у столика."
-    narrator ""
+    narrator "Seraphina brightened and began clinking porcelain cups over at the table."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:105
 translate english_us chapter4_5_concert_end_7b2e6afa:
 
     # narrator "Я опустилась в низкое кресло, пытаясь стряхнуть липкую тревогу."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:105
-translate english_us chapter4_5_concert_end_f6106b99:
-
-    # narrator "Ее сетования на тяжелую долю звезды звучали эмоционально, но в них сквозила заученная театральность. Будто передо мной разыгрывали сценку 'девочка без друзей ищет понимания', чтобы выбить кредит доверия."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:114
-translate english_us chapter4_5_concert_end_596a45ca:
-
-    # narrator "Она с улыбкой поставила передо мной блюдце. Я сделала осторожный глоток. Сладковатый цветочный настой с ярким жасмином, под которым пряталась едва различимая лекарственная горечь."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:118
-translate english_us chapter4_5_concert_end_d23d47a0:
-
-    # neon "Спасибо. Серафина, теперь о Селестии..."
-    neon ""
+    narrator "I sank into a low armchair, trying to shake off a clinging unease."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:122
 translate english_us chapter4_5_concert_end_523ede47:
 
     # narrator "Она тут же взмахнула рукой, перебивая меня, и грациозно опустилась в кресло напротив, тяжело вздохнув."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_13853622:
-
-    # seraphina looking-down "Пожалуйста... я умоляю тебя."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_83469255:
-
-    # seraphina looking-down "Давай хотя бы пять минут без вопросов и допросов!"
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_16bde8c4:
-
-    # seraphina looking-down "У меня голова раскалывается..."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_19e7cffb:
-
-    # seraphina looking-down "Только рядом с тобой я могу наконец выдохнуть и быть..."
-    seraphina looking-down ""
+    narrator "She waved a hand at once to cut me off, sinking gracefully into the armchair across from me with a heavy sigh."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
 translate english_us chapter4_5_concert_end_233d992d:
 
     # seraphina looking-down "...настоящей."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_a755ea26:
-
-    # seraphina looking-down "Не куклой с постеров, а просто собой."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
-translate english_us chapter4_5_concert_end_d6256a2a:
-
-    # seraphina looking-down "Обычной девчонкой, которая хочет спокойно посидеть в тишине. Но мне не дают..."
-    seraphina looking-down ""
+    seraphina looking-down "...real."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:124
 translate english_us chapter4_5_concert_end_51862d39:
 
     # seraphina looking-down "Пожалуйста...?"
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:144
-translate english_us chapter4_5_concert_end_6a67e90b:
-
-    # narrator "Она уставилась на меня с такой неприкрытой мольбой, что на мгновение мне стало не по себе."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:144
-translate english_us chapter4_5_concert_end_9beb2be9:
-
-    # narrator "Но я сидела неподвижно, ожидая, когда эта прелюдия закончится."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_d87368b4:
-
-    # seraphina looking-away "Каждая минута на людях — это цирк."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_b97a9153:
-
-    # seraphina looking-away "Ты скалишься в объективы, когда внутри все сжимается от злости."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_9c946b26:
-
-    # seraphina looking-away "Машешь ручкой толпе, а чувствуешь себя брошенной на помойке."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_ed33897b:
-
-    # seraphina looking-away "Эти так называемые 'фанаты'... они ведь любят не меня. Я чувствую. Они... смотрят на 'картинку', которую сами себе намалевали."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_a710f7ea:
-
-    # seraphina looking-away "Тащат подарки, шлют слюнявые признания, но оступись ты хоть на миллиметр..."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:150
-translate english_us chapter4_5_concert_end_297af5be:
-
-    # seraphina looking-away "И та же самая свора, что орала твое имя, с наслаждением втопчет тебя в грязь."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:164
-translate english_us chapter4_5_concert_end_18992099:
-
-    # narrator "Она явно тянула резину. Каждое слово, каждая театральная пауза были рассчитаны на то, чтобы отодвинуть разговор о Селестии."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:164
-translate english_us chapter4_5_concert_end_8e84a92f:
-
-    # narrator "Она жадно выпрашивала жалость, пытаясь привязать меня к себе чувством вины."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:171
-translate english_us chapter4_5_concert_end_1e92a430:
-
-    # neon "Звучит безрадостно."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:173
-translate english_us chapter4_5_concert_end_fde71d93:
-
-    # seraphina looking-away "'Безрадостно' — это мягко сказано."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:173
-translate english_us chapter4_5_concert_end_43f9faef:
-
-    # seraphina looking-away "Это душная золотая клетка."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:173
-translate english_us chapter4_5_concert_end_694a20dd:
-
-    # seraphina looking-away "Он был чертовски прав..."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:181
-translate english_us chapter4_5_concert_end_57ed6bf6:
-
-    # seraphina thankful "Впрочем, к чему эти сопли?"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:181
-translate english_us chapter4_5_concert_end_0b8a687d:
-
-    # seraphina thankful "Я безумно рада, что ты пришла, Неон."
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:181
-translate english_us chapter4_5_concert_end_c32a282b:
-
-    # seraphina thankful "Ты не такая, как они. Ты смотришь не на сценический макияж. Ты сверлишь меня взглядом насквозь."
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:181
-translate english_us chapter4_5_concert_end_97607fde:
-
-    # seraphina thankful "Ты ищешь правду."
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:181
-translate english_us chapter4_5_concert_end_edff8927:
-
-    # seraphina thankful "Ты ведь тоже знаешь, каково это — быть белой вороной? Чужой среди нормальных людей?"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:193
-translate english_us chapter4_5_concert_end_8ad424e8:
-
-    # narrator "Она подалась вперед через столик, понизив голос до интимного шепота. Ее глаза блестели слишком жадно."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:195
-translate english_us chapter4_5_concert_end_b76d6a78:
-
-    # seraphina surprised "Кстати, расскажи честно! Как тебе шоу? Голос, свет? Понравилось?"
-    seraphina surprised ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:197
-translate english_us chapter4_5_concert_end_57aa565e:
-
-    # neon "Вокал чистый. Такой же сильный, как в оранжерее."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:197
-translate english_us chapter4_5_concert_end_ba542e95:
-
-    # neon "Но в динамиках стоял посторонний фон. Низкий, монотонный гул. Возможно, наводка в звуковом тракте?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:203
-translate english_us chapter4_5_concert_end_b77fb20e:
-
-    # narrator "Серафина на долю секунды оцепенела, уголок ее рта нервно дернулся."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:205
-translate english_us chapter4_5_concert_end_c51f4523:
-
-    # seraphina thinking "Фон? Странно... Ни один звукарь не пикнул. Видимо, у тебя слишком чувствительные ушки, Неон."
-    seraphina thinking ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:206
-translate english_us chapter4_5_concert_end_695671bc:
-
-    # seraphina unhappy "Но я непременно устрою разнос технической группе!"
-    seraphina unhappy ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:207
-translate english_us chapter4_5_concert_end_fefd9e56:
-
-    # seraphina neutral "Спасибо за наблюдательность, милая!"
-    seraphina neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:209
-translate english_us chapter4_5_concert_end_50ee829c:
-
-    # neon "И... твоя публика в первых рядах. Они вели себя... странно."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:212
-translate english_us chapter4_5_concert_end_a806d65d:
-
-    # neon "Слишком отрешенно. Как будто их накачали транквилизаторами."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:216
-translate english_us chapter4_5_concert_end_ae2f64b0:
-
-    # neon "Одна девушка рядом со мной вообще не реагировала на слова. Стояла как завороженная."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:222
-translate english_us chapter4_5_concert_end_0647c051:
-
-    # narrator "В этот момент возле моего правого виска раздался тонкий, назойливый зуд."
-    narrator ""
+    seraphina looking-down "Please...?"
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:222
 translate english_us chapter4_5_concert_end_08d64822:
 
     # narrator "Комар или мелкая мошка."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:222
-translate english_us chapter4_5_concert_end_24c2c058:
-
-    # narrator "Я поморщилась и дернула головой, отгоняя насекомое."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:222
-translate english_us chapter4_5_concert_end_3113eb84:
-
-    # narrator "Но звук не пропал. Он завис прямо у ушной раковины — ровный, противный, вибрирующий писк."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:233
-translate english_us chapter4_5_concert_end_bd0cd6db:
-
-    # seraphina neutral "Ой, брось!"
-    seraphina neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:233
-translate english_us chapter4_5_concert_end_51312085:
-
-    # seraphina neutral "Фанаты на концертах всегда не в себе. Эмоциональный перегруз, духота в зале и так далее."
-    seraphina neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:233
-translate english_us chapter4_5_concert_end_ac6ea31d:
-
-    # seraphina neutral "Это... просто чистая любовь!"
-    seraphina neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:241
-translate english_us chapter4_5_concert_end_989f569e:
-
-    # seraphina shocked "Ах, кстати, совсем забыла!"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:241
-translate english_us chapter4_5_concert_end_b5b8903d:
-
-    # seraphina shocked "Как твоя ладонь?"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:241
-translate english_us chapter4_5_concert_end_688d3eb9:
-
-    # seraphina shocked "Ранка затянулась?"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:249
-translate english_us chapter4_5_concert_end_a5313fcf:
-
-    # neon "Да. К утру все прошло. Ни следа."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:251
-translate english_us chapter4_5_concert_end_afb79679:
-
-    # seraphina neutral "Вот видишь! Мой пластырь сотворил чудо! Ну? Неужели я не заслужила? Скажи... ну же?"
-    seraphina neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:255
-translate english_us chapter4_5_concert_end_8a44164f:
-
-    # neon "За что?"
-    neon ""
+    narrator "A mosquito, or a tiny gnat."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:257
 translate english_us chapter4_5_concert_end_305f8597:
 
     # seraphina @ wink "Ну скажи, что я молодец! Тебе жалко, что ли?"
-    seraphina @ wink ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:259
-translate english_us chapter4_5_concert_end_4fbe647a:
-
-    # neon "Спасибо. Ты молодец."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:261
-translate english_us chapter4_5_concert_end_882488c0:
-
-    # neon "{=thoughts}Она напрашивается на одобрение, как избалованный ребенок. Что за неестественная манера? Ей определенно нужна постоянная фиксация внимания на себе.{/thoughts}"
-    neon ""
+    seraphina @ wink "Come on, tell me I did a good job! Would it kill you to say it?"
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:264
 translate english_us chapter4_5_concert_end_cc00f926:
 
     # narrator "Зуд повторился с удвоенной силой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:264
-translate english_us chapter4_5_concert_end_1f93262e:
-
-    # narrator "Тонкий, сверлящий писк прямо у самого слухового прохода. Я резко махнула рукой, рассекая воздух, но жужжание даже не сбилось с ритма."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:264
-translate english_us chapter4_5_concert_end_a8166ca2:
-
-    # narrator "Этот звук стремился забраться внутрь, под барабанную перепонку."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:264
-translate english_us chapter4_5_concert_end_73a1417c:
-
-    # narrator "Серафина продолжала щебетать, но ее слова начали тонуть в этой монотонной вибрации."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:274
-translate english_us chapter4_5_concert_end_a03bcbb5:
-
-    # narrator "Краем глаза я заметила крошечную черную точку. Мошка летела не хаотично, а по прямой, упрямо целясь мне прямо в ухо."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:280
-translate english_us chapter4_5_concert_end_e180ee30:
-
-    # narrator "Серафина поднесла чашку к губам, глядя на меня поверх фарфорового края с пристальным, ледяным выжиданием."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:284
-translate english_us chapter4_5_concert_end_a881744d:
-
-    # seraphina "А знаешь, Неон... Мы ведь идеально подходим друг другу."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:284
-translate english_us chapter4_5_concert_end_0022138f:
-
-    # seraphina "Мне так безумно хочется твоего т- {nw}"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:294
-translate english_us chapter4_5_concert_end_9cba07d7:
-
-    # narrator "Инстинкт сработал раньше размышлений. Я резко, со всей силы влепила ладонью себе по уху, захлопывая доступ назойливой твари."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:299
-translate english_us chapter4_5_concert_end_4b75ffc5:
-
-    # narrator "Я отняла ладонь и посмотрела на кожу. Ничего. Ни раздавленного тельца, ни темного пятна, ни следа влаги. Словно я ударила по пустоте. Но мерзкий писк оборвался."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:300
-translate english_us chapter4_5_concert_end_28063499:
-
-    # neon "{=thoughts}Странно... Я же точно ее прихлопнула... Ни следа.{/thoughts}"
-    neon ""
+    narrator "The irritating buzz came back twice as loud."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:302
 translate english_us chapter4_5_concert_end_e451d593:
 
     # narrator "И тут тишину разорвал звук напротив — жуткий, нечеловеческий хрип."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:304
-translate english_us chapter4_5_concert_end_706aa7e4:
-
-    # narrator "Серафина, секунду назад изящно сидевшая нога на ногу, судорожно выгнулась дугой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:304
-translate english_us chapter4_5_concert_end_8d32be6e:
-
-    # narrator "Ее зрачки закатились под веки. Она захлебнулась чаем, темная струя брызнула на белоснежный лиф платья."
-    narrator ""
+    narrator "Then a sound tore through the quiet from across the table: a horrible, inhuman rasp."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:304
 translate english_us chapter4_5_concert_end_6008fc75:
 
     # narrator "Тонкая фарфоровая чашка выскользнула из сведенных судорогой пальцев и вдребезги разлетелась об пол."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:304
-translate english_us chapter4_5_concert_end_12ace18c:
-
-    # narrator "Айдол свалилась с кресла на ковер, вцепившись обеими руками в собственные уши. Ее тело забилось в тяжелых, немых конвульсиях, точно от удара высоковольтным разрядом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:317
-translate english_us chapter4_5_concert_end_948a75ce:
-
-    # narrator "Ее голос сорвался в утробный, шипящий рык, переполненный ядовитой злобой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:317
-translate english_us chapter4_5_concert_end_6ba0d9e8:
-
-    # narrator "Но наваждение длилось долю секунды."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:317
-translate english_us chapter4_5_concert_end_e6c27093:
-
-    # narrator "Она судорожно втянула воздух сквозь зубы и замахала руками, натягивая привычную мину испуганной дурочки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:331
-translate english_us chapter4_5_concert_end_6478464a:
-
-    # seraphina "Ой... боже... прости! Я просто... зачем ты так внезапно хлопаешь?!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:331
-translate english_us chapter4_5_concert_end_74409549:
-
-    # seraphina "У меня перепонки чуть не лопнули!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:331
-translate english_us chapter4_5_concert_end_82ee3b34:
-
-    # seraphina "Ну то есть... напугала до смерти! Нельзя же так резко!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:341
-translate english_us chapter4_5_concert_end_5927844a:
-
-    # neon "Я... извини. Тут летала какая-то мошка, прямо в ухо лезла."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:343
-translate english_us chapter4_5_concert_end_83b600b8:
-
-    # narrator "Серафина торопливо поднялась на ноги, брезгливо обходя лужу пролитого чая и осколки. Ее плечи все еще подрагивали, но тон вновь стал поучительно-приторным."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:345
-translate english_us chapter4_5_concert_end_b6233226:
-
-    # seraphina shocked "Ну... ну нельзя же так же-сто-ко!"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:345
-translate english_us chapter4_5_concert_end_bea67c3f:
-
-    # seraphina shocked "Каким бы крошечным ни было создание, как бы тускло оно ни мерцало... нельзя просто брать и давить его!"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:351
-translate english_us chapter4_5_concert_end_65f52157:
-
-    # seraphina looking-down "Я... я не выношу жестокости в своем мире. Не выношу разделения на высших и низших."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:351
-translate english_us chapter4_5_concert_end_9fad84b2:
-
-    # seraphina looking-down "Я хочу поднимать тех, кто упал на дно, давать им место рядом со мной!"
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:351
-translate english_us chapter4_5_concert_end_f6b87082:
-
-    # seraphina looking-down "Чтобы их таланты служили... то есть общему благу. Под моей заботой, под моим светом."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:359
-translate english_us chapter4_5_concert_end_d7cc14dc:
-
-    # seraphina thankful "Понимаешь меня?"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:361
-translate english_us chapter4_5_concert_end_809c88fc:
-
-    # narrator "Она говорила о раздавленном насекомом, но я чувствовала, что речь совсем о другом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:363
-translate english_us chapter4_5_concert_end_cf7f0f89:
-
-    # narrator "Поймав мой настороженный взгляд, она осеклась и вымученно улыбнулась."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:365
-translate english_us chapter4_5_concert_end_d2720856:
-
-    # seraphina looking-away "Кхм... ладно, проехали. Я сегодня сама не своя. Ты ведь хотела узнать о Селестии."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:365
-translate english_us chapter4_5_concert_end_71f3d10f:
-
-    # seraphina looking-away "В общем, была скандальная история. Говорили, у нее поехала крыша после тяжелого разрыва с парнем."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:365
-translate english_us chapter4_5_concert_end_a5336eb9:
-
-    # seraphina looking-away "Сорвала отчетный концерт, разнесла инструмент в щепки... а потом сбежала в неизвестном направлении."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:365
-translate english_us chapter4_5_concert_end_3b90e571:
-
-    # seraphina looking-away "Глупая, банальная драма, правда? Обладать таким божьим даром — и все спустить в унитаз из-за какой-то дурацкой влюбленности."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:375
-translate english_us chapter4_5_concert_end_4265f256:
-
-    # narrator "Она пересказала официальную сводку из таблоидов, которую я давно знала наизусть. Тратить здесь время было бессмысленно. Я поднялась с кресла."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:377
-translate english_us chapter4_5_concert_end_7fa1c359:
-
-    # seraphina looking-down "Хотя... нет. Погоди. Я не могу тебе врать."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:380
-translate english_us chapter4_5_concert_end_ec6b0d88:
-
-    # narrator "Она нервно комкала кружевной край подола, глядя в пол."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:382
-translate english_us chapter4_5_concert_end_3bcbdea7:
-
-    # seraphina "Это газетная жвачка. Ты и без меня ее читала."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:382
-translate english_us chapter4_5_concert_end_95b92775:
-
-    # seraphina "Глупо было надеяться, что ты купишься на эту чушь. Прости меня."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:388
-translate english_us chapter4_5_concert_end_5de37c87:
-
-    # narrator "Она вскинула на меня глаза, в которых не осталось ни капли сценического кокетства — лишь вязкая, тоскливая глубина."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_7c436590:
-
-    # seraphina "Никто в городе понятия не имеет, куда она делась. Даже я."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_e22ec1d7:
-
-    # seraphina "Я видела по твоим глазам в саду, как ты цепляешься за ее имя..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_026b0427:
-
-    # seraphina "И я подло воспользовалась этим..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_8cdd797a:
-
-    # seraphina "Поманила тебя секретом, чтобы затащить в этот офис."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_273281be:
-
-    # seraphina "Прости меня, Неон... Это мерзко, я знаю. Играть на чужой боли."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_244a7583:
-
-    # seraphina "Но я так отчаянно хотела, чтобы ты осталась со мной ещё чуть-чуть. По-настоящему."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:390
-translate english_us chapter4_5_concert_end_e70b2cf7:
-
-    # seraphina "Понимаю, мне нет права на твое доверие. Но я так хочу, чтобы ты меня поняла."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:406
-translate english_us chapter4_5_concert_end_36b9c422:
-
-    # narrator "Ее голос задрожал от слезливого надрыва."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:408
-translate english_us chapter4_5_concert_end_e6b3ae62:
-
-    # seraphina looking-away "Меня окружают миллионы людей. Контракты, овации, толпа... Но это пустой склеп."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:408
-translate english_us chapter4_5_concert_end_80ddf164:
-
-    # seraphina looking-away "Каждый хочет урвать от меня кусок. Шоу, улыбку, частичку 'святой Серафины'."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:408
-translate english_us chapter4_5_concert_end_8d875e41:
-
-    # seraphina looking-away "А ты... ты единственная, кто не пускает слюни при виде моего лица."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:408
-translate english_us chapter4_5_concert_end_e268255c:
-
-    # seraphina looking-away "Ты смотришь на меня как на живую. И ты единственная, кто не побоялся сказать мне правду в глаза."
-    seraphina looking-away ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:418
-translate english_us chapter4_5_concert_end_ea8e0cff:
-
-    # seraphina thankful "Ты раскритиковала мой звук! Прямо здесь, без страха!"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:418
-translate english_us chapter4_5_concert_end_c1374709:
-
-    # seraphina thankful "Это было как ледяной душ среди бесконечной патоки и лизоблюдства."
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:418
-translate english_us chapter4_5_concert_end_75f3051b:
-
-    # seraphina thankful "Мне так нужна именно ты, Неон. Только ты способна меня понять."
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:426
-translate english_us chapter4_5_concert_end_10771f82:
-
-    # narrator "Ее напор становился невыносимо удушающим. Незнакомая девушка с плакатов вываливала на меня свои экзистенциальные бездны так, словно я была ее последним шансом на спасение."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:431
-translate english_us chapter4_5_concert_end_0f41a029:
-
-    # neon "Спасибо за откровенность. Но мне пора идти."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:433
-translate english_us chapter4_5_concert_end_bd967db4:
-
-    # seraphina shocked "Уже?! Но мы ведь только-только начали говорить! Посиди со мной еще немного, умоляю! Не уходи~!"
-    seraphina shocked ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:435
-translate english_us chapter4_5_concert_end_bc556f45:
-
-    # neon "У меня дела. Спасибо за чай."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:437
-translate english_us chapter4_5_concert_end_496174dc:
-
-    # narrator "Я сделала шаг к двери."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:439
-translate english_us chapter4_5_concert_end_70fac527:
-
-    # seraphina "Дела? Устала? Тогда поехали ко мне домой~!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:439
-translate english_us chapter4_5_concert_end_b8dd8a5f:
-
-    # seraphina "Полежишь на диване в гримерке..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:439
-translate english_us chapter4_5_concert_end_4f9e793d:
-
-    # seraphina "А потом мы поедем в мой пентхаус на вершине башни! Там тихо, там никто нас не достанет..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:447
-translate english_us chapter4_5_concert_end_cf4706db:
-
-    # neon neutral "{=thoughts}Боже..."
-    neon neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:447
-translate english_us chapter4_5_concert_end_fcecb324:
-
-    # neon neutral "Я не любительница роскоши. Всего хорошего."
-    neon neutral ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:453
-translate english_us chapter4_5_concert_end_8f0268cd:
-
-    # seraphina thankful "Стой, не уходи!"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:453
-translate english_us chapter4_5_concert_end_54b51d53:
-
-    # seraphina thankful "Ладно, Неон... давай встретимся завтра? Без камер, без толпы, просто вдвоем где-нибудь в тихом месте?"
-    seraphina thankful ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:459
-translate english_us chapter4_5_concert_end_59c50b42:
-
-    # neon "Не выйдет. Завтра я занята со своим партнером. У нас общее расследование."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:461
-translate english_us chapter4_5_concert_end_7944d564:
-
-    # narrator "Слово 'партнер' подействовало как пощечина. Вся напускная нежность мгновенно слетела с ее лица, сменившись искаженной гримасой ядовитого собственничества."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:463
-translate english_us chapter4_5_concert_end_ffd029c0:
-
-    # seraphina looking-down "Партнер...? Ах вот как... дела у нее..."
-    seraphina looking-down ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:464
-translate english_us chapter4_5_concert_end_0925bb73:
-
-    # seraphina envious5 "Это мужик... да?!"
-    seraphina envious5 ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:465
-translate english_us chapter4_5_concert_end_ad232cc9:
-
-    # seraphina "Ты спуталась с каким-то кобелем?! Он тебе нравится, да?! Поэтому ты воротишь от меня нос?!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:466
-translate english_us chapter4_5_concert_end_8c81d93d:
-
-    # seraphina envious1 "Вечно они... грязные свиньи... лезут и все портят..."
-    seraphina envious1 ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:467
-translate english_us chapter4_5_concert_end_9c5c8688:
-
-    # seraphina envious6 "Ты хочешь закончить как Селестия?! Сгнить на обочине из-за очередного ублюдка?!"
-    seraphina envious6 ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:467
-translate english_us chapter4_5_concert_end_31de87f6:
-
-    # seraphina envious6 "У тебя же такой редкий, драгоценный дар!"
-    seraphina envious6 ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:472
-translate english_us chapter4_5_concert_end_34f8c8b5:
-
-    # seraphina envious5 "Ответь мне! Не смей молчать!"
-    seraphina envious5 ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:474
-translate english_us chapter4_5_concert_end_dbcb6a81:
-
-    # neon irritated "Замолчи."
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:474
-translate english_us chapter4_5_concert_end_1bcba159:
-
-    # neon irritated "Не смей полоскать ее имя своим языком."
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:474
-translate english_us chapter4_5_concert_end_966e66df:
-
-    # neon irritated "Я почти поверила тебе в саду. Думала, ты правда хочешь протянуть руку."
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:474
-translate english_us chapter4_5_concert_end_a65ed63b:
-
-    # neon irritated "А ты просто искала себе очередную куклу для капризов, чтобы поплакаться в жилетку и потешить самолюбие."
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:474
-translate english_us chapter4_5_concert_end_d196de8b:
-
-    # neon irritated "Если тебе тошно одной — так и скажи, а не строй из себя благодетельницу с фальшивыми секретами. Прощай."
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:486
-translate english_us chapter4_5_concert_end_66334305:
-
-    # narrator "Я развернулась и взялась за ручку замка. И тогда она сделала последний, отчаянный выпад. Ее интонации резко переменились, став бархатными, густыми и приказными."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:493
-translate english_us chapter4_5_concert_end_5d1f9979:
-
-    # narrator "В затылок вновь толкнулся чужой ментальный импульс — вязкий, как патока: 'Остановись... останься... послушай ее...'"
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:493
-translate english_us chapter4_5_concert_end_efc0c3c1:
-
-    # narrator "Но глухой внутренний холод моего Вакуума мгновенно погасил эту волну, не дав ей зацепиться за мысли."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:493
-translate english_us chapter4_5_concert_end_dd40d466:
-
-    # narrator "Я с силой нажала на ручку, распахнула дверь и шагнула наружу."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:501
-translate english_us chapter4_5_concert_end_7d907ddf:
-
-    # seraphina worried "Ах... Что за...?!"
-    seraphina worried ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:501
-translate english_us chapter4_5_concert_end_01ffd375:
-
-    # seraphina worried "Стой! Куда ты...?!"
-    seraphina worried ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:507
-translate english_us chapter4_5_concert_end_60bab8a4:
-
-    # narrator "Ее панический, растерянный визг остался за спиной."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
-translate english_us chapter4_5_concert_end_0740d87d:
-
-    # narrator "Я шла по застекленному висячему переходу обратно к выходу. К Аргону."
-    narrator ""
+    narrator "The delicate porcelain cup slipped from her spasming fingers and shattered across the floor."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
 translate english_us chapter4_5_concert_end_27310598:
 
     # narrator "За окнами догорал 'золотой час' — закатное солнце заливало Веритас янтарным, душным светом."
-    narrator ""
+    narrator "Outside the windows, the 'golden hour' was fading, the setting sun bathing Veritas in thick amber light."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
 translate english_us chapter4_5_concert_end_f8bdc19d:
 
     # narrator "В огромной стеклянной галерее не было ни души."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
-translate english_us chapter4_5_concert_end_9e49e918:
-
-    # narrator "И тут в висках резко пульсировало. В глазах потемнело, пол под ногами качнулся, словно палуба в шторм. Ноги налились чугунной тяжестью."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
-translate english_us chapter4_5_concert_end_a7aedff9:
-
-    # narrator "Я ухватилась за перила, судорожно глотая воздух. Внизу, в аллеях парка, неспешно гуляли пары."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:528
-translate english_us chapter4_5_concert_end_23ab8360:
-
-    # narrator "Зрение окончательно поплыло, распадаясь на мутные цветные пятна."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:537
-translate english_us chapter4_5_concert_end_4ccaf4fa:
-
-    # narrator "Руки скользнули по стеклу, и я осела на холодный кафельный пол."
-    narrator ""
+    narrator "There wasn't a single soul in the vast glass walkway."
 
 # game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:537
 translate english_us chapter4_5_concert_end_d36b4bbf:
 
     # narrator "Сознание проваливалось в темную воронку."
-    narrator ""
+    narrator "My consciousness dropped into a dark spiral."
 
-# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:537
-translate english_us chapter4_5_concert_end_63f1e14d:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # narrator "Последним звуком, донесшимся до затухающего слуха, был неспешный, размеренный перестук женских каблучков по плитке, приближавшийся из конца перехода."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:5
+translate english_us chapter4_5_concert_end_be1ef0f5:
+
+    # narrator "Серафина увлекла меня за собой, цепко обхватив мое запястье. Ее тонкие пальцы были пугающе холодными, точно мрамор, и большой палец прижимался прямо к бьющейся под кожей жилке, словно она жадно считала удары моего пульса."
+    narrator "Seraphina pulled me along, her slender fingers locked around my wrist. Her skin felt eerily cold, like marble, and her thumb pressed directly over the vein beneath my skin, as though she were eagerly counting every beat of my pulse."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:9
+translate english_us chapter4_5_concert_end_d913a2a6:
+
+    # narrator "Цоканье ее каблуков гулким эхом металось под высокими фермами потолка. Она шла торопливо, почти тащила меня, не разжимая ледяной хватки, словно опасаясь, что я вырвусь и растворюсь в переходах."
+    narrator "The clack of her heels bounced hollowly off the high ceiling trusses. She walked fast, practically dragging me without loosening her icy grip, as if afraid I might wrench free and disappear into the hallways."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:35
+translate english_us chapter4_5_concert_end_14aed039:
+
+    # narrator "Тяжелый засов щелкнул, наглухо отрезая нас от остального мира. Серафина прижалась спиной к дверному полотну и прерывисто, почти с дрожью удовольствия выдохнула."
+    narrator "The heavy bolt clicked home, sealing us off completely from the outside world. Seraphina pressed her back against the door and let out a shaky sigh, almost shivering with pleasure."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:50
+translate english_us chapter4_5_concert_end_0ab038c9:
+
+    # narrator "Глянцевая, выверенная до миллиметра маска национального кумира осыпалась, уступив место капризной, липкой усталости."
+    narrator "The glossy, millimeter-perfect mask of the nation's idol crumbled away, giving way to a petulant, clinging weariness."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:52
+translate english_us chapter4_5_concert_end_1a796ee2:
+
+    # narrator "В следующую секунду она стремительно шагнула вплотную ко мне, бесцеремонно перехватила мои запястья и заглянула снизу вверх с виноватой, почти интимной улыбкой. Ее мраморно-холодные пальцы не спешили разжиматься — они медленно скользнули по моим ладоням, задержавшись на коже на лишний, удушливый миг."
+    narrator "The next second, she stepped right into my space, unceremoniously caught both of my wrists, and looked up at me with a guilty, almost intimate smile. Her marble-cold fingers were in no hurry to let go; they slid slowly down my palms, staying on my skin for one suffocating moment too long."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:54
+translate english_us chapter4_5_concert_end_af4ec969:
+
+    # narrator "Она стояла слишком близко. Я чувствовала на губах и подбородке ее прохладное дыхание. Потянув мою руку к себе, Серафина прижала мои пальцы к собственной груди, прямо под ключицу — сквозь тонкий шелк платья тянуло странным, неживым холодом, от которого по спине пробежала острая дрожь."
+    narrator "She was standing way too close. I could feel her cool breath against my lips and chin. Pulling my hand toward her, Seraphina pressed my fingers against her collarbone, right over the thin silk of her dress. A strange, lifeless chill seeped through the fabric, making my shoulders tense."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:66
+translate english_us chapter4_5_concert_end_3448f1cd:
+
+    # seraphina "Эта фан-встреча... все это — часть моей работы."
+    seraphina "This fan meeting... all of it is just part of my job."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:78
+translate english_us chapter4_5_concert_end_4fc0ab53:
+
+    # narrator "Она наконец разжала пальцы, напоследок медленно проведя ледяными кончиками по внутренней стороне моего запястья, и плавной походкой направилась к угловому мини-бару, расправляя пышные белые оборки на подоле."
+    narrator "She finally let go, dragging her icy fingertips slowly across the inside of my wrist before gliding over to the corner minibar, smoothing the full white ruffles of her skirt."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:80
+translate english_us chapter4_5_concert_end_edfed371:
+
+    # narrator "Офис выглядел подчеркнуто стерильно. Панорамная стена с видом на неоновые шпили центра, глубокий кожаный диван, пара кресел и кофейный столик с электрическим чайником. Все безликое, дорогое, снятое на пару часов — идеальная звуконепроницаемая клетка."
+    narrator "The office looked aggressively sterile. A panoramic glass wall overlooking the neon spires downtown, a deep leather sofa, a pair of armchairs, and a coffee table with an electric kettle. Everything impersonal, expensive, rented for a couple of hours. A perfect soundproof cage."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:94
+translate english_us chapter4_5_concert_end_2e023c8a:
+
+    # narrator "Легкий, зудящий звон на границе слуха, словно кто-то нашептывал прямо под череп: 'Согласись... выпей чаю...'"
+    narrator "A faint, itching hum hovered at the edge of my hearing, as if someone were whispering right beneath my skull: 'Say yes... have some tea...'"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:98
+translate english_us chapter4_5_concert_end_7154ff28:
+
+    # neon "{=thoughts}Странное ощущение... Наверное, просто усталость после бессонной ночи.{/thoughts}"
+    neon "{=thoughts}Weird feeling... Probably just exhaustion after a sleepless night.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:106
+translate english_us chapter4_5_concert_end_087d0bb0:
+
+    # narrator "Я согласилась не из-за этого навязчивого шепота, а чтобы не тянуть время и поскорее перейти к делу."
+    narrator "I didn't agree because of that nagging whisper, only because I didn't want to waste time and wanted to get straight to the point."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:112
+translate english_us chapter4_5_concert_end_e40ae20c:
+
+    # narrator "Ее сетования на тяжелую долю звезды звучали эмоционально, но в них сквозила заученная театральность. Будто передо мной разыгрывали сценку 'девочка без друзей ищет понимания', чтобы вызвать жалость и расположить к себе."
+    narrator "Her complaints about the heavy burden of stardom sounded emotional, yet there was a rehearsed theatricality underneath. As though she were staging a little play titled 'lonely girl just wants to be understood' to pull sympathy and lower my guard."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:114
+translate english_us chapter4_5_concert_end_61a486b8:
+
+    # narrator "Она с мягкой, почти дразнящей улыбкой склонилась надо мной, ставя на столик блюдце — так низко, что кружево выреза скользнуло вперед, открывая бледную ложбинку под ключицей, прядь ее светлых волос коснулась моего плеча, а ледяные пальцы нарочито медленно скользнули по моей кисти и тыльной стороне ладони. Я сделала осторожный глоток — теплый, приятный, чуть сладковатый жасминовый чай."
+    narrator "With a soft, almost teasing smile, she leaned over me to set the saucer on the table, dipping low enough that the lace neckline slipped forward to reveal the pale hollow below her collarbone. A lock of her pale blonde hair brushed my shoulder as her freezing fingers trailed deliberately across the back of my hand. I took a cautious sip: warm, pleasant, lightly sweet jasmine tea."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:137
+translate english_us chapter4_5_concert_end_602c6724:
+
+    # seraphina looking-down "Обычной девочкой, просто радоваться обычным вещам. Но я не могу..."
+    seraphina looking-down "Just an ordinary girl enjoying ordinary things. But I can't..."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:145
+translate english_us chapter4_5_concert_end_dc151e83:
+
+    # narrator "Она посмотрела на меня с такой искренней усталостью и мольбой в глазах, что на мгновение мне стало не по себе."
+    narrator "She looked at me with such convincing exhaustion and pleading in her eyes that for a moment, I felt uneasy."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:147
+translate english_us chapter4_5_concert_end_a25b40f1:
+
+    # narrator "Но я сидела неподвижно, ожидая, когда она наконец перейдет к главному."
+    narrator "Still, I sat motionless, waiting for her to finally get to the point."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:165
+translate english_us chapter4_5_concert_end_5b891110:
+
+    # narrator "Она явно затягивала разговор. Каждое слово, каждая театральная пауза были рассчитаны на то, чтобы оттянуть момент, когда придется говорить о Селестии."
+    narrator "She was clearly stalling. Every word, every theatrical pause was timed to put off talking about Celestia."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:167
+translate english_us chapter4_5_concert_end_d7e60074:
+
+    # narrator "В ее жалобах чувствовалось что-то фальшивое — будто она не делилась болью, а давила на жалость, пытаясь заставить меня сочувствовать."
+    narrator "Something about her complaints rang hollow, as if she weren't actually sharing her pain, just fishing for pity to force me to sympathize."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:192
+translate english_us chapter4_5_concert_end_22510030:
+
+    # seraphina thankful "Ты ведь понимаешь, каково это — быть 'другой', правда? Не такой, как все."
+    seraphina thankful "You know what it's like to be 'different', don't you? Not like everybody else."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:196
+translate english_us chapter4_5_concert_end_fbd2a8b3:
+
+    # narrator "Она подалась вперед через низкий столик — гораздо ближе, чем позволяли приличия, упершись локтями в колени и понизив голос до тихого, обволакивающего шепота. Ее холодное дыхание снова коснулось моего лица, а расширенные зрачки медленно скользнули с моих глаз к губам и открытой полоске кожи на шее"
+    narrator "She leaned forward across the low table, far closer than polite distance allowed, resting her elbows on her knees and dropping her voice to a quiet, enveloping whisper. Her cool breath brushed my face again while her wide dark eyes drifted slowly from mine down to my lips and the bare skin of my neck."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:198
+translate english_us chapter4_5_concert_end_07c2d52d:
+
+    # narrator "Она снова попала в точку."
+    narrator "She hit a nerve again."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:209
+translate english_us chapter4_5_concert_end_df0880a8:
+
+    # narrator "Серафина на долю секунды замерла, уголок ее губ едва заметно дрогнул."
+    narrator "Seraphina froze for a fraction of a second, the corner of her mouth giving a barely noticeable twitch."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:212
+translate english_us chapter4_5_concert_end_eaffedc1:
+
+    # seraphina unhappy "Но на всякий случай я все-таки передам техникам..."
+    seraphina unhappy "Still, I'll let the sound techs know just in case..."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:215
+translate english_us chapter4_5_concert_end_a9379780:
+
+    # neon "А... И еще... твои фанатки. Они... странные..."
+    neon "Oh... And also... your fans. They're... strange..."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:229
+translate english_us chapter4_5_concert_end_ce02745d:
+
+    # narrator "В этот момент возле моего правого виска раздалось тонкое, назойливое жужжание."
+    narrator "Right then, a thin, persistent buzzing started up beside my right temple."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:233
+translate english_us chapter4_5_concert_end_a70c921b:
+
+    # narrator "Я поморщилась и дернула головой, пытаясь отмахнуться."
+    narrator "I winced and twitched my head, trying to wave it off."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:235
+translate english_us chapter4_5_concert_end_eaf992b3:
+
+    # narrator "Но звук не пропал. Он повис рядом с ухом — ровный, противный, вибрирующий писк."
+    narrator "The sound didn't go away. It stayed right beside my ear: a steady, grating, vibrating whine."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:254
+translate english_us chapter4_5_concert_end_15f3aafd:
+
+    # seraphina shocked "Все нормально?"
+    seraphina shocked "Is it okay?"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:257
+translate english_us chapter4_5_concert_end_d15345fd:
+
+    # neon "Да... зажила к утру. Без шрама, будто ее и не было."
+    neon "Yeah... healed up by morning. No scar, like it was never even there."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:259
+translate english_us chapter4_5_concert_end_2c3fc1d4:
+
+    # seraphina neutral "Ну вот видишь! Мой пластырь тебе все-таки помог! Ну? Скажи... Ну?"
+    seraphina neutral "See! My band-aid really did help! Well? Say it... Come on?"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:265
+translate english_us chapter4_5_concert_end_6f458876:
+
+    # seraphina @ wink "Ну то, что я молодец! Что еще?"
+    seraphina @ wink "That I did a great job! What else?"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:269
+translate english_us chapter4_5_concert_end_e358b74f:
+
+    # neon "{=thoughts}Она ведет себя как ребенок, требующий похвалы. Это странно... Это манипуляция. Она хочет не дружбы — она хочет одобрения. Внимания.{/thoughts}"
+    neon "{=thoughts}She's acting like a kid fishing for praise. It's weird... It's manipulation. She doesn't want a friend. She wants validation. Attention.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:275
+translate english_us chapter4_5_concert_end_37953141:
+
+    # narrator "Тонкий, сверлящий писк прямо возле самого уха. Я резко махнула рукой, рассекая воздух, но жужжание даже не сбилось с ритма."
+    narrator "A thin, drilling whine right next to my ear. I swatted sharply through the empty space beside my head, yet the buzzing didn't even falter."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:277
+translate english_us chapter4_5_concert_end_16f6f526:
+
+    # narrator "Снова этот посторонний, бессмысленный шум, который мешает сосредоточиться."
+    narrator "Once again, this intrusive, senseless noise wrecking my focus."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:279
+translate english_us chapter4_5_concert_end_58e080ec:
+
+    # narrator "Серафина продолжала что-то щебетать, но ее слова начали тонуть в этой монотонной вибрации."
+    narrator "Seraphina kept chattering on, but her words began to drown in that monotonous vibration."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:283
+translate english_us chapter4_5_concert_end_e54be295:
+
+    # narrator "Краем глаза я заметила крошечную темную точку. Мошка летела не хаотично — она резко спикировала от уха вниз, прямо к моей шее."
+    narrator "Out of the corner of my eye, I caught a tiny dark speck. The gnat wasn't drifting at random; it dove sharply down from my ear, straight toward my neck."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:289
+translate english_us chapter4_5_concert_end_9d4e17de:
+
+    # narrator "Серафина медленно поднесла фарфоровую чашку к приоткрытым губам."
+    narrator "Seraphina slowly raised her porcelain cup to her parted lips."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:293
+translate english_us chapter4_5_concert_end_453b4868:
+
+    # seraphina "А знаешь, Неон... Мне кажется, мы поладим."
+    seraphina "You know what, Neon... I really think we're going to get along."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:302
+translate english_us chapter4_5_concert_end_ed37f97c:
+
+    # narrator "Кожу на шее пронзил резкий, обжигающий укус — словно под мясо вогнали раскаленную иглу и впрыснули каплю жидкого огня. Инстинкт сработал быстрее мысли: спустя долю секунды я со всей силы хлопнула ладонью себя по шее, прихлопывая назойливую тварь на месте."
+    narrator "A sharp, searing bite pierced the skin of my neck, like a white-hot needle driven into my flesh to inject a drop of liquid fire. Instinct beat thought: a split second later, I slapped my palm hard against my neck, squashing the pest on the spot."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:307
+translate english_us chapter4_5_concert_end_2abe221d:
+
+    # narrator "Я отняла ладонь и посмотрела на нее. Пусто. Ни раздавленного тельца, ни темного пятнышка, ни следа влаги — будто насекомое просто испарилось в воздухе. Только на шее осталась крошечная горячая, саднящая точка от укуса, да мерзкий писк наконец оборвался."
+    narrator "I pulled my hand away and checked my palm. Nothing. No crushed body, no dark smear, not even a trace of moisture, as if the bug had simply vanished into thin air. All that remained was a tiny, hot, stinging bite on my neck, and the vile whining had finally stopped."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:308
+translate english_us chapter4_5_concert_end_34cad425:
+
+    # neon "{=thoughts}Странно... Успела укусить, и я точно ее прихлопнула... но ни следа.{/thoughts}"
+    neon "{=thoughts}Weird... It got a bite in, and I know for a fact I swatted it... yet there's nothing left.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:313
+translate english_us chapter4_5_concert_end_18c0602d:
+
+    # narrator "Серафина, секунду назад грациозно сидевшая нога на ногу, выгнулась дугой."
+    narrator "Seraphina, who had been sitting gracefully with her legs crossed a second ago, arched backward like a bow."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:315
+translate english_us chapter4_5_concert_end_cd3186af:
+
+    # narrator "Ее глаза закатились под веки, оставив лишь белки. Она захлебнулась чаем — темная струя брызнула из приоткрытого рта, стекая по подбородку и грязными пятнами расползаясь по белоснежному лифу платья."
+    narrator "Her eyes rolled up beneath her lids, showing only the whites. She choked on her tea; a dark stream sprayed from her parted mouth, trickling down her chin and spreading in dirty stains across the snow-white bodice of her dress."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:319
+translate english_us chapter4_5_concert_end_f16ef0d8:
+
+    # narrator "Айдол рухнула с кресла прямо в лужу и осколки, вцепившись ногтями в собственную голову и шею. Ее тело забилось на ковре в тяжелых, беззвучных конвульсиях, точно сквозь него пропустили ток."
+    narrator "The idol pitched out of her chair straight into the puddle and shards, clawing at her own head and throat. Her body thrashed on the carpet in heavy, silent convulsions, as if live current were surging through her."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:326
+translate english_us chapter4_5_concert_end_ff9a078c:
+
+    # narrator "Ее голос был чужим — низким, полным яда и ненависти."
+    narrator "Her voice sounded completely alien: low, dripping with venom and hatred."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:328
+translate english_us chapter4_5_concert_end_1586a6b2:
+
+    # narrator "Но наваждение длилось лишь долю секунды."
+    narrator "Yet the spell lasted only a fraction of a second."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:330
+translate english_us chapter4_5_concert_end_4ee99141:
+
+    # narrator "Она судорожно втянула воздух и тут же натянула на лицо привычную маску испуганной девочки."
+    narrator "She sucked in a ragged gasp and immediately snapped her usual frightened-girl mask back into place."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:342
+translate english_us chapter4_5_concert_end_f68eef1c:
+
+    # seraphina "Я чуть не оглохла от этого хлопка!"
+    seraphina "That slap practically deafened me!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:349
+translate english_us chapter4_5_concert_end_a8584939:
+
+    # neon "Я... прости... Тут какая-то мошка летала, прямо в шею укусила."
+    neon "I... sorry... Some gnat was buzzing around and bit me right on the neck."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:351
+translate english_us chapter4_5_concert_end_1866f1f6:
+
+    # narrator "Серафина торопливо поднялась, аккуратно отходя от пролитого чая и осколков. Ее голос все еще дрожал, но она попыталась заговорить мягким, поучительным тоном."
+    narrator "Seraphina scrambled to her feet, stepping carefully around the spilled tea and broken porcelain. Her voice was still shaking, yet she forced it back into a gentle, lecturing tone."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:364
+translate english_us chapter4_5_concert_end_388c9012:
+
+    # seraphina looking-down "Чтобы их таланты раскрылись... то есть для общего блага. Под наставничеством, под путеводной звездой."
+    seraphina looking-down "So their talents can bloom... I mean, for the common good. With guidance, under a guiding star."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:372
+translate english_us chapter4_5_concert_end_5446178a:
+
+    # narrator "Я машинально провела пальцами по шее. Крошечный след от укуса все еще неприятно горел, будто под кожей осталась тонкая заноза."
+    narrator "I absently brushed my fingers over my neck. The tiny bite mark still burned unpleasantly, as if a fine splinter had been left under the skin."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:374
+translate english_us chapter4_5_concert_end_cbb8e6fc:
+
+    # narrator "Поймав мой настороженный взгляд, Серафина, кажется, поняла, что зашла слишком далеко. Она глубоко вздохнула и снова улыбнулась — на этот раз устало."
+    narrator "Catching my guarded stare, Seraphina seemed to realize she'd gone too far. She took a deep breath and smiled again, this time wearily."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:378
+translate english_us chapter4_5_concert_end_553c2339:
+
+    # seraphina looking-away "Кхм... Ладно, прости. Я сегодня не в себе. Ты хотела знать о Селестии. Я помню."
+    seraphina looking-away "Ahem... Look, I'm sorry. I'm not myself today. You wanted to know about Celestia. I remember."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:387
+translate english_us chapter4_5_concert_end_7cd39589:
+
+    # narrator "Она пересказала официальную версию, которую я давно знала наизусть. Больше она ничего не скажет. Я встала с кресла."
+    narrator "She recited the official story I already knew by heart. She wasn't going to give me anything else. I stood up from the armchair."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:392
+translate english_us chapter4_5_concert_end_fb5a39eb:
+
+    # narrator "Она замолчала, нервно теребя кружевной край платья — жест почти детской незащищенности."
+    narrator "She fell silent, plucking nervously at the lace hem of her dress with an almost childlike vulnerability."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:395
+translate english_us chapter4_5_concert_end_8f843d01:
+
+    # seraphina "Это официальная версия. То, что написано в Википедии. Ты наверняка это уже читала."
+    seraphina "That's the official story. Straight off Wikipedia. You've probably read it already."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:400
+translate english_us chapter4_5_concert_end_2980086c:
+
+    # narrator "Она подняла на меня глаза. В них больше не было блеска софитов — только усталая, тусклая честность."
+    narrator "She lifted her eyes to mine. The stage-light sparkle was gone, leaving only a tired, dull honesty."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:411
+translate english_us chapter4_5_concert_end_793a4279:
+
+    # seraphina "Неон, прости меня, пожалуйста... Я знаю, это низко — использовать твою боль, чтобы затащить тебя сюда."
+    seraphina "Neon, please forgive me... I know it was low of me to use your pain just to get you in here."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:429
+translate english_us chapter4_5_concert_end_490e658d:
+
+    # seraphina thankful "Ты... ты даже раскритиковала мой концерт! Объективно! Прямо в лицо!"
+    seraphina thankful "You... you even critiqued my concert! Objectively! Right to my face!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:431
+translate english_us chapter4_5_concert_end_8ff16b8d:
+
+    # seraphina thankful "Это было... как глоток свежего воздуха."
+    seraphina thankful "It felt... like a breath of fresh air."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:439
+translate english_us chapter4_5_concert_end_3745d4bb:
+
+    # narrator "Укус на шее снова дернуло тупым, горячим жаром. Я невольно потерла кожу ладонью."
+    narrator "The bite on my neck throbbed again with a dull, hot flare. Without thinking, I rubbed the spot with my palm."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:441
+translate english_us chapter4_5_concert_end_07fb4c47:
+
+    # narrator "И в ту же секунду внутри поднялось странное, незнакомое чувство — горячее, горькое и липкое. Не просто неловкость от ее удушливого напора. Что-то гораздо более едкое."
+    narrator "In that exact same instant, an alien feeling surged inside me: hot, bitter, and clinging. Not just discomfort from her suffocating pushiness. Something far more corrosive."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:445
+translate english_us chapter4_5_concert_end_977fd8ef:
+
+    # neon "{=thoughts}'Одинока'... Миллионы обожают ее, ловят каждое слово, носят на руках. Чистая жизнь, софиты, идеальное лицо...{/thoughts}"
+    neon "{=thoughts}'Lonely'... Millions worship her, hang on her every word, carry her on a pedestal. A spotless life, spotlights, a flawless face...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:447
+translate english_us chapter4_5_concert_end_c9fcc9a9:
+
+    # neon "{=thoughts}А у меня отняли все — открытие, дом, друзей, Селестию. Я ночую в чужих садах и прячусь по подвалам, пока эта глянцевая кукла сидит напротив и жалуется, как ей тяжело на вершине...{/thoughts}"
+    neon "{=thoughts}Meanwhile, everything was ripped away from me: my discovery, my home, my friends, Celestia. I'm sleeping in public gardens and hiding out in basements while this glossy doll sits across from me whining about how tough life is at the top...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:449
+translate english_us chapter4_5_concert_end_ef60745f:
+
+    # neon "{=thoughts}Откуда эта злость?.. Мерзкое, жгучее чувство... Мне нужно уйти отсюда. Сейчас же.{/thoughts}"
+    neon "{=thoughts}Where is this rage coming from?.. It's sick, burning right through me... I need to get out of here. Right now.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:454
+translate english_us chapter4_5_concert_end_83f65883:
+
+    # neon "Спасибо. Это... это многое объясняет. Мне, наверное, пора."
+    neon "Thanks. That... explains a lot. I should probably get going."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:460
+translate english_us chapter4_5_concert_end_59ed4e0f:
+
+    # narrator "Она сделала шаг ко мне, почти вплотную — так, что наши бедра едва не соприкоснулись. Сладкий, дурманящий аромат орхидеи и кожи ударил в голову."
+    narrator "She stepped right up against me, close enough that our hips nearly brushed. The sweet, heady scent of orchid and skin rushed straight to my head."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:465
+translate english_us chapter4_5_concert_end_0cb76eb8:
+
+    # seraphina "В гримерке посидишь, там мягкий диван, никто не заглянет..."
+    seraphina "You can relax in my dressing room, there's a plush couch, nobody will bother us..."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:467
+translate english_us chapter4_5_concert_end_e27f3968:
+
+    # seraphina "А потом... мы поднимемся в мой пентхаус на вершине башни. Там тихо, темно, только огни города... и никого, кто мог бы нам помешать до самого утра~"
+    seraphina "And later... we can head up to my penthouse at the top of the tower. It's quiet up there, dark, just the city lights... and nobody to interrupt us until morning~"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:470
+translate english_us chapter4_5_concert_end_5b7e4b17:
+
+    # narrator "Горячий укол на шее снова пульсировал в такт сердцу. От слова 'пентхаус' во рту стало кисло и горько."
+    narrator "The hot sting on my neck pulsed again in time with my heartbeat. The word 'penthouse' left a sour, bitter taste in my mouth."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:473
+translate english_us chapter4_5_concert_end_29117f1d:
+
+    # neon neutral "{=thoughts}Конечно. Пентхаус на вершине башни. У нее есть все — и она еще смеет жаловаться...{/thoughts}"
+    neon neutral "{=thoughts}Of course. A penthouse at the top of the tower. She has everything, and she still has the nerve to complain...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:481
+translate english_us chapter4_5_concert_end_f1b8c605:
+
+    # seraphina thankful "Ладно, Неон. Мы... мы можем встретиться завтра, да?"
+    seraphina thankful "Okay, Neon. We... we can meet up tomorrow, right?"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:483
+translate english_us chapter4_5_concert_end_b62acb4e:
+
+    # seraphina thankful "Ну, не официально. Где-нибудь в тихом месте. Просто поговорить."
+    seraphina thankful "You know, off the record. Somewhere quiet. Just to talk."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:488
+translate english_us chapter4_5_concert_end_ca253618:
+
+    # narrator "Слово 'партнер' стерло улыбку с лица Серафины в одно мгновение. Она шагнула ближе, снова вторгаясь в мое пространство с тяжелым, сбивчивым дыханием; ее глаза потемнели от голодной, ядовитой тени — ревности, бешенства и удушливого взгляда. Ее взгляд снова зацепился за красную, пульсирующую точку у меня на шее."
+    narrator "The word 'partner' wiped the smile off Seraphina's face in an instant. She stepped in closer, crowding my space with ragged, uneven breathing; her eyes darkened with a hungry, poisonous shadow of jealousy and fury. Her gaze locked back onto the red, pulsing mark on my neck."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:492
+translate english_us chapter4_5_concert_end_179e6962:
+
+    # seraphina "Он тебе нравится? Да?! И поэтому ты меня не замечаешь?!"
+    seraphina "You like him, don't you?! Is that why you're ignoring me?!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:493
+translate english_us chapter4_5_concert_end_035f8424:
+
+    # seraphina envious1 "Вечно... они... все портят..."
+    seraphina envious1 "They always... ruin everything..."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:495
+translate english_us chapter4_5_concert_end_cd23e263:
+
+    # seraphina envious6 "Ты что, разве хочешь закончить как Селестия?!"
+    seraphina envious6 "What, do you want to end up like Celestia?!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:497
+translate english_us chapter4_5_concert_end_e2810e01:
+
+    # seraphina envious6 "У тебя ведь талант к... ну, в общем, талант!"
+    seraphina envious6 "You've got talent for... well, you've got real talent!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:501
+translate english_us chapter4_5_concert_end_7b434719:
+
+    # narrator "Горький, колючий жар изнутри наконец выплеснулся наружу — резче и злее, чем я сама от себя ожидала."
+    narrator "The bitter, stinging heat inside me finally boiled over, sharper and meaner than I expected from myself."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:510
+translate english_us chapter4_5_concert_end_bdb2056a:
+
+    # neon irritated "А ты просто хотела поиграть. Использовать меня как жилетку, чтобы поплакаться о своей 'тяжелой' жизни — пока у тебя есть все, о чем другие даже мечтать не смеют."
+    neon irritated "You just wanted to play games. Use me as a shoulder to cry on about your 'hard' life while you sit on everything other people don't even dare to dream of."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:512
+translate english_us chapter4_5_concert_end_859ffe47:
+
+    # neon irritated "Если тебе было одиноко, могла бы просто сказать сразу. А не строить из себя спасительницу и давать пустые надежды. Прощай."
+    neon irritated "If you were lonely, you could've just said so up front instead of playing the savior and dangling empty hope. Goodbye."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:515
+translate english_us chapter4_5_concert_end_6ede97da:
+
+    # narrator "Я развернулась и взялась за ручку двери. И тогда она сделала последний, отчаянный ход — шагнула почти вплотную к моей спине, и ее голос резко сломался, опустившись до низкого, вязкого, бархатного приказа."
+    narrator "I turned around and grabbed the door handle. That's when she made one last, desperate move: she stepped right up behind my back, and her voice broke sharply, dropping into a low, syrupy, smooth command."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:523
+translate english_us chapter4_5_concert_end_51151c1c:
+
+    # narrator "В затылок вновь толкнулся чужой ментальный импульс — липкий, тягучий, точно холодные пальцы, пролезшие прямо под черепную коробку: 'Остановись... останься... подчинись...'"
+    narrator "Another foreign mental push pressed against the back of my skull, sticky and sluggish, like cold fingers slipping straight under the bone: 'Stop... stay... obey...'"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:525
+translate english_us chapter4_5_concert_end_407cb6e4:
+
+    # narrator "Но глухой внутренний холод мгновенно обрубил эту хватку, не дав ей зацепиться за мысли."
+    narrator "A dull internal chill severed that grip immediately, refusing to let it catch hold of my thoughts."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:527
+translate english_us chapter4_5_concert_end_4229f33b:
+
+    # narrator "Я с силой нажала на ручку, распахнула дверь и вышла, не оглядываясь."
+    narrator "I shoved down the handle, threw the door open, and walked out without looking back."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:531
+translate english_us chapter4_5_concert_end_c0cc9c2a:
+
+    # seraphina worried "Ах? Что...?!"
+    seraphina worried "Huh? What...?!"
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:536
+translate english_us chapter4_5_concert_end_807beb36:
+
+    # narrator "За спиной остались только ее шок, растерянность и отчаянный, срывающийся голос."
+    narrator "Behind me remained only her shock, her bewilderment, and her frantic, cracking voice."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:545
+translate english_us chapter4_5_concert_end_c885a62e:
+
+    # narrator "Я снова шла по застекленному висячему переходу обратно к выходу. К Аргону."
+    narrator "I was back on the glass skybridge, heading for the exit. Heading back to Argon."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:551
+translate english_us chapter4_5_concert_end_9e34e1a5:
+
+    # narrator "И тут крошечный след на шее вспыхнул резким, обжигающим жаром, будто под кожей лопнула капля яда. Волна огня ударила по сонной артерии прямо в затылок, разливаясь по вискам. Меня накрыло внезапной дурнотой и головокружением. Пол под ногами качнулся, а ноги разом стали ватными."
+    narrator "Then the tiny mark on my neck flared with a sharp, scalding heat, as if a drop of venom had burst beneath the skin. A wave of fire shot up my carotid straight into the base of my skull and flooded my temples. Sudden nausea and vertigo hit me all at once. The floor tilted underfoot, and my legs went limp."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:553
+translate english_us chapter4_5_concert_end_f8fbca6c:
+
+    # narrator "Я вцепилась в перила, судорожно глотая душный воздух. Внизу, на скамейке в парке, обнявшись сидела счастливая парочка — и от одного их вида во рту встала чужая, едкая желчь."
+    narrator "I gripped the railing, gasping down stale, stuffy air. Below, on a park bench, a happy couple sat wrapped in each other's arms, and the mere sight of them filled my mouth with an alien, caustic bile."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:557
+translate english_us chapter4_5_concert_end_887ff90f:
+
+    # narrator "Тошнота подкатила к горлу, и зрение окончательно поплыло, распадаясь на мутные цветные пятна."
+    narrator "Nausea surged into my throat, and my vision blurred away completely into smeared patches of color."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:567
+translate english_us chapter4_5_concert_end_7223d62a:
+
+    # narrator "Пальцы соскользнули со стекла, и я осела на холодный кафельный пол."
+    narrator "My fingers slipped off the glass, and I slumped onto the cold tile floor."
+
+# game/game-scripts/chapters/chapter4.5/3-3-seraphina-meeting.rpy:571
+translate english_us chapter4_5_concert_end_fec1b323:
+
+    # narrator "Последним звуком, донесшимся до затухающего слуха, стал неспешный, размеренный стук каблуков по плитке, приближавшийся из дальнего конца перехода."
+    narrator "The last sound to reach my fading ears was the unhurried, measured click of heels against the tile, drawing closer from the far end of the skybridge."
 

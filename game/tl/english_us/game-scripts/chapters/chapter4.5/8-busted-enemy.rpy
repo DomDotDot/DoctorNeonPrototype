@@ -250,7 +250,7 @@ translate english_us chapter4_5_akari_arrest_0075a839:
 translate english_us chapter4_5_akari_arrest_afab671a:
 
     # neon "Эти 'пчелы' — это её глаза и уши. Акари выращивала их для неё."
-    neon "These 'bees'—they are her eyes and ears. Akari was breeding them for her."
+    neon "These 'bees' are her eyes and ears. Akari was breeding them for her."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:128
 translate english_us chapter4_5_akari_arrest_c690aac5:
@@ -286,7 +286,7 @@ translate english_us chapter4_5_akari_arrest_71283bde:
 translate english_us chapter4_5_akari_arrest_e425bb48:
 
     # meryl "Группа 'Бета'. Код Красный. Цель — пентхаус 'Celeste Plaza'. Объект: Серафина."
-    meryl "Team 'Beta'. Code Red. Target—'Celeste Plaza' penthouse. Subject: Seraphina."
+    meryl "Team 'Beta'. Code Red. Target: 'Celeste Plaza' penthouse. Subject: Seraphina."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:146
 translate english_us chapter4_5_akari_arrest_350f460f:
@@ -532,183 +532,137 @@ translate english_us chapter4_5_akari_arrest_bdc29758:
 
 # TODO: Translation updated at 2026-10-21 01:27
 
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:152
-translate english_us chapter4_5_akari_arrest_f4befed8:
-
-    # narrator "В этот момент кто-то робко потянул меня за край форменного жакета."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:156
-translate english_us chapter4_5_akari_arrest_b38a6b58:
-
-    # lily "Неон... пожалуйста, пойдем отсюда."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:156
-translate english_us chapter4_5_akari_arrest_38e0e346:
-
-    # lily "Мне душно в этих стенах... Здесь пахнет этой дрянью из банок. Я не могу здесь оставаться."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:162
-translate english_us chapter4_5_akari_arrest_431cfe87:
-
-    # neon "Сейчас, Лили. Мы уходим."
-    neon ""
-
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:166
 translate english_us chapter4_5_akari_arrest_8e2cbf17:
 
     # narrator "Она крепко прижалась ко мне, словно цепляясь за единственную опору. Ее пальцы судорожно комкали ткань моей рубашки. Я осторожно положила ладонь ей на плечо, чувствуя мелкую дрожь во всем ее теле."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:168
-translate english_us chapter4_5_akari_arrest_308007cc:
-
-    # lily "Я... я должна попросить прощения. За вчерашнее. На бульваре."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:168
-translate english_us chapter4_5_akari_arrest_52c7aa31:
-
-    # lily "Я поступила отвратительно... Я так злилась на отца, что была готова выместить злость на ком угодно."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:168
-translate english_us chapter4_5_akari_arrest_ba6b42a2:
-
-    # lily "Мне казалось, что здесь, среди огней и подруг, я построила новую жизнь... А потом Сара перестала выходить на связь. Клара стала чужой."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:168
-translate english_us chapter4_5_akari_arrest_b5be36ac:
-
-    # lily "А сегодня Акари-сенсей закрыла дверь и достала эту колбу..."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:178
-translate english_us chapter4_5_akari_arrest_21018b81:
-
-    # neon "Все позади, Лили. Акари арестована. Ты в безопасности."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:182
-translate english_us chapter4_5_akari_arrest_148161e0:
-
-    # lily "Ты ведь... пришла за мной вместе с ним? С отцом? Я видела его силуэт на ярмарке..."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:182
-translate english_us chapter4_5_akari_arrest_e120ba92:
-
-    # lily "Неон, я хочу увидеть его. Я хочу сказать ему, что была не права."
-    lily ""
+    narrator "She pressed tightly against me, clinging as if I were the only solid thing left. Her fingers twisted convulsively into the fabric of my shirt. I set a cautious hand on her shoulder, feeling a fine tremor running through her entire body."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:188
 translate english_us chapter4_5_akari_arrest_f0975aca:
 
     # narrator "Огромная тяжесть, давившая на плечи последние сутки, наконец отпустила."
-    narrator ""
+    narrator "The crushing weight that had pressed down on my shoulders for the past twenty-four hours finally lifted."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:188
 translate english_us chapter4_5_akari_arrest_f6bfdc31:
 
     # narrator "Дело закрыто. Ученицы отомщены, Лили жива и невредима."
-    narrator ""
+    narrator "Case closed. The students had their justice, and Lily was alive and unharmed."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:188
 translate english_us chapter4_5_akari_arrest_950e6a3f:
 
     # narrator "Я автоматически сунула руку в карман форменной юбки, доставая телефон, чтобы набрать номер и крикнуть Аргону, что его дочь спасена."
-    narrator ""
+    narrator "Out of habit, I reached into my uniform skirt pocket and pulled out the phone to dial Argon and shout that his daughter was safe."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:196
 translate english_us chapter4_5_akari_arrest_a60a0a15:
 
     # narrator "Палец замер над темным стеклом экрана."
-    narrator ""
+    narrator "My thumb froze over the dark glass of the screen."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:196
 translate english_us chapter4_5_akari_arrest_b385665c:
 
     # narrator "Какая глупость. Кому я собиралась звонить?"
-    narrator ""
+    narrator "How stupid. Who exactly was I about to call?"
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:196
 translate english_us chapter4_5_akari_arrest_ede00eef:
 
     # narrator "У Аргона не было мобильника. Ни смартфона, ни старой кнопочной трубки. В полуразрушенном ангаре Старого района не водилось связи, а сам он годами жил отшельником среди пустых холстов и запаха ацетона."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:204
-translate english_us chapter4_5_akari_arrest_d4b697ef:
-
-    # neon "У него нет телефона. Мы пойдем к нему прямо сейчас, пешком. Он сидит в мастерской и не находит себе места."
-    neon ""
+    narrator "Argon didn't own a cell phone. No smartphone, not even an old burner. There was no signal in that crumbling Old Quarter warehouse anyway, and he'd spent years living like a hermit among blank canvases and the fumes of acetone."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:206
 translate english_us chapter4_5_akari_arrest_518ffebf:
 
     # narrator "Лили испуганно отшатнулась, ее пальцы судорожно вцепились в мои запястья."
-    narrator ""
+    narrator "Lily recoiled in fright, her fingers clamping tightly around my wrists."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:39
+translate english_us chapter4_5_akari_arrest_a1ea4560:
+
+    # narrator "Лили же, увидев нас, вскрикнула. В ее глазах был неподдельный ужас. Визжа, срываясь на истерический крик."
+    narrator "Lily, on the other hand, let out a shriek the instant she saw us. Genuine terror filled her eyes as her voice broke into a hysterical scream."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:89
+translate english_us chapter4_5_akari_arrest_f287ef7c:
+
+    # neon "{=thoughts}Королева... как в улье. Значит, я была права насчет пчел.{/thoughts}"
+    neon "{=thoughts}A queen... like in a hive. So I was right about the bees.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:91
+translate english_us chapter4_5_akari_arrest_294f6342:
+
+    # neon "{=thoughts}Насекомое...{/thoughts}"
+    neon "{=thoughts}The insect...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:97
+translate english_us chapter4_5_akari_arrest_204dac3a:
+
+    # narrator "Назойливое жужжание. Резкий, обжигающий укус в шею. Мой хлопок ладонью по шее, прихлопнувший тварь на месте — и то, как Серафина в ту же секунду выронила чашку и рухнула на ковер, корчась от боли."
+    narrator "The persistent buzzing. The sharp, searing sting on my neck. My palm slapping against my skin, crushing the thing on the spot, and the exact same second Seraphina dropped her cup and collapsed onto the carpet, writhing in pain."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:101
+translate english_us chapter4_5_akari_arrest_89d54d11:
+
+    # narrator "И тот странный, едкий жар от укуса, после которого меня внезапно накрыла чужая, горькая зависть, а потом — резкое головокружение и провал на стеклянном переходе."
+    narrator "And that strange, caustic heat from the sting, right before someone else's bitter envy washed over me, followed by a sudden wave of vertigo and my blackout on the glass skywalk."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:103
+translate english_us chapter4_5_akari_arrest_81d7a3ae:
+
+    # narrator "Это не было совпадением. Мошка в офисе. Пчела в банке Акари. Пчелы, выползающие из тела Сары."
+    narrator "It wasn't a coincidence. The gnat in the office. The bee in Akari's jar. The bees crawling out of Sarah's body."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:133
+translate english_us chapter4_5_akari_arrest_2b3fd488:
+
+    # neon "В ее офисе меня укусила мошка, и я прихлопнула ее прямо на шее. В ту же секунду Серафина выронила чашку и скорчилась от боли."
+    neon "A gnat stung me in her office, and I swatted it right on my neck. That exact second, Seraphina dropped her cup and doubled over in pain."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:135
+translate english_us chapter4_5_akari_arrest_f55e6fe0:
+
+    # neon "Эти 'пчелы' — ее глаза и уши. Акари выращивала их для нее."
+    neon "These 'bees' are her eyes and ears. Akari was breeding them for her."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:142
+translate english_us chapter4_5_akari_arrest_211832d5:
+
+    # narrator "Мэрил замерла. Она посмотрела на закрытую дверь, за которой исчезла убийца ее дочери. В ее глазах боролись устав и ярость матери."
+    narrator "Meryl froze. She stared at the closed door behind which her daughter's killer had vanished. Protocol and a mother's fury warred in her eyes."
+
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:169
+translate english_us chapter4_5_akari_arrest_7ac20bf8:
+
+    # narrator "Ее глаза бегали. Она не хотела, чтобы я продолжала говорить про Серафину."
+    narrator "Her eyes darted back and forth. She didn't want me talking about Seraphina anymore."
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:208
-translate english_us chapter4_5_akari_arrest_2e0ef3e8:
+translate english_us chapter4_5_akari_arrest_2c3e7641:
 
-    # lily "Стой! Нет, не сейчас... Я не могу показаться ему в таком виде!"
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:208
-translate english_us chapter4_5_akari_arrest_fe5d8771:
-
-    # lily "Посмотри на меня — я вся в слезах, форма измята, меня колотит... После того, как я ударила его при всех на бульваре..."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:208
-translate english_us chapter4_5_akari_arrest_1f93cac1:
-
-    # lily "Я... я просто провалюсь сквозь землю, если он встретит меня такой."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:216
-translate english_us chapter4_5_akari_arrest_30bf823b:
-
-    # narrator "В ее глазах плескался неподдельный стыд и паника. Она выглядела как загнанный, измученный ребенок, который только что вырвался из рук чудовища."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:218
-translate english_us chapter4_5_akari_arrest_a7ac97bc:
-
-    # lily "Пожалуйста, Неон... Давай зайдем в какое-нибудь тихое кафе по дороге. Буквально на двадцать минут."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:218
-translate english_us chapter4_5_akari_arrest_10283b67:
-
-    # lily "Я умою лицо, выпью горячего чая, переведу дыхание..."
-    lily ""
-
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:218
-translate english_us chapter4_5_akari_arrest_f1e3b7f8:
-
-    # lily "Тут неподалеку есть уютная кофейня. Мы просто посидим немного, а потом пойдем к папе. Обещаю!"
-    lily ""
+    # neon "{=thoughts}Зависть... Она сказала 'зависть'. У нее, как и у Аргона...{/thoughts}"
+    neon "{=thoughts}Envy... She said 'envy'. Just like Argon...{/thoughts}"
 
 # game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:226
-translate english_us chapter4_5_akari_arrest_fbefb616:
+translate english_us chapter4_5_akari_arrest_f4b25c44:
 
-    # neon "{=thoughts}Она на грани нервного срыва. Если привести ее к Аргону в таком состоянии, они оба снова сломаются.{/thoughts}"
-    neon ""
+    # neon "Конечно. У него нет телефона, так что мы пойдем к нему прямо сейчас, пешком. Он сидит в мастерской и будет так рад тебя видеть."
+    neon "Of course. He doesn't have a phone, so we'll walk over there right now. He's sitting at his workshop, and he's going to be so glad to see you."
 
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:228
-translate english_us chapter4_5_akari_arrest_a7b8041a:
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:237
+translate english_us chapter4_5_akari_arrest_9ded5737:
 
-    # neon "Хорошо. Двадцать минут на чай. И потом сразу в мастерскую."
-    neon ""
+    # lily "Давай... давай сходим в кафе? Я знаю одно замечательное место!"
+    lily "Let's... let's go to a cafe? I know this amazing place!"
 
-# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:230
-translate english_us chapter4_5_akari_arrest_0592ae82:
+# game/game-scripts/chapters/chapter4.5/8-busted-enemy.rpy:250
+translate english_us chapter4_5_akari_arrest_cff9a21c:
 
-    # narrator "Она с облегчением выдохнула и крепко сжала мою ладонь. В ее взгляде блеснула слабая, благодарная улыбка."
-    narrator ""
+    # narrator "Она с облегчением выдохнула и крепко сжала мою ладонь. Впервые я увидела на ее лице ту самую улыбку с фотографии Аргона — чистую и счастливую."
+    narrator "She exhaled in relief and squeezed my hand tightly. For the first time, I saw that exact smile from Argon's photo on her face, pure and genuinely happy."
 

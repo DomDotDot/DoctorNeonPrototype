@@ -36,7 +36,6 @@ translate english_us chapter4_5_concert_mid_41aaeb76:
     # narrator "Внутри комплекса было тихо. Звуки моих шагов гулко отдавались в пустом пространстве."
     narrator "Inside the complex, it was quiet. The sound of my footsteps echoed hollowly in the empty space."
 
-
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:21
 translate english_us chapter4_5_concert_mid_9a9ab0b1:
 
@@ -131,7 +130,7 @@ translate english_us chapter4_5_concert_mid_f0e925f6:
 translate english_us chapter4_5_concert_mid_f0d182dd:
 
     # narrator "Я подошла к стеклянным перилам второго яруса и посмотрела вниз. Там, в центре первого этажа, собралась небольшая толпа — девушек двадцать, не больше."
-    narrator "I walked to the glass railing of the second tier and looked down. There, in the center of the first floor, a small crowd had gathered—about twenty girls, no more."
+    narrator "I walked to the glass railing of the second tier and looked down. There, in the center of the first floor, a small crowd had gathered, about twenty girls at most."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:57
 translate english_us chapter4_5_concert_mid_22c787d8:
@@ -287,7 +286,7 @@ translate english_us chapter4_5_concert_mid_c5d3aeb5:
 translate english_us chapter4_5_concert_mid_6e54d7c9:
 
     # "Фанатка 4" "Серафина, можно вопрос посерьезнее? Каково это — быть голосом нашего поколения? Чувствуешь ли ты ответственность?"
-    "Fangirl D" "Seraphina, can I ask a serious question? What's it like—being the voice of our generation? Do you feel the responsibility?"
+    "Fangirl D" "Seraphina, can I ask a serious question? What's it like, being the voice of our generation? Do you feel the responsibility?"
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:131
 translate english_us chapter4_5_concert_mid_6dc29dd9:
@@ -311,7 +310,7 @@ translate english_us chapter4_5_concert_mid_7d371134:
 translate english_us chapter4_5_concert_mid_6b6094f1:
 
     # seraphina "И я хочу, чтобы мои песни помогали вам проходить через всё это. Когда вам одиноко, просто включите мою песню, и знайте — я пою для вас. Я ваша путеводная звезда."
-    seraphina "And I want my songs to help you get through all that. When you're lonely, just play my song and know—I'm singing for you. I am your guiding star."
+    seraphina "And I want my songs to help you get through all that. When you're lonely, just play my song and know that I'm singing for you. I am your guiding star."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:144
 translate english_us chapter4_5_concert_mid_a66427f1:
@@ -449,7 +448,7 @@ translate english_us chapter4_5_concert_mid_fd1ba8d4:
 translate english_us chapter4_5_concert_mid_638fe046:
 
     # seraphina looking-away "Что нужно чем-то жертвовать, ради благих намерений."
-    seraphina looking-away "Что нужно чем-то жертвовать, ради благих намерений."
+    seraphina looking-away "That you have to sacrifice something for the greater good."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:187
 translate english_us chapter4_5_concert_mid_203ab3fb:
@@ -563,13 +562,13 @@ translate english_us chapter4_5_concert_mid_b40ad111:
 translate english_us chapter4_5_concert_mid_5a5caf47:
 
     # narrator "Они переглянулись. На их лицах было написано сочувствие, смешанное с непониманием — так смотрят на странного, больного зверька."
-    narrator "They glanced at each other. Their faces showed pity mixed with confusion—the way you look at a strange, sick animal."
+    narrator "They glanced at each other. Their faces showed pity mixed with confusion, the way you look at a strange, sick animal."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:237
 translate english_us chapter4_5_concert_mid_9aa20c0c:
 
     # "Фанатка 1" "Странная вы... Ну, ладно, пока!"
-    "Фанатка 1" "You're weird... Well, okay, bye!"
+    "Fangirl A" "You're weird... Well, okay, bye!"
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:239
 translate english_us chapter4_5_concert_mid_1e4532f2:
@@ -635,7 +634,7 @@ translate english_us chapter4_5_concert_mid_ddba6890:
 translate english_us chapter4_5_concert_mid_2e2af97e:
 
     # seraphina wink "Ой! Фан сервис!"
-    seraphina wink "Ой! Фан сервис!"
+    seraphina wink "Oops! Fan service!"
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:273
 translate english_us chapter4_5_concert_mid_15f86be7:
@@ -647,7 +646,7 @@ translate english_us chapter4_5_concert_mid_15f86be7:
 translate english_us chapter4_5_concert_mid_7f302ef3:
 
     # narrator "Она выпрямилась и рассмеялась. Легко и беззаботно. Смущение исчезло так же быстро, как и появилось — это была лишь часть шоу."
-    narrator "She straightened up and laughed. Lightly and carelessly. The embarrassment vanished as quickly as it had appeared—it was just part of the show."
+    narrator "She straightened up and laughed. Lightly and carelessly. The embarrassment vanished as quickly as it had appeared. It was just part of the show."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:287
 translate english_us chapter4_5_concert_mid_db98702d:
@@ -713,7 +712,7 @@ translate english_us chapter4_5_concert_mid_7e1fdcef:
 translate english_us chapter4_5_concert_mid_fc81eec5:
 
     # narrator "Ее улыбка медленно угасла, сменившись выражением хищного, почти собственнического удовольствия."
-    narrator "Her smile slowly faded, replaced by an expression of predatory, almost possessive pleasure."
+    narrator "Her smile slowly faded, replaced by an expression of sharp, almost possessive pleasure."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:316
 translate english_us chapter4_5_concert_mid_e203bc91:
@@ -795,111 +794,221 @@ translate english_us chapter4_5_concert_mid_70809ed4:
 
 # TODO: Translation updated at 2026-10-21 01:27
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:45
-translate english_us chapter4_5_concert_mid_86dadeaa:
-
-    # narrator "Охранник отступил в сторону, разблокируя створку."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:45
-translate english_us chapter4_5_concert_mid_6e08a5f0:
-
-    # narrator "Он назвал мое имя. Откуда ему было знать, как меня зовут? Серафина предупредила службу безопасности заранее. Меня ждали."
-    narrator ""
-
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:55
 translate english_us chapter4_5_concert_mid_24da42e1:
 
     # narrator "За дверью открылся многоярусный стеклянный атриум выставочного комплекса."
-    narrator ""
+    narrator "Beyond the door opened the multi-tiered glass atrium of the exhibition complex."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:55
 translate english_us chapter4_5_concert_mid_feb372e7:
 
     # narrator "Снизу, из центрального зала первого этажа, доносился звонкий девичий смех. Я подошла к хромированным перилам галереи и заглянула вниз."
-    narrator ""
+    narrator "From the main floor below came bright, ringing girlish laughter. I walked up to the chrome railing of the gallery and looked over."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:55
 translate english_us chapter4_5_concert_mid_e5df5b18:
 
     # narrator "На невысоком круглом подиуме стояли кресла. Вокруг них сгрудились полтора десятка девушек с подарочными пакетами и блокнотами."
-    narrator ""
+    narrator "Armchairs sat on a low circular stage. About fifteen girls had clustered around it, clutching gift bags and notebooks."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:55
 translate english_us chapter4_5_concert_mid_b928b204:
 
     # narrator "В центре сидела Серафина."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:67
-translate english_us chapter4_5_concert_mid_2a31248b:
-
-    # narrator "Я спустилась по неподвижным ступеням эскалатора и остановилась в нескольких метрах позади толпы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:67
-translate english_us chapter4_5_concert_mid_a392a3a4:
-
-    # narrator "Серафина заметила меня почти сразу. Сквозь кольцо поклонниц наши взгляды пересеклись. На ее безупречном лице не дрогнул ни один мускул: никакой открытой реакции, только тяжелое, пристальное внимание, скользнувшее по мне сверху вниз."
-    narrator ""
+    narrator "In the center sat Seraphina."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:287
 translate english_us chapter4_5_concert_mid_13926970:
 
     # narrator "Она остановилась в полушаге от меня."
-    narrator ""
+    narrator "She stopped half a step away from me."
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:287
-translate english_us chapter4_5_concert_mid_b3f6c906:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # narrator "Слишком гладкая кожа, безупречно уложенные светлые пряди. В ее рубиновых зрачках не осталось ни следа экранной веселости — лишь расчетливый, холодный фокус."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:9
+translate english_us chapter4_5_concert_mid_c8f20c74:
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:287
-translate english_us chapter4_5_concert_mid_840ec603:
+    # narrator "Это место, 'Экспо', и впрямь напоминало терминал футуристического аэропорта."
+    narrator "This place, the 'Expo', really did look like a futuristic airport terminal."
 
-    # narrator "Воздух вокруг нее был пропитан тяжелым, густым запахом орхидей. Тот же аромат, что душил меня ночью на скамье в Ботаническом саду."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:46
+translate english_us chapter4_5_concert_mid_14fccbbb:
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:296
-translate english_us chapter4_5_concert_mid_b829c89c:
+    # narrator "Охранник отступил в сторону, разблокируя створку. Я прошла мимо, и холодок пробежал по спине."
+    narrator "The guard stepped aside and unlocked the door. As I walked past him, a cold prickle ran across my shoulders."
 
-    # narrator "Серафина протянула руки и накрыла мои ладони своими. Пальцы у нее были ледяными, негнущимися."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:48
+translate english_us chapter4_5_concert_mid_f92c9b33:
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:296
-translate english_us chapter4_5_concert_mid_39c4d976:
+    # narrator "'Неон'. Он назвал мое имя. Откуда ему было знать, как меня зовут? Серафина предупредила службу безопасности заранее. Меня ждали — будто посылку, которую нужно доставить по адресу."
+    narrator "'Neon'. He used my name. How did he even know it? Seraphina must have alerted security in advance. They'd been expecting me, like a package scheduled for delivery."
 
-    # narrator "Взгляд айдола скользнул к белой лилии, которую я сжимала в кулаке."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:68
+translate english_us chapter4_5_concert_mid_98e3c152:
+
+    # narrator "Я спустилась по неподвижным ступеням эскалатора и остановилась в нескольких метрах позади толпы. Втискиваться в этот восторженный гул не хотелось — я никогда не любила шум."
+    narrator "I walked down the motionless escalator steps and stopped a few meters behind the crowd. I had no desire to squeeze into that ecstatic buzz. I'd never liked noise."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:70
+translate english_us chapter4_5_concert_mid_9360817d:
+
+    # narrator "Серафина заметила меня почти сразу. Сквозь кольцо поклонниц наши взгляды пересеклись."
+    narrator "Seraphina spotted me almost right away. Through the ring of fans, our eyes met."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:74
+translate english_us chapter4_5_concert_mid_8d7c9c9b:
+
+    # narrator "Но на ее безупречном лице не дрогнул ни один мускул: ни тени узнавания, ни улыбки. Она смотрела прямо на меня, но ее взгляд был пустым и пристальным, как у куклы — будто сквозь меня, на что-то за моей спиной."
+    narrator "Not a muscle twitched on her flawless face: no flicker of recognition, no smile. She stared straight at me with a blank, unblinking doll's gaze, as if looking right through me at something behind my back."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:97
+translate english_us chapter4_5_concert_mid_6c1ba521:
+
+    # narrator "Серафина подмигнула, прикладывая палец к губам."
+    narrator "Seraphina winked, pressing a finger to her lips."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:121
+translate english_us chapter4_5_concert_mid_96d15f4d:
+
+    # narrator "Улыбка Серафины стала мягче, взгляд — задумчивее."
+    narrator "Seraphina's smile softened, and her gaze turned thoughtful."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:139
+translate english_us chapter4_5_concert_mid_f1a78e57:
+
+    # narrator "Она снова задумалась, прикладывая палец к губам. На мгновение ее взгляд стал расфокусированным, будто она смотрела в прошлое."
+    narrator "She paused to think again, tapping a finger against her lips. For a moment her eyes went unfocused, as though she were staring back into the past."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:150
+translate english_us chapter4_5_concert_mid_b465a385:
+
+    # seraphina looking-away "Многие боятся его. Говорят, он приносит несчастье и разлуку. Но для меня он... особенный, родной."
+    seraphina looking-away "A lot of people are afraid of it. They say it brings misfortune and parting. But to me, it feels... special. Close to home."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:174
+translate english_us chapter4_5_concert_mid_2ceca640:
+
+    # seraphina looking-away "Что нужно чем-то жертвовать ради благих намерений."
+    seraphina looking-away "That you have to make sacrifices for the greater good."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:182
+translate english_us chapter4_5_concert_mid_2a2d1edd:
+
+    # neon "{=thoughts}Странный выбор для 'айдола надежды'. Цветок смерти.{/thoughts}"
+    neon "{=thoughts}Weird choice for an 'idol of hope'. The flower of death.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:184
+translate english_us chapter4_5_concert_mid_94c71ed4:
+
+    # neon "{=thoughts}И этот выбор слов... 'Оставлять тех, кто был в прошлом...', 'Старая звезда должна погаснуть...'{/thoughts}"
+    neon "{=thoughts}And that wording... 'Leave the people from the past behind...', 'The old star has to go out...'{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:186
+translate english_us chapter4_5_concert_mid_8a5e2837:
+
+    # neon "{=thoughts}Звучит как оправдание для убийства.{/thoughts}"
+    neon "{=thoughts}Sounds like an excuse for murder.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:196
+translate english_us chapter4_5_concert_mid_592ac018:
+
+    # narrator "Серафина достала телефон в блестящем чехле, вытянув руку."
+    narrator "Seraphina pulled out a phone in a glittery case and held it out at arm's length."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:204
+translate english_us chapter4_5_concert_mid_e192b110:
+
+    # narrator "Мне стало не по себе. Обещание, данное Аргону, тяжелым грузом легло на плечи. Но я должна. Я должна узнать о Селестии, чтобы наконец помочь ему."
+    narrator "My stomach knotted. The promise I'd made to Argon weighed heavily on my shoulders. Still, I had to do this. I had to learn what happened to Celestia so I could finally help him."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:239
+translate english_us chapter4_5_concert_mid_05f3533a:
+
+    # narrator "А затем, решив, что спектакль окончен, она спрыгнула с невысокого подиума вниз."
+    narrator "Then, deciding the performance was over, she hopped down off the low stage."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:248
+translate english_us chapter4_5_concert_mid_26186035:
+
+    # narrator "От резкого, дразнящего прыжка воздух мягкой волной подхватил легкую ткань ее платья. Пышная юбка колоколом взметнулась вверх прямо перед моими глазами — задираясь высоко над гладкими белыми бедрами, обнажая тонкий край кружевных чулок и на мгновение приоткрывая самую кромку узкого белого кружевного белья..."
+    narrator "Her sharp, teasing jump sent a soft rush of air under the light fabric of her dress. The full skirt billowed straight up in front of my eyes, flaring high over her smooth pale thighs, exposing the delicate lace tops of her stockings and flashing the very edge of narrow white lace lingerie..."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:250
+translate english_us chapter4_5_concert_mid_e0c6a822:
+
+    # narrator "На долю секунды — ровно на грани откровенного позора..."
+    narrator "For a fraction of a second, teetering right on the edge of sheer indecency..."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:256
+translate english_us chapter4_5_concert_mid_23e23b7c:
+
+    # narrator "Она тут же, с картинным, наигранным испугом, вцепилась обеими руками в легкий подол, с силой прижимая непослушную ткань обратно к бедрам и чуть приседая на каблуках. Щеки ее вспыхнули легким, кокетливым румянцем, а ткань плотно обтянула изгиб талии и бедер."
+    narrator "With theatrical, practiced shock, she immediately clutched the fluttering hem with both hands, pressing the unruly fabric tight against her thighs as she dipped slightly on her heels. A faint, coy blush colored her cheeks while the cloth clung snugly to the line of her waist and hips."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:258
+translate english_us chapter4_5_concert_mid_9f39781e:
+
+    # narrator "Весь этот миг длился не больше секунды, но в пустом гулком атриуме он растянулся на мучительно долгую вечность. Я невольно замерла, не успев даже отвести взгляд."
+    narrator "The whole moment lasted barely a second, yet in the empty, echoing atrium it stretched into an agonizing eternity. I froze on the spot before I could even look away."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:260
+translate english_us chapter4_5_concert_mid_3cdb1a93:
+
+    # narrator "Серафина поймала мои растерянные глаза — ее взгляд лениво, с откровенной насмешкой скользнул по моему лицу. Губы айдола изогнулись в ослепительной, дразнящей улыбке, она озорно склонила голову набок и лукаво подмигнула мне."
+    narrator "Seraphina caught my flustered stare, her eyes sliding lazily across my face with open amusement. The idol's lips curved into a dazzling, teasing smile as she tilted her head playfully and gave me a sly wink."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:264
+translate english_us chapter4_5_concert_mid_0f845c62:
+
+    # seraphina wink "Ой! Фансервис!"
+    seraphina wink "Oops! Fan service!"
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:295
+translate english_us chapter4_5_concert_mid_a128cb91:
+
+    # narrator "Вблизи она казалась еще более нереальной: фарфоровая кожа, безупречно уложенные светлые пряди. В ее рубиновых глазах не осталось ни следа экранной игривости — лишь холодный, расчетливый интерес."
+    narrator "Up close she looked even more unreal: porcelain skin, flawlessly styled pale blonde locks. Not a trace of her on-screen playfulness remained in her ruby eyes, only cold, calculating curiosity."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:297
+translate english_us chapter4_5_concert_mid_34e4f973:
+
+    # narrator "Меня окутал густой, сладкий аромат орхидей и лилий. Ее духи."
+    narrator "A rich, sweet scent of orchids and lilies washed over me. Her perfume."
 
 # game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:304
-translate english_us chapter4_5_concert_mid_d2ab06f0:
+translate english_us chapter4_5_concert_mid_ebd72143:
 
-    # narrator "Сухой хруст надломленного стебля."
-    narrator ""
+    # narrator "Ее игривая улыбка медленно сменилась выражением хищного, почти собственнического удовольствия."
+    narrator "Her playful smile slowly gave way to an expression of sharp, almost possessive satisfaction."
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:304
-translate english_us chapter4_5_concert_mid_51483deb:
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:306
+translate english_us chapter4_5_concert_mid_56da2d59:
 
-    # narrator "Ее пальцы сжались жестко, методично ломая цветок прямо в моей руке. Смятые белые лепестки сорвались вниз и рассыпались по полированному мрамору."
-    narrator ""
+    # narrator "Серафина протянула руки и накрыла мои ладони своими. Пальцы у нее были холодными как лед, а улыбка — обманчиво теплой."
+    narrator "Seraphina reached out and closed her hands over mine. Her fingers were ice-cold, while her smile stayed deceptively warm."
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:304
-translate english_us chapter4_5_concert_mid_52b2c0c0:
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:308
+translate english_us chapter4_5_concert_mid_f8f538b1:
 
-    # narrator "Она не отводила от меня глаз ни на секунду."
-    narrator ""
+    # narrator "Взгляд айдола скользнул к белой лилии, которую я сжимала в кулаке. И ее хватка стала сильнее."
+    narrator "The idol's eyes dropped to the white lily clutched in my hand. Her grip tightened."
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:312
-translate english_us chapter4_5_concert_mid_e94826d3:
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:314
+translate english_us chapter4_5_concert_mid_0ce9aa8e:
 
-    # seraphina "Пойдем."
-    seraphina ""
+    # narrator "Тихий, влажный хруст надломленного стебля."
+    narrator "The quiet, wet snap of a breaking stem."
 
-# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:312
-translate english_us chapter4_5_concert_mid_c24c872b:
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:316
+translate english_us chapter4_5_concert_mid_3162690d:
 
-    # seraphina "Я сняла здесь отдельный кабинет. Нам нужно поговорить без лишних глаз."
-    seraphina ""
+    # narrator "Ее пальцы сжались жестко, методично ломая цветок прямо в моей руке. Смятые белые лепестки сорвались вниз и, кружась, упали на мои ботинки, как снежинки."
+    narrator "Her fingers clamped down hard, methodically crushing the flower right inside my hand. Bruised white petals broke loose and drifted down onto my boots like snowflakes."
+
+# game/game-scripts/chapters/chapter4.5/3-2-fan-meeting.rpy:318
+translate english_us chapter4_5_concert_mid_09fbe65d:
+
+    # narrator "Она сделала это, не отводя от меня глаз ни на секунду. Ее голос прозвучал тихо, почти интимно, с ноткой торжества."
+    narrator "She did it without looking away from my eyes for a single second. Her voice came out quiet, almost intimate, carrying a note of triumph."
 

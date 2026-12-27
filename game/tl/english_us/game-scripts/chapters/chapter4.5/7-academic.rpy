@@ -22,7 +22,7 @@ translate english_us chapter4_5_morning_after_c6f60301:
 translate english_us chapter4_5_morning_after_083781f2:
 
     # narrator "Я встала. В голове — звенящая ясность. Никаких снов, никаких призраков. Только холодная, острая цель."
-    narrator "I got up. In my head—ringing clarity. No dreams, no ghosts. Only a cold, sharp purpose."
+    narrator "I got up. Inside my head was a ringing clarity. No dreams, no ghosts. Only a cold, sharp purpose."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:13
 translate english_us chapter4_5_morning_after_16a945ef:
@@ -490,7 +490,7 @@ translate english_us chapter4_5_morning_after_01079452:
 translate english_us chapter4_5_classroom_intro_9a38acb4:
 
     # narrator "Меня встретил мужчина средних лет в безупречном костюме — директор."
-    narrator "I was met by a middle-aged man in an impeccable suit—the principal."
+    narrator "I was met by a middle-aged man in an impeccable suit, the principal."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:223
 translate english_us chapter4_5_classroom_intro_56e02cf6:
@@ -634,7 +634,7 @@ translate english_us chapter4_5_classroom_intro_30758a22:
 translate english_us chapter4_5_classroom_intro_299c3a15:
 
     # narrator "Улыбка Лили не дрогнула, но я увидела, как в ее зеленых глазах на долю секунды промелькнул холодный блеск."
-    narrator "Lily's smile didn't waver, but I saw a cold glint flash in her green eyes for a split second."
+    narrator "Lily's smile didn't waver, but a cold gleam flashed in her green eyes for a split second."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:294
 translate english_us chapter4_5_classroom_intro_37220eba:
@@ -910,7 +910,7 @@ translate english_us chapter4_5_classroom_intro_1c10eb0a:
 translate english_us chapter4_5_classroom_intro_89a90426:
 
     # narrator "Огромный, почти во всю стену, стенд, посвященный пчелам: их иерархия, строение, жизненный цикл. И в углу — массивный стальной сейф с цифровым замком. Не просто шкафчик, а настоящий сейф."
-    narrator "A huge display, covering almost the entire wall, dedicated to bees: their hierarchy, anatomy, life cycle. And in the corner—a massive steel safe with a digital lock. Not just a locker, but a real safe."
+    narrator "A huge display, covering almost the entire wall, dedicated to bees: their hierarchy, anatomy, life cycle. And in the corner stood a massive steel safe with a digital lock. Not just a locker, but a real safe."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:428
 translate english_us chapter4_5_classroom_intro_e64f09b3:
@@ -1120,7 +1120,7 @@ translate english_us chapter4_5_classroom_intro_30aa69ae:
 translate english_us chapter4_5_classroom_intro_8f0cf510:
 
     # narrator "Я чувствовала на своей спине два взгляда. Один — любопытный и хищный. Другой — холодный и анализирующий."
-    narrator "I felt two gazes on my back. One—curious and predatory. The other—cold and analytical."
+    narrator "I felt two gazes on my back. One was curious and hungry. The other was cold and analytical."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:530
 translate english_us chapter4_5_classroom_intro_48d0a617:
@@ -1360,12 +1360,6 @@ translate english_us chapter4_5_classroom_intro_b5cd83b4:
 
 # TODO: Translation updated at 2026-04-19 17:06
 
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:96
-translate english_us chapter4_5_morning_after_e8eef852:
-
-    # narrator "В трубке что-то замешкалось. Я слышала только ее прерывистое, сдерживаемое дыхание."
-    narrator ""
-
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:207
 translate english_us chapter4_5_morning_after_c31879e3:
 
@@ -1386,551 +1380,487 @@ translate english_us chapter4_5_morning_after_52d44d03:
 translate english_us chapter4_5_morning_after_b5524b3a:
 
     # narrator "Резкий звук будильника на телефоне выдернул меня из тяжелого сна без сновидений. Шесть тридцать утра."
-    narrator ""
+    narrator "The sharp blare of the phone alarm yanked me out of a heavy, dreamless sleep. Six-thirty in the morning."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:5
 translate english_us chapter4_5_morning_after_f2d3ced9:
 
     # narrator "Я поднялась на матрасе. В сыром полумраке студии силуэт Аргона оставался прежним."
-    narrator ""
+    narrator "I pushed myself up on the mattress. In the damp gloom of the studio, Argon's silhouette hadn't budged."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:5
 translate english_us chapter4_5_morning_after_b07187f0:
 
     # narrator "Он сидел у стены в той же позе, что и ночью. Неподвижный, ссутулившийся, уставившийся в дощатый пол между пустых бутылок."
-    narrator ""
+    narrator "He was sitting against the wall in the exact same position as last night. Motionless, hunched over, staring at the floorboards between empty bottles."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:13
 translate english_us chapter4_5_morning_after_dd158fd4:
 
     # narrator "Я встала и подошла к светло-голубой сумке Академии."
-    narrator ""
+    narrator "I stood up and walked over to the light blue Academy bag."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:13
 translate english_us chapter4_5_morning_after_3a38a0a6:
 
     # narrator "Внутри лежал чистый сменный комплект Сары: накрахмаленная белая рубашка, темный форменный жакет и плиссированная юбка. Одежда села почти идеально — мы были одного роста."
-    narrator ""
+    narrator "Inside was Sarah's clean spare uniform: a starched white button-down, a dark blazer, and a pleated skirt. It fit almost perfectly, since we were the same height."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:13
 translate english_us chapter4_5_morning_after_159321b2:
 
     # narrator "Пока я застегивала пуговицы, за спиной раздался глухой, осипший голос Аргона."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:21
-translate english_us chapter4_5_morning_after_5176f0e0:
-
-    # argon "Я был прав с самого начала."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:21
-translate english_us chapter4_5_morning_after_d744f7b5:
-
-    # argon "Пытаться что-то исправить бессмысленно. Лили потеряна. И все мы потеряны."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:29
-translate english_us chapter4_5_morning_after_64cc0d8e:
-
-    # neon "Мы пока ничего толком не знаем."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:31
-translate english_us chapter4_5_morning_after_d36b1cef:
-
-    # argon "Я видел ее глаза, Неон. В них никого не было. Лед."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:31
-translate english_us chapter4_5_morning_after_65e8691b:
-
-    # argon "Я сам ее такой сделал. Моя желчь, моя беспомощность... Я вытолкнул ее на эту улицу."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:31
-translate english_us chapter4_5_morning_after_c29bcf8c:
-
-    # argon "Зачем ты снова лезешь туда? В этот террариум?"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_c9914db6:
-
-    # neon "Дело уже касается не только Лили."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_1f77b53f:
-
-    # neon "В общежитии осталась мертвая Сара."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_d8a890fb:
-
-    # neon "Клара бродит по ярмарке с пустым взглядом."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_68402b0f:
-
-    # neon "Эми и Кэрол кричат по свистку, как куклы на шарнирах."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_f5c342d6:
-
-    # neon "И где-то в этой же паутине исчезла Селестия."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:39
-translate english_us chapter4_5_morning_after_91c16c62:
-
-    # neon "Это единый механизм. И пока я не пойму, кто дергает за нити, я не остановлюсь."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:53
-translate english_us chapter4_5_morning_after_c725d138:
-
-    # argon "Бессмысленное упрямство. Брось все. Давай просто уедем отсюда."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:55
-translate english_us chapter4_5_morning_after_93a2e2df:
-
-    # neon "Я больше не собираюсь бежать."
-    neon ""
+    narrator "While I was buttoning the shirt, Argon's flat, hoarse voice came from behind me."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:57
 translate english_us chapter4_5_morning_after_1d1ba3e7:
 
     # narrator "Я перекинула ремень голубой сумки через плечо. Аргон скользнул взглядом по шеврону на моем плече — и в его глазах блеснула привычная боль. В этой форме я стала неотличима от тех девушек, что проходили мимо его мастерской в лучший мир."
-    narrator ""
+    narrator "I slung the strap of the blue bag over my shoulder. Argon's eyes flicked to the crest on my sleeve, and a familiar pain flashed across his face. In this uniform, I was indistinguishable from the girls who walked past his workshop on their way to a better world."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:57
 translate english_us chapter4_5_morning_after_bac0707f:
 
     # narrator "Он ничего не ответил, лишь снова потянулся к стеклянному горлышку."
-    narrator ""
+    narrator "He didn't say a word, just reached for the neck of a bottle again."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:57
 translate english_us chapter4_5_morning_after_bf54ca20:
 
     # narrator "В этот поход мне придется идти одной."
-    narrator ""
+    narrator "I'd have to make this trip alone."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:57
 translate english_us chapter4_5_morning_after_c3cf658a:
 
     # narrator "Я толкнула скрипучую дверь и вышла на сырой утренний воздух."
-    narrator ""
+    narrator "I pushed open the creaking door and stepped out into the damp morning air."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:70
 translate english_us chapter4_5_morning_after_4133b558:
 
     # narrator "Улицы нижнего яруса Веритаса были пусты. Низкие серые облака цеплялись за верхушки монорельсовых эстакад."
-    narrator ""
+    narrator "The streets of Veritas's lower tier were deserted. Low gray clouds clung to the tops of the monorail overpasses."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:70
 translate english_us chapter4_5_morning_after_bbeb132b:
 
     # narrator "Я остановилась у фонарного столба и достала телефон Сары. В списке контактов нашла номер Мэрил и нажала вызов."
-    narrator ""
+    narrator "I stopped by a streetlight and pulled out Sarah's phone. I scrolled to Meryl's number in the contacts and hit call."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:78
 translate english_us chapter4_5_morning_after_e708ae8e:
 
     # narrator "Длинные, монотонные гудки. На пятом щелчке связь наконец включилась."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:82
-translate english_us chapter4_5_morning_after_53069695:
-
-    # neon "Мэрил? Это Неон. Извините за ранний звонок."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:84
-translate english_us chapter4_5_morning_after_243e474e:
-
-    # meryl "Неон... Вы... вы нашли что-то?"
-    meryl ""
+    narrator "Long, monotonous rings. On the fifth one, the line finally clicked open."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:86
 translate english_us chapter4_5_morning_after_79a779d3:
 
     # narrator "В ее сухом тоне пробивалась хрупкая, натянутая как струна надежда."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:88
-translate english_us chapter4_5_morning_after_c8ac35b1:
-
-    # neon "Да. Мэрил... Ваша дочь... Я нашла Сару."
-    neon ""
+    narrator "Beneath her clipped tone, a fragile, taut hope was straining to break through."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:90
 translate english_us chapter4_5_morning_after_91e3dd15:
 
     # narrator "В динамике повисла тишина. Лишь тяжелое, прерывистое дыхание матери."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:92
-translate english_us chapter4_5_morning_after_4cd9a176:
-
-    # meryl "Она... жива?"
-    meryl ""
+    narrator "The line went silent. All I could hear was a mother's heavy, ragged breathing."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:94
 translate english_us chapter4_5_morning_after_b2fbdb3f:
 
     # narrator "Я прикрыла глаза, на миг вспомнив сухие парафиновые пальцы Сары на диване."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:96
-translate english_us chapter4_5_morning_after_d2ea36e5:
-
-    # neon "Мне жаль, Мэрил. Мне правда жаль."
-    neon ""
+    narrator "I shut my eyes, remembering for a brief second Sarah's dry, waxy fingers lying on the couch."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:98
 translate english_us chapter4_5_morning_after_4c35e477:
 
     # narrator "Из трубки донесся короткий, придушенный стон. Женщина попыталась сдержать себя, заглушая рыдание ладонью. Я выждала несколько секунд."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:100
-translate english_us chapter4_5_morning_after_bdc71595:
-
-    # neon "Тело оставили в ее комнате в общежитии."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:100
-translate english_us chapter4_5_morning_after_07187690:
-
-    # neon "Подробности я говорить не стану. Но это не бытовой несчастный случай."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:100
-translate english_us chapter4_5_morning_after_398e7f6c:
-
-    # neon "В Академии действует кто-то, кто systematically забирает студенток. И этот кто-то прямо сейчас пользуется счетами Сары."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:100
-translate english_us chapter4_5_morning_after_c5787ddb:
-
-    # neon "Мне нужно попасть в корпус. Нужна ваша помощь."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:110
-translate english_us chapter4_5_morning_after_d11f4efb:
-
-    # meryl "Что от меня требуется?"
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:112
-translate english_us chapter4_5_morning_after_30d74cdc:
-
-    # neon "Мне нужен пропуск и легенда переводной ученицы. Не гостя, а полноправной студентки, чтобы подобраться к окружению Сары и ее преподавателям."
-    neon ""
+    narrator "A short, choked groan came through the receiver. She tried to hold it together, muffling a sob with her hand. I gave her a few seconds."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:116
 translate english_us chapter4_5_morning_after_d6056aef:
 
     # narrator "В трубке слышался шорох бумаги и резкий щелчок зажигалки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:118
-translate english_us chapter4_5_morning_after_92dac2c0:
-
-    # meryl "...Вы идете на такой риск ради чужой девочки?"
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:122
-translate english_us chapter4_5_morning_after_4cf03807:
-
-    # neon "Не только ради нее. Это должно прекратиться."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:124
-translate english_us chapter4_5_morning_after_ab2183b2:
-
-    # meryl "...Хорошо."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:124
-translate english_us chapter4_5_morning_after_12ebd721:
-
-    # meryl "Я служу в Департаменте Коррекции Поведения. У меня есть прямой доступ к закрытым базам образовательного сектора."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:124
-translate english_us chapter4_5_morning_after_fe68076e:
-
-    # meryl "Формально это преступление. Но протоколы мне дочь не вернут."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:124
-translate english_us chapter4_5_morning_after_73a7a989:
-
-    # meryl "Я сделаю документы. Ждите меня через сорок минут на южной парковке возле кампуса."
-    meryl ""
+    narrator "Over the line came the rustle of paper and the sharp flick of a lighter."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:136
 translate english_us chapter4_5_morning_after_a7c41b3a:
 
     # narrator "Тяжелый черный седан без опознавательных знаков въехал на парковку точно в срок. Заднее тонированное стекло плавно опустилось."
-    narrator ""
+    narrator "A heavy, unmarked black sedan rolled into the lot right on time. The tinted rear window glided down."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:136
 translate english_us chapter4_5_morning_after_147ae47e:
 
     # narrator "За рулем сидела Мэрил в строгом сером костюме. Сухое, собранное лицо человека, загнавшего горе глубоко внутрь ради холодной работы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:142
-translate english_us chapter4_5_morning_after_8071aeb4:
-
-    # meryl "Садись быстрее. Ни слова, пока не выедем из зоны камер."
-    meryl ""
+    narrator "Meryl sat behind the wheel in a crisp gray suit. Hers was the dry, composed face of someone who had locked her grief deep inside to get a cold job done."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:144
 translate english_us chapter4_5_morning_after_fc42ad81:
 
     # narrator "Я скользнула на переднее сиденье, и машина плавно покатила вдоль ограды парка."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:148
-translate english_us chapter4_5_morning_after_b17594e0:
-
-    # meryl "Твое имя в базе — Неон Судзуки. Перевод из Третьего сектора по направлению инспекции. Формулировка — 'нетипичное социальное поведение'."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:148
-translate english_us chapter4_5_morning_after_ed273566:
-
-    # meryl "Директору передали распоряжение сверху. Он считает тебя моим подопечным проектом реабилитации и лишних вопросов задавать не станет."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:154
-translate english_us chapter4_5_morning_after_df456aef:
-
-    # neon "Спасибо, Мэрил."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:158
-translate english_us chapter4_5_morning_after_54f9a779:
-
-    # meryl "Обойдемся без благодарностей. Это сделка: прикрытие в обмен на имя того, кто сгубил Сару."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:158
-translate english_us chapter4_5_morning_after_7bc7a103:
-
-    # meryl "Но сначала волосы. В ориентировках муниципалов ты проходишь по ориентировке на синий цвет."
-    meryl ""
+    narrator "I slid into the front seat, and the car rolled smoothly along the park fence."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:166
 translate english_us chapter4_5_morning_after_cc91d262:
 
     # narrator "Она свернула в боковой тупик, заглушила мотор и достала гребень с широкими заколками."
-    narrator ""
+    narrator "She pulled into a dead-end side street, killed the engine, and took out a comb along with wide hair clips."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:166
 translate english_us chapter4_5_morning_after_b8fc9322:
 
     # narrator "Ее пальцы действовали жестко и ловко, собирая мои пряди в тугой пучок и убирая яркие пряди под темные заколки."
-    narrator ""
+    narrator "Her fingers moved firmly and deftly, pulling my hair into a tight bun and tucking the bright strands beneath the dark clips."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:166
 translate english_us chapter4_5_morning_after_f8d7acc6:
 
     # narrator "Лишь на миг ее рука едва заметно дрогнула."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:176
-translate english_us chapter4_5_morning_after_3940aa00:
-
-    # meryl "Не вертись... Я каждое утро укладывала Саре волосы перед школой."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:176
-translate english_us chapter4_5_morning_after_b54f0fc3:
-
-    # meryl "Она вечно ворчала, говорила, что уже взрослая..."
-    meryl ""
+    narrator "Only for a split second did her hand faintly tremble."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:181
 translate english_us chapter4_5_morning_after_09edc5c2:
 
     # narrator "Она резко сомкнула губы, обрывая воспоминание, и отстранилась."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:183
-translate english_us chapter4_5_morning_after_97f2634a:
-
-    # meryl "Все. Так ты не привлечешь внимания на КПП."
-    meryl ""
+    narrator "She pressed her lips shut, cutting the memory off, and pulled back."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:187
 translate english_us chapter4_5_morning_after_dcc2772a:
 
     # narrator "Ее взгляд скользнул по моему пиджаку и голубой сумке, лежавшей на коленях."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:189
-translate english_us chapter4_5_morning_after_9f65a604:
-
-    # meryl "Эта форма... и сумка... Это вещи Сары?"
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:191
-translate english_us chapter4_5_morning_after_683be7da:
-
-    # neon "Запасной комплект из ее шкафа. Мне нужно было прикрытие, чтобы не вызывать подозрений."
-    neon ""
+    narrator "Her eyes slid down to my blazer and the blue bag resting on my lap."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:193
 translate english_us chapter4_5_morning_after_a2c753ab:
 
     # narrator "Мэрил медленно перевела взгляд на лобовое стекло. Пальцы на руле сжались так, что побелели костяшки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:195
-translate english_us chapter4_5_morning_after_86d3fa25:
-
-    # meryl "Она тебе в пору. Вы... почти одинакового роста."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:195
-translate english_us chapter4_5_morning_after_cee46c47:
-
-    # meryl "Выходи. Директор встретит тебя в холле главного корпуса."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:195
-translate english_us chapter4_5_morning_after_ee82acdb:
-
-    # meryl "Найди ту тварь, Неон. И дай мне знать."
-    meryl ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:527
-translate english_us chapter4_5_classroom_intro_b6e2344c:
-
-    # neon "{=thoughts}Значит, Акари лжет. Она заманила Кая точно так же, как сейчас ведет за собой Лили."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:527
-translate english_us chapter4_5_classroom_intro_7efc9487:
-
-    # neon "{=thoughts}Поведение Лили на ярмарке... этот резкий, стеклянный срыв на отца... Она ведь под сильнейшим давлением или внушением. Акари ломает студенток одну за другой."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:527
-translate english_us chapter4_5_classroom_intro_00d9d914:
-
-    # neon "{=thoughts}Если Лили сейчас пойдет с ней, она закончит как Сара. Времени почти нет."
-    neon ""
+    narrator "Meryl slowly turned her gaze back to the windshield. Her fingers tightened on the steering wheel until her knuckles went white."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:535
 translate english_us chapter4_5_classroom_intro_8ad35213:
 
     # narrator "Коридор за дверью снова отозвался дробными шагами каблуков. Голос Акари прозвучал совсем рядом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:537
-translate english_us chapter4_5_classroom_intro_0be84486:
-
-    # akari "Подожди здесь минутку, милая. Я только заберу одну вещь."
-    akari ""
+    narrator "The crisp click of heels echoed down the hallway again. Akari's voice sounded right outside."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:539
 translate english_us chapter4_5_classroom_intro_71af3757:
 
     # narrator "Я бесшумно скользнула под массивный преподавательский стол за секунду до того, как ручка двери повернулась."
-    narrator ""
+    narrator "I slipped silently under the heavy teacher's desk a second before the doorknob turned."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:543
 translate english_us chapter4_5_classroom_intro_ccbc1988:
 
     # narrator "Сквозь щель между досками стола я видела ее туфли. Акари подошла к металлическому шкафу в углу и быстро набрала код на цифровой панели."
-    narrator ""
+    narrator "Through the gap between the desk panels, I could see her shoes. Akari crossed to the metal cabinet in the corner and quickly tapped a code into the keypad."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:543
 translate english_us chapter4_5_classroom_intro_4e880625:
 
     # narrator "Замок щелкнул."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:543
-translate english_us chapter4_5_classroom_intro_cab69be9:
-
-    # narrator "Из глубины сейфа донеслось густое, агрессивное гудение. Акари вытащила толстую стеклянную колбу. Внутри нее о стенки яростно билось массивное темное насекомое."
-    narrator ""
+    narrator "The lock clicked open."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:551
 translate english_us chapter4_5_classroom_intro_0697aa08:
 
     # narrator "Дверь кабинета тихо прикрылась. Шаги Акари затихли в сторону лестницы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:553
-translate english_us chapter4_5_classroom_intro_b31fe067:
-
-    # neon "{=thoughts}Она несет эту тварь к Лили. Нужно остановить ее, пока не поздно.{/thoughts}"
-    neon ""
+    narrator "The office door clicked softly shut. Akari's footsteps faded toward the stairs."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:555
 translate english_us chapter4_5_classroom_intro_e2873c6e:
 
     # narrator "Я выбралась из-под стола и вытащила телефон. Набрала номер Мэрил."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:555
-translate english_us chapter4_5_classroom_intro_843ca39c:
-
-    # narrator "Учительница биологии, закрытые сейфы с особями, исчезнувшие ученицы. Все сошлось воедино."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:563
-translate english_us chapter4_5_classroom_intro_8ba17165:
-
-    # neon "{=whisper}Мэрил? Это Неон."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:563
-translate english_us chapter4_5_classroom_intro_48ee4947:
-
-    # neon "Я нашла ее. Куратор класса, Акари."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:563
-translate english_us chapter4_5_classroom_intro_b336f28a:
-
-    # neon "У нее в кабинете живые образцы в сейфе. Она только что увела Лили — скорее всего, к себе."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:563
-translate english_us chapter4_5_classroom_intro_ec307559:
-
-    # neon "Ее нужно перехватить немедленно.{/whisper}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/7-academic.rpy:573
-translate english_us chapter4_5_classroom_intro_69199a1e:
-
-    # meryl "{=whisper}Поняла. Вычисляю ее домашний адрес по ведомственной базе. Неон, оставайся на месте и не лезь в одиночку. Я поднимаю оперативную группу.{/whisper}"
-    meryl ""
+    narrator "I crawled out from under the desk and pulled out the phone. I dialed Meryl."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:575
 translate english_us chapter4_5_classroom_intro_24d143da:
 
     # narrator "Короткие гудки. Ждать было мучительно, но идти против неизвестной угрозы вслепую — верная гибель."
-    narrator ""
+    narrator "The line clicked dead. Waiting was agonizing, but walking blind into an unknown threat was suicide."
 
 # game/game-scripts/chapters/chapter4.5/7-academic.rpy:575
 translate english_us chapter4_5_classroom_intro_d34b1dc9:
 
     # narrator "Я затаилась в полумраке опустевшего корпуса, сжимая в кармане телефон Сары."
-    narrator ""
+    narrator "I kept low in the dim silence of the empty wing, gripping Sarah's phone inside my pocket."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:26
+translate english_us chapter4_5_morning_after_fe17d17c:
+
+    # argon "Пытаться что-то изменить... бессмысленно. Она потеряна. Все потеряно."
+    argon "Trying to change anything... it's pointless. She's gone. Everything's gone."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:84
+translate english_us chapter4_5_morning_after_712121c6:
+
+    # meryl "Неон... Вы... вы что-то узнали?"
+    meryl "Neon... Did... did you find out something?"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:103
+translate english_us chapter4_5_morning_after_8d378b62:
+
+    # neon "Я не буду вдаваться в подробности по телефону. Но вы должны знать: это не самоубийство. И это не то убийство, о котором пишут в криминальной хронике."
+    neon "I won't go into details over the phone. But you need to know: this wasn't suicide. And it's not the kind of murder you read about on the crime blotter."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:105
+translate english_us chapter4_5_morning_after_a08ab869:
+
+    # neon "Здесь, в Академии, происходит что-то... неправильное. Что-то, что забирает девушек и возвращает — или не возвращает — их другими. И этот кто-то прямо сейчас пользуется счетами Сары."
+    neon "Something wrong is happening here at the Academy. Something that takes girls and sends them back different, if it sends them back at all. And whoever's behind it is using Sarah's accounts right now."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:124
+translate english_us chapter4_5_morning_after_e56b60a2:
+
+    # neon "Это не только о вашей дочери. Это касается и моей подруги. И той, что была до нее. И тех, кто может стать следующим. Это нужно остановить."
+    neon "This isn't just about your daughter. It's about my friend, too. And the one before her. And whoever might be next. It has to stop."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:195
+translate english_us chapter4_5_morning_after_083e9360:
+
+    # meryl "Эта форма... и сумка... Это... Сары?"
+    meryl "That uniform... and the bag... Are those... Sarah's?"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:197
+translate english_us chapter4_5_morning_after_a0214aca:
+
+    # neon "Да. Запасной комплект из ее комнаты. Мне нужно было прикрытие... Простите."
+    neon "Yes. The spare set from her room. I needed cover... I'm sorry."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:208
+translate english_us chapter4_5_morning_after_c613e96d:
+
+    # meryl "Звони мне, если найдешь предполагаемого убийцу."
+    meryl "Call me if you find the suspected killer."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:247
+translate english_us chapter4_5_classroom_intro_a753fb72:
+
+    # narrator "Я обвела взглядом аудиторию. И тут же нашла их... ее глаза."
+    narrator "I scanned the classroom. And immediately found them... her eyes."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:295
+translate english_us chapter4_5_classroom_intro_910a9594:
+
+    # "Студенты" "{=whisper}Не любит сладкое? Странная...{/whisper}"
+    "Students" "{=whisper}Doesn't like sweets? Weird...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:299
+translate english_us chapter4_5_classroom_intro_08808585:
+
+    # narrator "Акари хлопнула в ладоши, прерывая шепот."
+    narrator "Akari clapped her hands, cutting off the whispers."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:332
+translate english_us chapter4_5_classroom_intro_1c3b066f:
+
+    # "Соседка по парте" "{=whisper}Привет. Я Мика.{/whisper}"
+    "Deskmate" "{=whisper}Hi. I'm Mika.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:334
+translate english_us chapter4_5_classroom_intro_e7fd246f:
+
+    # mika "{=whisper}Не обращай внимания на Лили, она со всеми так.{/whisper}"
+    mika "{=whisper}Don't mind Lily, she's like that with everyone.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:336
+translate english_us chapter4_5_classroom_intro_9c6a630b:
+
+    # mika "{=whisper}А ты знала, что сидишь на месте парня, который...{/whisper}"
+    mika "{=whisper}Did you know you're sitting in the seat of the guy who...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:338
+translate english_us chapter4_5_classroom_intro_8cd979d2:
+
+    # mika "{=whisper}...ну... умер? Жутко, да?{/whisper}"
+    mika "{=whisper}...well... died? Creepy, right?{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:340
+translate english_us chapter4_5_classroom_intro_8762ad74:
+
+    # mika "{=whisper}Говорят, он повесился.{/whisper}"
+    mika "{=whisper}They say he hanged himself.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:346
+translate english_us chapter4_5_classroom_intro_5548603e:
+
+    # mika "{=whisper}Эх... на уроке биологии. Он выглядел таким мужественным. Таким уверенным. Жаль его...{/whisper}"
+    mika "{=whisper}Ah... during biology class, he always looked so manly. So confident. Poor guy...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:348
+translate english_us chapter4_5_classroom_intro_52a6b177:
+
+    # mika "{=whisper}Неон, а у тебя есть парень?{/whisper}"
+    mika "{=whisper}Neon, do you have a boyfriend?{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:350
+translate english_us chapter4_5_classroom_intro_72ea076a:
+
+    # mika "{=whisper}Ну или кого ты любишь...?{/whisper}"
+    mika "{=whisper}Or someone you like...?{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:360
+translate english_us chapter4_5_classroom_intro_9c962a5a:
+
+    # akari "Не приставай к новенькой. Лучше расскажи мне, почему у новорожденных самцов мух доминантный ген цвета глаз передается от отца?"
+    akari "Leave the new student alone. Why don't you tell me instead why newborn male fruit flies inherit the dominant eye-color gene from their father?"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:366
+translate english_us chapter4_5_classroom_intro_685503ec:
+
+    # neon "{=thoughts}Бред.{/thoughts}"
+    neon "{=thoughts}Nonsense.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:368
+translate english_us chapter4_5_classroom_intro_38729a7c:
+
+    # neon "{=thoughts}Ген цвета глаз у дрозофил сцеплен с X-хромосомой. Самцы получают X только от матери.{/thoughts}"
+    neon "{=thoughts}The eye-color gene in Drosophila is X-linked. Males inherit their X chromosome strictly from the mother.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:370
+translate english_us chapter4_5_classroom_intro_ff6d1c5d:
+
+    # neon "{=thoughts}От отца они получают Y, которая вообще не несет аллелей этого признака. Отец физически не может передать цвет глаз сыну.{/thoughts}"
+    neon "{=thoughts}From the father they get the Y, which carries no alleles for that trait at all. A father physically cannot pass eye color to his son.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:372
+translate english_us chapter4_5_classroom_intro_f0ae12a5:
+
+    # neon "{=thoughts}Это биологическая аксиома. Спрашивать такое — это либо некомпетентность, либо... намеренная провокация.{/thoughts}"
+    neon "{=thoughts}That's a basic axiom of biology. Asking a question like that is either incompetence or... a deliberate setup.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:374
+translate english_us chapter4_5_classroom_intro_f699e4ca:
+
+    # neon "{=thoughts}Она знала, что Мика не ответит. Она хотела публично указать ей на место.{/thoughts}"
+    neon "{=thoughts}She knew Mika wouldn't have an answer. She wanted to put her in her place in front of everyone.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:473
+translate english_us chapter4_5_classroom_intro_1085daf4:
+
+    # narrator "Они шли по главному коридору. Я стояла в боковом. Т-образное пересечение. Они меня увидят."
+    narrator "They were coming down the main hallway. I was in the side corridor. A T-intersection. They were going to see me."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:505
+translate english_us chapter4_5_classroom_intro_8759f5b7:
+
+    # narrator "Я не успела ответить. Лили мгновенно взяла инициативу на себя."
+    narrator "Before I could answer, Lily immediately jumped in."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:536
+translate english_us chapter4_5_classroom_intro_b59edd11:
+
+    # neon "{=thoughts}Значит, Акари-сенсей лжет. Она заманила Кая, как теперь, возможно, заманивает Лили. Но почему Лили?{/thoughts}"
+    neon "{=thoughts}So Akari-sensei is lying. She lured Kai in, just like she might be luring Lily right now. But why Lily?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:538
+translate english_us chapter4_5_classroom_intro_b6fb24df:
+
+    # neon "{=thoughts}Она кажется такой... сильной, уверенной. Не похожа на жертву.{/thoughts}"
+    neon "{=thoughts}She seems so... strong, confident. Not like a victim.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:540
+translate english_us chapter4_5_classroom_intro_d2f9ea2e:
+
+    # neon "{=thoughts}Или ее поведение на ярмарке... Эта жестокость по отношению к отцу. Может, она не жертва?{/thoughts}"
+    neon "{=thoughts}Or how she acted at the fair... That cruelty toward her own father. Maybe she isn't a victim?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:542
+translate english_us chapter4_5_classroom_intro_aaacb14e:
+
+    # neon "{=thoughts}Может, она... заодно с Акари? Что, если она... часть этого?{/thoughts}"
+    neon "{=thoughts}Maybe she's... working with Akari? What if she's... part of this?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:544
+translate english_us chapter4_5_classroom_intro_4d8bc3db:
+
+    # neon "{=thoughts}Нет. Не может быть. Аргон бы почувствовал. Он чувствовал только зависть... от Серафины...{/thoughts}"
+    neon "{=thoughts}No. That can't be right. Argon would've sensed it. He only sensed envy... coming from Seraphina...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:546
+translate english_us chapter4_5_classroom_intro_77abc632:
+
+    # neon "{=thoughts}Стоп. А Лили? Какая аура была у нее? Я не спросила...{/thoughts}"
+    neon "{=thoughts}Wait. What about Lily? What kind of aura did she have? I never asked...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:548
+translate english_us chapter4_5_classroom_intro_06f3ab82:
+
+    # neon "{=thoughts}И зачем ей это делать? Что она может от этого получить?{/thoughts}"
+    neon "{=thoughts}And why would she do it? What could she possibly get out of this?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:550
+translate english_us chapter4_5_classroom_intro_585985fa:
+
+    # neon "{=thoughts}Почему Акари выбрала именно ее?{/thoughts}"
+    neon "{=thoughts}Why did Akari pick her specifically?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:552
+translate english_us chapter4_5_classroom_intro_4fcbd0a7:
+
+    # neon "{=thoughts}Нужно узнать больше. Нужно найти доказательства.{/thoughts}"
+    neon "{=thoughts}I need to know more. I need hard proof.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:568
+translate english_us chapter4_5_classroom_intro_48ae355d:
+
+    # narrator "Из глубины сейфа донеслось густое, агрессивное гудение. Акари вытащила толстую стеклянную банку. Внутри нее о стенки яростно билось массивное темное насекомое — огромная, неестественная пчела."
+    narrator "A thick, aggressive buzz rose from deep inside the safe. Akari pulled out a heavy glass jar. Thrashing violently against the walls inside was a massive dark insect, an oversized, unnatural bee."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:578
+translate english_us chapter4_5_classroom_intro_3cddb375:
+
+    # narrator "'Звони мне, если найдешь предполагаемого убийцу', — сказала она."
+    narrator "'Call me if you find the suspected killer,' she'd said."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:580
+translate english_us chapter4_5_classroom_intro_f7b98c91:
+
+    # narrator "Учительница биологии, закрытые сейфы с пчелами, исчезнувшие ученицы. Все сошлось воедино."
+    narrator "A biology teacher, locked safes full of bees, missing students. Every piece locked into place."
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:586
+translate english_us chapter4_5_classroom_intro_a78f1072:
+
+    # neon "{=whisper}Мэрил?{/whisper}"
+    neon "{=whisper}Meryl?{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:588
+translate english_us chapter4_5_classroom_intro_a4167596:
+
+    # neon "{=whisper}Это Неон.{/whisper}"
+    neon "{=whisper}It's Neon.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:590
+translate english_us chapter4_5_classroom_intro_e14e942b:
+
+    # neon "{=whisper}Я нашла ее.{/whisper}"
+    neon "{=whisper}I found her.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:592
+translate english_us chapter4_5_classroom_intro_0e76dbb0:
+
+    # neon "{=whisper}Акари-сенсей... Куратор класса...{/whisper}"
+    neon "{=whisper}Akari-sensei... the homeroom teacher...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:594
+translate english_us chapter4_5_classroom_intro_bd2056ae:
+
+    # neon "{=whisper}И она... у нее огромные пчелы.{/whisper}"
+    neon "{=whisper}And she... she has these huge bees.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:596
+translate english_us chapter4_5_classroom_intro_c7546d0c:
+
+    # neon "{=whisper}Она только что повела свою следующую жертву, Лили — возможно, в свою квартиру.{/whisper}"
+    neon "{=whisper}She just led her next target, Lily, away. Probably to her apartment.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/7-academic.rpy:598
+translate english_us chapter4_5_classroom_intro_b159c8f9:
+
+    # neon "{=whisper}Нам нужно остановить ее, срочно.{/whisper}"
+    neon "{=whisper}We need to stop her, now.{/whisper}"
 

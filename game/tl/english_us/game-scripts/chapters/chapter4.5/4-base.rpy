@@ -40,7 +40,7 @@ translate english_us chapter4_5_argon_rescue_4f5237ec:
 translate english_us chapter4_5_argon_rescue_48afbcda:
 
     # narrator "Вокруг него — пустые бутылки. Он сидел, обхватив голову руками, погруженный в свое привычное отчаяние."
-    narrator "Around him—empty bottles. He sat with his head in his hands, sunk in his usual despair."
+    narrator "Empty bottles lay scattered around him. He sat with his head in his hands, sunk in his usual despair."
 
 # game/game-scripts/chapters/chapter4.5/4-base.rpy:16
 translate english_us chapter4_5_argon_rescue_f484396f:
@@ -298,7 +298,7 @@ translate english_us chapter4_5_argon_rescue_956249ab:
 translate english_us chapter4_5_argon_rescue_80679104:
 
     # argon "Она ведь тоже... сбежала после нашей ссоры. Я искал ее всю ночь, звонил — бесполезно."
-    argon "She also... ran away after our fight. I searched for her all night, called—useless."
+    argon "She also... ran away after our fight. I searched for her all night, kept calling, nothing."
 
 # game/game-scripts/chapters/chapter4.5/4-base.rpy:122
 translate english_us chapter4_5_argon_rescue_8135758f:
@@ -486,95 +486,157 @@ translate english_us chapter4_5_argon_rescue_8660cecf:
 translate english_us chapter4_5_argon_rescue_77303cc7:
 
     # argon "Я совершил одну и ту же ошибку дважды. Сначала с ней, потом с тобой. Сначала не уберег ее, теперь чуть не потерял тебя."
-    argon ""
+    argon "I made the same damn mistake twice. First with her, now with you. Failed to protect her back then, and nearly lost you today."
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:122
-translate english_us chapter4_5_argon_rescue_cecea258:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # argon "Я ни на что не годен."
-    argon ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:86
+translate english_us chapter4_5_argon_rescue_93fe1417:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:142
-translate english_us chapter4_5_argon_rescue_3963dd1c:
+    # narrator "По спине пробежал ледяной озноб. Моя рука невольно потянулась к шее — крошечная точка от укуса той странной мошки все еще едва заметно саднила и пульсировала под пальцами."
+    narrator "An icy chill washed across my shoulders. My hand rose to my neck on its own; the tiny bite mark from that strange gnat still stung and pulsed faintly beneath my fingertips."
 
-    # narrator "Аргон опустил голову, пряча лицо в ладонях."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:88
+translate english_us chapter4_5_argon_rescue_612a6829:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:142
-translate english_us chapter4_5_argon_rescue_416f748a:
+    # narrator "Та внезапная, жгучая, чужая горечь в кабинете... То, как легко я вспыхнула, слушая про ее фанатов и пентхаус..."
+    narrator "That sudden, scalding, foreign bitterness in the office... How easily I'd flared up listening to her talk about her fans and her penthouse..."
 
-    # narrator "Я подошла ближе и опустилась на ящик рядом с ним."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:91
+translate english_us chapter4_5_argon_rescue_9b1f45be:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:150
-translate english_us chapter4_5_argon_rescue_bd5e13dd:
+    # neon "{=thoughts}Зависть... Та тварь на шее... Это было не мое чувство.{/thoughts}"
+    neon "{=thoughts}Envy... That bug on my neck... That wasn't even my own emotion.{/thoughts}"
 
-    # neon shy "Ты вытащил меня, Аргон. Ты не сбежал."
-    neon shy ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:93
+translate english_us chapter4_5_argon_rescue_b095c6e9:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:152
-translate english_us chapter4_5_argon_rescue_02d6df7e:
+    # narrator "Аргон замолчал, вспоминая."
+    narrator "Argon trailed off, lost in the memory."
 
-    # narrator "Он медленно поднял воспаленные глаза."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:98
+translate english_us chapter4_5_argon_rescue_ffe12739:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:154
-translate english_us chapter4_5_argon_rescue_e9e671a5:
+    # argon "Когда она увидела меня, она тут же запаниковала. Начала звать на помощь, говорить, что ее подруге плохо."
+    argon "The second she saw me, she went straight into panic mode. Started yelling for help, saying her friend wasn't feeling well."
 
-    # neon neutral "Хватит заниматься самобичеванием. У нас есть факты, и они складываются в четкую цепочку."
-    neon neutral ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:102
+translate english_us chapter4_5_argon_rescue_bd53455c:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:154
-translate english_us chapter4_5_argon_rescue_15dabb93:
+    # argon "И тогда... она улыбнулась. Самой милой, самой невинной улыбкой. Она улыбнулась так, как Лили улыбалась мне в детстве."
+    argon "And then... she smiled. The sweetest, most innocent smile you've ever seen. She smiled just the way Lily used to when she was a little kid."
 
-    # neon neutral "Все следы ведут в Академию Веритас."
-    neon neutral ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:117
+translate english_us chapter4_5_argon_rescue_045b8a7f:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:154
-translate english_us chapter4_5_argon_rescue_995de7c5:
+    # narrator "Я рассказала ему все. О концерте, о странном поведении фанаток, о разговоре с Серафиной, об укусе той странной мошки и о фото с жестом 'V'."
+    narrator "I told him everything. About the concert, the fans' bizarre behavior, my talk with Seraphina, the bite from that strange gnat, and the photo with the 'V' sign."
 
-    # neon neutral "Эми, которая 'заболела' прямо перед концертом. Кэрол с ее остекленевшим взглядом во время выступления. Клара, вернувшаяся в общежитие чужой и пустой."
-    neon neutral ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:125
+translate english_us chapter4_5_argon_rescue_2a2ba230:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:154
-translate english_us chapter4_5_argon_rescue_cfb27e16:
+    # narrator "Он был прав. Я просто не знала, потому что была в своей изоляции, в своем мирке без 'шума'."
+    narrator "He was right. I just didn't know, having spent so long shut away in my own little world without any 'noise'."
 
-    # neon neutral "И Сара Кендрик, чей телефон лежит у меня в кармане."
-    neon neutral ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:139
+translate english_us chapter4_5_argon_rescue_fedf9bff:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:154
-translate english_us chapter4_5_argon_rescue_98c8367b:
+    # argon "Она сказала: 'Папочка, я все поняла. Я была неправа. Я вернусь. Завтра. Я обещаю. Я сяду на утренний поезд.'"
+    argon "She said, 'Daddy, I get it now. I was wrong. I'm coming home. Tomorrow. I promise. I'll catch the morning train.'"
 
-    # neon neutral "Они все из одного кампуса."
-    neon neutral ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:141
+translate english_us chapter4_5_argon_rescue_8a1ce830:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:166
-translate english_us chapter4_5_argon_rescue_5c0f0950:
+    # argon "Я бросился на вокзал... Ждал ее. Четыре часа. День..."
+    argon "I ran down to the station... Waited for her. Four hours. A whole day..."
 
-    # argon "Это могут быть просто совпадения... Город перемалывает людей сотнями."
-    argon ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:143
+translate english_us chapter4_5_argon_rescue_5dad9b0e:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:168
-translate english_us chapter4_5_argon_rescue_6a94a275:
+    # argon "А потом... пришел туман. И больше я ее не видел. И не слышал."
+    argon "And then... the Fog rolled in. And I never saw her again. Never heard a word."
 
-    # neon "Четыре студентки из одной группы за считанные дни — это не совпадение. Это система."
-    neon ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:153
+translate english_us chapter4_5_argon_rescue_de8e932f:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:168
-translate english_us chapter4_5_argon_rescue_06778e52:
+    # narrator "Аргон снова опустил голову, пряча лицо в ладонях. Его плечи дрожали от беззвучных рыданий. Самоуничижение, которое я видела, было таким же, что и у меня после побега."
+    narrator "Argon dropped his head again, burying his face in his hands. His shoulders shook with silent sobs. The self-loathing sitting on him was the exact same weight I'd carried after running away."
 
-    # neon "Мать Сары дала мне адрес студенческого корпуса. Там жила Сара, там крутились остальные."
-    neon ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:155
+translate english_us chapter4_5_argon_rescue_7e73f735:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:168
-translate english_us chapter4_5_argon_rescue_b6c52ed6:
+    # narrator "Я подошла ближе, опустилась на ящик рядом с ним и просто положила руку ему на плечо."
+    narrator "I stepped closer, sat down on a crate beside him, and simply laid a hand on his shoulder."
 
-    # neon "Мы пойдем туда сегодня ночью."
-    neon ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:162
+translate english_us chapter4_5_argon_rescue_c3a42d03:
 
-# game/game-scripts/chapters/chapter4.5/4-base.rpy:176
-translate english_us chapter4_5_argon_rescue_cf63db34:
+    # narrator "Он медленно поднял на меня воспаленные глаза. В них мелькнула слабая благодарность."
+    narrator "He slowly raised his bloodshot eyes to mine. A quiet flicker of gratitude crossed his face."
 
-    # narrator "Аргон тяжело вздохнул, вытер лицо рукавом и кивнул. В его взгляде проступила глухая, упрямая злость."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:170
+translate english_us chapter4_5_argon_rescue_dc6de069:
+
+    # narrator "Я встала и зашагала по комнате, как когда-то у себя в лаборатории, раскладывая факты по полочкам."
+    narrator "I stood up and started pacing the room just like I used to back in my lab, sorting the facts into order."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:175
+translate english_us chapter4_5_argon_rescue_84c14f48:
+
+    # neon "Первая студентка — Эми, подруга Кэрол. 'Заболела' и не пришла на концерт, который ждала месяцами."
+    neon "First student: Amy, Carol's friend. Suddenly gets 'sick' and skips a concert she'd been waiting months for."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:177
+translate english_us chapter4_5_argon_rescue_d63e4018:
+
+    # neon "Сама Кэрол. Ее странное, почти нечеловеческое поведение во время выступления."
+    neon "Carol herself. Her bizarre, almost inhuman behavior during the performance."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:179
+translate english_us chapter4_5_argon_rescue_5c6425b5:
+
+    # neon "Их подруга, Клара, о которой они говорили. Пропала, а потом вернулась 'другой', 'пустой'."
+    neon "Their friend Clara, the one they talked about. Vanished, then came back 'changed', 'empty'."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:181
+translate english_us chapter4_5_argon_rescue_0686d83c:
+
+    # neon "И, наконец, Сара Кендрик. Ее мать сказала, что она пропала. И ее телефон лежит у меня в кармане."
+    neon "And finally, Sarah Kendrick. Her mother says she's missing. And her phone is sitting right here in my pocket."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:186
+translate english_us chapter4_5_argon_rescue_75d00c78:
+
+    # argon "Просто совпадения... Подростковые проблемы... Город перемалывает людей сотнями."
+    argon "Just coincidences... Teenage drama... This city chews people up by the hundreds."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:193
+translate english_us chapter4_5_argon_rescue_0ee2c4f8:
+
+    # neon "Да, я знаю, что Лили и Сара не вернулись. Я знаю."
+    neon "Yeah, I know Lily and Sarah never came back. I know."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:195
+translate english_us chapter4_5_argon_rescue_737902f7:
+
+    # neon "Но, возможно, Лили была одной из первых. Возможно, то, что происходит сейчас — это эхо той, старой трагедии."
+    neon "Still, maybe Lily was one of the first. Maybe what's happening now is an echo of that older tragedy."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:197
+translate english_us chapter4_5_argon_rescue_8bdfc5b1:
+
+    # neon "Я не знаю наверняка. Но это наша единственная реальная зацепка на данный момент. И ею нельзя пренебрегать."
+    neon "I don't know for sure. But it's the only solid lead we have right now, and we can't afford to ignore it."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:200
+translate english_us chapter4_5_argon_rescue_9482467a:
+
+    # narrator "Я остановилась и посмотрела на него. В моих глазах больше не было одержимости призраком — осталась только холодная, ясная логика ученого."
+    narrator "I stopped and looked straight at him. The obsession with a ghost was gone from my head, replaced by the cold, clear logic of a scientist."
+
+# game/game-scripts/chapters/chapter4.5/4-base.rpy:208
+translate english_us chapter4_5_argon_rescue_edbca0d1:
+
+    # narrator "Апатия в глазах Аргона начала сменяться знакомой, упрямой решимостью. Его боль никуда не делась — но теперь у нее была цель."
+    narrator "The numbness in Argon's eyes began to give way to a familiar, stubborn resolve. His pain hadn't gone anywhere, but now it had a direction."
 

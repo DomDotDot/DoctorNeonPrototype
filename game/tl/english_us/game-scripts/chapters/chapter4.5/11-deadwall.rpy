@@ -999,7 +999,7 @@ translate english_us chapter4_5_finale_b728de33:
 translate english_us chapter4_5_finale_4e7ef307:
 
     # narrator "За кулисами было Ничего, а значит на сцене - просто манекен."
-    narrator "Behind the scenes was Nothing, which meant on stage—it was just a mannequin."
+    narrator "Behind the scenes was Nothing, which meant on stage, it was just a mannequin."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:459
 translate english_us chapter4_5_finale_01c47275:
@@ -1145,7 +1145,6 @@ translate english_us chapter4_5_finale_afb31d47:
     # neon "Ты создала его из воздуха. Из своей собственной веры в то, что ты должна быть ею."
     neon "You created it out of thin air. From your own belief that you should be her."
 
-
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:511
 translate english_us chapter4_5_finale_779da6f9:
 
@@ -1186,7 +1185,7 @@ translate english_us chapter4_5_finale_5aba5552:
 translate english_us chapter4_5_finale_9a435059:
 
     # narrator "Её неверие... оно было её ахиллесовой пятой. Она сильна, пока в неё верят. В первую очередь — она сама. А я только что отняла у неё эту веру."
-    narrator "Her disbelief... it was her Achilles' heel. She is strong as long as she is believed in. First and foremost—by herself. And I just took that faith away from her."
+    narrator "Her disbelief... it was her Achilles' heel. She is strong as long as she is believed in, first and foremost by herself. And I just took that faith away from her."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:529
 translate english_us chapter4_5_finale_dcd4fccd:
@@ -1270,7 +1269,7 @@ translate english_us chapter4_5_finale_6800b7f5:
 translate english_us chapter4_5_finale_b61a411d:
 
     # seraphina "Прости... пожалуйста. Прости... я была так глуп- {nw}"
-    seraphina "Sorry... please. Sorry... I was so stupi- {nw}"
+    seraphina "Sorry... please. Sorry... I was so stup...{nw}"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:585
 translate english_us chapter4_5_finale_93abdd28:
@@ -1342,7 +1341,7 @@ translate english_us chapter4_5_finale_c07bb38b:
 translate english_us chapter4_5_finale_f862aac7:
 
     # narrator "И в этот последний миг её глаза изменились. Красное свечение погасло. На меня смотрели не хищные, красные глаза, а испуганные человеческие."
-    narrator "And in that final moment, her eyes changed. The red glow faded. Looking back at me were not predatory red eyes, but frightened human ones."
+    narrator "And in that final moment, her eyes changed. The red glow faded. Looking back at me were not ruthless red eyes, but frightened human ones."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:609
 translate english_us chapter4_5_finale_a1c2a31d:
@@ -1612,7 +1611,7 @@ translate english_us chapter4_5_finale_335e4e6b:
 translate english_us chapter4_5_finale_c1c83b04:
 
     # narrator "А чуть поодаль, откатившись к бордюру, лежал черный бархатный чокер."
-    narrator "And a little further away, rolled up against the curb, lay a black velvet choker."
+    narrator "And a little further away, rolled up against the curb, lay a black velour choker."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:738
 translate english_us chapter4_5_finale_43acd524:
@@ -1648,7 +1647,7 @@ translate english_us chapter4_5_finale_5258a4dd:
 translate english_us chapter4_5_finale_e8ac8376:
 
     # narrator "Я посмотрела на свои руки. Я снова стала той, кто устанавливает 'тишину'. Но на этот раз — осознанно."
-    narrator "I looked at my hands. I became the one who imposes 'silence' again. But this time—consciously."
+    narrator "I looked at my hands. I became the one who imposes 'silence' again. But this time, consciously."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:766
 translate english_us chapter4_5_finale_15ff3fbb:
@@ -1922,407 +1921,535 @@ translate english_us chapter4_5_finale_ade8edae:
 translate english_us chapter4_5_finale_967921e3:
 
     # narrator "Она царапалась, толкала, висла на руках, кусалась — безумная марионетка, чьи нити дергала невидимая рука. Живой щит и живое оружие."
-    narrator ""
+    narrator "She clawed, shoved, hung off his arms, bit at him, a frantic marionette yanked by unseen strings. A living shield and a living weapon."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:176
 translate english_us chapter4_5_finale_3090ebf7:
 
     # narrator "Но Аргон не стал стрелять. Он даже не поднял кулака."
-    narrator ""
+    narrator "Yet Argon didn't shoot. He didn't even raise a fist."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:176
 translate english_us chapter4_5_finale_f2faa6fe:
 
     # narrator "С глухим стоном он перехватил ее запястья, прижимая к себе, блокируя удары собственным телом."
-    narrator ""
+    narrator "With a muffled groan, he caught her wrists and pulled her close, absorbing her blows with his own body."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:176
 translate english_us chapter4_5_finale_f88f8663:
 
     # narrator "Шаг за шагом, оступаясь на мокрых досках, он потащил бьющуюся в истерике дочь назад — в глубину горящей студии, к пожарному выходу и лестнице, подальше от улицы и смертоносного голоса Серафины."
-    narrator ""
+    narrator "Step by step, stumbling across the wet boards, he dragged his thrashing, hysterical daughter back into the depths of the burning studio, toward the fire exit and stairs, away from the street and Seraphina's lethal voice."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:176
 translate english_us chapter4_5_finale_3157c525:
 
     # narrator "Они скрылись в клубах дыма."
-    narrator ""
+    narrator "They disappeared into the billowing smoke."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:176
 translate english_us chapter4_5_finale_e3ee973d:
 
     # narrator "И я осталась одна. Под хлещущим ливнем. Наедине с ней."
-    narrator ""
+    narrator "And I was left alone. Under the lashing downpour. Alone with her."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_ee2e42b4:
 
     # narrator "Серафина посмотрела вслед Аргону. Потом медленно перевела взгляд на меня."
-    narrator ""
+    narrator "Seraphina watched Argon go. Then she slowly shifted her gaze to me."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_6de1a48c:
 
     # narrator "Бежать было некуда — со стороны проспекта уже доносился нарастающий вой сирен, а переулок упирался в глухую стену."
-    narrator ""
+    narrator "There was nowhere to run. The rising wail of sirens was already closing in from the avenue, and the alley ended in a dead brick wall."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_f51ce1f1:
 
     # narrator "Но главное... бежать было бессмысленно."
-    narrator ""
+    narrator "More importantly... running was pointless."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_89e773d0:
 
     # narrator "Ее фасад рухнул. Тонкая фарфоровая маска непорочного айдола раскололась на куски прямо на моих глазах."
-    narrator ""
+    narrator "Her facade collapsed. The thin porcelain mask of the spotless idol cracked to pieces right in front of my eyes."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_3742275b:
 
     # narrator "Она видела, как я смотрю на нее. В моем взгляде не было ни следа обожания. Ни капли той слепой веры, которой питался ее аватар. Только ледяная пустота и брезгливость."
-    narrator ""
+    narrator "She saw the way I was looking at her. There wasn't a trace of adoration in my eyes. Not a drop of the blind faith her avatar fed on. Only icy emptiness and revulsion."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_2f0a0bc6:
 
     # narrator "Для той, чье существование держалось лишь на чужом поклонении, этот взгляд был страшнее выстрела в упор."
-    narrator ""
+    narrator "For someone whose existence depended entirely on other people's worship, that look was worse than a gunshot at point-blank range."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_e7956436:
 
     # narrator "Ее дрожащие пальцы потянулись к волосам. Там, среди мокрых золотистых прядей, все еще держалась дешевая стеклянная заколка — два розовых сердца."
-    narrator ""
+    narrator "Her trembling fingers reached up to her hair. Caught among the wet golden strands, that cheap glass hairpin still clung on, two pink hearts fused together."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:192
 translate english_us chapter4_5_finale_26b37e66:
 
     # narrator "Серафина глухо, надсадно зарычала."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:210
-translate english_us chapter4_5_finale_6a795160:
-
-    # seraphina "Я просто хотела, чтобы смотрели на меня! Но она сбежала! Она бросила этот трон, и я... Просто подобрала его!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:210
-translate english_us chapter4_5_finale_4a75baef:
-
-    # seraphina "Если вы видите во мне чудовище... тогда я буду чудовищем!"
-    seraphina ""
+    narrator "Seraphina let out a low, ragged snarl."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_005e471d:
 
     # narrator "Она с силой рванула заколку из волос, выдирая светлые пряди с корнем."
-    narrator ""
+    narrator "She yanked the hairpin out of her hair, ripping blonde strands straight from the root."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_243417a1:
 
     # narrator "И с диким, ненавидящим оскалом швырнула ее об асфальт."
-    narrator ""
+    narrator "And with a feral, hateful snarl, she hurled it against the asphalt."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_5b7958e1:
 
     # narrator "Розовое стекло разлетелось в мелкую крошку, потонув в грязной луже."
-    narrator ""
+    narrator "The pink glass burst into fine splinters and sank into a dirty puddle."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_6a46afad:
 
     # narrator "Она отреклась от последнего напоминания о человеке."
-    narrator ""
+    narrator "She renounced the last reminder of being human."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_2ec91bd8:
 
     # narrator "И в следующую секунду, с хищным визгом, бросилась на меня. Ее пальцы удлинились, превращаясь в черные зазубренные когти."
-    narrator ""
+    narrator "And the next second, with a savage shriek, she lunged at me. Her fingers stretched, twisting into jagged black claws."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:228
 translate english_us chapter4_5_finale_69d513db:
 
     # narrator "Я попыталась увернуться, но ноги поехали по скользкой жиже."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:327
-translate english_us chapter4_5_finale_23370c0b:
-
-    # narrator "Она судорожно вцепилась в подол платья, пытаясь призвать рой, обрушить на меня ту самую ядовитую мошкару из своего улья."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:327
-translate english_us chapter4_5_finale_ac00bd50:
-
-    # narrator "Но из-под белой ткани не вылетело ни единого живого существа."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:327
-translate english_us chapter4_5_finale_c8ff50de:
-
-    # narrator "Ни жужжания, ни крыльев."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:327
-translate english_us chapter4_5_finale_ec2b4ec3:
-
-    # narrator "Лишь тяжелый, черный дым лениво клубился вокруг ее подола. Ее власть развеялась — разбитая вера не могла удержать форму роя."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:337
-translate english_us chapter4_5_finale_3aeeefc9:
-
-    # neon "{=thoughts}Она слабеет! Нужно сбросить ее!{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:362
-translate english_us chapter4_5_finale_59f6852b:
-
-    # narrator "Она снова оказалась сверху. Ее когти впились мне в плечи. Она тяжело, прерывисто дышала, глядя на меня с ядовитой, застарелой обидой."
-    narrator ""
+    narrator "I tried to dodge, but my feet shot out from under me in the slippery mud."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
 translate english_us chapter4_5_finale_2784ca88:
 
     # seraphina "Я хотела тебя... искренне! Я предлагала тебе всё!"
-    seraphina ""
+    seraphina "I wanted you... honestly! I offered you everything!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
 translate english_us chapter4_5_finale_74bf2d47:
 
     # seraphina "Что может быть лучше, чем быть со мной?! Первой! Лучшей! Любимой!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
-translate english_us chapter4_5_finale_23f0eb4e:
-
-    # seraphina "А ты... ты снова смотришь на меня, как на грязь под ногтями!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
-translate english_us chapter4_5_finale_34f95f4c:
-
-    # seraphina "Строишь из себя святую? Невинную жертву обстоятельств?"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
-translate english_us chapter4_5_finale_03d93e52:
-
-    # seraphina "Я ведь заглянула тебе в душу."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:364
-translate english_us chapter4_5_finale_bb73d87b:
-
-    # seraphina "Думаешь, я не видела, ЧТО там за стеной твоего холода?!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
-translate english_us chapter4_5_finale_9aa80446:
-
-    # seraphina envious3 "Тебе ведь всё преподнесли на блюдечке, да?!"
-    seraphina envious3 ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
-translate english_us chapter4_5_finale_20fb3be8:
-
-    # seraphina envious3 "Твоя драгоценная тетка... эта всемогущая тварь!"
-    seraphina envious3 ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
-translate english_us chapter4_5_finale_4815b0c7:
-
-    # seraphina envious3 "Она выскоблила тебе память, как гнилую мякоть! Вырезала всё под корень — твое детство, золотые нити, ту чудовищную силу, от которой тебя берегла мать!"
-    seraphina envious3 ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
-translate english_us chapter4_5_finale_8d0f9a84:
-
-    # seraphina envious3 "Тебе просто стёрли боль! Подарили чистое, спокойное небытие, чтобы спасти от распада! Чтобы ты ходила по улицам с незапятнанной совестью!"
-    seraphina envious3 ""
+    seraphina "What could be better than being with me?! First! The best! Adored!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
 translate english_us chapter4_5_finale_2e6ca008:
 
     # seraphina envious3 "А меня..."
-    seraphina envious3 ""
+    seraphina envious3 "And me..."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
 translate english_us chapter4_5_finale_5159d57a:
 
     # seraphina envious3 "Когда я захлебывалась чужими голосами... когда меня разрывало от зависти и страха... кто пришел спасти меня?! А?!"
-    seraphina envious3 ""
+    seraphina envious3 "When I was drowning in other people's voices... when envy and fear were tearing me apart... who came to save me?! Huh?!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
 translate english_us chapter4_5_finale_73ceb476:
 
     # seraphina envious3 "Никто! Меня просто вышвырнули вон! Назвали чудовищем, воровкой, ничтожеством!"
-    seraphina envious3 ""
+    seraphina envious3 "Nobody! They just threw me out! Called me a monster, a thief, a nobody!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
 translate english_us chapter4_5_finale_5e2eb24c:
 
     # seraphina envious3 "Я ХОТЕЛА СДОХНУТЬ!"
-    seraphina envious3 ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
-translate english_us chapter4_5_finale_d95ff3b4:
-
-    # seraphina envious3 "Почему тебе можно быть сломанной, пустотелой куклой — и тебя все защищают?! Почему ради тебя этот старик лезет под пули?!"
-    seraphina envious3 ""
+    seraphina envious3 "I WANTED TO DIE!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:380
 translate english_us chapter4_5_finale_02e1a1e6:
 
     # seraphina envious3 "А мне... мне нельзя даже взять чужое лицо, чтобы меня хоть кто-то полюбил?!"
-    seraphina envious3 ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:402
-translate english_us chapter4_5_finale_0061fa25:
-
-    # neon "{=thoughts}Тетя?.."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:402
-translate english_us chapter4_5_finale_00cadc1c:
-
-    # neon "{=thoughts}Нити душ... Мама?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:402
-translate english_us chapter4_5_finale_4e85d2c2:
-
-    # neon "{=thoughts}О чем она говорит? В моей памяти лишь глухой, серый туман... Но почему от ее слов в груди разливается такой ледяной, раздирающий ужас?"
-    neon ""
+    seraphina envious3 "And I... I'm not even allowed to take someone else's face just so somebody will love me?!"
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:414
 translate english_us chapter4_5_finale_486c866a:
 
     # narrator "Увидев растерянность в моих глазах, Серафина оскалилась, пытаясь нащупать другую болевую точку."
-    narrator ""
+    narrator "Seeing the confusion in my eyes, Seraphina bared her teeth, hunting for another weak spot."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:414
 translate english_us chapter4_5_finale_6a182475:
 
     # narrator "Она с силой вцепилась в воротник моей блузки, притягивая к себе, и шумно втянула носом воздух."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:420
-translate english_us chapter4_5_finale_c5f6c08f:
-
-    # seraphina "Да посмотри на себя! Ты ведь даже одета в чужие тряпки!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:420
-translate english_us chapter4_5_finale_914718d8:
-
-    # seraphina "Думаешь, я не узнаю? Запах Сары..."
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:420
-translate english_us chapter4_5_finale_fb6c7272:
-
-    # seraphina "Ты стащила чужую одежду, чтобы прикинуться прилежной девочкой из академии!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:420
-translate english_us chapter4_5_finale_f7cec1be:
-
-    # seraphina "Ты такая же воровка, Неон! Ты точно так же паразитируешь на чужой жизни, чтобы выжить! Ах-Ха-ха! Ты такая же, как я!"
-    seraphina ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:420
-translate english_us chapter4_5_finale_a4ea9c0b:
-
-    # seraphina "Так почему ты смотришь на меня свысока?!"
-    seraphina ""
+    narrator "She clamped onto the collar of my blouse, yanking me close, and inhaled sharply through her nose."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:432
 translate english_us chapter4_5_finale_f2931a78:
 
     # seraphina "{=yell}ОТВЕЧАЙ!{/yell}" with vpunch
-    seraphina "" with vpunch
+    seraphina "{=yell}ANSWER ME!{/yell}" with vpunch
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
 translate english_us chapter4_5_finale_cea93b9c:
 
     # narrator "Она выкрикнула это прямо мне в лицо, ожидая увидеть стыд. Ожидая, что я расплачусь, начну оправдываться, сломаюсь под тяжестью ее обвинений."
-    narrator ""
+    narrator "She screamed it straight into my face, waiting to see shame. Expecting me to burst into tears, make excuses, buckle under the weight of her accusations."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
 translate english_us chapter4_5_finale_acf37fcd:
 
     # narrator "Но внутри меня не было стыда."
-    narrator ""
+    narrator "But there was no shame inside me."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
 translate english_us chapter4_5_finale_2472dee6:
 
     # narrator "Слова о тете и маме ранили глубоко, но там, где Серафина искала вину за одежду Сары, она наткнулась на глухую стену."
-    narrator ""
+    narrator "Her words about my aunt and my mother cut deep, yet where Seraphina was fishing for guilt over Sarah's clothes, she hit a brick wall."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
 translate english_us chapter4_5_finale_2047073d:
 
     # narrator "Форма была лишь утилитарным ресурсом. Способом пройти через турникет, чтобы раскрыть правду. Я не забирала душу Сары. Я не выжигала ее личность, чтобы примерить ее лицо."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
-translate english_us chapter4_5_finale_210d7559:
-
-    # narrator "Мой взгляд стал абсолютно, пугающе неподвижным."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:434
-translate english_us chapter4_5_finale_c9aba67e:
-
-    # narrator "Серафина почувствовала этот ледяной вакуум. Ее триумф мгновенно рассыпался, сменившись растерянной паникой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:450
-translate english_us chapter4_5_finale_cd52e5ce:
-
-    # narrator "Она отшатнулась, ее пальцы на моем воротнике разжались."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:450
-translate english_us chapter4_5_finale_cb137738:
-
-    # narrator "Перед ней был не человек, которого можно было сломать обвинениями. Перед ней была бездна, поглощающая любой звук."
-    narrator ""
+    narrator "The uniform had been nothing more than a practical tool. A way past the turnstiles to uncover the truth. I hadn't stolen Sarah's soul. I hadn't burned away her identity just to try on her face."
 
 # game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:450
 translate english_us chapter4_5_finale_fd31456f:
 
     # narrator "И от этого глухого бессилия она сорвалась на жалкий, детский, обиженный вопль:"
-    narrator ""
+    narrator "Out of sheer, helpless frustration, she snapped into a pathetic, petty, childish shriek:"
 
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:458
-translate english_us chapter4_5_finale_d0bb1c78:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # seraphina "Ты... Ты... твердолобая... высокомерная... крашеная сука!"
-    seraphina ""
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:38
+translate english_us chapter4_5_finale_5c20a4c0:
 
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:464
-translate english_us chapter4_5_finale_9f0423b4:
+    # seraphina "Посмотри на нее. Она счастлива служить. Служить вечно сияющей звезде куда лучше, чем тусклому папочке, который только и делает, что закрывает вид на небо своим грустным, серым облачком."
+    seraphina "Look at her. She's happy to serve. Serving an eternally shining star beats a dull little daddy who does nothing but block out the sky like a sad gray raincloud."
 
-    # narrator "'Крашеная сука'."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:76
+translate english_us chapter4_5_finale_7445551a:
 
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:488
-translate english_us chapter4_5_finale_f3102cdb:
+    # narrator "Голос её был ровный, монотонный, как у автоответчика."
+    narrator "Her voice was flat and monotonous, like an answering machine."
 
-    # narrator "Я почувствовала прилив силы. Той самой, что спасла меня у поездов."
-    narrator ""
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:248
+translate english_us chapter4_5_finale_b346045f:
 
-# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:558
-translate english_us chapter4_5_finale_4983af0a:
+    # narrator "Мы с глухим шлепком рухнули в ледяную грязь. Брызги грязной воды ударили мне в лицо, спину прошибло тупой болью от мокрого асфальта. Она мгновенно оказалась сверху, со звериной силой прижав мои руки коленями к земле."
+    narrator "We hit the freezing mud with a heavy splash. Dirty water sprayed across my face, and a dull ache shot through my back from the wet asphalt. She was on top of me in an instant, pinning my arms to the ground with her knees using animal strength."
 
-    # seraphina "Она... она зажила!"
-    seraphina ""
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:250
+translate english_us chapter4_5_finale_5f8b726e:
+
+    # narrator "Ее лицо перекосила судорога чистой ярости, мокрые светлые пряди прилипли к щекам. От сияющего айдола не осталось ничего — надо мной нависал сорвавшийся с цепи демон."
+    narrator "Pure fury contorted her face, wet blonde strands plastered across her cheeks. Nothing remained of the radiant idol; looming over me was a demon torn loose from its chain."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:330
+translate english_us chapter4_5_finale_7b955879:
+
+    # narrator "В грязном свете фонаря я увидела, как из-под складок ее пышной юбки, прямо из промокшей ткани, начали выползать... они. Черные, жужжащие точки. Пчелы."
+    narrator "In the dingy glow of the streetlight, I saw them begin crawling out from beneath the folds of her full skirt, straight out of the soaked fabric. Tiny black buzzing specks. Bees."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:332
+translate english_us chapter4_5_finale_7749aea1:
+
+    # narrator "Ледяное омерзение скрутило желудок. Они не прилетели извне. Они жили в ее платье. Или... в ней самой."
+    narrator "Cold revulsion knotted my stomach. They hadn't flown in from outside. They lived inside her dress. Or... inside her."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:334
+translate english_us chapter4_5_finale_bcefbc6c:
+
+    # narrator "Густое хитиновое шевеление, низкий, удушливый гул сотен мокрых крыльев — они роились вокруг ее бедер и подола, готовые в следующую секунду броситься на меня, впиться жалами в мое лицо и шею."
+    narrator "A dense, chitinous rustle, the low, suffocating hum of hundreds of wet wings: they swarmed around her hips and hem, ready to hurl themselves at me the next second and sink their stingers into my face and neck."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:337
+translate english_us chapter4_5_finale_668e8b24:
+
+    # neon "{=thoughts}Черт! Нужно сбросить ее!{/thoughts}"
+    neon "{=thoughts}Damn it! I have to throw her off!{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:342
+translate english_us chapter4_5_finale_3fc9ec47:
+
+    # narrator "Собрав последние силы, я с отчаянным рывком выгнулась всем телом, используя скользкий от дождя и грязи асфальт."
+    narrator "Gathering the last of my strength, I arched my whole body in a desperate heave, using the rain-soaked, muddy asphalt to slide."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:344
+translate english_us chapter4_5_finale_b9924461:
+
+    # narrator "Жужжащая туча взорвалась вокруг нас, обжигая кожу хлесткими ударами мокрых крыльев, но на миг сбилась с цели. Мы покатились кубарем по лужам. Мир завертелся: черное небо, грязный асфальт, слепящие фонари, ее искаженное, оскаленное лицо."
+    narrator "The buzzing cloud burst around us, stinging my skin with whipping wet wings, but lost its lock for a second. We tumbled head over heels through the puddles. The world spun: black sky, filthy asphalt, blinding streetlamps, her snarling, twisted face."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:346
+translate english_us chapter4_5_finale_9d0a72c5:
+
+    # narrator "Я оказалась сверху, придавив ее запястья к мокрым камням."
+    narrator "I ended up on top, pinning her wrists to the wet pavement."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:355
+translate english_us chapter4_5_finale_85bf9dec:
+
+    # narrator "Она даже не слушала. С визгом вцепилась мне в мокрые волосы, выдирая их с корнем, царапая лицо и яростно дергаясь всем телом, чтобы подмять меня обратно."
+    narrator "She wasn't even listening. Screaming, she sank her hands into my wet hair, yanking it out by the roots, clawing at my face and thrashing wildly to flip me back under her."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:357
+translate english_us chapter4_5_finale_a2ac1e2f:
+
+    # narrator "В клубке грязи и дождя мы выкатились из темного переулка на проезжую часть. Шум ливня смешался с нарастающим воем сирен."
+    narrator "Tangled in mud and rain, we rolled out of the dark alley onto the roadway. The roar of the downpour blended with the rising wail of sirens."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:362
+translate english_us chapter4_5_finale_8c4d989f:
+
+    # narrator "Она снова оказалась сверху, плотно зажав мои бедра своими мокрыми, дрожащими ногами. Промокшее до прозрачности белое платье облепило ее тело, а ее когти впились мне в плечи сквозь ткань, раздирая ворот блузки до ключиц и оставляя горящие полосы боли. Она рычала, как раненый зверь, брызгая слюной мне в лицо, пока ее грудь тяжело, судорожно вздымалась над моей от ядовитой, застарелой обиды."
+    narrator "She landed on top again, clamping my hips tight between her wet, shaking legs. Her soaked white dress clung transparently to her frame as her claws dug into my shoulders through the fabric, tearing my blouse collar down to my collarbones and leaving burning lines of pain. She snarled like a wounded animal, spraying spit across my face while her chest heaved violently over mine with venomous, festering resentment."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:379
+translate english_us chapter4_5_finale_9066bae2:
+
+    # seraphina "Я видела, что у тебя в голове. Думаешь, я не видела, ЧТО там за стеной твоего холода?!"
+    seraphina "I saw what's inside your head. You think I didn't see WHAT'S hiding behind that cold wall of yours?!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:383
+translate english_us chapter4_5_finale_eed5ecec:
+
+    # seraphina envious3 "Как можно быть такой спокойной?! Тебе ведь всё преподнесли на блюдечке, да?!"
+    seraphina envious3 "How can you stay so calm?! Everything was just handed to you on a silver platter, wasn't it?!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:385
+translate english_us chapter4_5_finale_45ff73ed:
+
+    # seraphina envious3 "Твоя драгоценная тетка... эта тварь!"
+    seraphina envious3 "Your precious aunt... that bitch!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:387
+translate english_us chapter4_5_finale_de4fe3e7:
+
+    # seraphina envious3 "Она просто вычистила тебе память! Вырезала всё под корень — твое детство, золотые нити, ту силу, от которой тебя берегла мать!"
+    seraphina envious3 "She just scrubbed your memory clean! Cut everything out at the root: your childhood, the golden threads, that power your mother kept shielding you from!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:389
+translate english_us chapter4_5_finale_494c4724:
+
+    # seraphina envious3 "Тебе просто стёрли боль! Запрятали подальше, чтобы спасти от распада! Чтобы ты ходила такая чистенькая и ничего не помнила!"
+    seraphina envious3 "They just wiped your pain away! Hid it out of sight to keep you from falling apart! So you could walk around squeaky-clean and remember nothing!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:399
+translate english_us chapter4_5_finale_247c00bc:
+
+    # seraphina envious3 "Почему тебе можно быть сломанной и пустой — и тебя все равно защищают?! Почему ради тебя этот старик лезет под пули?!"
+    seraphina envious3 "Why do you get to be broken and hollow, and people still protect you?! Why does that old man step in front of bullets for you?!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:405
+translate english_us chapter4_5_finale_df3b416b:
+
+    # neon "{=thoughts}Тетя?..{/thoughts}"
+    neon "{=thoughts}My aunt?..{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:407
+translate english_us chapter4_5_finale_45299b81:
+
+    # neon "{=thoughts}Нити душ... Мама?{/thoughts}"
+    neon "{=thoughts}Soul threads... Mom?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:409
+translate english_us chapter4_5_finale_cb6b3e7b:
+
+    # neon "{=thoughts}О чем она говорит? Я не помню... В голове только серый туман... Но почему мне так страшно?{/thoughts}"
+    neon "{=thoughts}What is she talking about? I don't remember... There's only gray fog in my head... Then why am I so terrified?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:425
+translate english_us chapter4_5_finale_d2f2702c:
+
+    # seraphina "Думаешь, я не узнаю запах? Запах Сары... Подружки Лили!"
+    seraphina "Think I wouldn't recognize the scent? Sarah's scent... Lily's friend!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:427
+translate english_us chapter4_5_finale_4bba6760:
+
+    # seraphina "Ты стащила ее вещи, напялила на себя чужую жизнь, чтобы прикинуться прилежной студенткой!"
+    seraphina "You swiped her things and slipped into someone else's life just to play the model student!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:429
+translate english_us chapter4_5_finale_513cb786:
+
+    # seraphina "Ах-ха-ха! Ты такая же воровка, Неон! Ты точно так же прячешься за чужим именем!"
+    seraphina "Ah-ha-ha! You're a thief just like me, Neon! You hide behind someone else's name just the same!"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:445
+translate english_us chapter4_5_finale_98491a1f:
+
+    # narrator "Мой взгляд стал неподвижным и холодным."
+    narrator "My gaze went still and cold."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:447
+translate english_us chapter4_5_finale_441a297f:
+
+    # narrator "Серафина почувствовала этот глухой, чужой холод. Её триумф мгновенно рассыпался, сменившись растерянной паникой."
+    narrator "Seraphina felt that dead, alien chill. Her triumph crumbled on the spot, giving way to bewildered panic."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:453
+translate english_us chapter4_5_finale_a4b946a8:
+
+    # narrator "Она отшатнулась, её пальцы на моем воротнике разжались."
+    narrator "She recoiled, her fingers slipping loose from my collar."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:455
+translate english_us chapter4_5_finale_c45410d4:
+
+    # narrator "Перед ней был не человек, которого можно сломать обвинениями. Её слова просто провалились в пустоту, не оставив следа."
+    narrator "The person in front of her wasn't someone you could break with accusations. Her words simply dropped into a void and left no mark."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:477
+translate english_us chapter4_5_finale_e1e74b0e:
+
+    # narrator "Внутри что-то сорвалось — без моей воли, страшно и резко, вспыхнув холодным голубым пламенем."
+    narrator "Something snapped loose inside me without my permission, sudden and terrifying, flaring with cold blue fire."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:479
+translate english_us chapter4_5_finale_58eb1932:
+
+    # narrator "Я начала говорить шёпотом. Он был тихим, но перекрывал шум дождя."
+    narrator "I started speaking in a whisper. It was quiet, yet it cut straight over the roar of the rain."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:483
+translate english_us chapter4_5_finale_6d3ce5a9:
+
+    # neon "{=thoughts}Люди как ложь... не меняются.{/thoughts}"
+    neon "{=thoughts}People are like lies... they never change.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:485
+translate english_us chapter4_5_finale_32016c34:
+
+    # neon "{=thoughts}Ложь никогда не станет правдой.{/thoughts}"
+    neon "{=thoughts}A lie will never become the truth.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:491
+translate english_us chapter4_5_finale_1dc4a255:
+
+    # narrator "По рукам ударила та самая непослушная, ледяная волна, что уже вынесла меня у поездов — я не командовала ею, я просто больше не могла выносить эту фальшь перед собой."
+    narrator "That same unruly, freezing surge that had saved me by the trains rushed down my arms. I wasn't commanding it; I simply couldn't stand looking at this counterfeit in front of me anymore."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:493
+translate english_us chapter4_5_finale_96cb0148:
+
+    # narrator "Рой пчёл, рвавшийся ко мне из складок её юбки, в одно мгновение захлебнулся и рассыпался клочьями чёрного дыма."
+    narrator "The swarm of bees surging toward me from the folds of her skirt choked out in an instant and scattered into wisps of black smoke."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:495
+translate english_us chapter4_5_finale_e10597cd:
+
+    # narrator "Я отшвырнула ее. Она пролетела по мокрому асфальту, и ее промокшая пышная юбка высоко задралась над талией, обнажая вместо белья и женских бедер леденящую истину."
+    narrator "I shoved her off. She skidded across the wet asphalt, her soaked full skirt flying high above her waist and exposing a chilling truth where lingerie and flesh should have been."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:505
+translate english_us chapter4_5_finale_b3bdd128:
+
+    # narrator "Ни белья. Ни кожи. Ни ног. Ни даже того жужжащего роя — лишь рваные ошметки черного дыма, в который обратилась вся ее плоть и вся ее власть."
+    narrator "No lingerie. No skin. No legs. Not even that buzzing swarm, only ragged shreds of black smoke, all that remained of her flesh and her power."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:509
+translate english_us chapter4_5_finale_a30df459:
+
+    # narrator "За кулисами было Ничего, а значит на сцене — просто манекен."
+    narrator "Behind the curtain was Nothing, which meant on stage there was only a mannequin."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:513
+translate english_us chapter4_5_finale_b75b2bca:
+
+    # neon "{=thoughts}Я думала, что Нари в чужом теле. Но нет, это Аватар. Костюм. Пустая оболочка сцены.{/thoughts}"
+    neon "{=thoughts}I thought Nari was inside someone else's body. No, this is an Avatar. A costume. An empty stage shell.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:515
+translate english_us chapter4_5_finale_38d2acd3:
+
+    # neon "{=thoughts}Она как газ, который поднимается из разломов земли. Тяжелый, красный, убивающий все живое. Она уже не человек.{/thoughts}"
+    neon "{=thoughts}She's like gas seeping up from cracks in the earth. Heavy, red, killing everything alive. She isn't human anymore.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:565
+translate english_us chapter4_5_finale_428b02ab:
+
+    # neon "Нет. Раны заживают неделями. Остаются шрамы. Настоящая кровь пахнет железом и остается на камне."
+    neon "No. Wounds take weeks to heal. They leave scars. Real blood smells like iron and stains the stone."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:567
+translate english_us chapter4_5_finale_e145e35a:
+
+    # neon "А твоя растворилась в дожде без следа. И рана пропала. Ты опираешься на простреленную ногу, которая должна была раздробиться."
+    neon "Yours vanished in the rain without a trace. And the wound is gone. You're putting weight on a shot leg whose bone should be shattered."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:577
+translate english_us chapter4_5_finale_42f443be:
+
+    # neon "Но я не вселенная. Я — Неон."
+    neon "But I'm not the universe. I'm Neon."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:582
+translate english_us chapter4_5_finale_7019cf96:
+
+    # neon "{=thoughts}Тяжелый, невидимый, ядовитый газ, поднимающийся из разломов фундамента и строительных котлованов, отравляющий замкнутые комнаты... прямо как радон, только спрятанный за алой ширмой иллюзии.{/thoughts}"
+    neon "{=thoughts}A heavy, invisible, toxic gas seeping up from foundation cracks and excavation pits, poisoning closed rooms... just like radon, only hidden behind a crimson curtain of illusion.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:593
+translate english_us chapter4_5_finale_0eced108:
+
+    # narrator "'Серафина' срывается на детский плач, а слезы текут по её лицу."
+    narrator "'Seraphina' breaks into childish sobbing, tears streaming down her face."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:605
+translate english_us chapter4_5_finale_6926f70c:
+
+    # seraphina "Если ты не поверишь... я... просто... просто..."
+    seraphina "If you don't believe... I'll... just... just..."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:626
+translate english_us chapter4_5_finale_d3ac688c:
+
+    # seraphina "Н-Неон... ты мне веришь... да?"
+    seraphina "N-Neon... you believe me... right?"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:631
+translate english_us chapter4_5_finale_863eee41:
+
+    # narrator "Она столько мне лгала, сколько мне обещала. Сколько уводила за нос и манипулировала. Я просто ей не верила."
+    narrator "After all her lies, all her empty promises, all the times she strung me along and manipulated me, I simply didn't believe her."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:703
+translate english_us chapter4_5_finale_0ed008cd:
+
+    # narrator "Красный свет в глазах уже погас, как моё желание собственничества."
+    narrator "The red light in my eyes has already gone out, along with my desperate need to possess."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:728
+translate english_us chapter4_5_finale_a917e730:
+
+    # nari "{=thoughts}Ах... нет... это я... врала зеркалам...{/thoughts}"
+    nari "{=thoughts}Ah... no... I was the one... lying to the mirrors...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:742
+translate english_us chapter4_5_finale_06e37880:
+
+    # narrator "Я не желала видеть то, что осталось."
+    narrator "I couldn't bear to look at what was left."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:753
+translate english_us chapter4_5_finale_a9590434:
+
+    # neon "Ты играла прекрасную музыку, Нари, заглушив её фильтром ненависти к себе."
+    neon "You played beautiful music, Nari, and drowned it out through a filter of self-hatred."
+
+# game/game-scripts/chapters/chapter4.5/11-deadwall.rpy:800
+translate english_us chapter4_5_finale_b37191c9:
+
+    # narrator "И осколки заколки. Той самой, с двумя сердечками, прижатыми друг к другу."
+    narrator "And the shards of a hairpin. That same one, with two hearts pressed together."
 

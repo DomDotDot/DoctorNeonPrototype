@@ -40,7 +40,7 @@ translate english_us chapter4_5_boulevard_night_23c447f9:
 translate english_us chapter4_5_boulevard_night_b339ea03:
 
     # narrator "Аргон — напряженный, как натянутая струна, сканирующий лица. Я — пытающаяся уловить в этом хаосе хоть какой-то паттерн."
-    narrator "Argon—tense as a drawn bowstring, scanning faces. Me—trying to catch any sort of pattern in this chaos."
+    narrator "Argon was tense as a drawn bowstring, scanning faces, while I tried to catch any sort of pattern in this chaos."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:19
 translate english_us chapter4_5_boulevard_night_7e3087dc:
@@ -130,7 +130,7 @@ translate english_us chapter4_5_boulevard_night_fb805bea:
 translate english_us chapter4_5_boulevard_night_31218a80:
 
     # narrator "Напряжение сменилось шоком, недоверием, а затем — чем-то похожим на благоговейный ужас."
-    narrator "The tension was replaced by shock, disbelief, and then—something akin to reverent horror."
+    narrator "The tension was replaced by shock, disbelief, and then something akin to reverent horror."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:65
 translate english_us chapter4_5_boulevard_night_c58252f8:
@@ -250,7 +250,7 @@ translate english_us chapter4_5_boulevard_night_c2462599:
 translate english_us chapter4_5_boulevard_night_c643335a:
 
     # narrator "Ее зрачки на долю секунды расширились. В них вспыхнуло узнавание. Испуг? Или всё таки удивление?"
-    narrator "Her pupils dilated for a split second. Recognition flashed in them. Fear? Or was it surprise?"
+    narrator "Her eyes went wide for a split second. Recognition flashed in them. Fear? Or was it surprise?"
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:119
 translate english_us chapter4_5_boulevard_night_9add84e5:
@@ -576,7 +576,6 @@ translate english_us chapter4_5_boulevard_night_e5572e9f:
     # narrator "Сегодня мы нашли пропавшую Сару. Мы нашли Лили. Но мы потеряли надежду на легкий исход."
     narrator "Today we found the missing Sarah. We found Lily. But we lost hope for an easy outcome."
 
-
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:83
 translate english_us chapter4_5_boulevard_night_32ffcae4:
 
@@ -587,7 +586,7 @@ translate english_us chapter4_5_boulevard_night_32ffcae4:
 translate english_us chapter4_5_boulevard_night_a4ad0f87:
 
     # narrator "Пора спать. Завтра будет новый, тяжелый день. В ушах все еще звенел этот идеальный, фальшивый крик: 'Помогите!'"
-    narrator "ime to sleep. Tomorrow will be a new, hard day. That perfect, fake scream still rang in my ears: 'Help!'"
+    narrator "Time to sleep. Tomorrow will be a new, hard day. That perfect, fake scream still rang in my ears: 'Help!'"
 
 # TODO: Translation updated at 2026-01-02 18:33
 
@@ -595,7 +594,7 @@ translate english_us chapter4_5_boulevard_night_a4ad0f87:
 translate english_us chapter4_5_boulevard_night_ad6309ce:
 
     # narrator "Ее зрачки на долю секунды расширились. В них вспыхнуло узнавание. Испуг? Или всё-таки удивление?"
-    narrator "Her pupils dilated for a split second. Recognition flashed in them. Fear? Or was it surprise?"
+    narrator "Her eyes went wide for a split second. Recognition flashed in them. Fear? Or was it surprise?"
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:202
 translate english_us chapter4_5_boulevard_night_bcdd4a5d:
@@ -609,485 +608,373 @@ translate english_us chapter4_5_boulevard_night_bcdd4a5d:
 translate english_us chapter4_5_boulevard_night_e2e13438:
 
     # narrator "Бульвар Мечтателей. Ночью торговые ряды утопали в огнях гирлянд и пестром чаду уличных жаровен."
-    narrator ""
+    narrator "Dreamers Boulevard. At night, the rows of market stalls drowned in string lights and the swirling smoke of street griddles."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:7
 translate english_us chapter4_5_boulevard_night_03364a7a:
 
     # narrator "Запах карамели, горелого теста и сладких сиропов висел над толпой густым туманом. Людской поток двигался между павильонами с ленивой праздностью."
-    narrator ""
+    narrator "The scent of caramel, fried batter, and sweet syrups drifted over the crowd like a thick haze. Streams of people wandered lazily between the pavilions."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:7
 translate english_us chapter4_5_boulevard_night_0aa89bd9:
 
     # narrator "Среди этой ярмарочной суматохи легко затеряться. И еще проще — спустить чужие деньги на горы десертов."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:15
-translate english_us chapter4_5_boulevard_night_c0b11910:
-
-    # neon "Искать отдельный ларек бессмысленно — их здесь десятки. Нужно смотреть на покупателей."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:17
-translate english_us chapter4_5_boulevard_night_f39e6e7e:
-
-    # argon "Искать того, кто скупает сахар ящиками..."
-    argon ""
+    narrator "It was easy to disappear in all that carnival bustle, and even easier to burn someone else's money on mountains of desserts."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:19
 translate english_us chapter4_5_boulevard_night_25236eed:
 
     # narrator "Мы протискивались сквозь толчею. Аргон шел впереди, молча рассекая плечами встречные волны зевак."
-    narrator ""
+    narrator "We pushed through the crush. Argon took the lead, silently cutting through oncoming waves of fairgoers with his shoulders."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:19
 translate english_us chapter4_5_boulevard_night_d4f45800:
 
     # narrator "Я держалась за ним в шаге, вглядываясь в яркие витрины."
-    narrator ""
+    narrator "I stayed a step behind him, scanning the brightly lit stalls."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:19
 translate english_us chapter4_5_boulevard_night_953830af:
 
     # narrator "Возле одного из светящихся прилавков Аргон внезапно застыл на месте."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:27
-translate english_us chapter4_5_boulevard_night_85977395:
-
-    # argon "Вон там. У витрины с джелато."
-    argon ""
+    narrator "Near one of the glowing counters, Argon suddenly froze in place."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:31
 translate english_us chapter4_5_boulevard_night_7b10eeab:
 
     # narrator "Я посмотрела в указанную точку. Девушка в темной форменной юбке Академии, но поверх воротника намотан объемный красный шарф, закрывающий подбородок до самых губ."
-    narrator ""
+    narrator "I followed his gaze. A girl in a dark Academy uniform skirt, with a bulky red scarf wound high over her collar, burying her chin right up to her lips."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:31
 translate english_us chapter4_5_boulevard_night_db0ce7a5:
 
     # narrator "Она приложила телефон к платежному терминалу. Продавец за стойкой протянул ей не пару рожков, а объемный бумажный пакет, доверху набитый коробками с мороженым."
-    narrator ""
+    narrator "She tapped her phone against the payment terminal. Instead of a couple of cones, the vendor behind the counter handed her a bulky paper bag packed to the brim with cartons of ice cream."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:31
 translate english_us chapter4_5_boulevard_night_8414b293:
 
     # narrator "Девушка нервно подпрыгнула, прижала пакет к груди и зашагала вглубь бульвара, петляя между павильонами."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:39
-translate english_us chapter4_5_boulevard_night_fe382d44:
-
-    # neon "Аргон... это ведь Клара? Та самая, с аватарки в чате?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:41
-translate english_us chapter4_5_boulevard_night_7b25b22b:
-
-    # argon "Уверена?"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:43
-translate english_us chapter4_5_boulevard_night_7b6b1c35:
-
-    # neon "Этот шарф трудно спутать. Она сворачивает к скверу. Быстрее!"
-    neon ""
+    narrator "The girl gave a nervous little hop, hugged the bag to her chest, and hurried deeper down the boulevard, weaving between the booths."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:47
 translate english_us chapter4_5_boulevard_night_ae7bbcff:
 
     # narrator "Мы двинулись следом. Пакет с мороженым и алый шарф мелькали между плечами прохожих, уводя нас в сторону от центральной аллеи."
-    narrator ""
+    narrator "We followed after her. The bag of ice cream and the scarlet scarf flashed between passersby's shoulders, drawing us away from the main promenade."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:47
 translate english_us chapter4_5_boulevard_night_878ef56e:
 
     # narrator "Шум музыки постепенно отдалялся. Мы свернули в тупиковую аллею, освещенную редкими фонарями."
-    narrator ""
+    narrator "The carnival music gradually faded behind us. We turned into a dead-end side walk lit only by sparse streetlamps."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:47
 translate english_us chapter4_5_boulevard_night_33a450d7:
 
     # narrator "Внезапно Аргон замер так резко, что я едва не налетела на него."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:55
-translate english_us chapter4_5_boulevard_night_743146f9:
-
-    # argon "Куда... куда она делась...?"
-    argon ""
+    narrator "Suddenly, Argon stopped so abruptly that I nearly slammed straight into him."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:60
 translate english_us chapter4_5_boulevard_night_8e9f29bd:
 
     # narrator "Он закрутил головой по сторонам, и вдруг его дыхание оборвалось."
-    narrator ""
+    narrator "He whipped his head from side to side, and then all the air left his lungs."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:60
 translate english_us chapter4_5_boulevard_night_d65e49ac:
 
     # narrator "Вся его фигура одеревенела. Пальцы, сжимавшие край куртки, побелели. Он смотрел не на дорогу и не на Клару с ее пакетом."
-    narrator ""
+    narrator "His whole frame went rigid. His knuckles turned white on the edge of his jacket. He wasn't looking at the path, and he wasn't looking at Clara or her bag."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:60
 translate english_us chapter4_5_boulevard_night_d148650a:
 
     # narrator "В глубине площадки, за декоративной живой изгородью, горел круглый фонарь."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:68
-translate english_us chapter4_5_boulevard_night_135acb50:
-
-    # argon "ЛИЛИ..."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:72
-translate english_us chapter4_5_boulevard_night_65c708ef:
-
-    # narrator "Он сорвался с места, даже не глядя мне под ноги."
-    narrator ""
+    narrator "At the far end of the courtyard, beyond a manicured hedge, a round globe lamp was glowing."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_93051eef:
 
     # narrator "Небольшая каменная площадка была отрезана кустарником от ярмарочного шума."
-    narrator ""
+    narrator "Shrubbery walled off the small stone courtyard from the noise of the fair."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_c68a97a6:
 
     # narrator "Клара уже стояла у спинки скамейки, деловито доставая пластиковые стаканчики из пакета."
-    narrator ""
+    narrator "Clara was already standing behind the bench, briskly pulling plastic cups out of the paper bag."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_c808dd7d:
 
     # narrator "Рядом крутились остальные. Кэрол, стоявшая за скамьей, опиралась на деревянную перекладину с застывшей, широкой улыбкой."
-    narrator ""
+    narrator "The others hovered nearby. Carol stood behind the bench, leaning on the wooden backrest with a wide, frozen smile."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_eb133ae9:
 
     # narrator "Эми, которая утром якобы слегла с тяжелой простудой, сидела на широком подлокотнике, болтая ногами. Ни кашля, ни бледности."
-    narrator ""
+    narrator "Amy, who had supposedly been laid up with a bad cold this morning, sat perched on the wide armrest swinging her legs. No cough, no pale skin."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_49bf7807:
 
     # narrator "А в самом центре скамьи сидела Лили."
-    narrator ""
+    narrator "And right in the middle of the bench sat Lily."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_a1a9d995:
 
     # narrator "Она закинула ногу на ногу, держа в тонких пальцах десертную ложечку. Ее зеленые глаза были полуприкрыты."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
-translate english_us chapter4_5_boulevard_night_2a6740f9:
-
-    # narrator "Она отправляла в рот холодные розовые капли с нарочитой, выставленной напоказ истомой. Ложка блестела в свете фонаря, движения были выверены до миллиметра, будто перед ней стояла объектив камеры."
-    narrator ""
+    narrator "She sat with one leg crossed over the other, holding a tiny dessert spoon between slender fingers. Her green eyes were half-lidded."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_dd409101:
 
     # narrator "Те же медно-рыжие волосы, тот же силуэт с фотографии Аргона. Но в каждом повороте головы сквозила холодная, стеклянная чуждость."
-    narrator ""
+    narrator "The same copper-red hair, the same profile from Argon's photograph. Yet every turn of her head carried a cold, glassy detachment."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:77
 translate english_us chapter4_5_boulevard_night_ea48899c:
 
     # narrator "Аргон остановился в двух шагах от нее, не в силах перевести дух."
-    narrator ""
+    narrator "Argon stopped two paces away from her, struggling just to draw air."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:99
 translate english_us chapter4_5_boulevard_night_ba81637f:
 
     # narrator "Она медленно вскинула ресницы."
-    narrator ""
+    narrator "She slowly lifted her lashes."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:99
 translate english_us chapter4_5_boulevard_night_80ea1845:
 
     # narrator "В первый миг ее взгляд полоснул по мне."
-    narrator ""
+    narrator "For the first split second, her eyes slashed straight across me."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:105
 translate english_us chapter4_5_boulevard_night_6ac466a6:
 
     # narrator "Ее зрачки сузились. В глубине радужки мелькнуло острое, цепкое узнавание — будто она увидела того, кого меньше всего ожидала встретить на ярмарке."
-    narrator ""
+    narrator "Her eyes narrowed to sharp points. A keen, startled recognition flickered in the depths of her stare, as if she had just spotted the very last person she expected to run into at a night fair."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:105
 translate english_us chapter4_5_boulevard_night_fea8012f:
 
     # narrator "Но уже через долю секунды она перевела глаза на Аргона."
-    narrator ""
+    narrator "Barely a fraction of a second later, she shifted her gaze to Argon."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:111
 translate english_us chapter4_5_boulevard_night_c69b57cd:
 
     # narrator "И выражение лица мгновенно переломилось."
-    narrator ""
+    narrator "Her expression shifted in an instant."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:111
 translate english_us chapter4_5_boulevard_night_2cff1f4d:
 
     # narrator "Брови сошлись к переносице в гримасе откровенного отвращения. Она лениво закатила глаза, показательно отвернулась к Кэрол и зачерпнула ложкой очередную порцию джелато."
-    narrator ""
+    narrator "Her brows drew together in open disgust. She rolled her eyes lazily, turned pointedly toward Carol, and scooped up another spoonful of gelato."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:117
 translate english_us chapter4_5_boulevard_night_120d278f:
 
     # narrator "Эми соскочила с подлокотника, заслоняя Лили от Аргона. Ее лицо скривилось в озлобленный оскал."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:119
-translate english_us chapter4_5_boulevard_night_eda008f3:
-
-    # amy "Эй, бродяга! Чего вылупился? Проваливай отсюда, не порти нам вечер!"
-    amy ""
+    narrator "Amy hopped off the armrest, stepping between Lily and Argon. Her face twisted into a vicious snarl."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:121
 translate english_us chapter4_5_boulevard_night_b6dbce90:
 
     # narrator "Аргон даже не посмотрел в ее сторону. Он шагнул вперед, оттесняя Эми плечом."
-    narrator ""
+    narrator "Argon didn't even glance her way. He stepped forward, brushing Amy aside with his shoulder."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:121
 translate english_us chapter4_5_boulevard_night_2a42da90:
 
     # narrator "Кэрол тут же выпрямилась за спинкой скамьи. Ее улыбка сползла, сменившись неподвижным, мертвым взглядом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:127
-translate english_us chapter4_5_boulevard_night_7d84a679:
-
-    # carol "Русским языком сказано: пошел вон."
-    carol ""
+    narrator "Carol immediately straightened up behind the bench. Her smile slid off, replaced by a flat, dead stare."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:129
 translate english_us chapter4_5_boulevard_night_e929c7a7:
 
     # narrator "Я замерла в тени кустов. Меня пробрал холод: эти две девушки двигались синхронно, как заводные куклы по одной команде. Ни тени сомнения, ни капли естественного любопытства."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:133
-translate english_us chapter4_5_boulevard_night_eac2509c:
-
-    # argon "Лили... посмотри на меня. Это я..."
-    argon ""
+    narrator "I stood frozen in the shadow of the hedges, going cold all over. Those two girls moved in perfect sync, like wind-up dolls obeying a single switch. Not a trace of hesitation, not an ounce of normal curiosity."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:135
 translate english_us chapter4_5_boulevard_night_915c6bc4:
 
     # narrator "В ответ — лишь звук ложечки, скребущей по дну пластикового стаканчика."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:137
-translate english_us chapter4_5_boulevard_night_da882228:
-
-    # argon "Лили... прошу тебя..."
-    argon ""
+    narrator "The only answer was the scrape of a spoon against the bottom of a plastic cup."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:139
 translate english_us chapter4_5_boulevard_night_23ea086b:
 
     # narrator "Он протянул дрожащую руку и коснулся ткани ее плаща на плече."
-    narrator ""
+    narrator "He reached out a trembling hand and touched the fabric of her coat at the shoulder."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:141
 translate english_us chapter4_5_boulevard_night_d1b96dac:
 
     # narrator "В ту же секунду Лили взвилась со скамьи."
-    narrator ""
+    narrator "In that exact same second, Lily sprang up from the bench."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:146
 translate english_us chapter4_5_boulevard_night_f5e7c7e1:
 
     # narrator "Хлесткий, оглушительный звук удара разрезал тишину сквера. Ее ладонь наотмашь врезалась Аргону в щеку."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:148
-translate english_us chapter4_5_boulevard_night_13a74588:
-
-    # lily "А-А-А! ОТОЙДИ ОТ МЕНЯ, ИЗВРАЩЕНЕЦ!"
-    lily ""
+    narrator "A sharp, deafening crack cut across the quiet courtyard. Her open palm slammed across Argon's cheek."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:150
 translate english_us chapter4_5_boulevard_night_17687f33:
 
     # narrator "Крик взлетел над деревьями. В нем не было детской растерянности или испуга."
-    narrator ""
+    narrator "Her shriek soared above the treetops. There wasn't a hint of girlish panic or fear in it."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:150
 translate english_us chapter4_5_boulevard_night_f826a566:
 
     # narrator "Он звучал идеально звонко, на максимальной громкости профессионально поставленного вокала, разносясь на сотни метров вокруг."
-    narrator ""
+    narrator "It rang out crystal clear at the full projection of a trained vocalist, carrying hundreds of meters in every direction."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:150
 translate english_us chapter4_5_boulevard_night_5b319fdf:
 
     # narrator "Аргон пошатнулся, прижимая пальцы к пылающей щеке, но все еще пытался схватить ее за запястье."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:158
-translate english_us chapter4_5_boulevard_night_fed457b7:
-
-    # argon "Лили, это я! Папа! Ты же звонила... ты обещала сесть на утренний поезд..."
-    argon ""
+    narrator "Argon staggered back, pressing his fingers to his stinging cheek, still reaching out to catch her wrist."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:160
 translate english_us chapter4_5_boulevard_night_244fb350:
 
     # narrator "Она с силой выдернула руку. На ее губах на мгновение мелькнула злая, сытая ухмылка. Спектакль набирал обороты."
-    narrator ""
+    narrator "She wrenched her arm free. For a split second, a mean, satisfied smirk flashed across her lips. The show was just getting started."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:160
 translate english_us chapter4_5_boulevard_night_24ccc81a:
 
     # narrator "Она набрала полную грудь воздуха."
-    narrator ""
+    narrator "She drew a deep lungful of air."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:168
 translate english_us chapter4_5_boulevard_night_62a7f5ca:
 
     # narrator "Голос звенел, как сирена тревоги. С центральной аллеи уже оборачивались люди. Послышались возмущенные возгласы, топот шагов — к площадке бежали несколько парней из толпы."
-    narrator ""
+    narrator "Her voice rang like an alarm siren. Heads were already whipping around from the main promenade. Angry shouts and pounding footsteps closed in as several guys broke from the crowd and sprinted toward the courtyard."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:168
 translate english_us chapter4_5_boulevard_night_90cf63e8:
 
     # narrator "В ту же секунду Кэрол и Эми заголосили хором, тыча пальцами в лицо Аргону."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:174
-translate english_us chapter4_5_boulevard_night_8f118767:
-
-    # amy "Держите его! Он лапал ее!"
-    amy ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:175
-translate english_us chapter4_5_boulevard_night_57cdafc6:
-
-    # carol "Парни! Сюда, быстрее!"
-    carol ""
+    narrator "At that exact instant, Carol and Amy started screaming in chorus, jabbing their fingers straight at Argon's face."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:177
 translate english_us chapter4_5_boulevard_night_8aabf6f4:
 
     # narrator "Аргон огляделся вокруг. В его взгляде не осталось ничего, кроме бездны растерянности и жгучего, парализующего стыда."
-    narrator ""
+    narrator "Argon looked around. Nothing remained in his eyes except bottomless confusion and burning, paralyzing shame."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:177
 translate english_us chapter4_5_boulevard_night_63d732f0:
 
     # narrator "Он разжал пальцы."
-    narrator ""
+    narrator "His fingers fell open."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:177
 translate english_us chapter4_5_boulevard_night_93ff2dff:
 
     # narrator "Схватив меня за запястье, он дернул меня в глубину переулка, уводя прочь от света фонарей и собирающейся толпы."
-    narrator ""
+    narrator "Catching me by the wrist, he yanked me deep into the alley, pulling us away from the streetlights and the converging crowd."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:188
 translate english_us chapter4_5_boulevard_night_195329d1:
 
     # narrator "Мы петляли по темным подворотням, пока гул бульвара окончательно не растворился за спиной."
-    narrator ""
+    narrator "We twisted through dark back alleys until the roar of the boulevard finally died out behind us."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:188
 translate english_us chapter4_5_boulevard_night_f49e7db3:
 
     # narrator "Аргон брел молча, сгорбившись, словно каждый шаг давался ему с физической болью."
-    narrator ""
+    narrator "Argon trudged on in silence, shoulders hunched as though every step cost him physical pain."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:188
 translate english_us chapter4_5_boulevard_night_807e01d7:
 
     # narrator "У глухой кирпичной стены он наконец остановился и бессильно привалился к холодным камням."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:196
-translate english_us chapter4_5_boulevard_night_f994b81a:
-
-    # argon "Она не помнит... Или помнит, но не хочет знать."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:196
-translate english_us chapter4_5_boulevard_night_c32b1a43:
-
-    # argon "Я сломал ее мечту тогда, а теперь... я набросился на нее при всех, как зверь."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:196
-translate english_us chapter4_5_boulevard_night_17e4edc0:
-
-    # argon "Она возненавидела меня окончательно. Я все уничтожил своими руками."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:204
-translate english_us chapter4_5_boulevard_night_23e1f0cd:
-
-    # neon "Аргон, она играла на публику. Этот крик... тон был слишком выверенным, неестественным. Она специально созвала толпу."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:206
-translate english_us chapter4_5_boulevard_night_9fdf5d92:
-
-    # argon "Какая разница?! Она не захотела меня видеть! Я сам все растоптал... снова..."
-    argon ""
+    narrator "At a blank brick wall he finally stopped, slumping helplessly back against the cold stone."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:208
 translate english_us chapter4_5_boulevard_night_9038474f:
 
     # narrator "Я замолчала. Любые слова сейчас разбивались о глухую стену его самобичевания. Он снова заперся внутри своей вины."
-    narrator ""
+    narrator "I fell quiet. Any words I tried right now would just bounce off the brick wall of his self-blame. He'd locked himself inside his guilt all over again."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_2ed82828:
 
     # narrator "В студию мы вернулись глубокой ночью."
-    narrator ""
+    narrator "We made it back to the studio deep in the night."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_23ae62de:
 
     # narrator "Аргон, не снимая куртки, прошел в угол, опустился на пол возле мольберта и спрятал лицо в коленях."
-    narrator ""
+    narrator "Without even taking off his jacket, Argon walked into the corner, sank to the floor beside the easel, and buried his face against his knees."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_6b186305:
 
     # narrator "Я подошла к нему и молча накинула на его плечи старое одеяло. Он даже не шелохнулся."
-    narrator ""
+    narrator "I walked over and silently draped an old blanket across his shoulders. He didn't even stir."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_92ec9a5b:
 
     # narrator "Потом опустилась на матрас в противоположном углу."
-    narrator ""
+    narrator "Then I lowered myself onto the mattress in the opposite corner."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_216e6a93:
 
     # narrator "Рядом со мной стояла светло-голубая сумка Академии, внутри которой лежал аккуратно сложенный комплект формы Сары."
-    narrator ""
+    narrator "Beside me sat the pale blue Academy bag, holding Sarah's neatly folded spare uniform inside."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_131b639f:
 
     # narrator "Мы нашли Сару. Мы увидели Лили. Но легких ответов этот город не давал."
-    narrator ""
+    narrator "We had found Sarah. We had seen Lily. Yet this city didn't hand out easy answers."
 
 # game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:214
 translate english_us chapter4_5_boulevard_night_bca6b7ec:
 
     # narrator "Утром мне предстоит войти в Академию."
-    narrator ""
+    narrator "In the morning, I was going inside the Academy."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:55
+translate english_us chapter4_5_boulevard_night_dea9acf9:
+
+    # argon "Черт, куда она... потерял ее..."
+    argon "Damn it, where'd she go... I lost her..."
+
+# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:72
+translate english_us chapter4_5_boulevard_night_1dd00bc7:
+
+    # narrator "Он сорвался с места, не разбирая дороги."
+    narrator "He bolted forward without looking where he was going."
+
+# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:90
+translate english_us chapter4_5_boulevard_night_ab6adf96:
+
+    # narrator "Она отправляла в рот холодные розовые капли с нарочитой, выставленной напоказ истомой. Ложка блестела в свете фонаря, движения были выверены до миллиметра, будто перед ней стоял объектив камеры."
+    narrator "She lifted cold pink drops to her mouth with a deliberate, put-on languor. The spoon gleamed under the lamplight, every movement measured to the millimeter, as though a camera lens were trained on her."
+
+# game/game-scripts/chapters/chapter4.5/6-boulevard-fair.rpy:207
+translate english_us chapter4_5_boulevard_night_3f0cdaad:
+
+    # neon "Аргон, это была не она. Точнее... не совсем она... Она играла. Она хотела, чтобы все так подумали..."
+    neon "Argon, that wasn't her. Or... not really her... She was putting on a show. She wanted everyone to think that..."
 
