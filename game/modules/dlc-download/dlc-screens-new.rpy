@@ -64,7 +64,7 @@ screen dlc_selection_screen(all_dlcs, is_first_run=False):
                             xfill True
 
                             for item in all_dlcs:
-                                $ is_inst = is_dlc_installed(item)
+                                $ dlc_status = get_dlc_status(item)
                                 $ is_selected = selection_map.get(item['id'], False)
 
                                 button:
@@ -101,10 +101,15 @@ screen dlc_selection_screen(all_dlcs, is_first_run=False):
                                         frame:
                                             xalign 1.0
                                             yalign 0.5
-                                            background (Solid(UI_STATUS_OK_BG) if is_inst else Solid(UI_STATUS_DANGER_BG))
+                                            background (
+                                                Solid(UI_STATUS_OK_BG) if dlc_status == "installed"
+                                                else (Solid(UI_STATUS_WARN_BG) if dlc_status == "outdated" else Solid(UI_STATUS_DANGER_BG))
+                                            )
                                             padding (14, 6)
-                                            if is_inst:
+                                            if dlc_status == "installed":
                                                 text _("Установлено") font UI_FONT_BOLD size 17 color UI_STATUS_OK
+                                            elif dlc_status == "outdated":
+                                                text _("Требуется обновление") font UI_FONT_BOLD size 17 color UI_STATUS_WARN
                                             else:
                                                 text _("Отсутствует") font UI_FONT_BOLD size 17 color UI_STATUS_DANGER
 
@@ -160,19 +165,27 @@ screen dlc_progress_screen():
 
                 if dlc_state["current_item"]:
                     text "[dlc_state['current_item']['title']!t]" style "twilight_title_text" size 32 xalign 0.5
+                    if dlc_state.get("resolved_tag"):
+                        text "[dlc_state['resolved_tag']]" font UI_FONT_MEDIUM size 16 color UI_TEXT_MUTED xalign 0.5
 
                 if dlc_state["phase"] == "init":
                     text _("Подготовка...") font UI_FONT_BODY size 21 color UI_TEXT_SECONDARY xalign 0.5
                 elif dlc_state["phase"] == "connecting":
                     text _("Подключение к серверу...") font UI_FONT_BODY size 21 color UI_TEXT_SECONDARY xalign 0.5
+                elif dlc_state["phase"] == "waiting":
+                    text _("Повторное подключение...") font UI_FONT_BODY size 21 color UI_STATUS_WARN xalign 0.5
                 elif dlc_state["phase"] == "downloading":
                     $ cur_fmt = "{:.1f}".format(dlc_state['mb_cur'])
                     $ tot_fmt = "{:.1f}".format(dlc_state['mb_total'])
                     text _("Загрузка: [cur_fmt] из [tot_fmt] МБ") font UI_FONT_SEMIBOLD size 22 color UI_ACCENT_ICE xalign 0.5
+                elif dlc_state["phase"] == "verifying":
+                    text _("Проверка целостности архива...") font UI_FONT_SEMIBOLD size 22 color UI_ACCENT_ICE xalign 0.5
                 elif dlc_state["phase"] == "unzipping":
                     text _("Распаковка и установка...") font UI_FONT_SEMIBOLD size 22 color UI_STATUS_WARN xalign 0.5
                 elif dlc_state["phase"] == "done":
                     text _("Готово!") font UI_FONT_BOLD size 24 color UI_STATUS_OK xalign 0.5
+                elif dlc_state["phase"] == "cancelled":
+                    text _("Отменено") font UI_FONT_BODY size 21 color UI_TEXT_SECONDARY xalign 0.5
                 elif dlc_state["phase"] == "error":
                     text _("Ошибка загрузки") font UI_FONT_BOLD size 26 color UI_STATUS_DANGER xalign 0.5
                     text "[dlc_state['error_msg']!t]" font UI_FONT_BODY size 19 color UI_TEXT_SECONDARY xalign 0.5
@@ -195,6 +208,9 @@ screen dlc_progress_screen():
 
                 elif dlc_state["phase"] == "done":
                     timer 1.0 action Return("next")
+
+                elif dlc_state["phase"] == "cancelled":
+                    timer 0.2 action Return("cancel")
 
                 else:
                     textbutton _("Отмена") action Function(cancel_download) style "twilight_button_danger" xsize 220 ysize 48 xalign 0.5
@@ -244,6 +260,7 @@ label dlc_manager_main(first_run=False, is_in_game=False):
 
     $ q_len = len(queue)
     $ q_idx = 0
+    $ installed_any = False
 
     while q_idx < q_len:
         $ item = queue[q_idx]
@@ -252,7 +269,7 @@ label dlc_manager_main(first_run=False, is_in_game=False):
         $ res = _return
 
         if res == "next":
-            pass
+            $ installed_any = True
         elif res == "skip":
             pass
         else:
@@ -260,7 +277,7 @@ label dlc_manager_main(first_run=False, is_in_game=False):
 
         $ q_idx += 1
 
-    if q_len > 0:
+    if installed_any:
         python:
             if is_in_game:
                 renpy.save("auto-dlc", "Обновление файлов DLC")
