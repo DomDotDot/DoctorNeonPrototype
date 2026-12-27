@@ -305,6 +305,13 @@ init python:
             if fam != "default":
                 kwargs["what_font"] = get_dialogue_font_path(fam)
 
+        # Динамический сюжетный выбор CTC-сердца для Серафины и Нари
+        if "ctc" not in kwargs:
+            if who is getattr(store, "seraphina", None) and hasattr(store, "resolve_seraphina_ctc_image"):
+                kwargs["ctc"] = resolve_seraphina_ctc_image()
+            elif who is getattr(store, "nari", None) and hasattr(store, "resolve_nari_ctc_image"):
+                kwargs["ctc"] = resolve_nari_ctc_image()
+
         # Любой ADV-персонаж (включая сторонние моды и inline ctc=...) на экране say
         # автоматически направляет свой CTC в screen-variable (справа от имени, фиксированный размер)
         if (

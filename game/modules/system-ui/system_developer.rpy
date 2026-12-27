@@ -1033,3 +1033,170 @@ screen _style_inspector(d):
 
     use sys_tooltip_overlay
     use sys_inline_toast
+
+
+################################################################################
+## 8. Dev-просмотрщик всех сюжетных стадий CTC-сердец (Серафина и Нари)
+################################################################################
+
+screen _sys_heart_ctc_preview():
+    modal True
+    zorder 250
+
+    default _shatter_gen = 0
+
+    if not config.developer:
+        on "show" action Hide("_sys_heart_ctc_preview")
+    else:
+        $ _sera_cards = [
+            ("ctc_seraphina_intact", _("Флешбэки / Гл. 8"), _("Целое светлое сердце")),
+            ("ctc_seraphina_crack1", _("Гл. 4.0 Сад"), _("Стадия 1 — нить сверху")),
+            ("ctc_seraphina_crack2", _("Гл. 4.5 Концерт"), _("Стадия 2 — ветвление 1/3")),
+            ("ctc_seraphina_crack3", _("Пентхаус / 10"), _("Стадия 3 — разлом 2/3")),
+            ("ctc_seraphina_crack4", _("11-deadwall бой"), _("Стадия 4 — крит. раскол")),
+            ("ctc_seraphina_bandaged", _("6-ayame.rpy"), _("Белый бинт и покой")),
+            ("ctc_seraphina_shatter", _("Гибель лже-Серафины"), _("Разрыв и потеря цвета")),
+        ]
+        $ _nari_cards = [
+            ("ctc_nari_intact", _("1-nari / начало Гл. 8"), _("Целое тёмное сердце")),
+            ("ctc_nari_cracked", _("3-lily / 5-sera / Гл. 8"), _("Надтреснутое с дрожью")),
+            ("ctc_nari_shatter", _("11-deadwall / Гл. 8.16"), _("Разрыв и потеря цвета")),
+        ]
+
+        use sys_modal_popup(
+            title=_("Предпросмотр CTC-сердец (Developer)"),
+            subtitle=_("Живой тест всех сюжетных стадий Серафины и Нари в масштабе 2× (68 px) и игровом 1:1 (34 px)"),
+            icon="gui/icons/ic_eye.png",
+            tone="info",
+            width=1420,
+            height=840,
+            close_action=[Function(_ctc_clear_preview_cache), Hide("_sys_heart_ctc_preview")],
+            hydrangeas=True,
+        ):
+            viewport:
+                xfill True
+                ysize 610
+                scrollbars "vertical"
+                mousewheel True
+                draggable True
+
+                vbox:
+                    spacing 18
+                    xfill True
+
+                    # --- Блок 1: Серафина (7 стадий) ---
+                    hbox:
+                        spacing 12
+                        yalign 0.5
+                        text _("Серафина") font UI_FONT_DISPLAY_BOLD size 24 color c_seraphina
+                        use sys_status_pill(_("7 стадий"), tone="info", text_size=14)
+
+                    hbox:
+                        spacing 12
+                        xfill True
+                        for _img, _title, _desc in _sera_cards[:4]:
+                            frame:
+                                style "twilight_card"
+                                xsize 318
+                                ysize 216
+                                padding (14, 12)
+                                vbox:
+                                    xfill True
+                                    spacing 6
+                                    fixed:
+                                        xysize (76, 76)
+                                        xalign 0.5
+                                        add _ctc_get_preview_displayable(_img, 68, _shatter_gen) align (0.5, 0.5)
+                                    hbox:
+                                        xalign 0.5
+                                        spacing 10
+                                        yalign 0.5
+                                        text _("Серафина") font gui.name_text_font size 32 color c_seraphina outlines [(2, "#060e1fcc", 0, 1)] yalign 0.5
+                                        fixed:
+                                            xysize (34, 34)
+                                            yalign 0.5
+                                            add _ctc_get_preview_displayable(_img, 34, _shatter_gen) xalign 0.0 yalign 0.5
+                                    text _title font UI_FONT_SEMIBOLD size 16 color UI_TEXT_PRIMARY xalign 0.5
+                                    text _desc font UI_FONT_BODY size 14 color UI_TEXT_MUTED xalign 0.5
+
+                    hbox:
+                        spacing 12
+                        xalign 0.5
+                        for _img, _title, _desc in _sera_cards[4:]:
+                            frame:
+                                style "twilight_card"
+                                xsize 356
+                                ysize 216
+                                padding (14, 12)
+                                vbox:
+                                    xfill True
+                                    spacing 6
+                                    fixed:
+                                        xysize (76, 76)
+                                        xalign 0.5
+                                        add _ctc_get_preview_displayable(_img, 68, _shatter_gen) align (0.5, 0.5)
+                                    hbox:
+                                        xalign 0.5
+                                        spacing 10
+                                        yalign 0.5
+                                        text _("Серафина") font gui.name_text_font size 32 color c_seraphina outlines [(2, "#060e1fcc", 0, 1)] yalign 0.5
+                                        fixed:
+                                            xysize (34, 34)
+                                            yalign 0.5
+                                            add _ctc_get_preview_displayable(_img, 34, _shatter_gen) xalign 0.0 yalign 0.5
+                                    text _title font UI_FONT_SEMIBOLD size 16 color UI_TEXT_PRIMARY xalign 0.5
+                                    text _desc font UI_FONT_BODY size 14 color UI_TEXT_MUTED xalign 0.5
+
+                    use ui_section_divider()
+
+                    # --- Блок 2: Нари (3 стадии) ---
+                    hbox:
+                        spacing 12
+                        yalign 0.5
+                        text _("Нари") font UI_FONT_DISPLAY_BOLD size 24 color "#c070e0"
+                        use sys_status_pill(_("3 стадии"), tone="info", text_size=14)
+
+                    hbox:
+                        spacing 12
+                        xalign 0.5
+                        for _img, _title, _desc in _nari_cards:
+                            frame:
+                                style "twilight_card"
+                                xsize 356
+                                ysize 216
+                                padding (14, 12)
+                                vbox:
+                                    xfill True
+                                    spacing 6
+                                    fixed:
+                                        xysize (76, 76)
+                                        xalign 0.5
+                                        add _ctc_get_preview_displayable(_img, 68, _shatter_gen) align (0.5, 0.5)
+                                    hbox:
+                                        xalign 0.5
+                                        spacing 10
+                                        yalign 0.5
+                                        text _("Нари") font gui.name_text_font size 32 color "#c070e0" outlines [(2, "#060e1fcc", 0, 1)] yalign 0.5
+                                        fixed:
+                                            xysize (34, 34)
+                                            yalign 0.5
+                                            add _ctc_get_preview_displayable(_img, 34, _shatter_gen) xalign 0.0 yalign 0.5
+                                    text _title font UI_FONT_SEMIBOLD size 16 color UI_TEXT_PRIMARY xalign 0.5
+                                    text _desc font UI_FONT_BODY size 14 color UI_TEXT_MUTED xalign 0.5
+
+            hbox:
+                xalign 0.5
+                spacing 16
+                button:
+                    style "twilight_button"
+                    xsize 280
+                    ysize 46
+                    action SetScreenVariable("_shatter_gen", _shatter_gen + 1)
+                    hbox:
+                        align (0.5, 0.5)
+                        spacing 8
+                        add "gui/icons/ic_refresh.png" at ui_icon_tf(18, "#ffffff")
+                        text _("Повторить разрыв") style "twilight_button_text" size 17
+                textbutton _("Закрыть") style "twilight_button_secondary" xsize 180 ysize 46 action [Function(_ctc_clear_preview_cache), Hide("_sys_heart_ctc_preview")]
+
+        use sys_tooltip_overlay

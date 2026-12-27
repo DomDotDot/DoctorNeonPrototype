@@ -548,3 +548,14 @@ screen settings_tab_data():
                                 style "twilight_chip_btn"
                                 action Show("_exception", preview_mode=True)
                                 text _("Превью _exception") style "twilight_chip_text" size 17
+
+                        hbox:
+                            spacing 10
+                            xfill True
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Show("_sys_heart_ctc_preview")
+                                text _("Тест CTC сердец") style "twilight_chip_text" size 17

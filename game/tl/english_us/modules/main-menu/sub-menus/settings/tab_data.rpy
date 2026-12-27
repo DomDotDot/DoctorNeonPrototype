@@ -36,6 +36,10 @@ translate english_us strings:
     old "Превью _exception"
     new "Error Screen Preview"
 
+    # game/modules/main-menu/sub-menus/settings/tab_data.rpy:543
+    old "Тест CTC сердец"
+    new "Heart CTC Test"
+
     old "Консоль Ren'Py (Shift+O)"
     new "Ren'Py Console (Shift+O)"
 

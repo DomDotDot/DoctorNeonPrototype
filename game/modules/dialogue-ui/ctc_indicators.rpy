@@ -129,7 +129,7 @@ init -1 python:
         """
         Возвращает кешированный FixedSizeCTC для текущего экземпляра CTC.
         Кеш предотвращает сброс анимации и _ref_w/_ref_h при перерисовках экрана
-        (наведение на quick_menu, тултипы и т.п.).
+        (наведение на quick_menu, тултипы, dev-просмотрщик и т.п.).
         """
         if child is None:
             return None
@@ -138,10 +138,237 @@ init -1 python:
         cached = _ctc_wrapper_cache.get(key)
         if cached is not None:
             return cached
-        _ctc_wrapper_cache.clear()
+        if len(_ctc_wrapper_cache) > 32:
+            _ctc_wrapper_cache.clear()
         wrapped = FixedSizeCTC(child, target_size=sz)
         _ctc_wrapper_cache[key] = wrapped
         return wrapped
+
+    # ==========================================================================
+    # Контекстный резолвер стадий сердец Серафины и Нари (без правки глав .rpy)
+    # Работает с сейвами, Rollback, Галереей (_in_replay), подглавами и Warp.
+    # ==========================================================================
+    _ctc_anchor_cache = {}
+    _ctc_preview_cache = {}
+    _dev_seraphina_ctc_override = None
+    _dev_nari_ctc_override = None
+
+    def _ctc_get_active_filename_line():
+        """Возвращает (normalized_path, line_number) активной сюжетной строки."""
+        try:
+            fn, ln = renpy.get_filename_line()
+        except Exception:
+            fn, ln = "", 0
+        norm_fn = str(fn or "").replace("\\", "/")
+        if "game-scripts/" in norm_fn:
+            return norm_fn, int(ln or 0)
+
+        try:
+            ctx = renpy.game.context()
+            script = getattr(renpy.game, "script", None)
+            if ctx is not None and script is not None:
+                for node_name in reversed(list(ctx.return_stack)):
+                    try:
+                        node = script.lookup(node_name)
+                    except Exception:
+                        node = None
+                    if node is not None:
+                        nfn = str(getattr(node, "filename", "") or "").replace("\\", "/")
+                        if "game-scripts/" in nfn:
+                            return nfn, int(getattr(node, "linenumber", 0) or 0)
+        except Exception:
+            pass
+
+        return norm_fn, int(ln or 0)
+
+    def _ctc_resolve_deadwall_shatter_line():
+        """
+        Находит в AST строку сцены `scene 9cg-9_featured` в 11-deadwall.rpy
+        (момент перед предсмертной репликой лже-Серафины «А-ах...?»).
+        """
+        if "deadwall_shatter" in _ctc_anchor_cache:
+            return _ctc_anchor_cache["deadwall_shatter"]
+
+        found_line = None
+        try:
+            script = getattr(renpy.game, "script", None)
+            namemap = getattr(script, "namemap", None) if script is not None else None
+            scene_cls = getattr(renpy.ast, "Scene", None)
+            if namemap and scene_cls is not None:
+                for node in namemap.values():
+                    if not isinstance(node, scene_cls):
+                        continue
+                    nfn = str(getattr(node, "filename", "") or "").replace("\\", "/")
+                    if not nfn.endswith("chapters/chapter4.5/11-deadwall.rpy"):
+                        continue
+                    imspec = getattr(node, "imspec", None)
+                    if imspec and imspec[0] and imspec[0][0] == "9cg-9_featured":
+                        nln = int(getattr(node, "linenumber", 0) or 0)
+                        if nln > 0 and (found_line is None or nln < found_line):
+                            found_line = nln
+        except Exception:
+            found_line = None
+
+        result = found_line if found_line is not None else 670
+        _ctc_anchor_cache["deadwall_shatter"] = result
+        return result
+
+    def _ctc_resolve_nari_breakdown_line():
+        """
+        Находит в AST строку начала срыва Нари в slice-of-life/1-nari.rpy
+        (переход от тёплого целого сердца к надтреснутому).
+        """
+        if "nari_breakdown" in _ctc_anchor_cache:
+            return _ctc_anchor_cache["nari_breakdown"]
+
+        found_line = None
+        try:
+            script = getattr(renpy.game, "script", None)
+            namemap = getattr(script, "namemap", None) if script is not None else None
+            say_cls = getattr(renpy.ast, "Say", None)
+            if namemap and say_cls is not None:
+                for node in namemap.values():
+                    if not isinstance(node, say_cls):
+                        continue
+                    nfn = str(getattr(node, "filename", "") or "").replace("\\", "/")
+                    if not nfn.endswith("chapter4.5/slice-of-life/1-nari.rpy"):
+                        continue
+                    what_s = str(getattr(node, "what", "") or "")
+                    if "бездарная" in what_s:
+                        nln = int(getattr(node, "linenumber", 0) or 0)
+                        if nln > 0 and (found_line is None or nln < found_line):
+                            found_line = nln
+        except Exception:
+            found_line = None
+
+        result = found_line if found_line is not None else 400
+        _ctc_anchor_cache["nari_breakdown"] = result
+        return result
+
+    def resolve_seraphina_ctc_state():
+        """
+        Определяет текущую сюжетную стадию сердца Серафины:
+          - 'intact'   : флешбэки (1-nari, 3-lily, 5-seraphina) и Глава 8 (школьный мир)
+          - 'bandaged' : 6-ayame.rpy (настоящая Серафина в реабилитации — белый бинт)
+          - 'crack1'   : Глава 4.0 Сад (5-garden.rpy) — нитевидная трещинка сверху
+          - 'crack2'   : Глава 4.5 Концерт / фан-встреча / гримёрка (3-1..3-3)
+          - 'crack3'   : Пентхаус (4-penthouse.rpy) и заложница (10-hostage.rpy)
+          - 'crack4'   : 11-deadwall.rpy (финальный бой и разоблачение)
+          - 'shatter'  : 11-deadwall.rpy (финальная реплика «А-ах...?» — разрыв + обесцвечивание)
+        """
+        if config.developer and _dev_seraphina_ctc_override:
+            return _dev_seraphina_ctc_override
+
+        fn, ln = _ctc_get_active_filename_line()
+        in_replay = getattr(store, "_in_replay", None)
+
+        # 1. Эпилог реабилитации с Аяме — нежный белый бинт поверх лёгкой трещины
+        if fn.endswith("slice-of-life/6-ayame.rpy") or in_replay == "chapter4_5_ayame_rehab":
+            return "bandaged"
+
+        # 2. Флешбэки настоящей Серафины — чистое нетронутое сердце
+        if (
+            fn.endswith("slice-of-life/1-nari.rpy")
+            or fn.endswith("slice-of-life/3-lily.rpy")
+            or fn.endswith("slice-of-life/5-seraphina.rpy")
+            or in_replay in (
+                "chapter4_5_nari_flashback",
+                "chapter4_5_lily_flashback",
+                "chapter4_5_seraphina_flashback",
+            )
+        ):
+            return "intact"
+
+        # 3. Школьные дни (Глава 8) — чистое нетронутое сердце
+        if "chapters/chapter8/" in fn:
+            return "intact"
+
+        # 4. Финал у глухой стены (11-deadwall.rpy)
+        if fn.endswith("chapters/chapter4.5/11-deadwall.rpy"):
+            if ln >= _ctc_resolve_deadwall_shatter_line():
+                return "shatter"
+            return "crack4"
+
+        # 5. Пентхаус и заложница (стадия 3)
+        if fn.endswith("slice-of-life/4-penthouse.rpy") or fn.endswith("chapters/chapter4.5/10-hostage.rpy"):
+            return "crack3"
+
+        # 6. Концерт, фан-встреча и встреча с Серафиной (стадия 2)
+        if (
+            fn.endswith("chapters/chapter4.5/3-1-concert.rpy")
+            or fn.endswith("chapters/chapter4.5/3-2-fan-meeting.rpy")
+            or fn.endswith("chapters/chapter4.5/3-3-seraphina-meeting.rpy")
+            or "chapters/chapter4.5/" in fn
+        ):
+            return "crack2"
+
+        # 7. Ботанический сад (стадия 1)
+        if "chapters/chapter4.0/" in fn:
+            return "crack1"
+
+        return "intact"
+
+    def resolve_nari_ctc_state():
+        """
+        Определяет текущую сюжетную стадию сердца Нари:
+          - 'intact'  : тёплая часть 1-nari.rpy и начало Главы 8 (4-basketball, 5-infirmary)
+          - 'cracked' : срыв в 1-nari.rpy, 3-lily.rpy, 5-seraphina.rpy, напряжённые сцены Гл. 8
+          - 'shatter' : финальная мысль в 11-deadwall.rpy и кульминация 16-martyrdom-tide.rpy
+        """
+        if config.developer and _dev_nari_ctc_override:
+            return _dev_nari_ctc_override
+
+        fn, ln = _ctc_get_active_filename_line()
+
+        # 1. Смерть в 11-deadwall.rpy и трагическая кульминация 16-martyrdom-tide.rpy
+        if fn.endswith("chapters/chapter4.5/11-deadwall.rpy") or fn.endswith("chapters/chapter8/16-martyrdom-tide.rpy"):
+            return "shatter"
+
+        # 2. Флешбэк 1-nari.rpy: тёплое целое до срыва, надтреснутое после срыва
+        if fn.endswith("slice-of-life/1-nari.rpy"):
+            if ln >= _ctc_resolve_nari_breakdown_line():
+                return "cracked"
+            return "intact"
+
+        # 3. Зависть и надлом во флешбэках 3-lily и 5-seraphina
+        if fn.endswith("slice-of-life/3-lily.rpy") or fn.endswith("slice-of-life/5-seraphina.rpy"):
+            return "cracked"
+
+        # 4. Глава 8 («Школьные дни»): спокойное начало -> нарастающее напряжение
+        if fn.endswith("chapters/chapter8/4-basketball.rpy") or fn.endswith("chapters/chapter8/5-infirmary.rpy"):
+            return "intact"
+        if "chapters/chapter8/" in fn:
+            return "cracked"
+
+        return "intact"
+
+    def resolve_seraphina_ctc_image():
+        return "ctc_seraphina_" + resolve_seraphina_ctc_state()
+
+    def resolve_nari_ctc_image():
+        return "ctc_nari_" + resolve_nari_ctc_state()
+
+    def _ctc_get_preview_displayable(img_name, target_size, gen=0):
+        """
+        Создаёт кешированный FixedSizeCTC для dev-экрана предпросмотра сердец.
+        Изменение `gen` мгновенно перезапускает одноразовую анимацию разрыва с t=0.
+        """
+        key = (img_name, int(target_size), int(gen))
+        cached = _ctc_preview_cache.get(key)
+        if cached is not None:
+            return cached
+        if len(_ctc_preview_cache) > 48:
+            _ctc_preview_cache.clear()
+        raw = renpy.easy.displayable(img_name)
+        if raw._duplicatable:
+            raw = raw._duplicate(None)
+            raw._unique()
+        wrapped = FixedSizeCTC(raw, target_size=int(target_size))
+        _ctc_preview_cache[key] = wrapped
+        return wrapped
+
+    def _ctc_clear_preview_cache():
+        _ctc_preview_cache.clear()
 
     def _ctc_silence_aura_dynamic(st, at):
         """Выбирает живой GPU-ореол либо статичный мягкий фолбэк при отключённых GPU-анимациях."""
@@ -246,34 +473,223 @@ image ctc_celeste:
     linear 0.5
     linear 0.25 alpha 1.0
 
-# Серафина — пульсирующее белое сердце (явный старт с zoom 1.0 для точной фиксации _ref)
-image ctc_seraphina:
+# ==============================================================================
+# Вспомогательные трансформы финального разрыва по швам (Серафина / Нари)
+# ==============================================================================
+
+transform _ctc_heart_half_l_tf:
+    subpixel True
+    align (0.5, 0.5)
+    xoffset 0
+    yoffset 0
+    rotate 0.0
+    alpha 1.0
+    matrixcolor SaturationMatrix(1.0) * BrightnessMatrix(0.0)
+
+    # Фаза 1 (0.00..0.40s): сердце трещит по швам (напряжённая дрожь)
+    linear 0.05 xoffset -2
+    linear 0.05 xoffset 1
+    linear 0.05 xoffset -3
+    linear 0.05 xoffset 1
+    linear 0.05 xoffset -3
+    linear 0.05 xoffset 0
+    linear 0.05 xoffset -4
+    linear 0.05 xoffset -1
+
+    # Фаза 2 + 3: разрыв влево-вниз с наклоном + вытекание цвета в блеклый пепельно-серый
+    parallel:
+        easeout_cubic 0.72 xoffset -10 yoffset 3 rotate -14.0
+    parallel:
+        linear 1.05 matrixcolor SaturationMatrix(0.05) * BrightnessMatrix(-0.10) alpha 0.72
+
+transform _ctc_heart_half_r_tf:
+    subpixel True
+    align (0.5, 0.5)
+    xoffset 0
+    yoffset 0
+    rotate 0.0
+    alpha 1.0
+    matrixcolor SaturationMatrix(1.0) * BrightnessMatrix(0.0)
+
+    # Фаза 1 (0.00..0.40s): дрожь в противофазе
+    linear 0.05 xoffset 2
+    linear 0.05 xoffset -1
+    linear 0.05 xoffset 3
+    linear 0.05 xoffset -1
+    linear 0.05 xoffset 3
+    linear 0.05 xoffset 0
+    linear 0.05 xoffset 4
+    linear 0.05 xoffset 1
+
+    # Фаза 2 + 3: разрыв вправо-вниз с наклоном + вытекание цвета в блеклый пепельно-серый
+    parallel:
+        easeout_cubic 0.72 xoffset 10 yoffset 3 rotate 14.0
+    parallel:
+        linear 1.05 matrixcolor SaturationMatrix(0.05) * BrightnessMatrix(-0.10) alpha 0.72
+
+transform _ctc_heart_seam_flash_tf:
+    subpixel True
+    align (0.5, 0.5)
+    blend "add"
+    alpha 0.0
+    easeout_quad 0.14 alpha 0.92
+    linear 0.18 alpha 0.55
+    easein_quad 0.10 alpha 1.0
+    easeout_quad 0.42 alpha 0.0
+
+
+# ==============================================================================
+# Серафина — светлое жемчужно-розовое стекло (7 сюжетных состояний)
+# ==============================================================================
+
+# 0. Флешбэки / Глава 8: чистое целое сердце, спокойный тёплый пульс
+image ctc_seraphina_intact:
     subpixel True
     "images/ctc/ctc_seraphina.png"
     zoom 1.0
 
     block:
-        easein_quint 1.0 zoom 0.85
-        easeout_quint 0.5 zoom 1.0
-        easein_quint 0.25 zoom 0.85
-        easeout_quint 0.5 zoom 1.0
+        easein_quint 0.95 zoom 0.90
+        easeout_quint 0.48 zoom 1.0
+        easein_quint 0.24 zoom 0.91
+        easeout_quint 0.50 zoom 1.0
         repeat
 
-# Нари — сердце с тряской вокруг центра и расколом вдребезги
-image ctc_nari:
+# Базовый алиас для обратной совместимости
+image ctc_seraphina = "ctc_seraphina_intact"
+
+# 1. Глава 4.0 Сад: крошечная нитевидная трещинка сверху, ровный пульс
+image ctc_seraphina_crack1:
     subpixel True
-    "images/ctc/ctc_nari.png"
+    "images/ctc/ctc_seraphina_crack1.png"
+    zoom 1.0
+
+    block:
+        easein_quint 0.92 zoom 0.88
+        easeout_quint 0.46 zoom 1.0
+        easein_quint 0.24 zoom 0.89
+        easeout_quint 0.48 zoom 1.0
+        repeat
+
+# 2. Глава 4.5 Концерт / фан-встреча / гримёрка: трещина до 1/3 с ответвлением
+image ctc_seraphina_crack2:
+    subpixel True
+    "images/ctc/ctc_seraphina_crack2.png"
+    zoom 1.0
+
+    block:
+        easein_quint 0.84 zoom 0.86
+        easeout_quint 0.42 zoom 1.0
+        easein_quint 0.22 zoom 0.87
+        easeout_quint 0.44 zoom 1.0
+        repeat
+
+# 3. Пентхаус / заложница: глубокий разлом до 2/3, учащённый напряжённый пульс
+image ctc_seraphina_crack3:
+    subpixel True
+    "images/ctc/ctc_seraphina_crack3.png"
+    zoom 1.0
+
+    block:
+        easein_quint 0.70 zoom 0.84
+        easeout_quint 0.34 zoom 1.0
+        easein_quint 0.20 zoom 0.85
+        easeout_quint 0.38 zoom 1.0
+        repeat
+
+# 4. 11-deadwall.rpy (бой и разоблачение): критический раскол почти пополам,
+#    сбитый тревожный пульс + редкая судорожная дрожь
+image ctc_seraphina_crack4:
+    subpixel True
+    "images/ctc/ctc_seraphina_crack4.png"
+    zoom 1.0
     xoffset 0
 
-    # Анимация "Вдребезги" (тряска вокруг центра слота)
-    linear 0.05 xoffset 4
-    linear 0.05 xoffset -4
-    linear 0.05 xoffset 4
-    linear 0.05 xoffset -4
-    linear 0.05 xoffset 0
+    block:
+        easein_quint 0.55 zoom 0.82
+        easeout_quint 0.26 zoom 1.0
+        easein_quint 0.16 zoom 0.83
+        easeout_quint 0.24 zoom 1.0
+        linear 0.04 xoffset 2
+        linear 0.04 xoffset -2
+        linear 0.04 xoffset 0
+        pause 0.22
+        repeat
 
-    # Разбитое сердце
-    "images/ctc/ctc_nari_broken.png"
+# 5. 6-ayame.rpy (настоящая Серафина в реабилитации):
+#    слегка треснутое, нежно перевязанное белым бинтом — спокойный тёплый пульс
+image ctc_seraphina_bandaged:
+    subpixel True
+    "images/ctc/ctc_seraphina_bandaged.png"
+    zoom 1.0
+
+    block:
+        ease 1.10 zoom 0.93
+        ease 0.95 zoom 1.0
+        pause 0.18
+        repeat
+
+# 6. Финал гибели лже-Серафины (11-deadwall.rpy, «А-ах...?»):
+#    трещит по швам -> разрывается на две половинки -> теряет цвет в пепельно-серый
+image ctc_seraphina_shatter:
+    subpixel True
+    Fixed(
+        At("images/ctc/ctc_seraphina_half_l.png", _ctc_heart_half_l_tf),
+        At("images/ctc/ctc_seraphina_half_r.png", _ctc_heart_half_r_tf),
+        At("images/ctc/ctc_heart_seam_glow.png", _ctc_heart_seam_flash_tf),
+        xysize=(64, 64),
+    )
+
+
+# ==============================================================================
+# Нари — более тёмное аметистово-розовое стекло (3 сюжетных состояния)
+# ==============================================================================
+
+# 0. Тёплые воспоминания (1-nari до срыва) и спокойное начало Главы 8: целое сердце
+image ctc_nari_intact:
+    subpixel True
+    "images/ctc/ctc_nari.png"
+    zoom 1.0
+
+    block:
+        easein_quint 0.98 zoom 0.91
+        easeout_quint 0.48 zoom 1.0
+        easein_quint 0.25 zoom 0.92
+        easeout_quint 0.50 zoom 1.0
+        repeat
+
+# Базовый алиас для обратной совместимости
+image ctc_nari = "ctc_nari_intact"
+
+# 1. Зависть, надлом и тревога (1-nari после срыва, 3-lily, 5-seraphina, Глава 8):
+#    надтреснутое сверху тёмное сердце с пульсом и нервной микро-дрожью
+image ctc_nari_cracked:
+    subpixel True
+    "images/ctc/ctc_nari_cracked.png"
+    zoom 1.0
+    xoffset 0
+
+    block:
+        easein_quint 0.78 zoom 0.87
+        easeout_quint 0.38 zoom 1.0
+        easein_quint 0.20 zoom 0.88
+        easeout_quint 0.36 zoom 1.0
+        linear 0.04 xoffset 2
+        linear 0.04 xoffset -2
+        linear 0.04 xoffset 0
+        pause 0.30
+        repeat
+
+# 2. Финал гибели (11-deadwall.rpy и chapter8/16-martyrdom-tide.rpy):
+#    трещит по швам -> разрывается на две половинки -> теряет цвет в пепельно-серый
+image ctc_nari_shatter:
+    subpixel True
+    Fixed(
+        At("images/ctc/ctc_nari_half_l.png", _ctc_heart_half_l_tf),
+        At("images/ctc/ctc_nari_half_r.png", _ctc_heart_half_r_tf),
+        At("images/ctc/ctc_heart_seam_glow.png", _ctc_heart_seam_flash_tf),
+        xysize=(64, 64),
+    )
 
 # Оганессон — плавная смена трёх фаз лотоса
 image ctc_oganesson:

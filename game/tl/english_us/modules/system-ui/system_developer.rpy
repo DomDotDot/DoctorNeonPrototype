@@ -247,3 +247,99 @@ translate english_us strings:
     # game/modules/system-ui/system_developer.rpy:1031
     old "Копировать стили"
     new "Copy Styles"
+
+    # game/modules/system-ui/system_developer.rpy:1049
+    old "Флешбэки / Гл. 8"
+    new "Flashbacks / Ch. 8"
+
+    # game/modules/system-ui/system_developer.rpy:1049
+    old "Целое светлое сердце"
+    new "Whole light heart"
+
+    # game/modules/system-ui/system_developer.rpy:1050
+    old "Гл. 4.0 Сад"
+    new "Ch. 4.0 Garden"
+
+    # game/modules/system-ui/system_developer.rpy:1050
+    old "Стадия 1 — нить сверху"
+    new "Stage 1: top hairline crack"
+
+    # game/modules/system-ui/system_developer.rpy:1051
+    old "Гл. 4.5 Концерт"
+    new "Ch. 4.5 Concert"
+
+    # game/modules/system-ui/system_developer.rpy:1051
+    old "Стадия 2 — ветвление 1/3"
+    new "Stage 2: branching 1/3 crack"
+
+    # game/modules/system-ui/system_developer.rpy:1052
+    old "Пентхаус / 10"
+    new "Penthouse / Ch. 4.5.10"
+
+    # game/modules/system-ui/system_developer.rpy:1052
+    old "Стадия 3 — разлом 2/3"
+    new "Stage 3: deep 2/3 fracture"
+
+    # game/modules/system-ui/system_developer.rpy:1053
+    old "11-deadwall бой"
+    new "11-deadwall fight"
+
+    # game/modules/system-ui/system_developer.rpy:1053
+    old "Стадия 4 — крит. раскол"
+    new "Stage 4: critical split"
+
+    # game/modules/system-ui/system_developer.rpy:1054
+    old "6-ayame.rpy"
+    new "6-ayame.rpy"
+
+    # game/modules/system-ui/system_developer.rpy:1054
+    old "Белый бинт и покой"
+    new "White bandage and calm pulse"
+
+    # game/modules/system-ui/system_developer.rpy:1055
+    old "Гибель лже-Серафины"
+    new "False Seraphina's death"
+
+    # game/modules/system-ui/system_developer.rpy:1055
+    old "Разрыв и потеря цвета"
+    new "Tear apart and fade to ash"
+
+    # game/modules/system-ui/system_developer.rpy:1058
+    old "1-nari / начало Гл. 8"
+    new "1-nari / early Ch. 8"
+
+    # game/modules/system-ui/system_developer.rpy:1058
+    old "Целое тёмное сердце"
+    new "Whole dark heart"
+
+    # game/modules/system-ui/system_developer.rpy:1059
+    old "3-lily / 5-sera / Гл. 8"
+    new "3-lily / 5-sera / Ch. 8"
+
+    # game/modules/system-ui/system_developer.rpy:1059
+    old "Надтреснутое с дрожью"
+    new "Cracked with tremor"
+
+    # game/modules/system-ui/system_developer.rpy:1060
+    old "11-deadwall / Гл. 8.16"
+    new "11-deadwall / Ch. 8.16"
+
+    # game/modules/system-ui/system_developer.rpy:1064
+    old "Предпросмотр CTC-сердец (Developer)"
+    new "Heart CTC Preview (Developer)"
+
+    # game/modules/system-ui/system_developer.rpy:1065
+    old "Живой тест всех сюжетных стадий Серафины и Нари в масштабе 2× (68 px) и игровом 1:1 (34 px)"
+    new "Live preview of all Seraphina and Nari story heart states at 2x (68 px) and 1:1 in-game scale (34 px)"
+
+    # game/modules/system-ui/system_developer.rpy:1087
+    old "7 стадий"
+    new "7 stages"
+
+    # game/modules/system-ui/system_developer.rpy:1148
+    old "3 стадии"
+    new "3 stages"
+
+    # game/modules/system-ui/system_developer.rpy:1186
+    old "Повторить разрыв"
+    new "Replay Shatter"
