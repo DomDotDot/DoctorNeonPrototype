@@ -76,7 +76,7 @@ translate english_us ch3_gate_menu_aa4dc4f7:
 translate english_us ch3_gate_menu_895ce67e:
 
     # narrator "Я открыла канистру и щедро полила густой, темной смазкой весь механизм – засов, направляющие, ролики."
-    narrator "I opened the canister and generously poured the thick, dark lubricant over the entire mechanism—the bolt, the guides, the rollers."
+    narrator "I opened the canister and generously poured the thick, dark lubricant over the entire mechanism: the bolt, the guides, the rollers."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:38
 translate english_us ch3_gate_menu_1d48bfe5:
@@ -152,125 +152,127 @@ translate english_us strings:
 translate english_us ch3_gate_menu_88f02a4f:
 
     # narrator "Массивная железная решетка перегораживала проход вглубь производственного корпуса. Из темноты за ней тянуло сыростью и сквозняком."
-    narrator ""
+    narrator "A massive iron-bar gate cut off the passage deeper into the factory wing. Cold, damp drafts drifted out of the dark behind it."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:5
 translate english_us ch3_gate_menu_7b0fb4ce:
 
     # narrator "Я ухватилась за край истлевшей ткани и резко дернула на себя."
-    narrator ""
+    narrator "I grabbed the edge of the rotting fabric and gave it a sharp yank."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:5
 translate english_us ch3_gate_menu_ec57824a:
 
     # narrator "С сухим треском брезент оторвался от проволочных скруток, подняв клубы рыжей пыли. Плотное, тяжелое полотнище — в моих руках это вполне подходящий инструмент, чтобы ослепить часового."
-    narrator ""
+    narrator "With a dry rip, the tarp tore free from its wire ties, kicking up clouds of rust-colored dust. Heavy, thick canvas: in my hands, just the thing to blind the sentry."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:11
 translate english_us ch3_gate_menu_dc40d6ea:
 
     # "Вы получили {b}Тяжелый брезент{/b}."
-    ""
+    "You got the {b}Heavy Tarp{/b}."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:15
 translate english_us ch3_gate_menu_157d0bff:
 
     # narrator "Я отодвинула свисающую ткань."
-    narrator ""
+    narrator "I pushed the hanging canvas aside."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:15
 translate english_us ch3_gate_menu_1df42986:
 
     # narrator "Под ней обнаружился массивный реечный механизм: толстые зубчатые колеса и направляющие ролики, намертво схваченные толстой коркой рыжей окалины."
-    narrator ""
+    narrator "Behind it sat a heavy rack-and-pinion mechanism: thick cogwheels and guide rollers seized up under a crust of orange rust."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:15
 translate english_us ch3_gate_menu_35edfa20:
 
     # narrator "Решетка вела во внутренние лабораторные и служебные сектора комбината."
-    narrator ""
+    narrator "The gate led into the plant's inner laboratory and service sectors."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:26
 translate english_us ch3_gate_menu_057e6e67:
 
     # narrator "Я уперлась ладонями в стальные прутья и налегла всем телом."
-    narrator ""
+    narrator "I planted both palms against the steel bars and threw my whole weight into them."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:26
 translate english_us ch3_gate_menu_922833c3:
 
     # narrator "Металл протестующе скрипнул, створка сдвинулась на пару сантиметров и намертво заклинила в пазах."
-    narrator ""
+    narrator "The metal groaned in protest as the gate shifted an inch, then jammed dead in its track."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:26
 translate english_us ch3_gate_menu_fc9ed594:
 
     # narrator "Замка на ней не было — ролики просто намертво пригорели к направляющей от ржавчины. Механизму отчаянно требовалась жидкая техническая смазка."
-    narrator ""
+    narrator "There was no lock on it; the rollers had simply rusted solid to the rail. The mechanism desperately needed industrial oil."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:36
 translate english_us ch3_gate_menu_1249d0ce:
 
     # narrator "Верхний направляющий рельс находился высоко."
-    narrator ""
+    narrator "The upper guide rail was mounted high up."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:36
 translate english_us ch3_gate_menu_0e9e2b2a:
 
     # narrator "Используя поперечные прутья как ступени, я взобралась на полметра от пола и дотянулась до зубчатой передачи."
-    narrator ""
+    narrator "Using the crossbars as footholds, I climbed a couple of feet off the floor and reached the gear assembly."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:36
 translate english_us ch3_gate_menu_1614b8ee:
 
     # narrator "Откупорив канистру, я щедро залила густое темное масло на шестерни, ролики и заклинивший ползун."
-    narrator ""
+    narrator "Uncapping the canister, I poured the thick, dark oil generously over the gears, rollers, and seized slide."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:36
 translate english_us ch3_gate_menu_d2e0640f:
 
     # narrator "Смазка медленно заполнила сухие зазоры."
-    narrator ""
+    narrator "The oil slowly seeped into the dry gaps."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:36
 translate english_us ch3_gate_menu_eb434d00:
 
     # narrator "Спрыгнув на кафель, я снова навалилась плечом на решетку."
-    narrator ""
+    narrator "Hopping back down to the tile, I leaned my shoulder into the gate again."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:47
 translate english_us ch3_gate_menu_9013a49a:
 
     # narrator "С тяжелым, глухим скрежетом металл тронулся с места."
-    narrator ""
+    narrator "With a heavy, grating scrape, the metal finally gave."
 
 # game/game-scripts/chapters/chapter3/2.3-gate.rpy:47
 translate english_us ch3_gate_menu_f620c2cc:
 
     # narrator "Створка медленно отъехала ровно настолько, чтобы сквозь образовавшийся проем можно было протиснуться внутрь темного коридора."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/2.3-gate.rpy:52
-translate english_us ch3_gate_menu_e91537b3:
-
-    # neon "{=thoughts}Есть проход. Теперь нужно найти того, что здесь так сильно хотят спрятать.{/thoughts}"
-    neon ""
+    narrator "The gate crept open just far enough for me to squeeze through into the dark corridor."
 
 translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/2.3-gate.rpy:4
     old "Сорвать пыльный брезент."
-    new ""
+    new "Tear off the dusty tarp."
 
     # game/game-scripts/chapters/chapter3/2.3-gate.rpy:14
     old "Осмотреть запорный механизм."
-    new ""
+    new "Inspect the gate mechanism."
 
     # game/game-scripts/chapters/chapter3/2.3-gate.rpy:25
     old "Попытаться сдвинуть решетку."
-    new ""
+    new "Try to slide the gate open."
 
     # game/game-scripts/chapters/chapter3/2.3-gate.rpy:59
     old "Отойти в главный холл."
-    new ""
+    new "Step back into the main hall."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/2.3-gate.rpy:52
+translate english_us ch3_gate_menu_bde97c2f:
+
+    # neon "{=thoughts}Есть проход. Я найду выход из этого проклятого места!{/thoughts}"
+    neon "{=thoughts}That's wide enough. I'm going to find a way out of this damned place!{/thoughts}"
 

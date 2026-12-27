@@ -82,7 +82,7 @@ translate english_us chapter3_the_heist_start_258db9ba:
 translate english_us chapter3_the_heist_start_51bcadcb:
 
     # narrator "Цифры на экране были для меня почти бессмысленны, но я видела главное – чистота образца была близка к девяноста одному проценту. Это было что-то очень концентрированное. И очень опасное."
-    narrator "The numbers on the screen were almost meaningless to me, but I saw the main thing—the sample's purity was close to ninety-one percent. This was something very concentrated. And very dangerous."
+    narrator "The numbers on the screen were almost meaningless to me, but I saw the main thing: the sample's purity was close to ninety-one percent. This was something very concentrated. And very dangerous."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:38
 translate english_us chapter3_the_heist_start_e4d23e7c:
@@ -484,7 +484,7 @@ translate english_us chapter3_revelation_78d1b2e5:
 translate english_us chapter3_revelation_55d27b17:
 
     # argon "Сейчас — идем. Я знаю место, где мы можем перевести дух."
-    argon "Right now—we go. I know a place where we can catch our breath."
+    argon "Right now, we go. I know a place where we can catch our breath."
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -492,473 +492,439 @@ translate english_us chapter3_revelation_55d27b17:
 translate english_us chapter3_the_heist_start_6b05f82a:
 
     # narrator "Мы двигались тенями сквозь лабиринт ржавых составов."
-    narrator ""
+    narrator "We slipped like shadows through the maze of rusted railcars."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:3
 translate english_us chapter3_the_heist_start_be77eda8:
 
     # narrator "Аргон ориентировался безошибочно: он знал каждый поворот стрелок, обходя контрольные вышки по слепым зонам."
-    narrator ""
+    narrator "Argon navigated without a single wrong turn, knowing every switch and threading cleanly through the watchtowers' blind spots."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:3
 translate english_us chapter3_the_heist_start_ea428443:
 
     # narrator "Рико с боевиками скользили следом, сжимая автоматы побелевшими пальцами."
-    narrator ""
+    narrator "Rico and his gunmen trailed behind, knuckles white on their rifles."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:3
 translate english_us chapter3_the_heist_start_19ef322b:
 
     # narrator "Наконец Аргон присел за колесной тележкой рефрижератора и указал на длинный тупиковый товарный вагон с глухими стенками."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:13
-translate english_us chapter3_the_heist_start_8f50afa6:
-
-    # argon "Семь-три-четыре. Наш."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:15
-translate english_us chapter3_the_heist_start_87b8c98f:
-
-    # rico "Двое на стрелку, стерегите фланги. Остальные — к створке. Эксперты, внутрь."
-    rico ""
+    narrator "Finally, Argon crouched behind a refrigerated car's wheel assembly and pointed toward a long, windowless boxcar parked on a dead-end siding."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:17
 translate english_us chapter3_the_heist_start_7e80d0aa:
 
     # narrator "Один из боевиков зажал ломом навесной замок. Сухой хруст металла — и тяжелая стальная дверь со стоном отъехала в сторону, обдав нас запахом сухого мела, пыли и резкой органической щелочи."
-    narrator ""
+    narrator "One of the gunmen wedged a crowbar into the padlock. Metal snapped with a dry crack, and the heavy steel door groaned open, hitting us with the sharp reek of dry chalk, dust, and caustic alkali."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:23
 translate english_us chapter3_the_heist_start_2a66ce57:
 
     # narrator "Луч тактического фонаря Рико вспорол темноту вагона."
-    narrator ""
+    narrator "Rico's tactical flashlight sliced open the darkness inside the boxcar."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:23
 translate english_us chapter3_the_heist_start_11597237:
 
     # narrator "Вдоль стен рядами стояли опломбированные контейнеры из оцинкованной жести с заводской маркировкой восточных химкомбинатов."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:29
-translate english_us chapter3_the_heist_start_dbb7e3f1:
-
-    # rico "Давай, 'доктор', твой выход. У тебя четыре минуты."
-    rico ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:31
-translate english_us chapter3_the_heist_start_2889f749:
-
-    # narrator "Я опустила кейс на деревянный настил и защелкнула тумблер портативного инфракрасного спектрометра. Пальцы двигались четко, подчиняясь въевшимся рефлексам лабораторных лет."
-    narrator ""
+    narrator "Sealed galvanized steel drums lined the walls in neat rows, stamped with factory markings from eastern chemical plants."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:31
 translate english_us chapter3_the_heist_start_5f065f41:
 
     # narrator "Боевик сорвал свинцовую пломбу с ближайшего бака. Внутри лежали многослойные полиэтиленовые мешки с белым кристаллическим порошком."
-    narrator ""
+    narrator "A gunman yanked the lead seal off the nearest drum. Inside sat multilayered plastic bags packed with white crystalline powder."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:31
 translate english_us chapter3_the_heist_start_c6b41d8f:
 
     # narrator "Я набрала пробу стеклянным шпателем, растворила крупицы в контрольном буфере и поместила кювету в измерительную камеру прибора."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:39
-translate english_us chapter3_the_heist_start_90341859:
-
-    # neon "Не светите в оптический блок. Отойдите на шаг."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:41
-translate english_us chapter3_the_heist_start_0f19747c:
-
-    # narrator "На монохромном экране побежали пики спектрограммы: полосы поглощения аминогрупп и ароматических колец."
-    narrator ""
+    narrator "I scooped a sample with a glass spatula, dissolved the granules in a test buffer, and slotted the cuvette into the analyzer chamber."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:41
 translate english_us chapter3_the_heist_start_6158a316:
 
     # narrator "Чистота основного вещества превышала девяносто один процент. Концентрированный полуфабрикат нейротоксина колоссальной убойной силы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:47
-translate english_us chapter3_the_heist_start_83663c59:
-
-    # neon "Сырье чистое. Примеси балластных солей в пределах нормы. Товар соответствует заявке."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:49
-translate english_us chapter3_the_heist_start_b9e9c4ad:
-
-    # rico "Отлично. Хватай поддоны! Пошевеливайтесь!"
-    rico ""
+    narrator "Purity of the active compound topped ninety-one percent. A concentrated neurotoxin precursor of staggering lethality."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:51
 translate english_us chapter3_the_heist_start_c8a041fb:
 
     # narrator "Боевики начали торопливо вытаскивать тяжелые ящики к распахнутой двери."
-    narrator ""
+    narrator "The gunmen scrambled to haul the heavy crates toward the open door."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:51
 translate english_us chapter3_the_heist_start_e457e695:
 
     # narrator "Мы с Аргоном отошли к противоположной стене вагона. Свою задачу мы выполнили."
-    narrator ""
+    narrator "Argon and I stepped back against the far wall of the car. Our job was done."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:51
 translate english_us chapter3_the_heist_start_344a50f7:
 
     # narrator "И в этот миг темнота снаружи взорвалась ослепительно-белым огнем."
-    narrator ""
+    narrator "And right then, the darkness outside erupted into blinding white light."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:62
 translate english_us chapter3_the_heist_start_331c43a9:
 
     # narrator "Мощные прожекторы на вышках вспыхнули синхронно, заливая пути безжалостным светом."
-    narrator ""
+    narrator "Tower searchlights snapped on in unison, flooding the tracks in harsh glare."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:62
 translate english_us chapter3_the_heist_start_3fccf049:
 
     # narrator "По путям хлестнули частые автоматные очереди. Пули с оглушительным звоном застучали по обшивке вагона, выбивая фонтаны искр из стальных ребер."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:68
-translate english_us chapter3_the_heist_start_f65f0403:
-
-    # "Командир Охраны" "Охрана станции! Оружие на грунт! Мордой в щебень!"
-    "Командир Охраны" ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:70
-translate english_us chapter3_the_heist_start_0dfe8c18:
-
-    # rico "Засада! Сваливаем по путям!"
-    rico ""
+    narrator "Rapid bursts of automatic fire tore across the yard. Bullets slammed into the boxcar's siding with a deafening clang, throwing showers of sparks off the steel ribs."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:72
 translate english_us chapter3_the_heist_start_92388a8a:
 
     # narrator "Рико и его бойцы мгновенно побросали ящики. Они бросились врассыпную под колеса соседних составов, растворяясь в ночи и даже не оглянувшись на нас."
-    narrator ""
+    narrator "Rico and his crew dropped the crates on the spot. They bolted in every direction, diving under nearby trains and vanishing into the dark without a single look back."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:72
 translate english_us chapter3_the_heist_start_e12750ff:
 
     # narrator "Нас оставили в роли идеальных мишеней, запертых в стальной коробке."
-    narrator ""
+    narrator "They left us behind as sitting ducks locked inside a steel box."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:78
-translate english_us chapter3_the_heist_start_04c38154:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # neon "Они срежут нас прямо здесь! Надо уходить!"
-    neon ""
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:15
+translate english_us chapter3_the_heist_start_698868e7:
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:80
-translate english_us chapter3_the_heist_start_d5aaa1b6:
+    # rico "Двое — на стрелку, стерегите фланги. Остальные — со мной. 'Эксперты', внутрь."
+    rico "You two, hit the switch and watch the flanks. Rest of you, on me. 'Experts,' get inside."
 
-    # narrator "Аргон опустился на колено, укрываясь за мешками, и указал на аварийную створку с противоположной стороны вагона."
-    narrator ""
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:32
+translate english_us chapter3_the_heist_start_bef028de:
+
+    # narrator "Я опустила кейс на деревянный настил и защелкнула тумблер портативного спектрометра. Пальцы слегка дрожали, но я заставила их подчиняться: блеф должен был продолжаться."
+    narrator "I set the case down on the wooden floorboards and flicked the toggle on the portable spectrometer. My fingers shook slightly, but I forced them steady. The bluff had to hold."
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:39
+translate english_us chapter3_the_heist_start_554e054f:
+
+    # neon "Мне нужен образец. И не светите в оптический блок — отойдите на шаг."
+    neon "I need a sample. And keep that beam off the optical sensor, take a step back."
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:42
+translate english_us chapter3_the_heist_start_8cfef109:
+
+    # narrator "На монохромном экране побежали пики спектрограммы. Органические кривые мало о чем мне говорили, но главный показатель я считала безошибочно."
+    narrator "Spectrogram peaks scrolled across the monochrome display. The organic curves meant little to me, but I read the primary readout loud and clear."
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:49
+translate english_us chapter3_the_heist_start_a2c6d92f:
+
+    # rico "Отлично. Ребята, хватайте поддоны! Начинаем разгрузку, живо!"
+    rico "Sweet. Boys, grab those pallets! Start unloading, move it!"
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:68
+translate english_us chapter3_the_heist_start_92a47eb3:
+
+    # "Командир Охраны" "Стоять! Охрана станции! Оружие на грунт! Мордой в щебень!"
+    "Guard Commander" "Freeze! Station security! Drop your weapons! Face down in the gravel!"
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:82
-translate english_us chapter3_the_heist_start_783e58c3:
+translate english_us chapter3_escape_d5aaa1b6:
 
-    # argon "На ту сторону! Толкай!"
-    argon ""
+    # narrator "Аргон опустился на колено, укрываясь за мешками, и указал на аварийную створку с противоположной стороны вагона."
+    narrator "Argon dropped to one knee behind the sacks and pointed at the emergency hatch on the opposite side of the boxcar."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:84
-translate english_us chapter3_the_heist_start_5611ce6e:
+translate english_us chapter3_escape_bcf13233:
+
+    # argon "С другой стороны! Толкай!"
+    argon "Other side! Push!"
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:87
+translate english_us chapter3_escape_5611ce6e:
 
     # narrator "Мы налегли на ручку вдвоем. Створка сдвинулась, и мы выскользнули в тень между путями, прямо на мерзлый гравий."
-    narrator ""
+    narrator "We threw our weight against the latch together. The hatch gave way, and we slipped into the shadow between the tracks, landing straight on frozen gravel."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:90
-translate english_us chapter3_the_heist_start_d8c773de:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:93
+translate english_us chapter3_escape_d8c773de:
 
     # narrator "Мы бежали вдоль путей, петляя между платформами."
-    narrator ""
+    narrator "We sprinted down the tracks, weaving between flatcars."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:90
-translate english_us chapter3_the_heist_start_cd9f7a91:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:95
+translate english_us chapter3_escape_cd9f7a91:
 
     # narrator "Сзади гремели выстрелы, по гравию метались конусы поисковых прожекторов."
-    narrator ""
+    narrator "Gunshots cracked behind us as cones of searchlight swept frantically across the ballast."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:90
-translate english_us chapter3_the_heist_start_beb791cf:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:97
+translate english_us chapter3_escape_beb791cf:
 
     # narrator "Аргон бежал тяжело, грузно. Годы добровольного заточения давали о себе знать: его дыхание сбилось на хриплый свист, шаг становился неровным."
-    narrator ""
+    narrator "Argon ran heavy and slow. Years of self-imposed exile were catching up with him: his breathing turned into a ragged wheeze, and his stride began to falter."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:90
-translate english_us chapter3_the_heist_start_bb56337e:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:99
+translate english_us chapter3_escape_bb56337e:
 
     # narrator "Внезапно его нога зацепилась за торчащую стрелочную тягу. Он споткнулся и со всего размаха рухнул на рельсы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:102
-translate english_us chapter3_the_heist_start_1ac5d468:
-
-    # narrator "Лучи фонарей преследователей заплясали по шпалам совсем рядом."
-    narrator ""
+    narrator "Suddenly his boot hooked a protruding switch rod. He stumbled and slammed hard onto the rails."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:104
-translate english_us chapter3_the_heist_start_815e1b5e:
+translate english_us chapter3_escape_1ac5d468:
 
-    # argon "Уходи, Неон! Беги к складам! Брось меня!"
-    argon ""
+    # narrator "Лучи фонарей преследователей заплясали по шпалам совсем рядом."
+    narrator "Our pursuers' flashlight beams danced over the ties right behind us."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:106
-translate english_us chapter3_the_heist_start_5746be59:
+translate english_us chapter3_escape_e968d9fb:
+
+    # argon "Беги, Неон! Не останавливайся! Брось меня, уходи!"
+    argon "Run, Neon! Don't stop! Leave me, go!"
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:109
+translate english_us chapter3_escape_5746be59:
 
     # narrator "Я замерла посреди путей."
-    narrator ""
+    narrator "I froze in the middle of the tracks."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:106
-translate english_us chapter3_the_heist_start_2f530337:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:111
+translate english_us chapter3_escape_2f530337:
 
     # narrator "Инстинкт требовал спасать собственную жизнь. Но перед глазами вспыхнул темнеющий коридор Гелиоса, спины убегающих охранников и Алекс, оставшаяся за гермодверью."
-    narrator ""
+    narrator "Instinct screamed at me to save myself. Instead, the darkening corridor of Helios flashed before my eyes: the backs of fleeing guards, and Alex left behind the blast door."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:106
-translate english_us chapter3_the_heist_start_0152b2a1:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:113
+translate english_us chapter3_escape_0152b2a1:
 
     # narrator "Я не могла допустить этого снова. Предать и сбежать значило сломаться навсегда."
-    narrator ""
+    narrator "I couldn't let that happen again. Running out on someone now meant breaking for good."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:106
-translate english_us chapter3_the_heist_start_17ea8da3:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:115
+translate english_us chapter3_escape_17ea8da3:
 
     # narrator "Я развернулась и бросилась назад к Аргону."
-    narrator ""
+    narrator "I spun around and sprinted back to Argon."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:116
-translate english_us chapter3_the_heist_start_e9334751:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:119
+translate english_us chapter3_escape_e9334751:
 
     # narrator "Я схватила его под мышки, пытаясь поднять на ноги. Бесполезно: два центнера веса, подвернутая лодыжка подламывалась."
-    narrator ""
+    narrator "I hooked my hands under his arms, trying to haul him up. Hopeless: he felt like four hundred pounds of dead weight, and his twisted ankle kept buckling."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:116
-translate english_us chapter3_the_heist_start_b92c68b0:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:121
+translate english_us chapter3_escape_b92c68b0:
 
     # narrator "Фонари охраны вынырнули из-за цистерны в тридцати метрах."
-    narrator ""
+    narrator "Security flashlights rounded a tanker car thirty yards away."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:116
-translate english_us chapter3_the_heist_start_d46a9b6e:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:123
+translate english_us chapter3_escape_d46a9b6e:
 
     # narrator "В груди закипела бешеная, глухая ярость на эту бесконечную травлю. Внутри что-то щелкнуло — глубоко, на уровне костей."
-    narrator ""
+    narrator "A fierce, quiet fury boiled in my chest at this endless hunt. Something clicked inside me, deep down in my bones."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:129
-translate english_us chapter3_the_heist_start_27f96797:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:132
+translate english_us chapter3_escape_27f96797:
 
     # narrator "Звуки погони словно отдалились сквозь толщу воды. По мышцам предплечий прокатилась ледяная, гудящая волна аномального импульса."
-    narrator ""
+    narrator "The sounds of the chase dulled as if heard underwater. An icy, humming surge of anomalous power rolled down my forearms."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:129
-translate english_us chapter3_the_heist_start_186026c2:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:134
+translate english_us chapter3_escape_186026c2:
 
     # narrator "Одним слитным, мощным движением я вздернула Аргона с насыпи. Его массивное тело взлетело вверх легко, точно невесомая кукла."
-    narrator ""
+    narrator "In one smooth, explosive motion, I hoisted Argon off the embankment. His massive frame came up effortlessly, light as a rag doll."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:135
-translate english_us chapter3_the_heist_start_c16e0747:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:138
+translate english_us chapter3_escape_c16e0747:
 
     # narrator "Подхватив его под плечо, я потащила его вперед, свернув на стрелку тупика."
-    narrator ""
+    narrator "Ducking under his shoulder, I dragged him forward and cut onto a dead-end spur."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:135
-translate english_us chapter3_the_heist_start_5ada9070:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:140
+translate english_us chapter3_escape_5ada9070:
 
     # narrator "Но впереди поперек колеи стояла сгоревшая цистерна. Проход был завален."
-    narrator ""
+    narrator "A burned-out tanker lay sprawled across the rails ahead. The way through was blocked."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:144
-translate english_us chapter3_the_heist_start_eba279b9:
-
-    # narrator "Тупик."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:148
-translate english_us chapter3_the_heist_start_0888404b:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:151
+translate english_us chapter3_escape_0888404b:
 
     # narrator "Аномальная сила испарилась так же внезапно, как и пришла."
-    narrator ""
+    narrator "The strange strength vanished just as suddenly as it had hit."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:148
-translate english_us chapter3_the_heist_start_ba2714c7:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:153
+translate english_us chapter3_escape_ba2714c7:
 
     # narrator "Мышцы сковало слабостью, колени подогнулись, и я осела на щебень, судорожно удерживая рукав Аргона."
-    narrator ""
+    narrator "Weakness locked my muscles. My knees buckled, and I dropped onto the gravel, clutching Argon's sleeve."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:148
-translate english_us chapter3_the_heist_start_f2646f54:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:155
+translate english_us chapter3_escape_f2646f54:
 
     # narrator "Из тумана вышли шестеро вооруженных бойцов военизированной охраны станции с автоматами на изготовку."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:156
-translate english_us chapter3_the_heist_start_c08eb779:
-
-    # "Капитан Охраны" "Руки на затылок! На колени, твари, стреляю без предупреждения!"
-    "Капитан Охраны" ""
+    narrator "Six armed station security troopers stepped out of the Fog, rifles raised and leveled at us."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:158
-translate english_us chapter3_the_heist_start_c99a009b:
+translate english_us chapter3_escape_28e769f0:
+
+    # "Капитан Охраны" "Стоять! Руки на затылок! На колени, твари, стреляю без предупреждения!"
+    "Guard Captain" "Freeze! Hands behind your head! On your knees, scumbags, or I drop you where you stand!"
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:161
+translate english_us chapter3_escape_c99a009b:
 
     # narrator "Слепящие лучи подствольных фонарей уперлись прямо мне в лицо. Это был финал."
-    narrator ""
+    narrator "Blinding weapon-mounted lights locked straight onto my face. This was the end."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:158
-translate english_us chapter3_the_heist_start_63a35407:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:163
+translate english_us chapter3_escape_7d28b8d5:
 
-    # narrator "Я взглянула на Аргона. На его обветренном лице не было ужаса — лишь глубокая, сосредоточенная тишина."
-    narrator ""
+    # narrator "Я взглянула на Аргона. На его обветренном лице не было ужаса — лишь глубокая, сосредоточенная тишина. И в глазах мелькнуло нечто, похожее на решение."
+    narrator "I glanced at Argon. There was no fear on his weathered face, only a deep, focused stillness. And in his eyes, a quiet look of resolve."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:168
-translate english_us chapter3_the_heist_start_72f65959:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:170
+translate english_us chapter3_escape_ac70d1b3:
 
-    # argon "Девчонка... ты вернулась за мной под пули. Ради чужого калеки..."
-    argon ""
+    # argon "Девчонка... ты вернулась за мной под пули. Готова была умереть здесь. Хотя бы тебя... я должен спасти..."
+    argon "Kid... you ran back into gunfire for me. Ready to die out here. If nothing else... I've gotta get you out..."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:172
-translate english_us chapter3_the_heist_start_3eb9d149:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:175
+translate english_us chapter3_escape_c16509a3:
 
-    # narrator "Аргон медленно высвободил руку из моих пальцев."
-    narrator ""
+    # narrator "Аргон мягко высвободил руку из моих пальцев."
+    narrator "Argon gently pried my fingers off his arm."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:172
-translate english_us chapter3_the_heist_start_dd479427:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:177
+translate english_us chapter3_escape_dd479427:
 
     # narrator "Он выпрямился во весь свой двухметровый рост, сделав шаг вперед — прямо под стволы оружия."
-    narrator ""
+    narrator "He straightened to his full six-foot-plus height and stepped forward, straight into the gun barrels."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:172
-translate english_us chapter3_the_heist_start_22e4bb08:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:179
+translate english_us chapter3_escape_22e4bb08:
 
     # narrator "Его серые глаза потемнели, налившись густым, почти черным магнетизмом. Когда он заговорил, его голос зазвучал с низкой, давящей вибрацией, заставившей зазвенеть рельсы под подошвами."
-    narrator ""
+    narrator "His gray eyes darkened, filling with a heavy, almost black pull. When he spoke, his voice carried a low, pressing resonance that made the rails hum beneath our boots."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:180
-translate english_us chapter3_the_heist_start_4617c94a:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:182
+translate english_us chapter3_escape_4617c94a:
 
     # argon "Вы нас не видите."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:184
-translate english_us chapter3_the_heist_start_911a135a:
-
-    # narrator "Капитан охраны вздрогнул. Его палец соскользнул со спускового крючка, взгляд расфокусировался."
-    narrator ""
+    argon "You don't see us."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:186
-translate english_us chapter3_the_heist_start_9331cbd5:
+translate english_us chapter3_escape_911a135a:
+
+    # narrator "Капитан охраны вздрогнул. Его палец соскользнул со спускового крючка, взгляд расфокусировался."
+    narrator "The guard captain flinched. His finger slipped off the trigger, and his gaze went unfocused."
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:188
+translate english_us chapter3_escape_9331cbd5:
 
     # "Капитан Охраны" "Что за...?"
-    "Капитан Охраны" ""
+    "Guard Captain" "What the...?"
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:188
-translate english_us chapter3_the_heist_start_23f87615:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:191
+translate english_us chapter3_escape_a5cb9e3f:
 
-    # argon "Это не те, за кем вы гнались."
-    argon ""
+    # argon "Это не те, кого вы ищете."
+    argon "We're not the ones you're looking for."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:188
-translate english_us chapter3_the_heist_start_32364083:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:193
+translate english_us chapter3_escape_32364083:
 
     # argon "Нарушители в черных куртках ушли в сторону северного пакгауза."
-    argon ""
+    argon "The trespassers in black jackets headed toward the north freight depot."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:188
-translate english_us chapter3_the_heist_start_6d089642:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:195
+translate english_us chapter3_escape_2cb75dc0:
 
-    # argon "Вы видели их своими глазами."
-    argon ""
+    # argon "Вы видели это своими глазами."
+    argon "You saw them with your own eyes."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:188
-translate english_us chapter3_the_heist_start_34471e15:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:197
+translate english_us chapter3_escape_6f441ef7:
 
-    # argon "Вы обязаны перехватить их немедленно. Это ваш прямой приказ."
-    argon ""
+    # argon "Вы должны их догнать. Немедленно. Это ваш приказ."
+    argon "You have to catch them. Immediately. Those are your orders."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:198
-translate english_us chapter3_the_heist_start_4108486e:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:201
+translate english_us chapter3_escape_4108486e:
 
     # narrator "В осанке командира и конвоиров что-то надломилось. Напряжение мгновенно смыло с их лиц, сменившись деревянной, сомнамбулической пустотой."
-    narrator ""
+    narrator "Something gave way in the posture of the captain and his squad. Every trace of alertness washed off their faces, replaced by a stiff, sleepwalking blankness."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:198
-translate english_us chapter3_the_heist_start_4f5babe0:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:203
+translate english_us chapter3_escape_4f5babe0:
 
     # narrator "Они опустили оружие к бедру."
-    narrator ""
+    narrator "They lowered their rifles to their hips."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:204
-translate english_us chapter3_the_heist_start_18ee5e7b:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:207
+translate english_us chapter3_escape_fea25ccd:
 
-    # "Капитан Охраны" "Это не они..."
-    "Капитан Охраны" ""
+    # "Капитан Охраны" "Это не те, кого мы ищем..."
+    "Guard Captain" "These aren't the ones we're looking for..."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:204
-translate english_us chapter3_the_heist_start_ec368369:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:209
+translate english_us chapter3_escape_9748c074:
 
-    # "Капитан Охраны" "Группа ушла к северным пакгаузам! Всем за мной! Перехватить на путях!"
-    "Капитан Охраны" ""
+    # "Капитан Охраны" "Группа ушла к северным пакгаузам! Все за мной! Бегом, мы должны их догнать! Это приказ!"
+    "Guard Captain" "They moved toward the north freight depots! On me! Double time, we have to catch them! That's an order!"
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:212
-translate english_us chapter3_the_heist_start_bd0f6ec1:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:215
+translate english_us chapter3_escape_bd0f6ec1:
 
     # narrator "Охранники развернулись и бегом промчались мимо нас буквально в метре, устремляясь в глубь станции, словно на нашем месте стояла пустая ржавая бочка."
-    narrator ""
+    narrator "The guards wheeled around and sprinted past us barely three feet away, charging deeper into the yard as if nothing stood here but an empty rusted drum."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:212
-translate english_us chapter3_the_heist_start_2f535274:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:217
+translate english_us chapter3_escape_2f535274:
 
     # narrator "Шум сапог и выкрики растаяли в тумане."
-    narrator ""
+    narrator "The pounding boots and shouts faded into the Fog."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:212
-translate english_us chapter3_the_heist_start_e25c0d63:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:219
+translate english_us chapter3_escape_e25c0d63:
 
     # narrator "Мы остались одни в мертвом безмолвии путей. Я смотрела на Аргона в ошеломленном шоке."
-    narrator ""
+    narrator "We were left alone in the dead quiet of the yard. I stared at Argon in stunned disbelief."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:212
-translate english_us chapter3_the_heist_start_f9ba85a7:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:221
+translate english_us chapter3_escape_f9ba85a7:
 
     # narrator "Он тяжело покачнулся, опершись рукой о борт вагона. По его вискам катился крупный пот: внушение стоило ему чудовищного истощения."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:222
-translate english_us chapter3_the_heist_start_089ac4d0:
-
-    # neon "Что... что ты с ними сделал? Как?!"
-    neon ""
+    narrator "He swayed heavily, bracing a hand against the side of a railcar. Thick beads of sweat rolled down his temples. Whatever mental trick he had just pulled had drained him completely."
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:224
-translate english_us chapter3_the_heist_start_712e506a:
+translate english_us chapter3_escape_89ab5edd:
 
-    # narrator "Он перевел дыхание и протянул мне шершавую ладонь, помогая подняться."
-    narrator ""
+    # neon "Что... что это было? Что ты с ними сделал? Как?!"
+    neon "What... what was that? What did you do to them? How?!"
 
 # game/game-scripts/chapters/chapter3/8-sorting-station.rpy:226
-translate english_us chapter3_the_heist_start_69b96c97:
+translate english_us chapter3_escape_498aa19a:
+
+    # narrator "Он перевел дыхание и протянул мне шершавую ладонь, помогая подняться. В его голосе звучала смертельная усталость, но уже не апатия."
+    narrator "He caught his breath and offered me a rough hand to pull me up. His voice carried bone-deep exhaustion, but the apathy was gone."
+
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:229
+translate english_us chapter3_escape_69b96c97:
 
     # argon "Потом..."
-    argon ""
+    argon "Later..."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:226
-translate english_us chapter3_the_heist_start_5b5f13b8:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:231
+translate english_us chapter3_escape_78d1b2e5:
 
-    # argon "Все расспросы потом."
-    argon ""
+    # argon "Все вопросы потом..."
+    argon "Questions later..."
 
-# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:226
-translate english_us chapter3_the_heist_start_96acacc9:
+# game/game-scripts/chapters/chapter3/8-sorting-station.rpy:233
+translate english_us chapter3_escape_07cec858:
 
-    # argon "Уходим, пока морок держит их головы. Я знаю дом, где можно перевести дух."
-    argon ""
+    # argon "Уходим, пока морок держит их головы. Я знаю место, где мы можем перевести дух."
+    argon "Let's move while the haze still holds their heads. I know a spot where we can catch our breath."
 

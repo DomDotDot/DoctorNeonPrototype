@@ -4,7 +4,7 @@
 translate english_us ch3_part3_chemistry_and_cooperation_8c0e2015:
 
     # narrator "В его серых глазах мелькнул огонек – смесь недоверия и алчного интереса. Он отставил кисть и полностью повернулся ко мне."
-    narrator "A spark lit up in his gray eyes—a mixture of disbelief and greedy interest. He put down his brush and turned to face me fully."
+    narrator "A spark lit up in his gray eyes, half disbelief, half greedy curiosity. He put down his brush and turned to face me fully."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:5
 translate english_us ch3_part3_chemistry_and_cooperation_5ac66a30:
@@ -160,13 +160,13 @@ translate english_us ch3_explore_food_wing_c6d0456c:
 translate english_us ch3_explore_food_wing_c8fe3735:
 
     # narrator "Художник был прав – здесь все было разграблено. Опрокинутые конвейерные ленты, разбитые чаны, горы пустых банок."
-    narrator "The artist was right—everything here had been looted. Overturned conveyor belts, shattered vats, mountains of empty cans."
+    narrator "The artist was right. Everything here had been looted: overturned conveyor belts, shattered vats, mountains of empty cans."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:81
 translate english_us ch3_explore_food_wing_9070a24a:
 
     # narrator "На стене висел выцветший плакат: 'Аномик – Город Трудовой Славы! Наша продукция – для строителей будущего в Веритас-Сити!'"
-    narrator "A faded poster hung on the wall: 'Anomic – City of Labor's Glory! Our products – for the builders of the future in Veritas City!'"
+    narrator "A faded poster hung on the wall: 'Anomic: City of Labor's Glory! Our products build the future in Veritas City!'"
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:81
 translate english_us ch3_explore_food_wing_011db2ae:
@@ -220,7 +220,7 @@ translate english_us ch3_explore_admin_wing_ea2d30eb:
 translate english_us ch3_explore_admin_wing_ff622967:
 
     # narrator "На стене висела инструкция по поведению при 'Туманной угрозе': '...избегать физических нагрузок, плотно закрывать окна и двери, немедленно сообщать о случаях головокружения и кашля...'."
-    narrator "On the wall hung instructions for dealing with a 'Fog Threat': '...avoid physical exertion, seal windows and doors tightly, immediately report any cases of dizziness or coughing...'."
+    narrator "On the wall hung instructions for dealing with a 'Fog Threat': '...avoid physical exertion, seal windows and doors tightly, immediately report any cases of dizziness or coughing...'"
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:111
 translate english_us ch3_explore_admin_wing_113ab44f:
@@ -376,345 +376,329 @@ translate english_us ch3_part3_chemistry_and_cooperation_118e2685:
 
 # TODO: Translation updated at 2026-10-21 01:27
 
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:3
-translate english_us ch3_part3_chemistry_and_cooperation_51e93129:
-
-    # narrator "Художник отложил кисть на заляпанную маслом табуретку и скрестил руки на груди."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:7
-translate english_us ch3_part3_chemistry_and_cooperation_7735b4d8:
-
-    # neon "Мне нужны три вещи: сбраживаемое углеводное сырье, жизнеспособные дрожжи и лабораторное стекло для сборщика дистилляционной колонны."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:7
-translate english_us ch3_part3_chemistry_and_cooperation_3232d48d:
-
-    # neon "Если на комбинате уцелели запасы, к вечеру я выдам чистый медицинский этанол."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:13
-translate english_us ch3_part3_chemistry_and_cooperation_8ec3aab8:
-
-    # argon "Размах солидный."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:13
-translate english_us ch3_part3_chemistry_and_cooperation_2384dbb7:
-
-    # argon "Только этот комбинат мародерят уже пятый год. Всё, что можно было проглотить или утащить, выгребли в первые месяцы."
-    argon ""
-
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:13
 translate english_us ch3_part3_chemistry_and_cooperation_8894c5fe:
 
     # argon "Нянчиться с тобой я не собираюсь. Но пальцем ткнуть могу."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:13
-translate english_us ch3_part3_chemistry_and_cooperation_228ce9d5:
-
-    # argon "Спрашивай, если память еще держит планировку."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:29
-translate english_us ch3_ingredient_hunt_0142cfe5:
-
-    # argon "Сахар... В южном крыле находился цех фабрикатов и сухих пайков."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:29
-translate english_us ch3_ingredient_hunt_62973d9a:
-
-    # argon "Там стояли фасовочные бункеры для заводских столовых. После закрытия цех разнесли подчистую, но в завалах нижнего яруса мародеры могли что-то пропустить."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:34
-translate english_us ch3_ingredient_hunt_13701f60:
-
-    # narrator "Южное крыло, фасовочный цех. Первая точка на карте."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:38
-translate english_us ch3_ingredient_hunt_403f205b:
-
-    # argon "Пекарских здесь отродясь не водилось."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:38
-translate english_us ch3_ingredient_hunt_2b387cef:
-
-    # argon "Разве что в административном корпусе, на первом этаже... Там работал медицинский изолятор и аптечный склад."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:38
-translate english_us ch3_ingredient_hunt_167434be:
-
-    # argon "Рабочим для поддержки иммунитета выдавали витаминные препараты на сухих пивных культурах. Пошарь по шкафам в процедурной."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:45
-translate english_us ch3_ingredient_hunt_25454ad9:
-
-    # narrator "Медицинский изолятор в административном крыле. Вторая цель."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:49
-translate english_us ch3_ingredient_hunt_ea5b03c8:
-
-    # argon "С этим проще всего."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:49
-translate english_us ch3_ingredient_hunt_738a0592:
-
-    # argon "В центральном крыле за бронедверью законсервирована аналитическая лаборатория входного контроля. Бандиты туда не лезли — химикатов боятся, как огня."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:49
-translate english_us ch3_ingredient_hunt_f269de25:
-
-    # argon "Там найдешь термостойкие колбы, змеевики, шлифы и спиртовки. Если руки помнят ремесло — соберешь аппарат за двадцать минут."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:56
-translate english_us ch3_ingredient_hunt_1d960904:
-
-    # narrator "Лаборатория входного контроля. Идеальная технологическая база."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:70
-translate english_us ch3_explore_food_wing_639270c6:
-
-    # neon "Здесь больше нечего искать. Сырье у меня."
-    neon ""
+    argon "I'm not gonna babysit you. I can point you in the right direction, though."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_35cf795c:
 
     # narrator "Южный корпус встретил меня запахом кислого брожения, мокрого картона и ржавчины."
-    narrator ""
+    narrator "The south wing hit me with the stench of sour fermentation, wet cardboard, and rust."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_3fb83298:
 
     # narrator "Конвейерные линии были выворочены с корнем, на полу хрустели горы сплющенных жестяных банок и битый шифер."
-    narrator ""
+    narrator "Conveyor lines had been ripped out by the bolts, and piles of crushed tin cans and broken slate crunched underfoot."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_d1dcb69e:
 
     # narrator "На облупленной несущей балке висел лозунг: 'Аномик — индустриальный щит Востока! Вся выработка — передовому сектору Веритас-Сити!'."
-    narrator ""
+    narrator "A peeling slogan banner hung from a support beam: 'Anomic: Industrial Shield of the East! All output for the vanguard sector of Veritas City!'"
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_113807b7:
 
     # narrator "Горькая ирония: этот умирающий гигант когда-то строил сытое благополучие чистых куполов, а теперь брошен гнить в канаве."
-    narrator ""
+    narrator "Bitter irony: this dying giant once built the comfortable prosperity under those spotless domes, only to be left to rot in a ditch."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_f07aee23:
 
     # narrator "Я долго пробиралась через завалы, пока в дальнем тупике под рухнувшим металлическим стеллажом не наткнулась на просмоленный мешок. Ткань окаменела от сырости."
-    narrator ""
+    narrator "I picked my way through the rubble for a long time before stumbling onto a tarred sack in a far dead end, pinned beneath a collapsed steel rack. The fabric had gone stiff as board from the damp."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_430daf66:
 
     # narrator "Осколком тяжелого стекла я вспорола плотную мешковину."
-    narrator ""
+    narrator "Using a heavy shard of glass, I slit open the thick burlap."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:74
 translate english_us ch3_explore_food_wing_6763ce77:
 
     # narrator "Внутри лежал монолит неочищенного тростникового сахара. От влаги он сплавился в единую глыбу, именно поэтому мародеры не стали тащить этот неподъемный ком."
-    narrator ""
+    narrator "Inside sat a solid block of raw cane sugar. Moisture had fused it into a single slab, which explained why looters hadn't bothered hauling off the backbreaking lump."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:90
 translate english_us ch3_explore_food_wing_6587561f:
 
     # narrator "Тяжелым обломком трубы я отколола несколько увесистых кусков и бережно завернула их в найденный кусок чистого брезента."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:98
-translate english_us ch3_explore_admin_wing_3a99000f:
-
-    # neon "Культура дрожжей уже найдена."
-    neon ""
+    narrator "With a heavy length of pipe, I chipped off several hefty chunks and wrapped them carefully in a clean scrap of tarp I found nearby."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_f73d3698:
 
     # narrator "Административный корпус выглядел памятником внезапной панике."
-    narrator ""
+    narrator "The administrative building looked like a monument to sudden panic."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_a60c0794:
 
     # narrator "Служебные формуляры устилали пол серой прелой кашей. В кабинетах чернели пустые глазницы выбитых оконных рам."
-    narrator ""
+    narrator "Official forms carpeted the floor in a soggy gray mash. Inside the offices, smashed window frames gaped like empty black eye sockets."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_217fd6bf:
 
     # narrator "Я нашла медицинский отсек. Дверь висела на одной петле."
-    narrator ""
+    narrator "I found the medical bay. Its door hung by a single hinge."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_561b485c:
 
     # narrator "На стене уцелела пожелтевшая инструкция ГО: '...при признаках запыления взвесью немедленно герметизировать дыхательные пути, избегать физической активности...'."
-    narrator ""
+    narrator "A yellowed civil defense notice still clung to the wall: '...at the first sign of airborne particulate haze, seal airways immediately and avoid physical exertion...'"
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_ec7415c5:
 
     # narrator "Люди прекрасно понимали, что приближается их конец."
-    narrator ""
+    narrator "These people knew full well the end was coming."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_cbc28018:
 
     # narrator "Я методично вскрывала настенные шкафчики. В одном из них, завалившемся за смотровую кушетку, обнаружилась запечатанная металлическая банка с армейской пломбой:"
-    narrator ""
+    narrator "I methodically pried open the wall cabinets. Inside one that had toppled behind an exam cot, I found a sealed metal tin stamped with a military-grade lead seal:"
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:102
 translate english_us ch3_explore_admin_wing_304bfae3:
 
     # narrator "'Сухая витаминизированная дрожжевая культура для рабочих горячих цехов'."
-    narrator ""
+    narrator "'Dry Vitamin-Enriched Yeast Culture for Foundry Workers'."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:118
 translate english_us ch3_explore_admin_wing_8f646da7:
 
     # narrator "Контейнер сохранил герметичность. Дрожжевой субстрат готов к активации."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:124
-translate english_us ch3_explore_chem_lab_d97d7842:
-
-    # neon "Я пока не сформировала перечень необходимых приборов."
-    neon ""
+    narrator "The seal held. The yeast culture was still viable and ready to activate."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:131
 translate english_us ch3_explore_chem_lab_f15220ff:
 
     # narrator "Лаборатория на третьем этаже словно застыла во времени."
-    narrator ""
+    narrator "The third-floor laboratory seemed frozen in time."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:131
 translate english_us ch3_explore_chem_lab_62324911:
 
     # narrator "На столах из кислотоупорной плитки рядами стояли штативы, пустые бюретки и колбы с засохшим кристаллическим осадком. На графитовой доске сохранились недописанные химические уравнения."
-    narrator ""
+    narrator "Across benches of acid-resistant tile stood neat rows of retort stands, empty burettes, and flasks crusted with dried crystalline residue. Half-finished chemical equations still remained on the slate chalkboard."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:131
 translate english_us ch3_explore_chem_lab_80ed873a:
 
     # narrator "Здесь царил привычный дух настоящей науки. На мгновение меня захлестнула щемящая тоска по обсерватории Гелиоса."
-    narrator ""
+    narrator "Real science had lived here, orderly and familiar. For a brief second, a sharp ache of homesickness for the Helios observatory hit me."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:131
 translate english_us ch3_explore_chem_lab_2744fae2:
 
     # narrator "Я быстро отобрала нужные элементы: двухгорлую круглодонную колбу из термостойкого боросиликатного стекла, змеевиковый холодильник Либиха, соединительные шлифы и спиртовую горелку с запасом сухого горючего."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:131
-translate english_us ch3_explore_chem_lab_53e9034b:
-
-    # narrator "Простейший ректификатор был почти готов к сборке."
-    narrator ""
+    narrator "I quickly gathered what I needed: a two-neck round-bottom flask of heat-resistant borosilicate glass, a coiled Liebig condenser, ground-glass joints, and an alcohol burner with a stash of solid fuel tablets."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:144
 translate english_us ch3_explore_chem_lab_78d38677:
 
     # narrator "Все исходные компоненты собраны."
-    narrator ""
+    narrator "I had all the base components."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:147
 translate english_us ch3_explore_chem_lab_496ed524:
 
     # narrator "Не хватает оставшихся ингредиентов. Нужно вернуться в коридор и завершить поиск."
-    narrator ""
+    narrator "I'm still missing some ingredients. I need to head back to the corridor and finish searching."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:154
 translate english_us ch3_distillation_start_52874929:
 
     # narrator "Внезапно со стороны главного входа донесся глухой рев дизельных моторов. Скрипнули тормоза тяжелых грузовиков, в переходах послышались командные выкрики."
-    narrator ""
+    narrator "Suddenly, the low rumble of diesel engines echoed from the main entrance. Heavy truck brakes squealed, and barked orders rang down the corridors."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:154
 translate english_us ch3_distillation_start_bca007f5:
 
     # narrator "Динамик интеркома под потолком лаборатории с треском ожил."
-    narrator ""
+    narrator "The intercom speaker mounted near the lab ceiling crackled to life."
 
 # game/game-scripts/chapters/chapter3/5-distillation.rpy:154
 translate english_us ch3_distillation_start_939f67ed:
 
     # narrator "Из сетки полился резкий, властный голос с железными интонациями человека, привыкшего распоряжаться чужими жизнями."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:162
-translate english_us ch3_distillation_start_5f713fa5:
-
-    # boss "Внимание всей смене. Товар прибыл на запасные пути. Всему личному составу — общий сбор в главном холле. Живо."
-    boss ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:164
-translate english_us ch3_distillation_start_8905106c:
-
-    # narrator "В дверном проеме лаборатории бесшумно выросла фигура Художника. Его лицо оставалось непроницаемым."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:170
-translate english_us ch3_distillation_start_cbe0e82c:
-
-    # argon "Похоже, наш чистый спирт придется отложить. Босс вернулся раньше времени."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:172
-translate english_us ch3_distillation_start_f6e5062f:
-
-    # neon "Но мы же договорились... Я нашла все реактивы!"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:174
-translate english_us ch3_distillation_start_da9bf751:
-
-    # argon "У Босса свои планы, и спорить с ними здесь не принято."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:174
-translate english_us ch3_distillation_start_b597654d:
-
-    # argon "Шевелись, ученая. Кажется, сегодня мы оба понадобимся ему живыми."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/5-distillation.rpy:180
-translate english_us ch3_distillation_start_8fcb6a9a:
-
-    # narrator "План тайной перегонки сорвался, не успев начаться. Нас тянуло в самый эпицентр бандитской операции."
-    narrator ""
+    narrator "Through the grille came a harsh, commanding voice with the iron edge of a man used to deciding who lives and who doesn't."
 
 translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/5-distillation.rpy:28
     old "Спросить про САХАР."
-    new ""
+    new "Ask about SUGAR."
 
     # game/game-scripts/chapters/chapter3/5-distillation.rpy:37
     old "Спросить про ДРОЖЖИ."
-    new ""
+    new "Ask about YEAST."
 
     # game/game-scripts/chapters/chapter3/5-distillation.rpy:48
     old "Спросить про ОБОРУДОВАНИЕ ДЛЯ ДИСТИЛЛЯЦИИ."
-    new ""
+    new "Ask about DISTILLATION EQUIPMENT."
 
     # game/game-scripts/chapters/chapter3/5-distillation.rpy:60
     old "Отправиться на поиски компонентов."
-    new ""
+    new "Go search for the components."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:4
+translate english_us ch3_part3_chemistry_and_cooperation_78b54bac:
+
+    # narrator "В его серых глазах мелькнул огонек — смесь недоверия и алчного интереса. Художник отложил кисть на заляпанную маслом табуретку и полностью повернулся ко мне."
+    narrator "A spark lit up in his gray eyes, half disbelief, half greedy curiosity. The artist set his brush down on an oil-stained stool and turned to face me fully."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:7
+translate english_us ch3_part3_chemistry_and_cooperation_fcb68bca:
+
+    # argon "Чистый спирт? Из... ничего? Без метиловых хвостов и ацетона? Ты думаешь, я поверю в твою магию, девочка?"
+    argon "Clean alcohol? Out of... nothing? No methanol tails, no acetone? You think I'm gonna buy your magic tricks, girl?"
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:10
+translate english_us ch3_part3_chemistry_and_cooperation_86575af4:
+
+    # neon "Не магия, а химия. Мне нужны три вещи: источник сахара, дрожжи и что-то, из чего можно собрать перегонный аппарат."
+    neon "It's chemistry, not magic. I need three things: a source of sugar, yeast, and parts to build a still."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:12
+translate english_us ch3_part3_chemistry_and_cooperation_7707cdaa:
+
+    # neon "Если они есть на этом заводе, у вас будет ваш напиток."
+    neon "If this factory has them, you'll get your drink."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:20
+translate english_us ch3_part3_chemistry_and_cooperation_935ff105:
+
+    # argon "Но учти: если ты блефуешь или попытаешься меня обмануть... Гатс покажется тебе добрым дядюшкой по сравнению со мной."
+    argon "Just remember: if you're bluffing or trying to play me... Guts is gonna look like a sweet old uncle compared to me."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:22
+translate english_us ch3_part3_chemistry_and_cooperation_ee51ce5e:
+
+    # argon "Этот комбинат огромен, и мародерят его уже пятый год. Искать придется самой."
+    argon "This plant's massive, and scavengers have been picking it clean for five years. You're doing the legwork yourself."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:36
+translate english_us ch3_ingredient_hunt_47b1286b:
+
+    # argon "Сахар... Здесь был пищевой цех. В южном крыле."
+    argon "Sugar... There used to be a food processing shop. South wing."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:38
+translate english_us ch3_ingredient_hunt_37f8af74:
+
+    # argon "Консервы, сиропы, всякая дрянь для заводских столовых."
+    argon "Canned rations, syrups, all that cafeteria junk for the plant mess halls."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:40
+translate english_us ch3_ingredient_hunt_43a30cc4:
+
+    # argon "Но его разграбили первым же делом, когда все началось. Не думаю, что там что-то осталось — разве что в завалах нижнего яруса мародеры что-то пропустили."
+    argon "Looters hit it first thing when everything went to hell. Doubt there's much left, unless they missed something buried in the lower-tier rubble."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:42
+translate english_us ch3_ingredient_hunt_f232f24b:
+
+    # narrator "Южное крыло, пищевой цех. Первая точка на карте."
+    narrator "South wing, food processing shop. First stop on the map."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:47
+translate english_us ch3_ingredient_hunt_336d8594:
+
+    # argon "Дрожжи? Понятия не имею. Пекарских здесь отродясь не водилось."
+    argon "Yeast? No clue. Never had baker's yeast in this place."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:49
+translate english_us ch3_ingredient_hunt_ebb0b0c9:
+
+    # argon "Разве что в административном корпусе, на первом этаже... Там был медпункт."
+    argon "Though over in the admin building, ground floor... there was a medical bay."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:51
+translate english_us ch3_ingredient_hunt_97699e76:
+
+    # argon "Может, завалялось что-то в аптечках? Лекарства, витамины на пивных культурах... Кто знает, что они сюда завозили. Пошарь по шкафам."
+    argon "Maybe something's still tucked away in the med kits? Pills, brewer's yeast vitamins... Who knows what they stocked in there. Dig through the cabinets."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:53
+translate english_us ch3_ingredient_hunt_47a0581b:
+
+    # narrator "Медпункт в административном корпусе. Вторая цель."
+    narrator "Medical bay in the admin building. Second target."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:58
+translate english_us ch3_ingredient_hunt_a876fd34:
+
+    # argon "А вот с этим проще всего."
+    argon "Now that's the easy part."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:60
+translate english_us ch3_ingredient_hunt_1822d089:
+
+    # argon "В центральном крыле за бронедверью осталась главная химлаборатория — контроль качества, все дела. Бандиты туда не лезли — химикатов боятся, как огня."
+    argon "In the central wing, behind a blast door, there's the main chem lab. Quality control, all that. The thugs never touched it; they're scared stiff of the chemicals."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:62
+translate english_us ch3_ingredient_hunt_3fae85b5:
+
+    # argon "Там наверняка полно всякого стекла: колбы, трубки, холодильники, спиртовки. Если твои мозги не заржавели — соберешь из этого что угодно."
+    argon "Bound to be plenty of glass in there: flasks, tubing, condensers, burners. If your brains haven't rusted over, you can rig whatever you need."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:64
+translate english_us ch3_ingredient_hunt_5ab9dc1c:
+
+    # narrator "Химическая лаборатория входного контроля. Идеальная технологическая база."
+    narrator "The quality-control chemical lab. An ideal setup."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:78
+translate english_us ch3_explore_food_wing_1fc68917:
+
+    # neon "Я уже здесь была. Сахар у меня."
+    neon "I've already been here. I've got the sugar."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:106
+translate english_us ch3_explore_admin_wing_2f4138e0:
+
+    # neon "Я уже здесь была. Дрожжи уже у меня."
+    neon "I've already been here. I already have the yeast."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:148
+translate english_us ch3_explore_chem_lab_58d92663:
+
+    # narrator "Простейший дистиллятор был почти готов к сборке."
+    narrator "A basic still was practically ready to assemble."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:170
+translate english_us ch3_distillation_start_f0e2c316:
+
+    # boss "Эй, вы двое, 'эксперты'! Мои люди сказали, что вы разбрелись по заводу. Товар прибыл на запасные пути — кончайте свои игры. Всем в главный холл. Живо!"
+    boss "Hey, you two, 'experts'! My men tell me you've been wandering all over the plant. The shipment just hit the sidings, so knock off your games. Main hall, everybody. Move it!"
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:173
+translate english_us ch3_distillation_start_70984964:
+
+    # narrator "В дверном проеме лаборатории бесшумно выросла фигура Художника. На его лице не дрогнул ни один мускул."
+    narrator "The Artist appeared silently in the lab doorway. Not a single muscle twitched in his face."
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:180
+translate english_us ch3_distillation_start_838f8567:
+
+    # neon "Но... мой план... Мы же договорились, я нашла все компоненты!"
+    neon "But... my plan... We had a deal! I found every single component!"
+
+# game/game-scripts/chapters/chapter3/5-distillation.rpy:188
+translate english_us ch3_distillation_start_9abe60e4:
+
+    # narrator "План побега сорвался, не успев начаться. Нас тянуло прямо в логово льва — в самый эпицентр бандитской операции."
+    narrator "My escape plan had collapsed before it even got off the ground. We were being dragged straight into the lion's den, right into the heart of the gang's operation."
 

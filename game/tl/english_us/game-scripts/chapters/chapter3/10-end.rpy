@@ -82,13 +82,13 @@ translate english_us chapter3_on_train_9233052d:
 translate english_us chapter3_on_train_995f41b0:
 
     # narrator "Его слова повисли в воздухе. Теперь я понимала. Это была не просто ложь, это было самонаказание."
-    narrator "His words hung in the air. I understood now. It wasn't just a lie; it was a self-inflicted punishment."
+    narrator "His words settled heavily between us. I understood now. It wasn't just a lie; it was a self-inflicted punishment."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:41
 translate english_us chapter3_on_train_770d3955:
 
     # narrator "Я вспомнила ту фотографию. Того человека, которым он был. И того, кем он стал. И мой гнев уступил место чему-то другому."
-    narrator "I remembered the photograph. The man he used to be, and the man he had become. And my anger gave way to something else."
+    narrator "I remembered the photograph. The man he used to be, and the man he had become. And my anger gave way to a quiet ache."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:47
 translate english_us chapter3_on_train_7d35cbcf:
@@ -178,7 +178,7 @@ translate english_us chapter3_on_train_7f5b56d6:
 translate english_us chapter3_on_train_0879a37f:
 
     # argon "Говорила: 'Папа, смотри, там огни! Там будущее! Я поеду туда и стану звездой!'."
-    argon "She'd say, 'Dad, look, the lights! That's the future! I'm going to go there and become a star!'."
+    argon "She'd say, 'Dad, look, the lights! That's the future! I'm going to go there and become a star!'"
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:81
 translate english_us chapter3_on_train_5c92e593:
@@ -334,7 +334,7 @@ translate english_us chapter3_on_train_61251e1a:
 translate english_us chapter3_on_train_c24f33d7:
 
     # narrator "Он ничего не ответил. Просто смотрел на меня, и в его взгляде апатия впервые за все это время уступила место чему-то другому. Чему-то хрупкому и почти забытому. Может быть, надежде."
-    narrator "He didn't answer. He just looked at me, and for the first time, the apathy in his gaze gave way to something else. Something fragile and almost forgotten. Maybe, hope."
+    narrator "He didn't answer. He just looked at me, and for the first time, the apathy in his gaze gave way to something fragile and almost forgotten. Hope, maybe."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:136
 translate english_us chapter3_on_train_9951d8f2:
@@ -354,227 +354,247 @@ translate english_us chapter3_on_train_efb8ff96:
 translate english_us chapter3_on_train_ad151120:
 
     # narrator "Мы вернулись на сортировочные пути перед самым рассветом."
-    narrator ""
+    narrator "We returned to the sorting tracks just before dawn."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:7
 translate english_us chapter3_on_train_1e1914e6:
 
     # narrator "Паника улеглась, на запасных путях стоял тяжелый грузовой состав, готовый к отправлению на восток."
-    narrator ""
+    narrator "The panic had died down, and a heavy freight train sat waiting on the sidings, ready to pull east."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:7
 translate english_us chapter3_on_train_a4f14023:
 
     # narrator "Аргон подсадил меня в проем порожнего вагона, запрыгнул следом и плотно прикрыл тяжелую стальную дверь, оставив лишь узкую смотровую щель."
-    narrator ""
+    narrator "Argon boosted me into an empty boxcar, hauled himself up after me, and slid the heavy steel door almost shut, leaving only a narrow slit to see through."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:17
 translate english_us chapter3_on_train_4e8c913a:
 
     # narrator "Состав вздрогнул. Лязгнули автосцепки, колесные пары протяжно взвизгнули на стрелочном переводе, и эшелон медленно набрал ход, увозя нас прочь из индустриального склепа Аномика."
-    narrator ""
+    narrator "The train jolted. Couplers clanked down the line, steel wheels shrieked across the switch, and the freight slowly picked up speed, carrying us out of Anomic's industrial tomb."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:17
 translate english_us chapter3_on_train_effbc9ac:
 
     # narrator "За щелью в створке проплывали мертвые цеха, остовы дымовых труб и желтоватая пелена, осевшая в глубоких оврагах."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:17
-translate english_us chapter3_on_train_a4e70b45:
-
-    # narrator "Мы долго ехали молча. Аргон сидел, прислонившись затылком к холодной обшивке борта, и смотрел на угасающие огни станции."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:27
-translate english_us chapter3_on_train_7b15a394:
-
-    # neon "Мы на безопасном удалении. Ты обещал объясниться."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:31
-translate english_us chapter3_on_train_72b6ffac:
-
-    # argon "Мое прошлое закопано в этом городе. Я там родился, думал там и сгнить."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:33
-translate english_us chapter3_on_train_434054cb:
-
-    # neon "Это не ответ. На рамке выцарапано 'папа Борис'. Почему ты назвал себя Аргоном?"
-    neon ""
+    narrator "Through the crack in the door slid dead workshops, skeletal smokestacks, and a pale yellow shroud pooled inside the deep gullies."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_630c195e:
 
     # argon "Потому что Борис... умер."
-    argon ""
+    argon "Because Boris... is dead."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_5c044d8d:
 
     # argon "Борис — это мое настоящее имя. Имя человека, которого я презираю каждой клеткой тела."
-    argon ""
+    argon "Boris is my real name. The name of a man I despise with every fiber of my being."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_c224ae4a:
 
     # argon "Самодовольный упрямец, который сломал жизнь собственной дочери и вытолкнул ее в туман. Я запретил себе носить человеческое имя. Я его больше не заслуживал."
-    argon ""
+    argon "A pigheaded fool who ruined his own daughter's life and drove her straight out into the Fog. I stopped letting myself use a human name. I didn't deserve one anymore."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_b2b68b75:
 
     # argon "Когда Лили пропала, я бросил кисти и пошел на химкомбинат разнорабочим. Таскал тяжести на морозе, смотрел на цистерны с маркировкой 'АРГОН'."
-    argon ""
+    argon "After Lily disappeared, I threw down my brushes and hired on as a day laborer at the chemical plant. Hauled scrap in the freezing cold, staring at tank cars stenciled 'ARGON.'"
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_165203cc:
 
     # argon "Инертный газ. Без цвета, без запаха. Не горит и не дает дышать."
-    argon ""
+    argon "Inert gas. No color, no smell. Won't burn, and won't let you breathe."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:35
 translate english_us chapter3_on_train_d5af83ab:
 
     # argon "Таким я и стал. Мертвым грузом."
-    argon ""
+    argon "That's what I turned into. Dead weight."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:49
 translate english_us chapter3_on_train_14964f69:
 
     # narrator "Он смотрел на свои руки — широкие, огрубевшие ладони мастера, на которых застыли следы старых шрамов."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:53
-translate english_us chapter3_on_train_6b8f2ba3:
-
-    # neon "Девушка на снимке. Твоя дочь?"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:55
-translate english_us chapter3_on_train_92b0e0d2:
-
-    # narrator "Аргон медленно повернул голову. Взгляд его был неподвижен."
-    narrator ""
+    narrator "He stared down at his hands, the broad, rough palms of a craftsman lined with old scars."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:57
 translate english_us chapter3_on_train_b8278ed2:
 
     # argon "Лили. Ее зовут Лили."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:59
-translate english_us chapter3_on_train_e99755ad:
-
-    # narrator "Он выдохнул сквозь зубы, словно каждое слово царапало горло."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:61
-translate english_us chapter3_on_train_0824cb38:
-
-    # argon "Она грезила музыкой. Пела дни напролет, подбирала аккорды на старой вишневой гитаре."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:61
-translate english_us chapter3_on_train_701f8015:
-
-    # argon "В городе, где воздух разъедал легкие, она говорила только о Веритас-Сити. Твердила: 'Папа, там чистое небо, там ценят искусство, я уеду туда и буду выступать на больших сценах'."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:61
-translate english_us chapter3_on_train_b149da78:
-
-    # argon "А я боялся. Боялся, что столичные чистоплюи сломают ее и выбросят на обочину."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:61
-translate english_us chapter3_on_train_0d66f2a7:
-
-    # argon "Я орал на нее. Говорил, что музыка — пустая блажь, что нужно учиться на заводского оператора и держаться за стены."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:61
-translate english_us chapter3_on_train_5b269614:
-
-    # argon "Мы разругались вдрызг."
-    argon ""
+    argon "Lily. Her name's Lily."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:73
 translate english_us chapter3_on_train_04bdc7a5:
 
     # neon "И она ушла?"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:75
-translate english_us chapter3_on_train_283b824c:
-
-    # argon "Сбежала ночью. С одной гитарой за спиной, товарняком в сторону перевала."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:75
-translate english_us chapter3_on_train_f0e9ebac:
-
-    # argon "А через две недели равнины накрыло плотным туманом. Дороги перерезало, блокпосты замуровали, связь оборвалась наглухо."
-    argon ""
+    neon "And she left?"
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:75
 translate english_us chapter3_on_train_12e27065:
 
     # argon "Я метался по путям, искал следы... Ничего. Словно ее стерли."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:75
-translate english_us chapter3_on_train_11f62c7b:
-
-    # argon "Я сам вытолкнул ее в эту пустоту своим упрямством."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:75
-translate english_us chapter3_on_train_3ee0a36c:
-
-    # argon "С тех пор мой холст пуст. Я остался здесь догнивать, потому что ничего другого себе не желал."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:87
-translate english_us chapter3_on_train_e462feb4:
-
-    # narrator "Стук колес отдавался глухой вибрацией в металле пола."
-    narrator ""
+    argon "I tore up and down those tracks looking for any trace of her... Nothing. Like she'd been wiped off the map."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:87
 translate english_us chapter3_on_train_d1a581e5:
 
     # narrator "В его словах я слышала собственную вину: оставленные люди, побег из запертого комплекса, ледяная тишина внутри."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:93
-translate english_us chapter3_on_train_c877f42d:
-
-    # neon "Холст можно натянуть заново. Руки у тебя целы."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:95
-translate english_us chapter3_on_train_b123d63b:
-
-    # narrator "Он вскинул глаза, тяжело вглядываясь в мое лицо."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:97
-translate english_us chapter3_on_train_1731c7f1:
-
-    # neon "Мы едем в Веритас. Теперь нас двое. И мы найдем ее, Аргон."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/10-end.rpy:99
-translate english_us chapter3_on_train_83ca8d8d:
-
-    # narrator "Он промолчал, но в его осанке впервые за все это время исчезла каменная безнадежность."
-    narrator ""
+    narrator "In his words, I heard my own guilt echoing back: the people left behind, the flight from a locked-down complex, the cold silence inside."
 
 # game/game-scripts/chapters/chapter3/10-end.rpy:99
 translate english_us chapter3_on_train_e89a89c7:
 
     # narrator "Поезд набирал ход, разрезая колесами утренний туман, унося нас на восток — прочь от промышленных руин Аномика, навстречу далекому сиянию куполов Веритаса."
-    narrator ""
+    narrator "The train gathered speed, its wheels slicing through the morning Fog, carrying us east, away from Anomic's industrial ruins and toward the distant glow of Veritas's domes."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:22
+translate english_us chapter3_on_train_715d2a9a:
+
+    # narrator "Мы долго ехали в тяжелом молчании. Аргон сидел, прислонившись затылком к холодной обшивке борта, и смотрел на угасающие огни станции."
+    narrator "We rode for a long time in heavy silence. Argon sat with the back of his head resting against the cold metal wall, watching the station lights fade behind us."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:27
+translate english_us chapter3_on_train_0d4f937f:
+
+    # neon "Ну? Мы в пути. У тебя было время подумать. Я слушаю."
+    neon "Well? We're on our way. You've had time to think. I'm listening."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:31
+translate english_us chapter3_on_train_9d4fc752:
+
+    # argon "Мое прошлое... это все, что у меня было. Я там родился. Вырос. Думал, там и сгнию."
+    argon "My past... it's all I ever had. Born there. Grew up there. Figured I'd rot there, too."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:33
+translate english_us chapter3_on_train_6490ea7f:
+
+    # neon "Это не ответ. На рамке выцарапано 'папа Борис'. Почему ты солгал — зачем назвал себя Аргоном?"
+    neon "That's not an answer. The frame had 'dad Boris' scratched into it. Why did you lie? Why call yourself Argon?"
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:50
+translate english_us chapter3_on_train_cfb1685e:
+
+    # narrator "Его слова повисли в воздухе. Теперь я понимала: это была не просто ложь, это было самонаказание."
+    narrator "His words settled heavily between us. I understood now: it wasn't just a lie, it was self-punishment."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:61
+translate english_us chapter3_on_train_adb015e7:
+
+    # narrator "Аргон замер. Он медленно повернул голову и посмотрел на меня — понял, что именно я видела."
+    narrator "Argon froze. Slowly, he turned his head to look at me, realizing exactly what I had seen."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:65
+translate english_us chapter3_on_train_0be5d2bc:
+
+    # neon "Что с ней случилось? С девушкой на фото. Твоя дочь?"
+    neon "What happened to her? The girl in the photo. Your daughter?"
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:70
+translate english_us chapter3_on_train_2d7e2a68:
+
+    # narrator "Но он долго молчал — в тишине отбивали ритм только колеса. Потом выдохнул сквозь зубы, словно каждое слово царапало горло."
+    narrator "He stayed quiet for a long time, only the clatter of the wheels beating out the seconds. Then he exhaled through his teeth, as if every word scraped his throat."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:76
+translate english_us chapter3_on_train_3b17274b:
+
+    # argon "Она была... другой. Как птица, родившаяся в клетке. Небо видела только по телевизору."
+    argon "She was... different. Like a bird born in a cage. Only ever saw real sky on TV."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:79
+translate english_us chapter3_on_train_c12f2bce:
+
+    # narrator "Он посмотрел на меня, и в его взгляде на мгновение мелькнул отголосок той отцовской нежности с фотографии."
+    narrator "He looked at me, and for a moment, an echo of the fatherly warmth from that photograph crossed his face."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:84
+translate english_us chapter3_on_train_0bfee164:
+
+    # argon "В городе, где единственный звук — это гул станков, а воздух разъедает легкие, она хотела петь. Подбирала аккорды на старой вишневой гитаре."
+    argon "In a town where the only sound is factory presses humming and every breath eats your lungs, she wanted to sing. Sat there working out chords on an old cherry-red guitar."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:88
+translate english_us chapter3_on_train_47fe78a9:
+
+    # argon "Говорила: 'Папа, смотри, там огни! Там чистое небо, там будущее! Я поеду туда и стану звездой!'."
+    argon "She'd say, 'Dad, look at those lights! Clear skies, a real future! I'm gonna go there and become a star!'"
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:96
+translate english_us chapter3_on_train_70f8f7f8:
+
+    # argon "А я испугался. Я видел, как этот завод ломал людей, которые мечтали о большем. Боялся, что столичные чистоплюи сломают ее и выбросят на обочину."
+    argon "And I panicked. I'd watched this plant grind down everyone who dared dream bigger. I was terrified those clean-handed city elites would chew her up and dump her in the gutter."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:98
+translate english_us chapter3_on_train_f922f15c:
+
+    # argon "Я орал на нее... говорил, что музыка — пустая глупость. Что нужно получить нормальную профессию, держаться за стены. Что жизнь — это не песня."
+    argon "I yelled at her... told her music was foolish nonsense. Told her to learn a real trade and keep her head down inside these walls. That life isn't a song."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:108
+translate english_us chapter3_on_train_d4dd069b:
+
+    # argon "Сбежала ночью. С одной гитарой за спиной, товарняком в сторону перевала. Думала, доберется до своего Веритаса."
+    argon "Slipped out in the middle of the night. Nothing but a guitar strapped to her back, hopping a freight toward the pass. Figured she'd make it to her Veritas."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:110
+translate english_us chapter3_on_train_3b3cafa1:
+
+    # argon "А через пару недель равнины накрыло плотным туманом. Дороги перерезало, блокпосты замуровали, связь оборвалась наглухо."
+    argon "Two weeks later, thick Fog rolled over the plains. Roads got cut off, checkpoints sealed shut, comms went completely dead."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:118
+translate english_us chapter3_on_train_8a5646f6:
+
+    # narrator "Стук колес отдавался глухой вибрацией в металле пола, отбивая такт его невысказанной боли."
+    narrator "The steady clatter of the wheels vibrated dully through the metal floor, keeping time with his unspoken grief."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:122
+translate english_us chapter3_on_train_5188ee60:
+
+    # narrator "Глухо, почти шепотом, глядя на свои руки, он продолжил."
+    narrator "Eyes fixed on his hands, he went on in a flat, quiet murmur."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:128
+translate english_us chapter3_on_train_0f6e7b0f:
+
+    # argon "И теперь... теперь мольберт сломан."
+    argon "And now... now the easel's broken."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:130
+translate english_us chapter3_on_train_a731ff0c:
+
+    # argon "Его уже не исправишь. Придется... придется... выкинуть."
+    argon "No fixing it. Have to... have to... throw it out."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:134
+translate english_us chapter3_on_train_f5d756c3:
+
+    # narrator "Я долго ехала в тишине. Я не знала, какие слова могут утешить такую боль. Наверное, никакие. Но молчать больше было нельзя."
+    narrator "I rode in silence for a long time. I didn't know what words could ease pain like that. Probably none. Still, I couldn't stay quiet anymore."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:139
+translate english_us chapter3_on_train_5216bd71:
+
+    # narrator "Он медленно вскинул глаза и посмотрел на меня — впервые с нашей встречи не как на проблему или инструмент, а как на человека."
+    narrator "He slowly lifted his eyes and looked at me, for the first time since we'd met not as a problem or a tool, but as a person."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:147
+translate english_us chapter3_on_train_e8e81e75:
+
+    # narrator "Я подвинулась ближе. В его глазах мелькнуло искреннее удивление."
+    narrator "I shifted closer. Genuine surprise flickered across his eyes."
+
+# game/game-scripts/chapters/chapter3/10-end.rpy:152
+translate english_us chapter3_on_train_e8bec238:
+
+    # narrator "Он промолчал, но в его осанке впервые за все это время исчезла каменная безнадежность — уступив место чему-то хрупкому и почти забытому. Может быть, надежде."
+    narrator "He didn't say a word, yet for the first time since we'd met, the stony hopelessness eased out of his shoulders, giving way to something fragile and almost forgotten. Hope, maybe."
 

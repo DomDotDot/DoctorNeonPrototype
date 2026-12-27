@@ -16,7 +16,7 @@ translate english_us ch3_hall_explore_570a2a3a:
 translate english_us ch3_hall_explore_ef91df3c:
 
     # narrator "Стены были покрыты слоями грязи и уродливыми граффити. 'Туман забрал мою работу', 'Помни Аномик' – кричали надписи. Это место было не просто заброшено, оно было оплакано."
-    narrator "The walls were covered in layers of grime and ugly graffiti. 'The Fog took my job,' 'Remember Anomic'—the words screamed at me. This place wasn't just abandoned; it was mourned."
+    narrator "The walls were covered in layers of grime and ugly graffiti. 'The Fog took my job,' 'Remember Anomic,' the words screamed at me. This place wasn't just abandoned; it was mourned."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_be1b2bec:
@@ -46,13 +46,13 @@ translate english_us ch3_hall_explore_493a394d:
 translate english_us ch3_hall_explore_457478c1:
 
     # narrator "И, наконец, за спиной – тот самый выход и его живая стена. Вышибала."
-    narrator "And finally, behind me—the exit and its living wall. The Bouncer."
+    narrator "And finally, behind me: the exit and its living wall. The Bouncer."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:27
 translate english_us ch3_hall_explore_2e4f11be:
 
     # narrator "Я подошла к стойке. На полу, среди разбросанных бумаг и мусора, что-то блеснуло под слоем пыли."
-    narrator "I walked over to the desk. On the floor, among scattered papers and trash, something glinted under a layer of dust."
+    narrator "I walked over to the desk. On the floor, among scattered papers and trash, something caught the light under a layer of dust."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:27
 translate english_us ch3_hall_explore_61147036:
@@ -114,7 +114,7 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:38
     old "[s1!t]"
-    new "Inspect the keycard"
+    new "[s1!t]"
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:58
     old "Поговорить с вышибалой."
@@ -154,123 +154,125 @@ translate english_us ch3_hall_explore_a509d8ca:
 translate english_us ch3_hall_explore_c10c4374:
 
     # narrator "Я замерла в тени несущей колонны, оценивая пространство."
-    narrator ""
+    narrator "I stayed still in the shadow of a support pillar, taking in the room."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_65ca8e8f:
 
     # narrator "Высокий центральный холл напоминал полуразрушенный вокзал. Бетонные перекрытия потемнели от въевшейся сажи, с балок свисали обрывки кабельных трасс, а сквозь мутные зенитные фонари сочился серый рассвет."
-    narrator ""
+    narrator "The soaring central hall looked like a ruined train station. Concrete slabs had darkened with ingrained soot, torn cable trays hung from the beams, and gray dawn light seeped through grime-caked skylights."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_92042e92:
 
     # narrator "По полу тянулись грязные масляные колеи от колес погрузчиков. На облупленных колоннах виднелись старые надписи краской: 'Аномик не сдается', 'Туман съел наши легкие'."
-    narrator ""
+    narrator "Oily tire tracks from old forklifts streaked across the floor. Faded spray-painted slogans marked the peeling pillars: 'Anomic Never Surrenders,' 'The Fog Ate Our Lungs.'"
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_62f93c10:
 
     # narrator "Слева, в глубине бокового прохода, мерцал рыжий отблеск пламени: там стояла железная бочка, у которой грелись дежурные бандиты."
-    narrator ""
+    narrator "To the left, deep inside a side passage, an orange glow flickered where a few thugs on watch huddled around a burning steel drum."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_29a54028:
 
     # narrator "Прямо по центру коридор перегораживала тяжелая сдвижная решетка из прутьев, занавешенная истлевшей брезентовой тканью."
-    narrator ""
+    narrator "Straight ahead, a heavy sliding iron-bar gate blocked the center corridor, draped in a rotting canvas tarp."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_3e76095b:
 
     # narrator "Правее решетки темнел дверной проем, наглухо заваленный массивным металлическим шкафом."
-    narrator ""
+    narrator "To the right of the gate, a dark doorway sat wedged completely shut by a massive metal cabinet."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_642b0789:
 
     # narrator "Еще дальше вверх уходила щербатая железобетонная лестница с оторванными перилами."
-    narrator ""
+    narrator "Farther along, a chipped concrete staircase with torn-off railings climbed to the upper level."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:6
 translate english_us ch3_hall_explore_1c2b1905:
 
     # narrator "А у главных двустворчатых ворот за моей спиной неподвижной глыбой стоял часовой — тот самый угрюмый верзила."
-    narrator ""
+    narrator "And behind me, blocking the massive double doors like a slab of stone, stood the sentry, that same grim brute."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:27
 translate english_us ch3_hall_explore_99231d84:
 
     # narrator "Я бесшумно приблизилась к разбитой конторке диспетчера."
-    narrator ""
+    narrator "I slipped quietly over to the wrecked dispatcher's desk."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:27
 translate english_us ch3_hall_explore_83950711:
 
     # narrator "Под ногами шуршали обрывки накладных и стеклянная крошка. Под слоем серой цементной пыли что-то тускло блеснуло."
-    narrator ""
+    narrator "Torn shipping manifests and crushed glass crunched under my shoes. Beneath a layer of gray cement dust, something caught the dim light."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:27
 translate english_us ch3_hall_explore_76f1f418:
 
     # narrator "Я присела и смахнула грязь. Пластиковый прямоугольник пропуска на витом шнурке. Кто-то обронил его в суматохе эвакуации."
-    narrator ""
+    narrator "I crouched down and brushed the grime away. A plastic ID pass on a coiled lanyard. Someone must have dropped it in the panic of an evacuation."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:39
 translate english_us ch3_hall_explore_2ad9f653:
 
     # narrator "Я поднесла карту ближе к глазам."
-    narrator ""
+    narrator "I held the card up closer."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:39
 translate english_us ch3_hall_explore_ce3adddc:
 
     # narrator "Имя: {b}Евгений Петров{/b}. Должность: {b}Ведущий инженер-химик{/b}."
-    narrator ""
+    narrator "Name: {b}Evgeny Petrov{/b}. Title: {b}Lead Chemical Engineer{/b}."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:39
 translate english_us ch3_hall_explore_992b346a:
 
     # narrator "На тыльной стороне чернела гребенка типографского штрихкода. Несколько вертикальных полос были нарочито утолщены шариковой ручкой — явная ручная пометка владельца."
-    narrator ""
+    narrator "A printed barcode ran across the back. Several of the vertical bars had been deliberately thickened with a ballpoint pen, clearly marked by the owner."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:39
 translate english_us ch3_hall_explore_3dc107fc:
 
     # narrator "Толстые линии строго указывали на четыре цифры в нижнем числовом ряду: {b}1{/b}, {b}9{/b}, {b}8{/b}, {b}4{/b}."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:49
-translate english_us ch3_hall_explore_a0cb6a5a:
-
-    # neon "{=thoughts}1984... Забавно.{/thoughts}"
-    neon ""
+    narrator "The thick lines pointed straight to four digits along the bottom row: {b}1{/b}, {b}9{/b}, {b}8{/b}, {b}4{/b}."
 
 # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:50
 translate english_us ch3_hall_explore_7a774781:
 
     # narrator "Я спрятала пластик во внутренний карман халата."
-    narrator ""
+    narrator "I slipped the plastic card into an inner pocket of my lab coat."
 
 translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:5
     old "Осмотреться в холле."
-    new ""
+    new "Look around the hall."
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:55
     old "Поговорить с верзилой у ворот."
-    new ""
+    new "Talk to the brute by the gate."
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:58
     old "Пройти в левое крыло к костру."
-    new ""
+    new "Head into the left wing toward the fire."
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:67
     old "Подойти к двери караульного поста."
-    new ""
+    new "Approach the guard post door."
 
     # game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:70
     old "Подняться по лестнице."
-    new ""
+    new "Climb the stairs."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/2.1-main-hall.rpy:49
+translate english_us ch3_hall_explore_f1146777:
+
+    # neon "{=thoughts}Жирные линии прямо над цифрами {b}1{/b}, {b}9{/b}, {b}8{/b} и {b}4{/b}... Это похоже на шифр. Евгений Петров, инженер-химик... Надо запомнить.{/thoughts}"
+    neon "{=thoughts}Thick lines right above the digits {b}1{/b}, {b}9{/b}, {b}8{/b}, and {b}4{/b}... Looks like a code. Evgeny Petrov, chemical engineer... Better remember that.{/thoughts}"
 

@@ -330,239 +330,253 @@ translate english_us ch3_path_to_station_3d2ba130:
 translate english_us ch3_path_to_station_064113c3:
 
     # narrator "Мы покинули территорию главного комбината глубокой промозглой ночью."
-    narrator ""
+    narrator "We left the main plant grounds deep into a raw, damp night."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:5
 translate english_us ch3_path_to_station_3fb68bd9:
 
     # narrator "Небо затянуло плотными слоистыми облаками, сквозь которые не просачивался даже слабый отблеск звезд."
-    narrator ""
+    narrator "Heavy layered clouds choked the sky, blocking out even the faintest gleam of starlight."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:5
 translate english_us ch3_path_to_station_a334133d:
 
     # narrator "Редкие фонари на мачтах выхватывали из темноты щербатый асфальт и искореженные фермы перегрузочных эстакад."
-    narrator ""
+    narrator "Sparse pole lamps carved out patches of pitted asphalt and twisted cargo trestles from the dark."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:5
 translate english_us ch3_path_to_station_4f4f9ed9:
 
     # narrator "Вдоль шпал стелился Пожирающий Туман. Ночью он остывал, оседая на гравий тяжелой влажной дымкой, пахнущей прелым железом и сернистым шлаком."
-    narrator ""
+    narrator "The Devouring Fog crept along the railroad ties. At night it cooled and settled over the gravel as a damp, clinging mist smelling of rusted iron and sulfurous slag."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:5
 translate english_us ch3_path_to_station_54ef0020:
 
     # narrator "Рико шел во главе отряда, держа карабин на изготовку. Боевики растянулись полукругом по флангам, зажав нас с Художником в середину строя."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:5
-translate english_us ch3_path_to_station_9a1f5766:
-
-    # narrator "Мы двигались к путям молча, стараясь не звенеть антабками и не сбивать щебень под подошвами."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:19
-translate english_us ch3_path_to_station_86397d38:
-
-    # neon "{=whisper}Почему ты всё-таки пошел со мной? {=whisper}Сделка по спирту сорвалась, ты мне ничем не обязан."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:24
-translate english_us ch3_path_to_station_5faa52ee:
-
-    # argon "{=whisper}Сорвалась? Нет. Она отложена."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:28
-translate english_us ch3_path_to_station_7382b296:
-
-    # narrator "Он тихо шагал рядом, не поворачивая головы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:30
-translate english_us ch3_path_to_station_64d240db:
-
-    # argon "Считай, что аванс выдан."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:30
-translate english_us ch3_path_to_station_8b2dd73a:
-
-    # argon "Когда выберемся из этой мясорубки... если выберемся... долг придется вернуть. Чистый лабораторный этанол. Без обмана."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:36
-translate english_us ch3_path_to_station_8661665b:
-
-    # neon "{=whisper}Дело ведь не только в спирте. Зачем тебе рисковать шеей ради чужой девчонки?"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:38
-translate english_us ch3_path_to_station_4197b245:
-
-    # argon "...Ты не сбежала под койку, когда я послал тебя к черту. Ты пошла по цехам и достала то, что нужно."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:38
-translate english_us ch3_path_to_station_16d236f5:
-
-    # argon "В тебе есть злость. Упрямство, которое давно вымерло в этих проклятых низинах."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:38
-translate english_us ch3_path_to_station_2053c760:
-
-    # argon "А теперь молчи и береги дыхание. Впереди фургон."
-    argon ""
+    narrator "Rico took point with his carbine at the ready. His gunmen fanned out in a half-circle along the flanks, boxing the Artist and me into the middle."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:48
 translate english_us ch3_path_to_station_94ef5c74:
 
     # narrator "У тупиковых ворот нас втолкнули в кузов потрепанного фургона."
-    narrator ""
+    narrator "At the dead-end gate, they shoved us into the back of a beat-up van."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:48
 translate english_us ch3_path_to_station_f5800a85:
 
     # narrator "Машина тронулась без включенных фар, медленно переваливаясь через разбитые стрелочные переводы служебной ветки."
-    narrator ""
+    narrator "The van rolled off with its headlights dark, lurching slowly over the battered switches of the service spur."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:48
 translate english_us ch3_path_to_station_2c8f3f7b:
 
     # narrator "В темноте кузова едва угадывались очертания инструментальных ящиков."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:59
-translate english_us ch3_path_to_station_d131a178:
-
-    # neon "Я назвала тебе свое имя и откуда бегу. А ты так и не представился."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:61
-translate english_us ch3_path_to_station_9883ca4b:
-
-    # argon "...Имена здесь ничего не стоят."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:63
-translate english_us ch3_path_to_station_fa3ff369:
-
-    # neon "Мы идем на дело, где в нас будут стрелять. Назовись."
-    neon ""
+    narrator "Inside the dark cargo bay, I could barely make out the shapes of tool crates."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:65
 translate english_us ch3_path_to_station_d0edc02e:
 
     # argon "...Аргон. Зови меня Аргон."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:71
-translate english_us ch3_path_to_station_d534fef3:
-
-    # argon "Думаешь, в твоем Гелиосе признают правоту, если ты предоставишь доказательства кражи?"
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:73
-translate english_us ch3_path_to_station_ad4bcf42:
-
-    # neon shy "Маркус Вютрих — вор и карьерист. Он подделал подписи на отчетах..."
-    neon shy ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:75
-translate english_us ch3_path_to_station_69396776:
-
-    # argon "Грубенманну нужна власть и отчеты для инвесторов."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:75
-translate english_us ch3_path_to_station_b20b483e:
-
-    # argon "Директорату нужна тишина и гранты."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:75
-translate english_us ch3_path_to_station_9599327a:
-
-    # argon "Ты для них — вышедшая из строя деталь. Сломанные датчики выбрасывают на свалку, а не чинят."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:75
-translate english_us ch3_path_to_station_05f91918:
-
-    # argon "Забудь о справедливости, ученая. В мире есть только баланс силы и чужой выгоды."
-    argon ""
+    argon "...Argon. Call me Argon."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:85
 translate english_us ch3_path_to_station_db7a968f:
 
     # narrator "Его слова звучали трезво и беспощадно, срывая последние наивные иллюзии академического воспитания."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:90
-translate english_us ch3_path_to_station_31a40ba2:
-
-    # rico "Глуши мотор. Приехали."
-    rico ""
+    narrator "His words were blunt and merciless, stripping away the last naive illusions of my academic upbringing."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:92
 translate english_us ch3_path_to_station_30324f13:
 
     # narrator "Фургон мягко осел на тормозах. Мы высадились на краю циклопической сортировочной станции."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:94
-translate english_us ch3_path_to_station_b16098b8:
-
-    # rico "Выгружаемся. Быстро, без фонарей. Аргон, веди группу к тупику."
-    rico ""
+    narrator "The van eased to a stop on its brakes. We climbed out at the edge of a sprawling sorting yard."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:98
 translate english_us ch3_path_to_station_f6e0c255:
 
     # narrator "Вокруг раскинулся лабиринт запасных путей: бесконечные эшелоны цистерн, товарных платформ и ослепших семафоров."
-    narrator ""
+    narrator "All around us stretched a maze of sidings: endless lines of tanker cars, flatbeds, and dead signal towers."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:98
 translate english_us ch3_path_to_station_f3567f11:
 
     # narrator "Желтоватая дымка висела над рельсами, смазывая очертания дальних прожекторных вышек."
-    narrator ""
+    narrator "A yellowish haze drifted low over the rails, blurring the distant floodlight towers."
 
 # game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:98
 translate english_us ch3_path_to_station_a3ee67e8:
 
     # narrator "Аргон двигался впереди уверенной, тяжелой походкой, используя тени стоящих составов и безошибочно обходя открытые стрелочные горловины."
-    narrator ""
+    narrator "Argon led the way with a steady, heavy stride, sticking to the shadows of parked trains and steering clear of every exposed track junction without hesitation."
 
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:106
-translate english_us ch3_path_to_station_6dfe0937:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # neon "{=whisper}Ты жил здесь до того, как город умер?"
-    neon ""
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:16
+translate english_us ch3_path_to_station_547d3b67:
 
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:108
-translate english_us ch3_path_to_station_94a570fa:
+    # narrator "Мы двигались к путям молча, стараясь не звенеть антабками и не сбивать щебень под подошвами. Поравнявшись с ним, я прошептала так тихо, чтобы слышал только он."
+    narrator "We moved toward the tracks in silence, careful not to rattle any gear or kick gravel loose underfoot. Drawing level with him, I kept my voice low enough for only him to hear."
 
-    # narrator "Аргон на мгновение замер у колесной пары полувагона. В полумраке его лицо казалось изрезанным глубокими траншеями."
-    narrator ""
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:20
+translate english_us ch3_path_to_station_db5bf7f7:
 
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:110
-translate english_us ch3_path_to_station_06832ec1:
+    # neon "{=whisper}Почему вы... ты... мне помогаешь?{/whisper}"
+    neon "{=whisper}Why are... why are you helping me?{/whisper}"
 
-    # argon "Когда годами наблюдаешь, как вокруг гниет металл и распадаются люди..."
-    argon ""
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:22
+translate english_us ch3_path_to_station_e32760b2:
 
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:110
-translate english_us ch3_path_to_station_5e89ad42:
+    # neon "{=whisper}Сделка по спирту сорвалась, ты мне ничем не обязан.{/whisper}"
+    neon "{=whisper}The deal for the alcohol fell through. You don't owe me anything.{/whisper}"
 
-    # argon "Начинаешь ценить тех, кто еще пытается огрызаться. Даже если эта драка обречена."
-    argon ""
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:26
+translate english_us ch3_path_to_station_655d4f2f:
 
-# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:110
-translate english_us ch3_path_to_station_c0342f17:
+    # argon "{=whisper}Сорвалась?{/whisper}"
+    argon "{=whisper}Fell through?{/whisper}"
 
-    # argon "Тихо. Вагон в следующем ряду."
-    argon ""
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:28
+translate english_us ch3_path_to_station_6be22de8:
+
+    # argon "{=whisper}Нет. Ты ее не выполнила. Пока что.{/whisper}"
+    argon "{=whisper}Nah. You just haven't held up your end. Yet.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:31
+translate english_us ch3_path_to_station_b46e7496:
+
+    # narrator "Он тихо шагал рядом, не поворачивая головы, и сделал паузу, когда мы проходили особенно темный участок."
+    narrator "He kept pace quietly without turning his head, falling silent as we crossed a pitch-black stretch."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:36
+translate english_us ch3_path_to_station_48cafdfe:
+
+    # argon "Когда выберемся из этой мясорубки... если выберемся... с тебя причитается. Лучший спирт, какой ты только сможешь сделать. Без обмана."
+    argon "Once we crawl out of this death trap... if we make it out... you're paying up. The cleanest alcohol you can cook. No tricks."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:39
+translate english_us ch3_path_to_station_536bd259:
+
+    # narrator "Его ответ звучал прагматично, но я чувствовала, что дело не только в спирте."
+    narrator "His answer sounded practical enough, though I knew it wasn't just about the alcohol."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:41
+translate english_us ch3_path_to_station_52ecfc1c:
+
+    # neon "{=whisper}Но риск... Зачем тебе рисковать шеей ради чужой девчонки? Мог бы просто молчать.{/whisper}"
+    neon "{=whisper}Still, the risk... Why stick your neck out for some stranger? You could've just kept your mouth shut.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:44
+translate english_us ch3_path_to_station_55a8503f:
+
+    # argon "...Ты не солгала. Когда сказала, что сделаешь это — ты не сбежала под койку, а пошла по цехам и достала все, что нужно, в этом хламе."
+    argon "...You didn't lie. When you said you'd do it, you didn't hide under a cot. You went out into those wings and pulled everything you needed out of the wreckage."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:46
+translate english_us ch3_path_to_station_a15e6902:
+
+    # argon "Большинство бы сдались еще на этапе поисков."
+    argon "Most folks would've folded before they found half of it."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:48
+translate english_us ch3_path_to_station_6361cc13:
+
+    # argon "В тебе есть... упорство. Глупое, безрассудное, но оно есть."
+    argon "You've got... grit. Foolish, reckless grit, sure, but it's there."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:50
+translate english_us ch3_path_to_station_80f4f524:
+
+    # argon "И в этом есть некое... любопытство. Пока что выражусь так. А теперь молчи и береги дыхание. Впереди фургон."
+    argon "And that makes me... curious. Let's leave it at that for now. Now shut it and save your breath. Van's up ahead."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:66
+translate english_us ch3_path_to_station_4770d87b:
+
+    # neon "Я рассказала тебе о себе все — кто я и откуда бегу. А я даже не знаю, как тебя зовут."
+    neon "I told you everything about myself, who I am and what I'm running from. And I don't even know your name."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:68
+translate english_us ch3_path_to_station_aef2e547:
+
+    # argon "...Это неважно. Имена здесь ничего не стоят."
+    argon "...Doesn't matter. Names aren't worth anything out here."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:70
+translate english_us ch3_path_to_station_d1b78cde:
+
+    # neon "Важно. Мы в одной лодке и идем на дело, где в нас будут стрелять. Хотя бы имя."
+    neon "It matters. We're in the same boat, heading into a job where people are going to shoot at us. Give me a name, at least."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:78
+translate english_us ch3_path_to_station_6ff31798:
+
+    # argon "Думаешь, в твоем Гелиосе поверят в твою невиновность, даже если ты докажешь, что Маркус вор?"
+    argon "You really think the suits back at Helios will buy your innocence, even if you prove Marcus is a thief?"
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:80
+translate english_us ch3_path_to_station_4e27ed40:
+
+    # neon shy "Я... не знаю. Маркус Вютрих подделал подписи на отчетах... Бауманн казался разумным. Но Грубенманн..."
+    neon shy "I... I don't know. Marcus Wüthrich forged the signatures on those reports... Baumann seemed reasonable. Grubenmann, though..."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:85
+translate english_us ch3_path_to_station_50164c4e:
+
+    # argon "Бауманну нужна прибыль, тишина и отсутствие скандалов."
+    argon "Baumann wants profits, peace and quiet, and zero scandals."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:87
+translate english_us ch3_path_to_station_facc0005:
+
+    # argon "Ты для них — проблема. Сломанный инструмент. Проще выбросить и взять новый, чем чинить."
+    argon "To them, you're a liability. A busted tool. Easier to toss it and buy a new one than bother fixing it."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:89
+translate english_us ch3_path_to_station_6cc624ff:
+
+    # argon "Не надейся на справедливость, ученая. Ее не существует. Есть только баланс силы и чужие интересы."
+    argon "Don't hold your breath for justice, scientist. There's no such thing. Only leverage and who holds the cards."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:97
+translate english_us ch3_path_to_station_f9085cbc:
+
+    # rico "Стоп. Глуши мотор. Приехали."
+    rico "Hold it. Kill the engine. We're here."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:101
+translate english_us ch3_path_to_station_6864411f:
+
+    # rico "Выходим, выходим, быстро и тихо, без фонарей. Аргон, ты ведешь."
+    rico "Out, out, quick and quiet, no lights. Argon, you're on point."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:113
+translate english_us ch3_path_to_station_ea29a8c1:
+
+    # neon "{=whisper}Но все-таки... зачем? 'Любопытство' — это не причина так рисковать.{/whisper}"
+    neon "{=whisper}Still... why? 'Curiosity' isn't enough reason to take a risk like this.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:115
+translate english_us ch3_path_to_station_78911cbe:
+
+    # narrator "Аргон на мгновение замер у колесной пары полувагона, глядя на ржавые пути. В полумраке его лицо казалось изрезанным глубокими траншеями и невероятно старым."
+    narrator "Argon stopped briefly beside the bogie of a gondola car, staring down the rusted rails. In the dim light, deep lines carved his face, making him look impossibly old."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:122
+translate english_us ch3_path_to_station_21770253:
+
+    # argon "А теперь тихо. Мы почти на месте — вагон в следующем ряду."
+    argon "Now keep it down. We're almost there. The car's on the next track over."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:126
+translate english_us ch3_path_to_station_63206ecd:
+
+    # narrator "Я замолчала, понимая, что большего он не скажет. Не здесь и не сейчас."
+    narrator "I fell quiet, knowing he wouldn't say another word. Not here, and not now."
+
+# game/game-scripts/chapters/chapter3/7-path-sorting-station.rpy:128
+translate english_us ch3_path_to_station_be744387:
+
+    # narrator "Может быть, он видел во мне не просто упорство, а отголосок чего-то, что сам давно потерял. Надежды? Или кого-то, кто когда-то тоже так отчаянно боролся..."
+    narrator "Maybe he saw more than stubbornness in me, maybe an echo of something he had lost a long time ago. Hope? Or someone who had once fought just as hard..."
 

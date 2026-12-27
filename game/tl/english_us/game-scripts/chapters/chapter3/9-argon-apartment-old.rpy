@@ -64,7 +64,7 @@ translate english_us chapter3_breather_ce559e83:
 translate english_us chapter3_breather_e6bd9345:
 
     # narrator "Я шагнула внутрь. Квартира была маленькой, похожей на те, что я видела в старых фильмах – 'хрущевка', кажется, их называли."
-    narrator "I stepped inside. The apartment was small, like the ones I'd seen in old movies—a 'Khrushchyovka,' I think they were called."
+    narrator "I stepped inside. The apartment was small, like the ones I'd seen in old movies, a 'Khrushchyovka,' I think they were called."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:33
 translate english_us chapter3_breather_b55f58dd:
@@ -130,7 +130,7 @@ translate english_us chapter3_breather_17de4062:
 translate english_us chapter3_breather_bff9a846:
 
     # narrator "На экране появилось фото. Яркая, рыжеволосая девушка-подросток, полная жизни, показывающая знак 'V'. А рядом – мужчина, которого я знала как Бориса. Моложе, мягче, с усталой, но абсолютно обезоруженной отцовской улыбкой."
-    narrator "A photo appeared on the screen. A vibrant, red-headed teenage girl, full of life, flashing a 'V' sign. And next to her—the man I knew as Boris. Younger, softer, with a tired but completely disarming fatherly smile."
+    narrator "A photo appeared on the screen. A vibrant, red-headed teenage girl, full of life, flashing a 'V' sign. And next to her stood the man I knew as Boris. Younger, softer, with a tired but completely disarming fatherly smile."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:62
 translate english_us chapter3_breather_5bdb3ff4:
@@ -348,275 +348,289 @@ translate english_us chapter3_breather_7ee5d856:
 translate english_us chapter3_breather_2f8bfda3:
 
     # narrator "Мы пробирались сквозь спальные кварталы Аномика."
-    narrator ""
+    narrator "We made our way through Anomic's residential blocks."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:5
 translate english_us chapter3_breather_f7f15309:
 
     # narrator "Мертвые железобетонные многоэтажки стояли слепыми монолитами, глядя на нас черными провалами разбитых балконов."
-    narrator ""
+    narrator "Dead concrete apartment blocks stood like blind monoliths, staring down at us through the black hollows of shattered balconies."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:5
 translate english_us chapter3_breather_8214ec9c:
 
     # narrator "Желтоватая дымка висела над растрескавшимся асфальтом, приглушая звон битого стекла под ногами."
-    narrator ""
+    narrator "A yellowish haze drifted over the cracked asphalt, muting the crunch of broken glass under our boots."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:13
 translate english_us chapter3_breather_b157b6d0:
 
     # argon "Сюда. Во двор."
-    argon ""
+    argon "This way. Into the courtyard."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:17
 translate english_us chapter3_breather_bb150e82:
 
     # narrator "Аргон свернул между двумя пятиэтажками в заросший бурьяном двор."
-    narrator ""
+    narrator "Argon turned between two five-story blocks into a weed-choked courtyard."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:17
 translate english_us chapter3_breather_4f7ec564:
 
     # narrator "Среди жухлой серой травы торчали ржавые, покосившиеся стойки качелей. Детская площадка давно превратилась в железный скелет."
-    narrator ""
+    narrator "Rusted, lopsided swing frames jutted out of dead gray grass. The playground had long since rotted down to an iron skeleton."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:17
 translate english_us chapter3_breather_5281dbc2:
 
     # narrator "Аргон на секунду замедлил шаг, скользнув взглядом по скрипящей на ветру цепи. Его челюсти сжались, плечи окаменели от немой, застарелой боли."
-    narrator ""
+    narrator "Argon slowed for a second, his eyes catching on a chain creaking in the wind. His lips pressed into a hard line, and his shoulders went rigid with quiet, deep-seated pain."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:17
 translate english_us chapter3_breather_ba63515d:
 
     # narrator "Мы вошли в темный проем третьего подъезда. Дверь сорвана, на ступенях валялись комья цемента и обрывки обоев."
-    narrator ""
+    narrator "We stepped into the dark entryway of building entrance three. The door was gone, and chunks of concrete and torn wallpaper littered the stairs."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:17
 translate english_us chapter3_breather_5c62a715:
 
     # narrator "На четвертом этаже он достал из кармана связку ключей. Старый стальной ключ с усилием провернулся в заклинившей личинке замка."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:32
-translate english_us chapter3_breather_f512bfb8:
-
-    # argon "Заходи. Обувь можешь не снимать — чистоту здесь беречь некому."
-    argon ""
+    narrator "On the fourth floor, he fished a keyring out of his pocket. The old steel key turned hard inside the jammed lock cylinder."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:34
 translate english_us chapter3_breather_b53e193d:
 
     # narrator "Я перешагнула порог. Типовая двухкомнатная хрущевка, застывшая в мертвом оцепенении."
-    narrator ""
+    narrator "I stepped over the threshold. A cramped two-room concrete-block apartment, frozen in dead stillness."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:34
 translate english_us chapter3_breather_18eeda6e:
 
     # narrator "Тонкий, ровный слой желтоватой взвеси покрывал шкафы, журнальный столик и поблекший диван. В углу гостиной стоял мольберт, затянутый белой простыней, словно памятник не случившейся жизни."
-    narrator ""
+    narrator "A thin, even coat of yellowish dust covered the cabinets, coffee table, and faded sofa. In the corner of the living room stood an easel draped in a white sheet, like a monument to a life that never got to happen."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:34
 translate english_us chapter3_breather_3257b06c:
 
     # narrator "Слева виднелась приоткрытая дверь во вторую комнату."
-    narrator ""
+    narrator "To the left, a door stood slightly ajar, leading into the second room."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:44
 translate english_us chapter3_breather_44f1e729:
 
     # narrator "Я заглянула внутрь — и замерла на пороге."
-    narrator ""
+    narrator "I peeked inside and stopped dead in the doorway."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:44
 translate english_us chapter3_breather_89dc9de9:
 
     # narrator "Здесь всё дышало отголосками юности: стены пестрели яркими плакатами рок-групп, на стойке у окна дремала электрогитара сочного вишневого цвета, на столе стопками лежали исписанные нотные тетради."
-    narrator ""
+    narrator "Every inch of the room belonged to a teenager: bright rock band posters plastered the walls, a rich cherry-red electric guitar rested on a stand by the window, and stacks of handwritten sheet-music notebooks covered the desk."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:44
 translate english_us chapter3_breather_1b887054:
 
     # narrator "Эта комната была убрана с почти благоговейной, бережной тщательностью."
-    narrator ""
+    narrator "The room had been kept spotless with an almost reverent care."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:44
 translate english_us chapter3_breather_178f5650:
 
     # narrator "На полированной столешнице стояла цифровая фоторамка. Единственная вещь во всей квартире, с которой регулярно стирали пыль."
-    narrator ""
+    narrator "On the polished desktop sat a digital photo frame. The one item in the entire apartment that still got dusted regularly."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:44
 translate english_us chapter3_breather_732cdb8f:
 
     # narrator "Я коснулась сенсорной кнопки. Экран моргнул и вспыхнул мягким светом."
-    narrator ""
+    narrator "I tapped the touch button. The screen blinked and lit up with a soft glow."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:58
 translate english_us chapter3_breather_83b626a9:
 
     # narrator "На снимке смеялась рыжеволосая девчонка-подросток с озорным знаком V из пальцев."
-    narrator ""
+    narrator "A red-haired teenage girl laughed from the screen, flashing a playful peace sign."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:58
 translate english_us chapter3_breather_a117d209:
 
     # narrator "А рядом с ней стоял мужчина, в котором с трудом угадывался нынешний затворник: коротко стриженый, без бороды, с открытой, обезоруживающе нежной отцовской улыбкой."
-    narrator ""
+    narrator "Beside her stood a man I barely recognized as the hermit I'd met: short-cropped hair, clean-shaven, wearing an open, disarmingly warm fatherly smile."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:58
 translate english_us chapter3_breather_d97404a1:
 
     # narrator "Я перевернула корпус рамки. На пластиковой крышке тонким гвоздем была аккуратно выцарапана надпись:"
-    narrator ""
+    narrator "I turned the frame over. Neatly scratched into the plastic back with the tip of a nail were the words:"
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:58
 translate english_us chapter3_breather_c46050e1:
 
     # narrator "{i}'Я и мой папа Борис!'{/i}"
-    narrator ""
+    narrator "{i}'Me and my dad Boris!'{/i}"
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:68
 translate english_us chapter3_breather_442101b2:
 
     # narrator "Борис."
-    narrator ""
+    narrator "Boris."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:68
 translate english_us chapter3_breather_7789d21d:
 
     # narrator "Его настоящее имя — Борис."
-    narrator ""
+    narrator "His real name was Boris."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:68
 translate english_us chapter3_breather_1d557239:
 
     # narrator "Человек, стоящий за стеной, назвался мне Аргоном. Чужой, мертвой заводской кличкой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:76
-translate english_us chapter3_breather_f36e0c5f:
-
-    # neon "{=thoughts}Опять ложь. Маркус в лаборатории, Гатс на стройке... теперь он. Даже собственное имя спрятал за фальшивкой.{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:78
-translate english_us chapter3_breather_d34da38d:
-
-    # narrator "Я осторожно поставила рамку обратно на стол и вышла в гостиную."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:87
-translate english_us chapter3_breather_3b63e942:
-
-    # narrator "Он стоял у темного окна, глядя на далекие заводские огни."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:91
-translate english_us chapter3_breather_6707c413:
-
-    # argon "В кухонном ящике нашлась банка консервированных персиков и литр фильтрованной воды. Это наш ужин."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:91
-translate english_us chapter3_breather_63c29de9:
-
-    # argon "Нашла что-то полезное?"
-    argon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:97
-translate english_us chapter3_breather_e925b37e:
-
-    # neon irritated "Зачем ты врал мне про имя? Кто такой Борис?"
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:99
-translate english_us chapter3_breather_1dd59b99:
-
-    # narrator "Он вздрогнул всем корпусом и медленно обернулся. В его выцветших глазах плеснула беспросветная, глухая усталость."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:101
-translate english_us chapter3_breather_69f84ba2:
-
-    # neon "Сколько еще лжи в твоих словах, если ты прячешь даже то, как тебя звала собственная дочь?"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:103
-translate english_us chapter3_breather_f657d7de:
-
-    # narrator "Он опустил голову. Голос его прозвучал глухо, почти шепотом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:105
-translate english_us chapter3_breather_67a1174e:
-
-    # argon suit_apathy "Сейчас не время бередить покойников."
-    argon suit_apathy ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:105
-translate english_us chapter3_breather_cd3d684d:
-
-    # argon suit_apathy "Я расскажу всё. Даю слово. Когда сядем в вагон и колеса тронутся."
-    argon suit_apathy ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:105
-translate english_us chapter3_breather_2f9ab6bc:
-
-    # argon suit_apathy "Сейчас главное — выбраться живыми."
-    argon suit_apathy ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:113
-translate english_us chapter3_breather_b19fdfb9:
-
-    # narrator "Он не пытался оправдываться — он просил о пощаде. Я видела его лицо на фотографии и понимала, какую бездну он носит в себе. Сводить счеты посреди осажденного города было глупо."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:117
-translate english_us chapter3_breather_f43cde11:
-
-    # neon "Ну? Слушаю. Рассказывай план."
-    neon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:119
-translate english_us chapter3_breather_3d1a3771:
-
-    # argon suit_determination "Эшелон на станции. Его готовят к отправке на восток, в сторону внешних перевалочных баз. Это единственный путь отсюда."
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:119
-translate english_us chapter3_breather_c457e786:
-
-    # argon suit_determination "Люди Гатса разбиты и разбежались, охрана перегружена проверкой периметра."
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:119
-translate english_us chapter3_breather_b453c923:
-
-    # argon suit_determination "Перед самым отправлением у тупиков возникнет окно. Мы вернемся на пути и проникнем в порожний товарный вагон."
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:127
-translate english_us chapter3_breather_16ac782d:
-
-    # neon "А если нас перехватят на стрелке?"
-    neon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:129
-translate english_us chapter3_breather_1c58dc98:
-
-    # argon "Тогда примем бой на рельсах."
-    argon ""
-
-# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:129
-translate english_us chapter3_breather_9ec9541b:
-
-    # argon "Это честнее, чем сидеть в пыльной норе и ждать, пока Туман дожрет остатки легких. Решай, ученая."
-    argon ""
+    narrator "The man on the other side of the wall had introduced himself as Argon. Some hollow, dead factory nickname."
 
 # game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:135
 translate english_us chapter3_breather_476b0237:
 
     # narrator "Я молча кивнула. Выбор был очевиден: движение вперед."
-    narrator ""
+    narrator "I nodded without a word. The choice was obvious: keep moving forward."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:32
+translate english_us chapter3_breather_23ba2e2b:
+
+    # argon "Заходи. Можешь обувь не снимать — здесь уже некому пачкать."
+    argon "Get inside. Don't bother with your shoes. Nobody left here to care about the floors."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:75
+translate english_us chapter3_breather_6567f07e:
+
+    # narrator "Холодная волна ярости и обиды прокатилась по телу."
+    narrator "A cold wave of anger and hurt rolled through me."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:78
+translate english_us chapter3_breather_8d71a997:
+
+    # neon "{=thoughts}Зачем? Зачем так врать?{/thoughts}"
+    neon "{=thoughts}Why? Why lie like that?{/thoughts}"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:79
+translate english_us chapter3_breather_8bf3201b:
+
+    # neon "{=thoughts}Мне вечно все врут, подставляют... Сначала коллеги в лаборатории, потом Гатс, теперь он... Неужели я так наивно выгляжу — простушкой, которую можно водить за нос?{/thoughts}"
+    neon "{=thoughts}Everyone keeps lying to me, playing me... First my colleagues at the lab, then Guts, now him... Do I really look that gullible, like some fool anyone can string along?{/thoughts}"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:80
+translate english_us chapter3_breather_bc122098:
+
+    # neon "{=thoughts}Я не знаю, кто он мне — враг или друг. Но то, что он лжет даже о собственном имени, — это факт.{/thoughts}"
+    neon "{=thoughts}I don't know if he's friend or enemy. What I do know is that he lies even about his own name.{/thoughts}"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:82
+translate english_us chapter3_breather_ab8cc6f6:
+
+    # narrator "Я осторожно поставила рамку обратно на стол и, сжав кулаки, вышла в гостиную."
+    narrator "I set the frame carefully back on the desk, clenched my fists, and walked out into the living room."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:91
+translate english_us chapter3_breather_65ef0e85:
+
+    # narrator "Он стоял у темного окна, как ни в чем не бывало глядя на далекие заводские огни."
+    narrator "He stood by the dark window, gazing out at the distant plant lights as if nothing had happened."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:96
+translate english_us chapter3_breather_94db8916:
+
+    # argon "Я нашел в кухонном ящике банку консервированных персиков и литр фильтрованной воды. Это наш сегодняшний ужин."
+    argon "Found a can of peaches and a liter of filtered water in the kitchen drawer. That's dinner tonight."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:103
+translate english_us chapter3_breather_36967ad8:
+
+    # neon irritated "Зачем так врать, Аргон? Кто такой Борис?"
+    neon irritated "Why lie to me, Argon? Who's Boris?"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:105
+translate english_us chapter3_breather_07f5e400:
+
+    # narrator "Он вздрогнул всем корпусом и медленно обернулся. В его выцветших глазах не было удивления — лишь беспросветная, глухая усталость."
+    narrator "His whole frame stiffened before he slowly turned around. There was no surprise in his faded eyes, only a bottomless, deadened weariness."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:107
+translate english_us chapter3_breather_8b58311e:
+
+    # neon "А сколько еще вранья я услышала, если ты врешь даже по такой мелочи, как собственное имя? Прячешь даже то, как тебя звала собственная дочь?"
+    neon "How many other lies have you fed me, if you'll lie about something as basic as your own name? Even hiding what your own daughter called you?"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:109
+translate english_us chapter3_breather_19928360:
+
+    # narrator "На его лице отразилось что-то похожее на боль. Он опустил голову; голос его прозвучал глухо, почти сорванно."
+    narrator "A flash of real pain crossed his face. He lowered his head, his voice coming out flat and ragged."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:112
+translate english_us chapter3_breather_2141faa2:
+
+    # argon suit_apathy "Сейчас... не время для этого. Не время бередить покойников."
+    argon suit_apathy "Now's... not the time for this. Not the time to dig up the dead."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:120
+translate english_us chapter3_breather_c68b6f03:
+
+    # narrator "Он не пытался оправдываться — он просил отсрочки. Я видела его лицо на фотографии и понимала, какую бездну он носит в себе. Сводить счеты посреди осажденного города было глупо. Рефлексия могла подождать. Выживание — нет."
+    narrator "He wasn't making excuses; he was asking for time. I had seen his face in that photo, and I knew what kind of abyss he was carrying around inside. Settling scores in the middle of a dying city was pointless. Soul-searching could wait. Survival couldn't."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:123
+translate english_us chapter3_breather_7440912c:
+
+    # neon "Хорошо. Но ты мне должен объяснение."
+    neon "Fine. But you owe me an explanation."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:128
+translate english_us chapter3_breather_e742b8da:
+
+    # narrator "Мы ели молча. Сладкие консервированные персики казались чем-то нереальным после всего, что произошло."
+    narrator "We ate in silence. The sweet canned peaches felt unreal after everything we'd just been through."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:134
+translate english_us chapter3_breather_6ca13044:
+
+    # argon suit_determination "План простой. И единственный."
+    argon suit_determination "Plan's simple. And it's the only one we've got."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:136
+translate english_us chapter3_breather_fed5b8c3:
+
+    # argon suit_determination "Тот эшелон на станции. Его готовят к отправке на восток, в сторону Веритаса. Это наш единственный билет отсюда."
+    argon suit_determination "That freight train at the yard. They're prepping it to roll east, toward Veritas. That's our one ticket out of here."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:142
+translate english_us chapter3_breather_7b6e472a:
+
+    # argon "Хаос утих. Люди Гатса разбиты и разбежались, охрана зализывает раны и перегружена проверкой периметра."
+    argon "The chaos has settled down. Guts's crew got routed and scattered, and security is licking its wounds with its hands full sweeping the perimeter."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:144
+translate english_us chapter3_breather_67e37dc7:
+
+    # argon "Перед самым отправлением у тупиков возникнет затишье. Это наш шанс."
+    argon "Right before departure, there'll be a lull by the sidings. That's our window."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:146
+translate english_us chapter3_breather_5941f59b:
+
+    # argon "Мы вернемся на пути и проникнем в пустой товарный вагон."
+    argon "We slip back onto the tracks and hop an empty boxcar."
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:149
+translate english_us chapter3_breather_0d6a9366:
+
+    # neon "Это безумие. А если нас перехватят на стрелке?"
+    neon "That's insane. What if they spot us at the switch?"
+
+# game/game-scripts/chapters/chapter3/9-argon-apartment-old.rpy:154
+translate english_us chapter3_breather_86d0469f:
+
+    # argon "Это честнее и лучше, чем сидеть в пыльной норе и ждать, пока Гатс или Туман дожрут остатки легких. Выбор за тобой, ученая."
+    argon "Better and more honest than sitting in a dusty hole waiting for Guts or the Fog to finish eating what's left of our lungs. Your call, scientist."
 

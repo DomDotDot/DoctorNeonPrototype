@@ -22,7 +22,7 @@ translate english_us ch3_long_corridor_f256591b:
 translate english_us ch3_long_corridor_272f6827:
 
     # narrator "Сразу, справа, находилась запертая армированная дверь. Я сразу поняла, куда она ведет – это была та самая комната, которую блокировал шкаф в главном холле."
-    narrator "Immediately to my right was a locked, reinforced door. I knew instantly where it led—it was the same room blocked by the cabinet in the main hall."
+    narrator "Immediately to my right was a locked, reinforced door. I knew instantly where it led: it was the same room blocked by the cabinet in the main hall."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_12dcf3b0:
@@ -58,7 +58,7 @@ translate english_us ch3_explore_long_corridor_c938ff1a:
 translate english_us ch3_explore_long_corridor_3a9aab55:
 
     # narrator "На двери блестит панель кодового замка. Нужен четырёхзначный код."
-    narrator "A keypad lock glints on the door. It needs a four-digit code."
+    narrator "A keypad lock gleams on the door. It needs a four-digit code."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:38
 translate english_us ch3_explore_long_corridor_7a01aaa9:
@@ -114,7 +114,7 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:55
     old "[s4!t]"
-    new "Enter the Chem Lab"
+    new "[s4!t]"
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:62
     old "Идти в южное крыло (Пищевой цех)."
@@ -138,115 +138,117 @@ translate english_us strings:
 translate english_us ch3_long_corridor_32b6b252:
 
     # narrator "Коридор за сдвинутой решеткой делал пологий изгиб и уходил вглубь заброшенного лабораторного корпуса."
-    narrator ""
+    narrator "The corridor past the slid-open gate curved gently and stretched deep into the abandoned laboratory block."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_2a17ce61:
 
     # narrator "Здесь царило мертвое безмолвие. Слой пыли поглощал шорох моих шагов."
-    narrator ""
+    narrator "Dead quiet ruled this wing. A blanket of dust muffled the scrape of my shoes."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_329bf0b6:
 
     # narrator "Вдоль стен выстроились шеренги пустых металлических бочек из-под реактивов. Справа темнела тяжелая бронированная дверь со светящейся панелью кодового замка — вход в центральную химическую лабораторию."
-    narrator ""
+    narrator "Rows of empty steel reagent drums lined the walls. To the right loomed a heavy armored door with a glowing keypad: the entrance to the central chemical lab."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_cb55ab42:
 
     # narrator "Дальше тянулись пустые помещения бывших диспетчерских, раздевалок и архивов."
-    narrator ""
+    narrator "Farther down lay empty rooms: old dispatch offices, locker rooms, and archives."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_413bf236:
 
     # narrator "А из-под самой дальней двери в конце крыла пробивалась такая тонкая, теплая полоска света и пахло маслами."
-    narrator ""
+    narrator "From beneath the farthest door at the end of the wing, a thin, warm strip of light bled out, along with the smell of oils."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:4
 translate english_us ch3_long_corridor_eadbeaae:
 
     # narrator "Там явно кто-то был."
-    narrator ""
+    narrator "Someone was definitely in there."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:20
 translate english_us ch3_explore_long_corridor_6ddbc046:
 
     # narrator "Я подошла к приоткрытой створке и тихо толкнула ее рукой."
-    narrator ""
+    narrator "I walked up to the half-open door and gently pushed it inward."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:25
 translate english_us ch3_explore_long_corridor_9bee7ae5:
 
     # narrator "На косяке тускло светится мембранная клавиатура электронного замка. Требуется четырехзначный код доступа."
-    narrator ""
+    narrator "A membrane keypad glows dimly on the doorframe. It requires a four-digit access code."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:32
 translate english_us ch3_explore_long_corridor_7e70cce6:
 
     # narrator "Замок отозвался сухим щелчком, диод сменился на зеленый. Пароль Петрова подошел."
-    narrator ""
+    narrator "The lock gave a crisp click, and the LED turned green. Petrov's code worked."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:36
 translate english_us ch3_explore_long_corridor_3d7f0af2:
 
     # narrator "Индикатор мигнул красным, выдав протяжный зуммер ошибки."
-    narrator ""
-
-# game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:39
-translate english_us ch3_explore_long_corridor_1044362c:
-
-    # neon "{=thoughts}Подбирать наугад бессмысленно. Где-то на объекте должна быть подсказка или пропуск персонала.{/thoughts}"
-    neon ""
+    narrator "The indicator blinked red with a long error buzz."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:45
 translate english_us ch3_explore_long_corridor_b8770894:
 
     # narrator "Замок деактивирован. Дверь в химлабораторию разблокирована."
-    narrator ""
+    narrator "The lock is disengaged. The chem lab door is unlocked."
 
 # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:52
 translate english_us ch3_explore_long_corridor_dbdc9d3b:
 
     # narrator "Сначала нужно выяснить, какие именно приборы и компоненты мне понадобятся."
-    narrator ""
+    narrator "First, I need to figure out what equipment and components I actually need."
 
 translate english_us strings:
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:19
     old "Подойти к дальней двери, откуда тянет растворителем."
-    new ""
+    new "Approach the far door where the smell of solvent is coming from."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:23
     old "Осмотреть бронированную дверь химлаборатории."
-    new ""
+    new "Inspect the armored chem lab door."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:27
     old "Ввести код."
-    new ""
+    new "Enter the code."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:29
     old "Введите четырехзначный код:"
-    new ""
+    new "Enter 4-digit code:"
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:42
     old "Отойти от панели."
-    new ""
+    new "Step away from the keypad."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:55
     old "Направиться в южное крыло (Пищевой цех)."
-    new ""
+    new "Head to the South Wing (Food Processing Plant)."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:58
     old "Спуститься в административный корпус (Медпункт)."
-    new ""
+    new "Go down to the Administrative Building (Infirmary)."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:61
     old "Вернуться в мастерскую к Художнику."
-    new ""
+    new "Return to the Artist's workshop."
 
     # game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:64
     old "Вернуться к решетке главного холла."
-    new ""
+    new "Return to the main hall gate."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/2.6-long-hall.rpy:39
+translate english_us ch3_explore_long_corridor_2f516ae8:
+
+    # neon "{=thoughts}Я понятия не имею, какой здесь может быть код. Просто тыкать наугад бессмысленно. Подсказка должна быть где-то здесь.{/thoughts}"
+    neon "{=thoughts}I have no idea what the code is. Punching in random numbers is pointless. There has to be a clue somewhere around here.{/thoughts}"
 
