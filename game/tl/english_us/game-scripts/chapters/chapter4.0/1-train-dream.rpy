@@ -22,7 +22,7 @@ translate english_us chapter4_0_train_dream_6de591ff:
 translate english_us chapter4_0_train_dream_ef390a21:
 
     # narrator "Голос Аргона — низкий, хриплый — вырывает меня из остатков кошмара. Он сидит напротив, прислонившись к холодной стене вагона."
-    narrator "Argon's voice—low and raspy—pulls me from the dregs of the nightmare. He's sitting across from me, leaning against the cold wall of the train car."
+    narrator "Argon's voice, low and raspy, pulls me from the dregs of the nightmare. He's sitting across from me, leaning against the cold wall of the train car."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:22
 translate english_us chapter4_0_train_dream_7e8fd9cc:
@@ -94,7 +94,7 @@ translate english_us chapter4_0_train_dream_17d9d93f:
 translate english_us chapter4_0_train_dream_c6dbdb73:
 
     # narrator "Предложение повисает в воздухе. 'Взглянуть'. Проникнуть в мой разум, в мои самые личные, запутанные воспоминания. Я инстинктивно съеживаюсь."
-    narrator "The offer hangs in the air. 'Take a look.' Get inside my head, inside my most private, tangled memories. I instinctively recoil."
+    narrator "The offer stands between us. 'Take a look.' Get inside my head, inside my most private, tangled memories. I instinctively recoil."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:52
 translate english_us chapter4_0_train_dream_e36f1216:
@@ -186,185 +186,109 @@ translate english_us chapter4_0_train_dream_6bda763e:
 translate english_us chapter4_0_train_dream_db05f5e6:
 
     # narrator "Эхо захлопнувшейся двери ударило по вискам тупой болью."
-    narrator ""
+    narrator "The echo of the slamming door hit my temples with a dull ache."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:6
 translate english_us chapter4_0_train_dream_16256f41:
 
     # narrator "Я резко дернулась, вырываясь из сна. Запах кедра и тепло бумажных ширм сменились ледяным сквозняком, гарью дизеля и въевшейся в железо солярочной сыростью."
-    narrator ""
+    narrator "I jerked awake, wrenching myself out of the dream. The scent of cedar and warmth of paper screens gave way to an icy draft, diesel fumes, and the damp reek of fuel oil soaked into iron."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:6
 translate english_us chapter4_0_train_dream_9f05f4ee:
 
     # narrator "Под затылком вибрировал ребристый пол вагона. Монотонный, тяжелый перестук колес по стрелочным переводам отсчитывал версты прочь от мертвого Аномика."
-    narrator ""
+    narrator "The ribbed floor of the boxcar vibrated beneath the back of my head. The heavy, monotonous clatter of wheels over rail switches ticked off the miles away from dead Anomic."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:18
 translate english_us chapter4_0_train_dream_37551502:
 
     # narrator "В узкую щель приоткрытой створки пробивался сизый рассвет."
-    narrator ""
+    narrator "Pale blue-gray dawn light filtered through the narrow crack of the sliding door."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:18
 translate english_us chapter4_0_train_dream_9a134761:
 
     # narrator "Напротив, привалившись плечом к стальной стойке каркаса, сидел Аргон. В полумраке его лицо казалось вырубленным из окаменевшего шлака: глубокие тени под скулами, застывший, бодрствующий взгляд."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:27
-translate english_us chapter4_0_train_dream_9955bacb:
-
-    # argon "Очнулась?"
-    argon ""
+    narrator "Across from me, Argon sat with one shoulder propped against a steel frame post. In the half-light, his face looked chiseled out of hardened slag: deep shadows under his cheekbones, his eyes fixed and wide awake."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:29
 translate english_us chapter4_0_train_dream_29bcd218:
 
     # narrator "Его голос — глухой, шершавый от ночного холода — окончательно развеял остатки наваждения."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:33
-translate english_us chapter4_0_train_dream_0a0572f2:
-
-    # neon "Да... Проснулась."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:33
-translate english_us chapter4_0_train_dream_db0f0d1b:
-
-    # neon "{=thoughts}Опять этот дом. Голос матери... и той чужой женщины в кимоно. Почему эти обрывки всплывают сейчас, когда всё рушится?{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:33
-translate english_us chapter4_0_train_dream_92a0f082:
-
-    # neon "Странный морок. Будто кто-то выдернул чужое воспоминание и вшил мне под веки."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:41
-translate english_us chapter4_0_train_dream_d65f71f4:
-
-    # argon "Перед грозой и перевалами в голове всегда шумит. Тело вымотано, нервы натянуты в струну — вот память и сбоит, подсовывая картинки почище бреда."
-    argon ""
+    narrator "His voice, flat and rough from the night cold, finally swept away the last remnants of the dream."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:45
 translate english_us chapter4_0_train_dream_e305266f:
 
     # narrator "Он бросил на меня короткий, внимательный взгляд из-под бровей."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:47
-translate english_us chapter4_0_train_dream_35e0ebcc:
-
-    # neon "Обычная усталость так не режет по живому. Я никогда не бывала в тех комнатах наяву, никогда не знала этих людей... Но внутри все выворачивает тоской, будто меня вышвырнули на мороз из собственного дома."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:51
-translate english_us chapter4_0_train_dream_f12ccd7a:
-
-    # argon "В мозгу полно чужих следов, если копаешься в чужой грязи."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:51
-translate english_us chapter4_0_train_dream_8e317f6d:
-
-    # argon "Если этот морок давит на виски... я могу вмешаться. Отодвинуть шум. Снять давление."
-    argon ""
+    narrator "He shot me a brief, measuring look from beneath his brow."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:57
 translate english_us chapter4_0_train_dream_faefb999:
 
     # narrator "В его предложении не было угрозы — лишь тяжелая, сдержанная готовность помочь. Но память о том, как на перроне застыли вооруженные конвоиры с остекленевшими глазами, обожгла шею холодом."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:61
-translate english_us chapter4_0_train_dream_3d8b122c:
-
-    # neon "Нет. Не прикасайся."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:61
-translate english_us chapter4_0_train_dream_527b7d50:
-
-    # neon "{=thoughts}Моя память — это всё, что отделяет меня от пустоты. Если я пущу кого-то внутрь, от меня самой не останется ничего.{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:61
-translate english_us chapter4_0_train_dream_cdb15bd7:
-
-    # neon "Я справлюсь сама."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:69
-translate english_us chapter4_0_train_dream_d5dc792a:
-
-    # argon "Дело твое."
-    argon ""
+    narrator "There was no threat in his offer, only a heavy, guarded willingness to help. Still, the memory of armed escorts freezing on the platform with glazed eyes sent a cold jolt along the back of my neck."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:71
 translate english_us chapter4_0_train_dream_9440ceaa:
 
     # narrator "Он без возражений отвел взгляд, проверяя массивную цепочку дверного фиксатора."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:73
-translate english_us chapter4_0_train_dream_d90a13da:
-
-    # argon "Правильно делаешь. Чужим рукам в голове делать нечего — даже если эти руки предлагают помощь. Лишний повод держать спину прямо."
-    argon ""
+    narrator "Without arguing, he looked away and checked the heavy chain latch on the door."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:80
 translate english_us chapter4_0_train_dream_86470385:
 
     # narrator "Под днищем протяжно, с металлическим визгом взвыли тормозные колодки."
-    narrator ""
+    narrator "Beneath the undercarriage, the brake shoes howled in a drawn-out metallic screech."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:80
 translate english_us chapter4_0_train_dream_51d48747:
 
     # narrator "Вагон ощутимо качнуло. За смотровой щелью серые полосы насыпи начали замедлять бег, сгущаясь в сплошную мглу."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:88
-translate english_us chapter4_0_train_dream_05aa7149:
-
-    # argon "Приехали. Состав сбрасывает ход перед входными стрелками."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:88
-translate english_us chapter4_0_train_dream_4df63312:
-
-    # argon "Мы в низине. Здесь ветка делает петлю вдоль старых промышленных отвалов, прежде чем уйти на охраняемый терминал центра."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:88
-translate english_us chapter4_0_train_dream_f812719d:
-
-    # argon "Через минуту состав поползет по стрелочному узлу. Это единственный слепой сектор, где нет вышек с оптикой."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:88
-translate english_us chapter4_0_train_dream_e5c742a5:
-
-    # argon "Прыгаем на насыпь на ходу. Группируйся и береги ноги. Готова?"
-    argon ""
+    narrator "The car lurched noticeably. Outside the narrow gap, the gray streaks of the embankment began to slow, thickening into a solid haze."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:98
 translate english_us chapter4_0_train_dream_85e43c86:
 
     # narrator "Я посмотрела сквозь щель: внизу клубилась промозглая белесая взвесь, в которой тонули бетонные шпалы и остовы брошенных конструкций."
-    narrator ""
+    narrator "I peered through the gap. Below us swirled a raw, whitish mist, swallowing the concrete ties and the skeletons of abandoned structures."
 
 # game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:98
 translate english_us chapter4_0_train_dream_0d114ae0:
 
     # narrator "Назад дороги не было."
-    narrator ""
+    narrator "There was no going back."
 
-# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:104
-translate english_us chapter4_0_train_dream_7578398d:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # neon "Готова. Пошли."
-    neon ""
+# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:36
+translate english_us chapter4_0_train_dream_cdfebbbd:
+
+    # neon "{=thoughts}Я снова была там. В том доме. Слышала их голоса. Мама... и она. Почему эти обрывки всплывают сейчас?{/thoughts}"
+    neon "{=thoughts}I was there again. In that house. I heard their voices. Mom... and her. Why are these fragments surfacing now?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:64
+translate english_us chapter4_0_train_dream_844b32a2:
+
+    # neon "{=thoughts}Мой разум — это единственное, что у меня осталось. Моя последняя крепость. Я не могу пустить туда кого-то еще. Даже его.{/thoughts}"
+    neon "{=thoughts}My mind is the only thing I have left. My last fortress. I can't let anyone else in. Not even him.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:91
+translate english_us chapter4_0_train_dream_547b1303:
+
+    # argon "Мы в низине — здесь ветка делает петлю вдоль старых отвалов, прежде чем уйти на охраняемый терминал."
+    argon "We're in the lowlands. The line loops around the old slag heaps here before heading into the guarded terminal."
+
+# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:93
+translate english_us chapter4_0_train_dream_4bee5fe5:
+
+    # argon "Через минуту состав сбросит ход на стрелках. Это единственный участок, где нет вышек с камерами — наш единственный шанс."
+    argon "In a minute the train'll slow down at the switches. It's the only stretch without camera towers, our only shot."
+
+# game/game-scripts/chapters/chapter4.0/1-train-dream.rpy:95
+translate english_us chapter4_0_train_dream_5e3fa677:
+
+    # argon "Прыгать будем на ходу. Группируйся и береги ноги. Ты готова?"
+    argon "We're jumping while it's moving. Tuck in and watch your legs. You ready?"
 

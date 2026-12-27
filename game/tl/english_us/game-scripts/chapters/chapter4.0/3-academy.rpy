@@ -454,7 +454,7 @@ translate english_us chapter4_0_academy_1e479edf:
 translate english_us chapter4_0_academy_a7baf892:
 
     # narrator "Вот она — Серафина. Яркая, улыбающаяся блондинка, одетая в сверкающее платье, приветственно машущая рукой."
-    narrator "And there she was Seraphina. A bright, smiling blonde in a sparkling dress, waving a friendly hello."
+    narrator "And there she was, Seraphina. A bright, smiling blonde in a sparkling dress, waving a friendly hello."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:212
 translate english_us chapter4_0_academy_a640e287:
@@ -598,7 +598,7 @@ translate english_us chapter4_0_academy_8ccad957:
 translate english_us chapter4_0_academy_8cf4ead0:
 
     # narrator "Теперь это стало моим. Глубоко личным. Врата в прошлое открылись, призрак девушки с волосами цвета снега и ночи."
-    narrator "Now, it was mine. Deeply personal. The gate to the past had opened, revealing the ghost of a girl with hair the color of snow and night that i saw earlier."
+    narrator "Now, it was mine. Deeply personal. The gate to the past had opened, revealing the ghost of a girl with hair the color of snow and night that I saw earlier."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:268
 translate english_us chapter4_0_academy_f21bc791:
@@ -820,7 +820,7 @@ translate english_us chapter4_0_academy_39500e41:
 translate english_us chapter4_0_academy_a7c63b5f:
 
     # narrator "На нем был изображен современный, элитный жилой комплекс. И слоган... Что-то вроде... 'The Celeste Plaza - Живите среди звезд'."
-    narrator "It showed a modern, luxury residential complex. And a slogan... Something like... 'The Celeste Plaza - Live Among the Stars'."
+    narrator "It showed a modern, luxury residential complex. And a slogan... Something like... 'The Celeste Plaza: Live Among the Stars.'"
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:389
 translate english_us chapter4_0_academy_ce40edab:
@@ -928,7 +928,6 @@ translate english_us chapter4_0_academy_7bbe4877:
     # narrator "Они помахали нам и скрылись в толпе. А я... а мы c Аргоном остались стоять перед гигантским, молчаливым стадионом Веритаса."
     narrator "They waved at us and disappeared into the crowd. And I... Argon and I were left standing before the gigantic, silent Veritas stadium."
 
-
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:288
 translate english_us chapter4_0_academy_02130093:
 
@@ -961,7 +960,7 @@ translate english_us chapter4_0_academy_97799150:
 translate english_us chapter4_0_academy_55cf3b56:
 
     # narrator "Вся моя жизнь, моя 'апатия', моя изоляция — всё это было ложью, навязанной мне 'Сверху', той тенью в том пустом зале."
-    narrator "My entire life, my 'apathy', my isolation — all of it was a lie, forced on me by the 'Higher Ups', that shadow in that empty hall."
+    narrator "My entire life, my 'apathy', my isolation, all of it was a lie forced on me by the 'Higher Ups', that shadow in that empty hall."
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -969,647 +968,535 @@ translate english_us chapter4_0_academy_55cf3b56:
 translate english_us chapter4_0_academy_d64b6ce6:
 
     # narrator "Мы поднялись из серой сырости низины на верхние скальные террасы."
-    narrator ""
+    narrator "We climbed out of the gray dampness of the lowlands onto the upper rock terraces."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:6
 translate english_us chapter4_0_academy_e2f07f10:
 
     # narrator "Контраст ударил по глазам, как вспышка магния."
-    narrator ""
+    narrator "The contrast hit my eyes like a magnesium flash."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:6
 translate english_us chapter4_0_academy_75664c1c:
 
     # narrator "Центральный Веритас слепил белизной. Монолитные фасады из нанобетона и зеркального композита уходили прямо в ясное, искусственно профильтрованное небо."
-    narrator ""
+    narrator "Central Veritas was blindingly white. Monolithic facades of nanoconcrete and mirrored composite soared straight up into a clear, artificially filtered sky."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:6
 translate english_us chapter4_0_academy_b63a92dc:
 
     # narrator "По широким, вымытым до скрипа магистралям бесшумно скользили обтекаемые электрокары."
-    narrator ""
+    narrator "Sleek electric cars glided silently along wide, spotless avenues."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:6
 translate english_us chapter4_0_academy_e4dec6b9:
 
     # narrator "По тротуарам текли плотные людские потоки. Мужчины и женщины — все в одинаково строгих, темно-серых и графитовых костюмах, с безупречно выглаженными воротниками и ровными, отрешенными лицами, на которых не читалось ни усталости, ни раздражения."
-    narrator ""
+    narrator "Dense streams of pedestrians flowed along the sidewalks. Men and women alike wore the same severe dark gray and charcoal suits, with crisply pressed collars and smooth, detached faces showing neither fatigue nor irritation."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:18
 translate english_us chapter4_0_academy_31accbe7:
 
     # neon "{=thoughts}Алекс... В лаборатории она всегда подшучивала над моими мятыми рукавами и вечным пятном от реактивов на манжете. Твердила, что порядок на столе упорядочивает мысли.{/thoughts}"
-    neon ""
+    neon "{=thoughts}Alex... Back in the lab, she was always teasing me about my wrinkled sleeves and the permanent reagent stain on my cuff. Kept saying a neat desk makes for a neat mind.{/thoughts}"
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:18
 translate english_us chapter4_0_academy_8864d2a2:
 
     # neon "{=thoughts}Она осталась там, за закрытыми шлюзами Гелиоса. Жива ли она? Добралась ли до безопасных уровней?{/thoughts}"
-    neon ""
+    neon "{=thoughts}She was left behind, beyond the sealed airlocks of Helios. Is she alive? Did she make it to the safe levels?{/thoughts}"
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:24
 translate english_us chapter4_0_academy_b17b7e0c:
 
     # narrator "Вина сдавила горло привычным стальным кольцом. Здесь, посреди вылизанной до стерильности столицы, эта тишина казалась особенно удушливой."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:31
-translate english_us chapter4_0_academy_9585f7b7:
-
-    # neon "Это не город. Это заводской конвейер. Только вместо деталей по нему движутся люди."
-    neon ""
+    narrator "Guilt tightened around my throat like a familiar band of steel. Here, in the middle of a capital scrubbed down to sterility, the quiet felt suffocating."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:33
 translate english_us chapter4_0_academy_ee395ce3:
 
     # narrator "Аргон шел рядом, нервно озираясь по сторонам."
-    narrator ""
+    narrator "Argon walked beside me, glancing nervously from side to side."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:33
 translate english_us chapter4_0_academy_1dd36bed:
 
     # narrator "Его тяжелая фигура в помятом старомодном пиджаке и стоптанных ботинках резко выбивалась из ритма толпы. Он то и дело задирал голову к подвесным мостам и многоуровневым эстакадам, на лице его застыло угрюмое недоумение."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:39
-translate english_us chapter4_0_academy_cf2c5c5a:
-
-    # argon "Они подняли город на десять ярусов..."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:39
-translate english_us chapter4_0_academy_10f0f268:
-
-    # argon "В мое время здесь были только скальные раскопы да котлованы под фундаменты. Всё перекроили. Закатали камень в стекло, возвели эту стеклянную клетку до самых облаков."
-    argon ""
+    narrator "His heavy frame, dressed in a rumpled, old-fashioned jacket and worn-down boots, stood out sharply against the rhythm of the crowd. He kept craning his neck up at the skybridges and multi-tiered overpasses, a grim look of disbelief fixed on his face."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:45
 translate english_us chapter4_0_academy_a6678c78:
 
     # narrator "На пешеходном переходе парень в свободной потертой куртке и спортивных брюках случайно оступился на стыке гранитных плит и упал на колени, уронив планшет."
-    narrator ""
+    narrator "At a crosswalk, a guy in a loose, worn jacket and sweatpants caught his foot on the seam between granite slabs and went down on his knees, dropping his tablet."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:45
 translate english_us chapter4_0_academy_1de79cdd:
 
     # narrator "Толпа в деловых костюмах даже не замедлила шаг. Людской поток плавно обогнул его с обеих сторон, точно препятствие на мостовой. Ни один человек не протянул руки, ни один взгляд не опустился вниз — лишь брезгливое, автоматическое отстранение."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:53
-translate english_us chapter4_0_academy_4ede42c7:
-
-    # neon "Они даже не повернулись к нему. Что это за место?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:55
-translate english_us chapter4_0_academy_30361e9e:
-
-    # argon "Кастовый фильтр."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:55
-translate english_us chapter4_0_academy_c50ef85c:
-
-    # argon "В Веритасе статус вшит в ткань на плечах. Нет костюма корпоративного или академического образца — значит, ты сор, посторонний элемент, брак учета."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:55
-translate english_us chapter4_0_academy_4e7b1271:
-
-    # argon "К тебе не прикоснутся даже взглядом, чтобы не испачкать индекс благонадежности."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:63
-translate english_us chapter4_0_academy_412360b1:
-
-    # narrator "Я опустила глаза на свои лацканы: белый лабораторный халат с серебристой строчкой института, строгая рубашка и галстук. В этом холодном мире моя рабочая форма неожиданно служила охранной грамотой."
-    narrator ""
+    narrator "The suited crowd didn't even break stride. The stream of people parted smoothly around him on both sides, like water around an obstacle in the road. Not one person offered a hand, not a single glance dipped his way, just automatic, squeamish avoidance."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:67
 translate english_us chapter4_0_academy_97fa4790:
 
     # argon "Ладно, нам нужен сектор высшего образования. Академия должна быть за следующим транспортным узлом."
-    argon ""
+    argon "Alright, we need the higher education sector. The Academy should be just past the next transit hub."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:74
 translate english_us chapter4_0_academy_13a08ec8:
 
     # narrator "Академия Веритас больше напоминала правительственную цитадель, чем учебное заведение."
-    narrator ""
+    narrator "Veritas Academy looked more like a government citadel than a school."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:74
 translate english_us chapter4_0_academy_39e649a6:
 
     # narrator "Широкая гранитная эспланада упиралась в массивные кованые ворота с биометрическими турникетами. По обе стороны стояли охранники в глухих бронежилетах и зеркальных шлемах, проверяя персональные ID-карты входящих."
-    narrator ""
+    narrator "A broad granite esplanade led up to massive wrought-iron gates lined with biometric turnstiles. Flanking them stood guards in heavy body armor and mirrored helmets, checking the personal ID cards of everyone going in."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:82
 translate english_us chapter4_0_academy_1ed66dd8:
 
     # narrator "Пока мы стояли в тени платанов у парапета, из боковой калитки вышли две студентки в темно-синей форменной одежде Академии."
-    narrator ""
+    narrator "While we stood in the shade of the sycamore trees by the parapet, two female students in dark blue Academy uniforms stepped out through a side gate."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:82
 translate english_us chapter4_0_academy_8cbd0307:
 
     # narrator "Они звонко переговаривались, сжимая в руках электронные папки с конспектами."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:90
-translate english_us chapter4_0_academy_b4debffd:
-
-    # student1 "Ты успела урвать места на завтрашнее шоу Серафины? На центральном стадионе уже к полудню все секторы забронировали!"
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:92
-translate english_us chapter4_0_academy_5a89c5af:
-
-    # student2 "Конечно! Такое событие нельзя пропускать! Говорят, она презентует новый гимн чистого неба!"
-    student2 ""
+    narrator "They chatted brightly, clutching digital binders full of lecture notes."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:94
 translate english_us chapter4_0_academy_fed09d92:
 
     # narrator "Их беззаботный, чистый смех резанул по нервам."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:94
-translate english_us chapter4_0_academy_7410af7f:
-
-    # narrator "В их движениях не было страха, не было ожидания сирены или хлопка ядовитого выброса. Они жили в герметичной капсуле, отделенные от остального мира сотнями километров фильтрационных станций."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:100
-translate english_us chapter4_0_academy_76e29c6b:
-
-    # neon "{=thoughts}Они могут знать о новеньких. В таких закрытых институтах любое появление извне должно было стать событием.{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:109
-translate english_us chapter4_0_academy_f4091560:
-
-    # narrator "Я сделала шаг вперед, постаравшись придать лицу максимально спокойное, университетское выражение."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:111
-translate english_us chapter4_0_academy_608a77be:
-
-    # neon "Прошу прощения, коллеги. Мы с напарником только прибыли в центральный сектор по исследовательской квоте."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:111
-translate english_us chapter4_0_academy_d11fb60b:
-
-    # neon "Вы упомянули концерт на стадионе? Мы как раз искали ориентиры в этом районе."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:117
-translate english_us chapter4_0_academy_0c62780c:
-
-    # narrator "Девушки бегло осмотрели мой халат и старомодный костюм Аргона. Академическая форма сделала свое дело — напряжение в их позах растаяло."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:121
-translate english_us chapter4_0_academy_54e72994:
-
-    # student1 "А, новенькие по распределению? Добро пожаловать на верхние ярусы!"
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:121
-translate english_us chapter4_0_academy_923c3e79:
-
-    # student1 "Конечно, мы про Серафину! Она главный айдол всего Веритаса. Концерт на Центральной Арене, мы как раз идем в ту сторону сверять пропускные списки. Пойдемте, покажем дорогу!"
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:127
-translate english_us chapter4_0_academy_9752ba19:
-
-    # narrator "Мы пошли вдоль широкого бульвара. Я старалась удерживать ровный, нейтральный тон светской беседы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:129
-translate english_us chapter4_0_academy_c23c3581:
-
-    # neon neutral "У вас образцовый порядок на улицах. Ни патрульных сирен, ни суеты. Словно здесь вообще не бывает происшествий."
-    neon neutral ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:131
-translate english_us chapter4_0_academy_c2f54775:
-
-    # student2 "Само собой! Индекс безопасности — высшая категория. Что у нас вообще может случиться?"
-    student2 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:133
-translate english_us chapter4_0_academy_7b5e3a27:
-
-    # student1 "Ну... если не считать странной истории с Кларой на прошлой неделе."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:133
-translate english_us chapter4_0_academy_b218c5ef:
-
-    # student1 "Она вдруг пропала на два дня прямо перед контрольным срезом по теории гармонии. Телефон вне зоны, в общежитии кровать не тронута. Мы уже думали, дисциплинарный комитет поднимет тревогу..."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:139
-translate english_us chapter4_0_academy_3e5a0c01:
-
-    # neon "И что произошло?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:141
-translate english_us chapter4_0_academy_83bd5c82:
-
-    # student1 "А потом она просто пришла на пару."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:141
-translate english_us chapter4_0_academy_d01c53dc:
-
-    # student1 "Села за парту, открыла терминал... Лицо серое, взгляд остекленевший, говорит медленно, будто через силу. Сказала: 'Я просто переутомилась в читальном зале'."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:141
-translate english_us chapter4_0_academy_e90344d9:
-
-    # student1 "С тех пор ходит сама не своя. Ни улыбки, ни эмоций. Будто из нее стерли всё живое."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:151
-translate english_us chapter4_0_academy_66aec72b:
-
-    # argon "Девушки... Мы ищем одну студентку. Ее зовут Лили. Рыжие волосы, зеленые глаза, играет на гитаре. Она должна была приехать в Академию... из Аномика."
-    argon ""
+    narrator "Their carefree, bright laughter scraped against my nerves."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:155
 translate english_us chapter4_0_academy_8d8b4706:
 
     # narrator "Слово прозвучало, как выстрел в закрытой комнате."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:155
-translate english_us chapter4_0_academy_1dd513e4:
-
-    # narrator "Студентки мгновенно замолчали и резко отшатнулись от Аргона, словно он занес над ними открытую склянку с чумным штаммом. Лицо Эми перекосило от неподдельного ужаса и брезгливости."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:161
-translate english_us chapter4_0_academy_169a81e7:
-
-    # student1 "Из... из Аномика?! Вы... вы серьезно произносите это слово вслух?!"
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:165
-translate english_us chapter4_0_academy_bf52d784:
-
-    # student2 "То есть... из Загрязненных Зон? Из внешних низин?!"
-    student2 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:165
-translate english_us chapter4_0_academy_a2f59e61:
-
-    # student2 "Господи, у нас даже по внутренним каналам запрещено упоминать те секторы! Там же сплошная зараза, мутации и бандиты! Туда даже санитарные дроны не спускаются!"
-    student2 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:171
-translate english_us chapter4_0_academy_6751b6d4:
-
-    # student1 "В Академию Веритас принимают только с подтвержденным гражданским статусом и безупречной родословной!"
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:171
-translate english_us chapter4_0_academy_d35512c5:
-
-    # student1 "Никаких беженцев из тех ядовитых пустошей здесь быть не может в принципе! Не знаю, кто вам такое сказал, но вашей знакомой здесь точно нет. Если она вообще жива..."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:177
-translate english_us chapter4_0_academy_2169c5da:
-
-    # narrator "Я положила руку на плечо Аргона, чувствуя, как под грубой тканью его пиджака каменеют мышцы."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:181
-translate english_us chapter4_0_academy_7ae670e5:
-
-    # neon neutral "Спасибо за разъяснение. Видимо, нам передали ошибочные данные по архивам."
-    neon neutral ""
+    narrator "The word went off like a gunshot in a closed room."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:187
 translate english_us chapter4_0_academy_fd5bcf81:
 
     # narrator "Мы вышли на колоссальную площадь перед Центральным Стадионом."
-    narrator ""
+    narrator "We stepped out onto the colossal plaza in front of the Central Stadium."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:187
 translate english_us chapter4_0_academy_060df419:
 
     # narrator "Над монолитной чашей арены парили гигантские голографические проекции. С экранов сияла ослепительная улыбка белокурой девушки в переливающемся серебром сценическом наряде — Серафины."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:193
-translate english_us chapter4_0_academy_9c8f5058:
-
-    # neon "А раньше... года два назад... здесь выступала другая исполнительница. Пианистка. Селестия. Вы помните ее?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:195
-translate english_us chapter4_0_academy_4d718eb3:
-
-    # narrator "При этом имени студентки переглянулись, но на этот раз с выражением снисходительного сарказма."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:199
-translate english_us chapter4_0_academy_a0f4126a:
-
-    # student1 "Селестия? Ну да, гремела когда-то. 'Мелодии чистого разума', 'музыка высших сфер'..."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:199
-translate english_us chapter4_0_academy_5cc2c096:
-
-    # student1 "А потом устроила публичный скандал. Сорвала финал международного конкурса, разбила инструмент и сбежала прямо с генерального прогона."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:199
-translate english_us chapter4_0_academy_bb57069b:
-
-    # student1 "В прессе писали — нервный срыв на почве мании величия. Говорили, у нее окончательно поехала крыша."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:207
-translate english_us chapter4_0_academy_6f659d39:
-
-    # neon "Об этом сохранились статьи?"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:209
-translate english_us chapter4_0_academy_d2017806:
-
-    # student2 "Сейчас найду в архиве новостей, это секундное дело."
-    student2 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:211
-translate english_us chapter4_0_academy_8105831b:
-
-    # narrator "Она быстро провела пальцем по экрану портативного терминала и развернула его ко мне."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:217
-translate english_us chapter4_0_academy_09d9aeea:
-
-    # narrator "На экране высветился старый архивный материал двухлетней давности:"
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:217
-translate english_us chapter4_0_academy_11b032b1:
-
-    # narrator "{size=+6}'Крах Селестии: гений эмоций или нервный срыв на глазах у публики?'»'{/size}"
-    narrator ""
+    narrator "Giant holographic projections hovered above the monolithic bowl of the arena. Beaming down from the screens was the dazzling smile of a blonde girl in a shimmering silver stage outfit: Seraphina."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:217
 translate english_us chapter4_0_academy_9babe481:
 
     # narrator "Под заголовком была фотография."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:217
-translate english_us chapter4_0_academy_6e8d893b:
-
-    # narrator "Девушка за роялем. Волосы редкого, контрастного оттенка — цвета снега и воронова крыла. Тонкие, напряженные пальцы на клавишах."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:217
-translate english_us chapter4_0_academy_bd01911c:
-
-    # narrator "Взгляд, устремленный в пустоту зала."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:234
-translate english_us chapter4_0_academy_d00b4507:
-
-    # narrator "В висках взорвался раскаленный импульс."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:234
-translate english_us chapter4_0_academy_8e1be453:
-
-    # narrator "Картинка с экрана телефона рассыпалась на миллионы искр, затягивая меня в ледяной водоворот памяти."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:246
-translate english_us chapter4_0_academy_69bd7f02:
-
-    # narrator "Сознание возвращалось толчками, оставляя во рту горький привкус железа."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:246
-translate english_us chapter4_0_academy_1699e024:
-
-    # narrator "Селестия. Та самая девушка из моих кошмаров. Она существовала наяву. Она жила в этом городе. И я знала ее."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:252
-translate english_us chapter4_0_academy_2d701f9f:
-
-    # neon "{=whisper}Это правда... Она была настоящей...{/whisper}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:254
-translate english_us chapter4_0_academy_47397d4f:
-
-    # narrator "Я вернула терминал студентке. Мои пальцы мелко дрожали."
-    narrator ""
+    narrator "Beneath the headline was a photograph."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:258
 translate english_us chapter4_0_academy_315837ae:
 
     # student1 "Вам плохо? Вы совсем побелели."
-    student1 ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:260
-translate english_us chapter4_0_academy_d081fcf6:
-
-    # neon "Все в порядке. Спасибо за помощь."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:262
-translate english_us chapter4_0_academy_e60d14b5:
-
-    # narrator "Студентки попрощались и поспешили к кассам арены."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:262
-translate english_us chapter4_0_academy_100bf7cb:
-
-    # narrator "Мы остались одни у парапета площади."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:274
-translate english_us chapter4_0_academy_a7da15b7:
-
-    # argon "Неон? Что с тобой произошло? Ты стоишь как мертвец."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:276
-translate english_us chapter4_0_academy_b9c63bfc:
-
-    # neon "Аргон... Селестия. Она — ключ ко всему."
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:276
-translate english_us chapter4_0_academy_9c24eb33:
-
-    # neon "Она не плод воображения. Она училась здесь. Лили стремилась сюда именно ради нее. Их судьбы переплетены!"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:282
-translate english_us chapter4_0_academy_a54ee138:
-
-    # argon suit_determination "Снова твои видения?!"
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:282
-translate english_us chapter4_0_academy_25ab40cc:
-
-    # argon suit_determination "Неон, ты в своем уме?! Мы пришли искать мою дочь! Живую девочку из плоти и крови!"
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:282
-translate english_us chapter4_0_academy_f1030984:
-
-    # argon suit_determination "А ты застываешь перед афишами и таскаешь меня по городу ради пианистки из своих галлюцинаций! Ты просто используешь меня, чтобы копаться в собственных травмах!"
-    argon suit_determination ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:290
-translate english_us chapter4_0_academy_f49db33f:
-
-    # neon irritated "Я не использую тебя!"
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:290
-translate english_us chapter4_0_academy_2f3916cd:
-
-    # neon irritated "Ты сам сказал: Лили бредила ее музыкой! Девушка Клара исчезает на два дня и возвращается выпотрошенной куклой! Селестия исчезает после срыва! Это звенья одной цепи!"
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:290
-translate english_us chapter4_0_academy_ba84bcb6:
-
-    # neon irritated "Если мы найдем, куда делась Селестия, мы найдем Лили!"
-    neon irritated ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:298
-translate english_us chapter4_0_academy_cb999564:
-
-    # argon "Хватит!"
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:298
-translate english_us chapter4_0_academy_2e112c60:
-
-    # argon "Я доверился тебе на путях. Думал, у тебя ясный, холодный научный ум. А ты одержима призраками."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:298
-translate english_us chapter4_0_academy_11570819:
-
-    # argon "Я не стану тратить время на твои миражи. Лили могла затеряться на нижних строительных ярусах, в фильтрационных лагерях, на складах. Я найду ее сам."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:306
-translate english_us chapter4_0_academy_586c1e3b:
-
-    # neon "Аргон, стой! В одиночку тебя схватит первый же патруль!"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:308
-translate english_us chapter4_0_academy_a6a22c07:
-
-    # argon "Пусть попробуют."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:308
-translate english_us chapter4_0_academy_f329d4f6:
-
-    # argon "Удачи со своими снами, доктор Неон. Дальше я иду один."
-    argon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:316
-translate english_us chapter4_0_academy_6bf8f1b1:
-
-    # narrator "Он развернулся и тяжелым, широким шагом направился вниз по эстакаде, растворяясь в сером потоке толпы."
-    narrator ""
+    student1 "Are you okay? You just went completely pale."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:316
 translate english_us chapter4_0_academy_a77e241e:
 
     # narrator "Я осталась одна на ослепительно белой площади перед гигантской громадой стадиона."
-    narrator ""
+    narrator "I was left standing alone on the blinding white plaza before the towering bulk of the stadium."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
 translate english_us chapter4_0_academy_8d68456c:
 
     # narrator "Голова раскалывалась. Аргон был несправедлив, но в его ярости была правда: у меня не было формальных доказательств, только вспышки чужой памяти."
-    narrator ""
+    narrator "My head was splitting. Argon had been unfair, yet there was truth in his anger: I had no hard evidence, only flashes of memories that didn't feel entirely my own."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
 translate english_us chapter4_0_academy_d8e65cda:
 
     # narrator "Но отступать было некуда."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
-translate english_us chapter4_0_academy_f6c59b9a:
-
-    # narrator "Я снова вызвала в памяти снимок статьи на экране планшета."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
-translate english_us chapter4_0_academy_0a3b592f:
-
-    # narrator "Там, под текстом о скандале... мелькал рекламный блок элитной недвижимости."
-    narrator ""
+    narrator "Still, there was no turning back."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
 translate english_us chapter4_0_academy_ad46729c:
 
     # narrator "Панорамный фасад из тонированного сапфирового стекла. Сверкающие буквы логотипа:"
-    narrator ""
+    narrator "A panoramic facade of tinted sapphire glass. The gleaming letters of the logo:"
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:324
 translate english_us chapter4_0_academy_e3a2d15f:
 
     # narrator "'The Celeste Plaza — живите среди звезд'."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:338
-translate english_us chapter4_0_academy_8f72c3e8:
-
-    # neon "{=thoughts}Комплекс назван в ее честь. В период пика ее славы корпорации покупали ее имя для брендов.{/thoughts}"
-    neon ""
-
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:338
-translate english_us chapter4_0_academy_0b029006:
-
-    # neon "{=thoughts}По контрактам таких масштабов ведущим артистам всегда выделяли апартаменты в самом комплексе. Это стандартная практика девелоперов.{/thoughts}"
-    neon ""
+    narrator "'The Celeste Plaza: Live Among the Stars.'"
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:344
 translate english_us chapter4_0_academy_ca51db32:
 
     # narrator "Я подняла глаза к горизонту."
-    narrator ""
+    narrator "I lifted my gaze to the skyline."
 
 # game/game-scripts/chapters/chapter4.0/3-academy.rpy:344
 translate english_us chapter4_0_academy_a5bd8c9e:
 
     # narrator "В северной части террас, пронзая небо, высились самые роскошные шпили центра. Среди них отчетливо выделялась башня из темного сапфирового стекла."
-    narrator ""
+    narrator "Along the northern edge of the terraces, the most luxurious spires of downtown pierced the sky. Standing out sharply among them was a tower of dark sapphire glass."
 
-# game/game-scripts/chapters/chapter4.0/3-academy.rpy:344
-translate english_us chapter4_0_academy_910fefad:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # narrator "Я поправила халат и зашагала к сверкающим вершинам Веритаса."
-    narrator ""
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:42
+translate english_us chapter4_0_academy_4c0702ba:
+
+    # argon "Они подняли город на десять ярусов... В мое время здесь были только скальные раскопы да котлованы под фундаменты. Всё перекроили. Закатали камень в стекло, возвели эту стеклянную клетку до самых облаков."
+    argon "They stacked the city ten tiers high... Back in my day, this was all rock quarries and foundation pits. They tore it all up and redid it. Encased the stone in glass, built this glass cage all the way up to the clouds."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:44
+translate english_us chapter4_0_academy_597a9e36:
+
+    # argon "Здесь всё под контролем. Никто не ссорится, не нарушает правила. Нет войн. Нет хаоса. Все живут в 'гармонии'."
+    argon "Everything's under control here. Nobody fights, nobody breaks the rules. No wars. No chaos. Everyone lives in 'harmony.'"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:62
+translate english_us chapter4_0_academy_45eb6945:
+
+    # narrator "Я опустила глаза на свои лацканы: белый лабораторный халат с серебристой строчкой института, строгая рубашка и галстук. Аргон, как ни странно, тоже был в помятом, но строгом пиджаке и галстуке."
+    narrator "I glanced down at my lapels: a white lab coat with the institute's silver stitching, a crisp dress shirt, and a tie. Oddly enough, Argon was also wearing a rumpled yet formal suit jacket and tie."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:76
+translate english_us chapter4_0_academy_3cdb4fbd:
+
+    # narrator "Он был прав. В этом холодном мире моя рабочая 'униформа' неожиданно стала моей маскировкой и охранной грамотой."
+    narrator "He was right. In this cold world, my work 'uniform' had unexpectedly become both my disguise and my free pass."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:111
+translate english_us chapter4_0_academy_425290d0:
+
+    # narrator "На мгновение мне показалось, что я слышу ее голос, ее вечные подколки про 'простые радости жизни'. Такой же легкий и заразительный... Нет. Не надо имен. Это просто смех. Просто студентки."
+    narrator "For a second, I thought I heard her voice, her endless teasing about 'the simple joys of life.' Just as light and infectious... No. Don't say her name. It's just laughter. Just students."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:113
+translate english_us chapter4_0_academy_07d0be90:
+
+    # narrator "В их движениях не было страха, не было ожидания сирены или хлопка ядовитого выброса. Они жили в герметичной капсуле, отделенные от остального мира сотнями километров фильтрационных станций. И меня кольнула зависть — не к их билетам, а к их дружбе. К тому, что они могут вот так просто стоять посреди улицы и смеяться, не оглядываясь через плечо."
+    narrator "There was no fear in the way they moved, no waiting for a siren or the pop of a toxic leak. They lived in a sealed bubble, cut off from the rest of the world by hundreds of miles of filtration plants. A stab of envy hit me, not for their tickets, but for their friendship. For being able to stand right out in the open and laugh without glancing over their shoulders."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:117
+translate english_us chapter4_0_academy_67bf99f9:
+
+    # neon "{=thoughts}Если бы она была здесь, она бы уже подружилась с ними за пять минут. Она умела это делать. Не то что я...{/thoughts}"
+    neon "{=thoughts}If she were here, she'd have made friends with them in five minutes flat. She had a knack for that. Unlike me...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:119
+translate english_us chapter4_0_academy_a109c525:
+
+    # neon "{=thoughts}Они могут знать о новеньких. Я должна попросить их о помощи. Должна попытаться... Возможно, так я смогу хоть немного искупить свою вину перед ней...{/thoughts}"
+    neon "{=thoughts}They might know about transfer students. I have to ask them for help. I have to try... Maybe that way I can make up for what I owe her, even a little...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:127
+translate english_us chapter4_0_academy_a5c9e5fb:
+
+    # narrator "Я сделала шаг вперед, постаравшись изобразить самую дружелюбную и немного потерянную улыбку."
+    narrator "I stepped forward, putting on my friendliest, slightly lost smile."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:136
+translate english_us chapter4_0_academy_0bee5e71:
+
+    # narrator "Девушки бегло осмотрели мой халат и старомодный костюм Аргона. Академическая форма сделала свое дело — мы прошли их 'проверку', и напряжение в их позах растаяло. Они радостно заулыбались."
+    narrator "The girls gave my lab coat and Argon's old-fashioned suit a quick once-over. The academic attire did the trick: we passed their 'inspection,' and the stiffness left their shoulders. They broke into bright smiles."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:142
+translate english_us chapter4_0_academy_e002d2f2:
+
+    # student1 "Конечно, мы говорим о Серафине! Она лучший айдол в городе!"
+    student1 "Of course we're talking about Seraphina! She's the best idol in the city!"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:147
+translate english_us chapter4_0_academy_ec9f9fa5:
+
+    # narrator "Мы пошли вдоль широкого бульвара. Я старалась поддерживать легкий, непринужденный тон, расспрашивая их о жизни в городе."
+    narrator "We strolled down the wide boulevard. I kept my tone light and casual as I asked them about life in the city."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:156
+translate english_us chapter4_0_academy_a5771635:
+
+    # student1 "Наша подруга, Клара, вдруг прогуляла два дня. Прямо перед экзаменом."
+    student1 "Our friend Clara suddenly skipped two days of class. Right before an exam."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:168
+translate english_us chapter4_0_academy_916cd7ff:
+
+    # student1 "Странно, она никогда так не делала. Но сейчас вроде всё нормально... Хотя..."
+    student1 "It was weird, she'd never done anything like that before. She seems fine now, though... Well..."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:175
+translate english_us chapter4_0_academy_8a72acfe:
+
+    # argon "А мы... ищем старую знакомую нашей семьи. Ее зовут Лили, с рыжими волосами и зелеными глазами. Она тоже увлекалась музыкой — может, вы слышали о ней?"
+    argon "Actually... we're looking for an old family friend. Her name's Lily, red hair, green eyes. She was into music too. Have you maybe heard of her?"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:188
+translate english_us chapter4_0_academy_08fd8b9e:
+
+    # narrator "Студентки мгновенно замолчали и переглянулись. Веселость спала с их лиц, сменившись неловкой, брезгливой настороженностью."
+    narrator "The students fell silent instantly and traded a glance. The cheerfulness drained from their faces, replaced by awkward, squeamish wariness."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:196
+translate english_us chapter4_0_academy_e8d92058:
+
+    # student1 "Говорят, там воздух плохой, а у нас в Веритасе так безопасно! Преступлений — нет. Воздух чистый. Люди добрые."
+    student1 "They say the air is bad out there, whereas here in Veritas it's so safe! Zero crime. Clean air. Kind people."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:198
+translate english_us chapter4_0_academy_f5ba787a:
+
+    # student1 "Вы не переживайте, Лили, скорее всего, в безопасности, если она здесь учится."
+    student1 "Don't worry, Lily's probably totally safe if she goes to school here."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:202
+translate english_us chapter4_0_academy_096179b5:
+
+    # narrator "Я положила руку на плечо Аргона, чувствуя, как под грубой тканью его пиджака каменеют мышцы, и кивнула, стараясь скрыть свое разочарование."
+    narrator "I rested a hand on Argon's shoulder, feeling the muscles turn to stone beneath the rough fabric of his jacket, and nodded to hide my disappointment."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:206
+translate english_us chapter4_0_academy_d1ba2003:
+
+    # neon "{=thoughts}Они ничего не знают. Они живут на своей сияющей вершине и даже не представляют, что там, внизу, в долинах, люди задыхаются от Тумана, который их город, возможно, и порождает.{/thoughts}"
+    neon "{=thoughts}They don't know a thing. They live up on their gleaming peak with no clue that down in the valleys below, people are choking on the Fog this very city might be producing.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:208
+translate english_us chapter4_0_academy_08ec0cf9:
+
+    # neon "{=thoughts}Этим девушкам не было известно, что Лили пропала уже давно. Люди в Веритасе действительно жили в своем идеальном информационном пузыре.{/thoughts}"
+    neon "{=thoughts}These girls had no idea Lily has been missing for a long time. People in Veritas really do live inside their own spotless information bubble.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:210
+translate english_us chapter4_0_academy_31a9a67a:
+
+    # neon "{=thoughts}Аргон был прав. И я была одной из них. Слепой высотницей.{/thoughts}"
+    neon "{=thoughts}Argon was right. And I used to be one of them. A blind high-riser.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:224
+translate english_us chapter4_0_academy_0d5a3699:
+
+    # narrator "При этом имени студентки переглянулись. Веселость ушла, сменившись выражением снисходительной жалости и презрения."
+    narrator "At the sound of that name, the students traded another look. Their cheerfulness vanished, replaced by condescending pity and disdain."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:230
+translate english_us chapter4_0_academy_136a609f:
+
+    # student1 "Пропала года два назад. 'Композитор души', ха. Читала о ней в сети."
+    student1 "Vanished about two years ago. 'Composer of the Soul,' hah. I read about her online."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:232
+translate english_us chapter4_0_academy_6499b204:
+
+    # student1 "Говорят, она перебралась сюда в Веритас после какого-то громкого срыва в Швейцарии еще раньше, пыталась начать заново, но потом снова психанула, сорвала последние концерты и исчезла с концами."
+    student1 "Word is she moved here to Veritas after some big public meltdown in Switzerland before that, tried to start over, then lost it again, blew her final concerts, and disappeared for good."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:240
+translate english_us chapter4_0_academy_722ba962:
+
+    # narrator "Она достала смартфон, быстро нашла что-то в поисковике и протянула телефон мне."
+    narrator "She pulled out her phone, ran a quick search, and handed it to me."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:252
+translate english_us chapter4_0_academy_363186a4:
+
+    # narrator "Я толком не успела разглядеть рекламу — что-то вроде элитной недвижимости — и сразу впилась глазами в старый архивный материал двухлетней давности:"
+    narrator "I barely caught a glimpse of the ad, something about luxury real estate, before my eyes locked onto an archived article from two years back:"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:254
+translate english_us chapter4_0_academy_4c5b02ae:
+
+    # narrator "{size=+6}'Композитор Вашей Души' или просто Разбитое Сердце? Крах Селестии.{/size}"
+    narrator "{size=+6}'Composer of Your Soul' or Just a Broken Heart? The Downfall of Celestia.{/size}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:258
+translate english_us chapter4_0_academy_bd5b2ae8:
+
+    # narrator "Та самая девушка из моего сна — за роялем. Волосы редкого, контрастного оттенка — цвета снега и ночи. Тонкие, напряженные пальцы на клавишах."
+    narrator "The very same girl from my dream, seated at a grand piano. Hair of a rare, striking contrast, the color of snow and night. Slender, tense fingers poised on the keys."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:260
+translate english_us chapter4_0_academy_32998871:
+
+    # narrator "Взгляд, устремленный в пустоту зала. Реальная. Существовавшая."
+    narrator "Her eyes fixed on the emptiness of the hall. Real. She truly existed."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:273
+translate english_us chapter4_0_academy_986cec44:
+
+    # narrator "В висках взорвался раскаленный импульс. В голове словно лопнула туго натянутая струна."
+    narrator "A white-hot pulse detonated in my temples. Inside my head, it felt as though a taut string had snapped."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:275
+translate english_us chapter4_0_academy_1a939643:
+
+    # narrator "Картинка с экрана телефона рассыпалась на миллионы искр, и дамба, сдерживавшая воспоминания, рухнула, затягивая меня в ледяной водоворот памяти."
+    narrator "The image on the phone screen shattered into a million sparks, and the dam holding back my memories gave way, dragging me down into an icy whirlpool of the past."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:285
+translate english_us chapter4_0_academy_8797442e:
+
+    # narrator "Сознание возвращалось толчками, оставляя во рту горький привкус железа и оглушающее чувство потери."
+    narrator "Consciousness returned in jolts, leaving a bitter taste of iron in my mouth and a crushing sense of loss."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:287
+translate english_us chapter4_0_academy_56e575ef:
+
+    # narrator "Плотина рухнула окончательно. Селестия — та самая девушка из моих кошмаров. Она существовала наяву. Она жила в этом городе. И я знала ее."
+    narrator "The dam was completely gone. Celestia was the girl from my nightmares. She existed in the real world. She had lived in this city. And I had known her."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:290
+translate english_us chapter4_0_academy_b89d2956:
+
+    # neon "{=whisper}Это она... Это всё было правдой... И я ее видела...{/whisper}"
+    neon "{=whisper}It's her... It was all real... And I saw her...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:293
+translate english_us chapter4_0_academy_486eb998:
+
+    # narrator "Я вернула телефон студентке, стараясь, чтобы мои пальцы не дрожали."
+    narrator "I handed the phone back to the student, fighting to keep my fingers steady."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:298
+translate english_us chapter4_0_academy_21b34d7b:
+
+    # neon "С-с-спасибо... большое... Всё в порядке, спасибо за помощь..."
+    neon "Th-th-thank you... so much... I'm fine, thanks for the help..."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:303
+translate english_us chapter4_0_academy_d4830e16:
+
+    # narrator "Студентки помахали нам и поспешили к кассам арены, скрывшись в толпе."
+    narrator "The students waved goodbye and hurried off toward the arena box office, disappearing into the crowd."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:305
+translate english_us chapter4_0_academy_c64e64f0:
+
+    # narrator "Мы с Аргоном остались одни перед гигантской, молчаливой громадой стадиона Веритаса."
+    narrator "Argon and I were left alone before the gigantic, silent mass of Veritas Stadium."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:314
+translate english_us chapter4_0_academy_6535ef01:
+
+    # narrator "Я не могла ответить. Я просто смотрела на асфальт перед собой, пытаясь осознать случившееся."
+    narrator "I couldn't answer. I just stared down at the asphalt at my feet, trying to process what had happened."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:316
+translate english_us chapter4_0_academy_aec65bff:
+
+    # narrator "Вся моя жизнь, моя 'апатия', моя изоляция — всё это было ложью, навязанной мне 'Сверху', той тенью в пустом зале."
+    narrator "My entire life, my 'apathy,' my isolation, all of it had been a lie forced on me from 'Above,' by that shadow in the empty hall."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:318
+translate english_us chapter4_0_academy_7534289d:
+
+    # narrator "Это расследование больше не было только ради Аргона. Теперь оно стало моим. Глубоко личным."
+    narrator "This investigation wasn't just for Argon anymore. Now it was mine. Deeply personal."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:320
+translate english_us chapter4_0_academy_92ec4295:
+
+    # narrator "Врата в прошлое открылись, и в них стоял призрак девушки с волосами цвета снега и ночи. Девушки, которую я предала."
+    narrator "The gates to the past had swung open, and standing in the threshold was the ghost of a girl with hair the color of snow and night. The girl I had betrayed."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:329
+translate english_us chapter4_0_academy_cf9871f1:
+
+    # neon "Их пути должны были пересечься. Я уверена в этом."
+    neon "Their paths had to cross. I'm sure of it."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:331
+translate english_us chapter4_0_academy_f5745dcd:
+
+    # neon "Я видела ее в своих снах."
+    neon "I saw her in my dreams."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:337
+translate english_us chapter4_0_academy_9c598e0d:
+
+    # argon "Ты сама сказала, что твои сны ненадежны и нереальны. Помнишь?"
+    argon "You said yourself your dreams are unreliable and unreal. Remember?"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:342
+translate english_us chapter4_0_academy_32602e56:
+
+    # narrator "Его голос был полон разочарования. Та искра доверия, что теплилась между нами в мастерской, погасла."
+    narrator "Disappointment weighted his voice. The fragile trust that had kindled between us back in the studio was gone."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:351
+translate english_us chapter4_0_academy_2c54a88c:
+
+    # neon "Я видела ее! Эту девушку, Селестию. Она реальна!"
+    neon "I saw her! That girl, Celestia. She's real!"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:353
+translate english_us chapter4_0_academy_f300e4da:
+
+    # neon "И если Лили восхищалась ею, значит, их пути должны были пересечься. Это самая сильная зацепка, которая у нас есть!"
+    neon "And if Lily admired her, their paths had to have crossed. It's the strongest lead we've got!"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:379
+translate english_us chapter4_0_academy_ed18b464:
+
+    # neon irritated "Хорошо. Ты прав."
+    neon irritated "Fine. You're right."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:381
+translate english_us chapter4_0_academy_6a2cbdd1:
+
+    # neon irritated "Это твоя проблема. А я тебе лишь помогала."
+    neon irritated "This is your problem. I was only helping you."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:395
+translate english_us chapter4_0_academy_c88d77d3:
+
+    # narrator "Он развернулся и, не оглядываясь, тяжелым, широким шагом направился вниз по эстакаде, в сторону убежища, растворяясь в сером потоке толпы."
+    narrator "He turned around and, without looking back, strode down the overpass toward the safe house with heavy, long strides, vanishing into the gray stream of the crowd."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:403
+translate english_us chapter4_0_academy_97a4915b:
+
+    # neon "{=thoughts}Он прав... Я одержима. Но я не могу остановиться. Это чувство... оно сильнее меня. Я должна узнать правду.{/thoughts}"
+    neon "{=thoughts}He's right... I'm obsessed. But I can't stop. This pull... it's stronger than me. I have to know the truth.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:405
+translate english_us chapter4_0_academy_b8a3679a:
+
+    # neon "{=thoughts}Но как? У меня нет ни интернета, ни связей. Я даже не смогу снова найти тех студенток.{/thoughts}"
+    neon "{=thoughts}But how? I have no network access, no contacts. I can't even track down those students again.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:413
+translate english_us chapter4_0_academy_e808143e:
+
+    # narrator "Я закрыла глаза и снова вызвала в памяти снимок статьи на экране смартфона, прокручивая его, как ученый, изучающий снимок с телескопа."
+    narrator "I closed my eyes and pulled up the image of the article on the phone screen, scanning it in my mind like a scientist examining a telescope capture."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:415
+translate english_us chapter4_0_academy_2bc92bef:
+
+    # narrator "Там, под текстом о скандале... мелькал тот самый рекламный баннер элитной недвижимости."
+    narrator "Right there, below the story about the scandal... that luxury real estate banner ad had flashed by."
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:425
+translate english_us chapter4_0_academy_7836f566:
+
+    # neon "{=thoughts}Это не может быть совпадением. Если Селестия была настолько популярна, что в ее честь назвали жилой комплекс, значит, она была их 'лицом'.{/thoughts}"
+    neon "{=thoughts}It can't be a coincidence. If Celestia was popular enough to have a residential complex named after her, she must have been their 'face.'{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:427
+translate english_us chapter4_0_academy_d1717714:
+
+    # neon "{=thoughts}А значит, по условиям контракта ей, скорее всего, предоставили там апартаменты. Это стандартная практика.{/thoughts}"
+    neon "{=thoughts}Which means, under the terms of her contract, they almost certainly gave her an apartment there. That's standard practice.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.0/3-academy.rpy:439
+translate english_us chapter4_0_academy_c6a75ebb:
+
+    # narrator "Я поправила халат и зашагала к сверкающим вершинам Веритаса — искать здание с именем моей забытой подруги."
+    narrator "I straightened my lab coat and headed toward the gleaming upper spires of Veritas, off to find the tower bearing my forgotten friend's name."
 
