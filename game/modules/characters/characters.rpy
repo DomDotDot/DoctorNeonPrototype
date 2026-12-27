@@ -62,9 +62,16 @@ init python:
 # Базовый шаблон для ВСЕХ персонажей (обычные диалоги)
 define base = Character(None,
     ctc="ctc_blink",
-    ctc_position="nestled",
+    ctc_position="screen-variable",
     what_slow_cps_multiplier=1.0,
     callback=name_callback
+)
+
+# Строковые/эпизодические говорящие ("Девушка", "Охранник", "Часовой" и т.п.)
+# также получают единый CTC справа от имени без изменения автоподсветки спрайтов
+define name_only = Character(kind=adv,
+    ctc="ctc_blink",
+    ctc_position="screen-variable"
 )
 
 # Шаблон для ключевых персонажей (пока пуст)
@@ -272,7 +279,7 @@ define narrator_nvl = Character(None, kind=nvl)
 define unknown = Character(_('Неизвестный'), kind=base, color=c_white)
 define unknown_f = Character(_('Неизвестная'), kind=base, color=c_white)
 define unknown_char = Character("???", kind=base, color=c_white)
-define fcs = Character(_('АБСУ'), color=c_fcs, voice_tag="fcs")
+define fcs = Character(_('АБСУ'), color=c_fcs, voice_tag="fcs", ctc="ctc_blink", ctc_position="screen-variable")
 
 init python:
     def _dynamic_say_arguments_callback(who, *args, **kwargs):
@@ -297,6 +304,27 @@ init python:
             fam = get_dialogue_font_family()
             if fam != "default":
                 kwargs["what_font"] = get_dialogue_font_path(fam)
+
+        # Любой ADV-персонаж (включая сторонние моды и inline ctc=...) на экране say
+        # автоматически направляет свой CTC в screen-variable (справа от имени, фиксированный размер)
+        if (
+            (
+                isinstance(who, str)
+                or (
+                    isinstance(who, renpy.character.ADVCharacter)
+                    and getattr(who, "screen", "say") == "say"
+                    and getattr(who, "mode", "say") == "say"
+                )
+            )
+            and "ctc_position" not in kwargs
+        ):
+            _needs_screen_ctc = ("ctc" in kwargs and kwargs["ctc"] is not None) or (
+                isinstance(who, renpy.character.ADVCharacter)
+                and who.display_args.get("ctc") is not None
+                and who.display_args.get("ctc_position") != "screen-variable"
+            )
+            if _needs_screen_ctc:
+                kwargs["ctc_position"] = "screen-variable"
 
         return args, kwargs
 

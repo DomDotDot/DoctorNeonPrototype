@@ -107,7 +107,7 @@ define gui.textbox_yalign = 0.92
 
 ## Местоположение имени говорящего персонажа по отношению к текстовому окну.
 define gui.name_xpos = 0.5
-define gui.name_ypos = 42
+define gui.name_ypos = 38
 
 ## Горизонтальное выравнивание имени персонажа.
 define gui.name_xalign = 0.5
@@ -120,7 +120,7 @@ define gui.namebox_tile = False
 
 ## Размещение диалога по отношению к текстовому окну.
 define gui.dialogue_xpos = 0.5
-define gui.dialogue_ypos = 98
+define gui.dialogue_ypos = 117
 
 ## Максимальная ширина текста диалога в пикселях.
 define gui.dialogue_width = 1200

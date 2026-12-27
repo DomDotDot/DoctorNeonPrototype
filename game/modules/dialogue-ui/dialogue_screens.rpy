@@ -7,6 +7,8 @@
 
 screen say(who, what):
 
+    default ctc = None
+
     # -------------------------------------------------------------------------
     # Гипнотический эффект Серафины (при репликах с тильдой '~')
     # -------------------------------------------------------------------------
@@ -27,30 +29,61 @@ screen say(who, what):
                 at seraphina_hypnosis_static_tf
 
     $ _tb_alpha = get_textbox_opacity() if hasattr(store, "get_textbox_opacity") else 1.0
+    $ _has_who = bool(who)
+    $ _ctc_size = get_ctc_target_size() if hasattr(store, "get_ctc_target_size") else 34
+    $ _name_row_h = max(_ctc_size + 12, int(round(gui.name_text_size * 1.26)))
+
     window:
         id "window"
         background Transform("gui/textbox.png", alpha=_tb_alpha)
 
-        if who is not None:
-            vbox:
-                xalign 0.5
-                ypos 42
-                spacing 4
-
-                $ _name_fx = get_name_effect(who)
-                if _name_fx is not None:
-                    add _name_fx xalign 0.5
-                else:
-                    text who id "who" xalign 0.5
-
-                add "gui/dialogue_divider.png" xalign 0.5
-
-        text what id "what":
+        vbox:
             xalign 0.5
-            ypos (98 if who is not None else 58)
-            xsize gui.dialogue_width
-            text_align gui.dialogue_text_xalign
-            at (seraphina_hypnosis_text_flicker if (_hyp_active and not _hyp_static) else default_dialogue_tf)
+            ypos (gui.name_ypos if _has_who else 66)
+            spacing 0
+
+            if _has_who:
+                # Сбалансированный 3-колоночный ряд: имя всегда строго по центру над
+                # разделительной линией, а CTC появляется прямо справа от имени
+                # в фиксированном размере без смещения имени влево.
+                hbox:
+                    xalign 0.5
+                    spacing 12
+                    ysize _name_row_h
+
+                    null width _ctc_size
+
+                    $ _name_fx = get_name_effect(who)
+                    if _name_fx is not None:
+                        add _name_fx yalign 0.5
+                    else:
+                        text who id "who" yalign 0.5
+
+                    fixed:
+                        xysize (_ctc_size, _ctc_size)
+                        yalign 0.5
+                        if ctc is not None:
+                            add get_fixed_size_ctc(ctc, _ctc_size) xalign 0.0 yalign 0.5
+
+                null height 4
+                add "gui/dialogue_divider.png" xalign 0.5
+                null height 14
+
+            text what id "what":
+                xalign 0.5
+                xsize gui.dialogue_width
+                text_align gui.dialogue_text_xalign
+                at (seraphina_hypnosis_text_flicker if (_hyp_active and not _hyp_static) else default_dialogue_tf)
+
+        # CTC для рассказчика (когда имени нет) — в правом нижнем углу стеклянной рамки
+        if (not _has_who) and (ctc is not None):
+            fixed:
+                xysize (_ctc_size, _ctc_size)
+                xpos (gui.textbox_width - 122)
+                xanchor 1.0
+                ypos (gui.textbox_height - 38)
+                yanchor 1.0
+                add get_fixed_size_ctc(ctc, _ctc_size) align (0.5, 0.5)
 
     ## Боковое изображение ("голова"), если используется
     if not renpy.variant("small"):
