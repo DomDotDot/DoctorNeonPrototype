@@ -40,7 +40,7 @@ translate english_us marcus_attack_scene_a4b5ed82:
 translate english_us marcus_attack_scene_28bca75e:
 
     # narrator "Но слова уже не имели значения. Неон издала низкий, гортанный рык, больше похожий на звериный, чем на человеческий."
-    narrator "But words no longer mattered. Neon let out a low, guttural roar, more animal than human."
+    narrator "But words no longer mattered. Neon let out a low, feral roar, more animal than human."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:24
 translate english_us marcus_attack_scene_8514554c:
@@ -52,7 +52,7 @@ translate english_us marcus_attack_scene_8514554c:
 translate english_us marcus_attack_scene_bcdda641:
 
     # narrator "Первый удар – яростный, но немного неточный из-за слепящей злости – пришелся не по плечу, как она целилась, а соскользнул, оглушительно ударив по стене рядом с головой Маркуса." with hpunch
-    narrator "The first blow—furious but slightly off-target due to her blinding rage—missed his shoulder and instead slammed deafeningly into the wall next to Marcus's head." with hpunch
+    narrator "The first blow, furious yet slightly off-target from her blinding rage, missed his shoulder and slammed deafeningly into the wall right beside Marcus's head." with hpunch
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:24
 translate english_us marcus_attack_scene_59083fc2:
@@ -118,7 +118,7 @@ translate english_us marcus_attack_scene_30f8926a:
 translate english_us marcus_attack_scene_70ebc16f:
 
     # narrator "Она узнавала этот взгляд Неон – такой же был у нее в те моменты, когда она рассказывала о своих самых мрачных снах или о чувстве преследования."
-    narrator "She recognized that look in Neon's eyes—it was the same one she had when she talked about her darkest nightmares or her feelings of being watched."
+    narrator "She recognized that look in Neon's eyes; it was the same one she had when she talked about her darkest nightmares or her feelings of being watched."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:47
 translate english_us marcus_attack_scene_b3084ad7:
@@ -228,7 +228,7 @@ translate english_us chapter1_marcus_attack_scene_a4b5ed82:
 translate english_us chapter1_marcus_attack_scene_28bca75e:
 
     # narrator "Но слова уже не имели значения. Неон издала низкий, гортанный рык, больше похожий на звериный, чем на человеческий."
-    narrator "But the words no longer mattered. Neon let out a low, guttural growl, sounding more animalistic than human."
+    narrator "But the words no longer mattered. Neon let out a low, ragged growl, sounding more animal than human."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:24
 translate english_us chapter1_marcus_attack_scene_80418034:
@@ -240,7 +240,7 @@ translate english_us chapter1_marcus_attack_scene_80418034:
 translate english_us chapter1_marcus_attack_scene_cd4cd410:
 
     # narrator "Первый удар – яростный, но немного неточный из-за слепящей злости – пришелся не по плечу, как она целилась, а соскользнул, оглушительно ударив по стене рядом с головой Маркуса."
-    narrator "The first blow – furious but slightly inaccurate due to blinding rage – missed the shoulder she aimed for and glanced off, crashing deafeningly into the wall next to Marcus's head."
+    narrator "The first blow, furious yet slightly inaccurate from her blinding rage, missed the shoulder she aimed for and glanced off, crashing deafeningly into the wall next to Marcus's head."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:24
 translate english_us chapter1_marcus_attack_scene_a6ebd842:
@@ -306,7 +306,7 @@ translate english_us chapter1_marcus_attack_scene_30f8926a:
 translate english_us chapter1_marcus_attack_scene_70ebc16f:
 
     # narrator "Она узнавала этот взгляд Неон – такой же был у нее в те моменты, когда она рассказывала о своих самых мрачных снах или о чувстве преследования."
-    narrator "She recognized that look from Neon – the same look she had when she used to talk about her darkest dreams or the feeling of being hunted."
+    narrator "She recognized that look on Neon, the same look she had when she used to talk about her darkest dreams or the feeling of being hunted."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:58
 translate english_us chapter1_marcus_attack_scene_b3084ad7:
@@ -396,173 +396,181 @@ translate english_us chapter1_marcus_attack_scene_dcdceb49:
 translate english_us chapter1_marcus_attack_scene_4d7048d7:
 
     # narrator "В моих глазах стояла багровая пелена. Всё тело вибрировало от дикого, запредельного перенапряжения — казалось, синие волосы трещат от высоковольтного заряда."
-    narrator ""
+    narrator "A crimson haze hung over my eyes. My entire body hummed with wild, unbearable voltage, as if my blue hair were crackling with a high-tension charge."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:5
 translate english_us chapter1_marcus_attack_scene_60bc38be:
 
     # narrator "Маркус, увидев этот оскал, дернулся назад. Но колени его предали — он запнулся о собственные туфли и неуклюже повалился на спину. В его расширенных зрачках плескался неприкрытый, животный ужас."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:11
-translate english_us chapter1_marcus_attack_scene_47bc7bb3:
-
-    # marcus "Н-неон... Стой! Подожди! Стой, я всё исправлю!"
-    marcus ""
+    narrator "Seeing my snarl, Marcus jerked backward. His knees gave out, tripping him over his own shoes so he tumbled clumsily onto his back. Raw, animal terror filled his wide eyes."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:12
 translate english_us chapter1_marcus_attack_scene_4f06512b:
 
     # marcus "Это недоразумение! Я... это была просто проверка! Шутка! Неон, одумайся!"
-    marcus ""
+    marcus "It's a misunderstanding! I... it was just a test! A joke! Neon, snap out of it!"
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:14
 translate english_us chapter1_marcus_attack_scene_96be46d7:
 
     # narrator "Слова потеряли всякий смысл. Из моей груди вырвался глухой, сдавленный рык."
-    narrator ""
+    narrator "Words lost all meaning. A low, strangled snarl tore out of my chest."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:19
 translate english_us chapter1_marcus_attack_scene_c10728a8:
 
     # narrator "Я обрушила тяжелый металлический остов вниз."
-    narrator ""
+    narrator "I brought the heavy iron frame crashing down."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:19
 translate english_us chapter1_marcus_attack_scene_11bd2576:
 
     # narrator "Первый удар от слепой ярости смазался: стальные ножки со скрежетом вспороли бетонную стену в сантиметре от виска Маркуса, выбив сноп искр и крошку штукатурки."
-    narrator ""
+    narrator "My first swing went wide in blind fury: the steel legs gouged screeching across the concrete wall half an inch from Marcus's temple, sending up a shower of sparks and plaster dust."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:25
 translate english_us chapter1_marcus_attack_scene_e41cce78:
 
     # narrator "Маркус истошно взвизгнул, пытаясь отползти по полу на четвереньках и выставляя дрожащие ладони."
-    narrator ""
+    narrator "Marcus let out a shrill shriek, scrambling backward on all fours and throwing up his trembling hands."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:29
 translate english_us chapter1_marcus_attack_scene_e0005fa2:
 
     # narrator "Он забился в угол у лифта, скуля и закрывая лицо."
-    narrator ""
+    narrator "He cowered into the corner by the elevator, whimpering and shielding his face."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:29
 translate english_us chapter1_marcus_attack_scene_28c600e0:
 
     # narrator "Я снова вскинула стул."
-    narrator ""
+    narrator "I hoisted the chair again."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:29
 translate english_us chapter1_marcus_attack_scene_6ab633e5:
 
     # narrator "Теперь во мне проснулась ледяная, хирургическая беспощадность: я уничтожала источник всей ядовитой лжи, душившей меня годами."
-    narrator ""
+    narrator "Now a cold, surgical ruthlessness took over: I was destroying the source of every venomous lie that had choked me for years."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:45
 translate english_us chapter1_marcus_attack_scene_9c63d199:
 
     # narrator "Второй удар. Тяжелый, сокрушительный."
-    narrator ""
+    narrator "The second strike. Heavy, devastating."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:45
 translate english_us chapter1_marcus_attack_scene_e069edf9:
 
     # narrator "Литой металл со всего маха врезался ему в лопатку и ребра."
-    narrator ""
+    narrator "Cast iron slammed full force into his shoulder blade and ribs."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:45
 translate english_us chapter1_marcus_attack_scene_71944497:
 
     # narrator "Раздался глухой хруст, и Маркус захлебнулся собственным криком, рухнув лицом в кафель."
-    narrator ""
+    narrator "A dull crunch sounded, and Marcus choked on his own scream, collapsing face-first onto the tile."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:54
 translate english_us chapter1_marcus_attack_scene_d3a4b606:
 
     # narrator "Он распластался на полу, судорожно хватая ртом воздух и тихо подвывая от боли. Дорогой костюм был изодран, на полированных плитках темнели капли крови."
-    narrator ""
+    narrator "He lay sprawled across the floor, gasping raggedly for breath and whimpering softly in agony. His expensive suit was torn, and dark drops of blood dotted the polished tiles."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:54
 translate english_us chapter1_marcus_attack_scene_d551f4cf:
 
     # narrator "Алекс, зажав рот ладонями, в ужасе прижалась к противоположной стене, боясь шелохнуться."
-    narrator ""
+    narrator "Clapping both hands over her mouth, Alex pressed herself flat against the opposite wall in terror, afraid to move a muscle."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:54
 translate english_us chapter1_marcus_attack_scene_05488fc8:
 
     # narrator "Но меня было не остановить."
-    narrator ""
+    narrator "Yet nothing could stop me."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:54
 translate english_us chapter1_marcus_attack_scene_1f80376f:
 
     # narrator "Грудь тяжело ходила ходуном. Я перешагнула через неподвижные ноги Маркуса, нависая над ним, как карающий монолит."
-    narrator ""
+    narrator "My chest heaved. I stepped over Marcus's motionless legs, towering above him like a slab of iron judgment."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:64
 translate english_us chapter1_marcus_attack_scene_6d2decd8:
 
     # narrator "Я медленно подняла искореженный стул в третий раз — прямо над его затылком."
-    narrator ""
+    narrator "Slowly, I raised the mangled chair a third time, poised right over the back of his skull."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:64
 translate english_us chapter1_marcus_attack_scene_1a4974f7:
 
     # narrator "Финальная точка. Чтобы навсегда выключить этот шум."
-    narrator ""
+    narrator "The final period. To shut off that noise forever."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:64
 translate english_us chapter1_marcus_attack_scene_32e561ae:
 
     # narrator "Маркус с трудом повернул окровавленное лицо. В его угасающем, мутном взгляде застыло покорное ожидание смерти."
-    narrator ""
+    narrator "With effort, Marcus turned his bloodied face. In his fading, clouded eyes sat a quiet, helpless resignation to death."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:64
 translate english_us chapter1_marcus_attack_scene_d884e876:
 
     # narrator "И в эту долю секунды морок спал."
-    narrator ""
+    narrator "And in that split second, the haze broke."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:64
 translate english_us chapter1_marcus_attack_scene_61d6e1a6:
 
     # narrator "Я посмотрела на свои пальцы, сведенные судорогой, на искалеченного человека у моих ног... и меня прошиб ледяной озноб."
-    narrator ""
+    narrator "I looked down at my cramped, rigid fingers, then at the broken man lying at my feet... and a freezing chill tore through me."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:80
 translate english_us chapter1_marcus_attack_scene_524c44e1:
 
     # narrator "Руки мгновенно ослабли."
-    narrator ""
+    narrator "All strength drained from my arms at once."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:80
 translate english_us chapter1_marcus_attack_scene_6de75e53:
 
     # narrator "Тяжелый стул со страшным грохотом вывалился из моих пальцев и покатился по полу за мою спину."
-    narrator ""
+    narrator "The heavy chair slipped from my fingers with a thunderous crash and clattered across the floor behind me."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:86
 translate english_us chapter1_marcus_attack_scene_3f29fff8:
 
     # narrator "Багровая пелена схлынула, оставив после себя тошнотворный, липкий кошмар осознания содеянного."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:86
-translate english_us chapter1_marcus_attack_scene_1f4ed90b:
-
-    # narrator "Я стояла посреди разгромленного холла, дрожа всем телом и жадно глотая воздух."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:86
-translate english_us chapter1_marcus_attack_scene_adebcc05:
-
-    # narrator "А из глубины коридора уже доносился тяжелый топот кованых сапог и зычный окрик Ханса:"
-    narrator ""
+    narrator "The crimson fog cleared, leaving behind the sick, clammy horror of what I had just done."
 
 # game/game-scripts/chapters/chapter1/8-attack-scene.rpy:94
 translate english_us chapter1_marcus_attack_scene_5dc63f58:
 
     # hans "Эй! Что за грохот?! Всем оставаться на своих местах!"
-    hans ""
+    hans "Hey! What's all that racket?! Nobody move!"
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:11
+translate english_us chapter1_marcus_attack_scene_f139edbe:
+
+    # marcus "Н-неон... П-пожалуйста... Стой-стой-стой! Я... Кхм..."
+    marcus "N-Neon... P-please... Wait, wait, wait! I... Ahem..."
+
+# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:89
+translate english_us chapter1_marcus_attack_scene_972a83ee:
+
+    # narrator "Я стояла посреди разгромленного холла, дрожа всем телом, и перевела невидящий, затравленный взгляд на побелевшую у стены Алекс, прижимающую к груди обожженную моим разрядом кисть."
+    narrator "I stood shaking from head to toe in the middle of the wrecked lobby, turning a hollow, haunted stare toward Alex, who stood pale against the wall clutching the hand my shock had burned to her chest."
+
+# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:92
+translate english_us chapter1_marcus_attack_scene_72c11776:
+
+    # neon "{=whisper}Алекс... я не... прости м—{nw}{/whisper}"
+    neon "{=whisper}Alex... I didn't... I'm sorr...{nw}{/whisper}"
+
+# game/game-scripts/chapters/chapter1/8-attack-scene.rpy:94
+translate english_us chapter1_marcus_attack_scene_2e820a23:
+
+    # narrator "Мой сорванный шепот утонул в тяжелом топоте кованых сапог и зычном окрике Ханса из глубины коридора:"
+    narrator "My broken whisper was drowned out by the heavy stamp of steel-toed boots and Hans's booming shout echoing down the hall:"
 

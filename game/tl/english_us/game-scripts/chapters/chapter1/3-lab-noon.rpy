@@ -10,13 +10,13 @@ translate english_us chapter1_lab_noon_a00aecb9:
 translate english_us chapter1_lab_noon_b1de707f:
 
     # narrator "Неон с тоской посмотрела на бесполезную клавиатуру, затем на свои разрозненные заметки – ключ к новой эре астрономии, записанный на случайных клочках бумаги."
-    narrator "Neon stared mournfully at the useless keyboard, then at her scattered notes—the key to a new era of astronomy, scribbled on random scraps of paper."
+    narrator "Neon stared mournfully at the useless keyboard, then at her scattered notes, the key to a new era of astronomy scribbled on random scraps of paper."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:5
 translate english_us chapter1_lab_noon_1f1d717d:
 
     # narrator "Собрание через несколько часов. И единственный ее инструмент – дешевая шариковая ручка."
-    narrator "Еvening meeting in a few hours. And her only tool—a cheap ballpoint pen."
+    narrator "The meeting was in a few hours. And her only tool was a cheap ballpoint pen."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:12
 translate english_us chapter1_lab_noon_09db61c4:
@@ -40,7 +40,7 @@ translate english_us chapter1_lab_noon_c40baca1:
 translate english_us chapter1_lab_noon_7a6fd2a8:
 
     # narrator "Она порылась в ящиках стола – царстве хаоса, где соседствовали сломанные инструменты, стопки пыльных распечаток и окаменевшие пакетики от чая."
-    narrator "She rummaged through her desk drawers—a kingdom of chaos where broken tools, stacks of dusty printouts, and fossilized tea bags coexisted."
+    narrator "She rummaged through her desk drawers, a kingdom of chaos where broken tools, stacks of dusty printouts, and fossilized tea bags coexisted."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:14
 translate english_us chapter1_lab_noon_40c6c1d8:
@@ -100,7 +100,7 @@ translate english_us chapter1_lab_noon_2f59f765:
 translate english_us chapter1_lab_noon_f08aec7c:
 
     # narrator "Бесшумно проехал мимо робот-уборщик. В углу под потолком мигнул красный огонек камеры наблюдения – Большой Брат не дремлет."
-    narrator "A cleaning bot silently glided past. In the corner near the ceiling, the red light of a security camera blinked—Big Brother was always watching."
+    narrator "A cleaning bot silently glided past. In the corner near the ceiling, the red light of a security camera blinked. Big Brother was always watching."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:35
 translate english_us chapter1_lab_noon_f41cfa99:
@@ -160,8 +160,7 @@ translate english_us chapter1_lab_noon_c85dca6e:
 translate english_us chapter1_lab_noon_df9cb15e:
 
     # narrator "Людей было больше, чем она предполагала – видимо, не одна она решила сделать перерыв перед дневной сменой или после утренней."
-    narrator "There were more people than she anticipated—apparently, she wasn't the only one taking a break before the day shift or after the morning one."
-
+    narrator "There were more people than she anticipated. Apparently, she wasn't the only one taking a break before the day shift or after the morning one."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:90
 translate english_us chapter1_lab_noon_6aa413a8:
@@ -393,309 +392,299 @@ translate english_us chapter1_lab_noon_48877e24:
 
 # TODO: Translation updated at 2026-10-21 01:27
 
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:7
-translate english_us chapter1_lab_noon_383070c0:
-
-    # narrator "Дверь за Алекс закрылась, оставив после себя шлейф цветочных духов и звенящую, кристальную тишину."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:7
-translate english_us chapter1_lab_noon_298de4f2:
-
-    # narrator "Я с тоской посмотрела на онемевшую клавиатуру, затем на разрозненные черновики — ключи к новой эре радиоастрономии, набросанные на случайных листках."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:7
-translate english_us chapter1_lab_noon_21076fda:
-
-    # narrator "Собрание через пару часов. И мое единственное оружие — копеечная шариковая ручка."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:14
-translate english_us chapter1_lab_noon_5e3a627e:
-
-    # neon irritated "Писать от руки... В двадцать первом веке..."
-    neon irritated ""
-
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_1c1878f9:
 
     # narrator "Горькая ирония: в недрах одного из самых засекреченных и передовых комплексов планеты, спрятанного среди ледяных альпийских пиков, я собиралась докладывать о контакте с внеземным разумом, как средневековый монах-переписчик."
-    narrator ""
+    narrator "Bitter irony: deep inside one of the most classified, cutting-edge facilities on the planet, buried beneath icy Alpine peaks, I was about to report contact with extraterrestrial intelligence like a medieval scribe."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_7da128d2:
 
     # narrator "Здесь, где каждый атом был на строгом электронном учете, а оптоволокно передавало терабайты за наносекунды!"
-    narrator ""
+    narrator "Here, where every atom was tracked electronically and fiber optics pushed terabytes in nanoseconds!"
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_a9184535:
 
     # narrator "Я подошла к панорамному окну. Ослепительно белые гребни гор вспарывали лазурное небо. Гигантские тарелки радиоантенн казались тонкими серебряными иглами, устремленными в зенит."
-    narrator ""
+    narrator "I walked over to the panoramic window. Dazzling white mountain ridges sliced into the azure sky. The giant radio dishes looked like slender silver needles aimed straight at the zenith."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_7c331335:
 
     # narrator "Величественная, безразличная панорама, которая лишь подчеркивала мою глухую изоляцию."
-    narrator ""
+    narrator "A grand, indifferent vista that only underscored my complete isolation."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_124db80e:
 
     # narrator "Я перерыла ящики стола — привычное царство хаоса из выгоревших распечаток, радиодеталей и засохших чайных пакетиков."
-    narrator ""
+    narrator "I rummaged through my desk drawers, the usual kingdom of chaos packed with faded printouts, spare electronics, and dried-out tea bags."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:16
 translate english_us chapter1_lab_noon_43134d16:
 
     # narrator "Добычей стала полупустая пачка офисной бумаги и рекламная ручка с давным-давно минувшего симпозиума. Стержень царапал бумагу бледно и неохотно."
-    narrator ""
+    narrator "My haul consisted of a half-empty ream of copy paper and a promotional pen from a long-forgotten symposium. The tip scratched across the page faintly and reluctantly."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:30
 translate english_us chapter1_lab_noon_a8d034d6:
 
     # neon "Шедевр... Для исторического документа лучше не придумаешь."
-    neon ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:32
-translate english_us chapter1_lab_noon_131f6e9a:
-
-    # neon "{=thoughts}Нужно найти Маркуса. Пусть притащит запасную периферию. И вообще, куда он запропастился посреди смены?{/thoughts}"
-    neon ""
+    neon "A masterpiece... Couldn't ask for better for a historic document."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:36
 translate english_us chapter1_lab_noon_abbdcd10:
 
     # narrator "Собрав листы и злополучную ручку, я решительно вышла в коридор."
-    narrator ""
+    narrator "Gathering the sheets and the wretched pen, I stepped decisively into the hallway."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:36
 translate english_us chapter1_lab_noon_16761b38:
 
     # narrator "Первым делом заглянула в препараторскую в конце крыла, где обычно крутился Маркус."
-    narrator ""
+    narrator "First, I checked the prep room at the end of the wing where Marcus usually hung around."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:36
 translate english_us chapter1_lab_noon_9ded9f4c:
 
     # narrator "Дверь была не заперта. Внутри — выставочный порядок: стерильно вымытые колбы в штативах, обесточенные приборы, идеально ровные стопки справочников. Ни души."
-    narrator ""
+    narrator "The door was unlocked. Inside, everything was showroom-neat: sterile flasks racked in rows, instruments powered down, reference manuals stacked flush at the edges. Not a soul in sight."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:36
 translate english_us chapter1_lab_noon_031551e9:
 
     # narrator "Придется спуститься на нижний ярус. Может, он в столовой заливает в себя очередной эспрессо?"
-    narrator ""
+    narrator "Guess I'd have to head down to the lower tier. Maybe he was in the cafeteria pouring another espresso down his throat."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:47
 translate english_us chapter1_lab_noon_8bb26613:
 
     # narrator "Лифт бесшумно скользнул вниз."
-    narrator ""
+    narrator "The elevator glided smoothly downward."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:47
 translate english_us chapter1_lab_noon_1651b9b4:
 
     # narrator "На настенном экране бежала нейтральная корпоративная строка: \n 'Плановая санитарная обработка в гидропонном секторе' \n 'Инструктаж по пожарной безопасности: завтра в 14:00' \n 'Напоминаем сотрудникам о строгом соблюдении квартальных дедлайнов'"
-    narrator ""
+    narrator "A sterile corporate ticker scrolled across the wall screen: \n 'Scheduled sanitation in the hydroponics sector' \n 'Fire safety briefing: tomorrow at 14:00' \n 'Personnel are reminded to strictly observe quarterly deadlines'"
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:47
 translate english_us chapter1_lab_noon_0212615b:
 
     # narrator "Я нажала клавишу: \n 'Уровень 1: Кафетерий / Рекреационная зона'."
-    narrator ""
+    narrator "I pressed the button: \n 'Level 1: Cafeteria / Recreation Zone'."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:47
 translate english_us chapter1_lab_noon_0489232d:
 
     # narrator "Целый замкнутый полис, высеченный в базальтовой толще горы. Мир, призванный служить чистому знанию."
-    narrator ""
+    narrator "An entire sealed city carved straight out of the mountain's basalt core. A world built to serve pure knowledge."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:65
 translate english_us chapter1_lab_noon_089aa713:
 
     # narrator "Кафетерий первого уровня заливал мягкий рассеянный свет из широких световых колодцев."
-    narrator ""
+    narrator "Soft, diffused light poured into the Level 1 cafeteria from wide overhead light wells."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:65
 translate english_us chapter1_lab_noon_b36917c3:
 
     # narrator "Тянуло пережаренным кофе, свежей сдобой и пресным паром служебной столовой."
-    narrator ""
+    narrator "It smelled of over-roasted coffee, fresh pastries, and the bland steam of a staff kitchen."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:65
 translate english_us chapter1_lab_noon_4875a2a5:
 
     # narrator "Народу было непривычно много: инженеры, дежурные техники, лаборанты на пересменке."
-    narrator ""
+    narrator "The place was unusually crowded: engineers, on-duty technicians, and lab techs between shifts."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:65
 translate english_us chapter1_lab_noon_3d6b644c:
 
     # narrator "За крайним столиком у окна я сразу приметила массивную фигуру Ханса — бессменного ветерана службы безопасности, дежурившего здесь еще со времен закладки первого шлюза."
-    narrator ""
+    narrator "At the far table by the window, I immediately spotted Hans's broad frame. He was a longtime security veteran who had been walking these halls since the first airlock went in."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:65
 translate english_us chapter1_lab_noon_db944096:
 
     # narrator "Я подошла к автомату, который с натужным хрипом выдал порцию черного кофе."
-    narrator ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:79
-translate english_us chapter1_lab_noon_984096c3:
-
-    # hans "О, доктор Неон! Какими судьбами среди простых смертных? Думал, вы из своей башни из слоновой кости годами не вылезаете."
-    hans ""
+    narrator "I walked up to the vending machine, which gave a strained wheeze and dispensed a cup of black coffee."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:80
 translate english_us chapter1_lab_noon_5375f93f:
 
     # neon shy "Добрый день, Ханс. Науке тоже требуется подзарядка. Да и... ассистента своего ищу. Не пробегал мимо?"
-    neon shy ""
+    neon shy "Afternoon, Hans. Even science needs a recharge. Besides, I'm looking for my assistant. Has he passed through here?"
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:81
 translate english_us chapter1_lab_noon_40ab7cc3:
 
     # hans "Маркус, что ли? Шустрый такой мальчишка в халате с иголочки? Видел, с час назад."
-    hans ""
+    hans "Marcus, you mean? That sharp kid in the crisp lab coat? Saw him about an hour ago."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:82
 translate english_us chapter1_lab_noon_1442c872:
 
     # neon surprised "Здесь, в столовой?"
-    neon surprised ""
+    neon surprised "Here in the cafeteria?"
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:83
 translate english_us chapter1_lab_noon_88fa4d65:
 
     # hans "Не-а. Он не сюда шел."
-    hans ""
+    hans "Nope. He wasn't headed here."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:83
 translate english_us chapter1_lab_noon_97288b26:
 
     # hans "К скоростным лифтам в административный блок чесал. С пухлой кожаной папкой под мышкой."
-    hans ""
+    hans "He was booking it toward the express elevators for the administrative block. Had a thick leather folder tucked under his arm."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:83
 translate english_us chapter1_lab_noon_e988b9c8:
 
     # hans "И вид такой, будто под ним земля горит — глаза шальные, ни с кем даже не поздоровался."
-    hans ""
+    hans "Looked like the floor was on fire beneath him. Wild look in his eyes, didn't even say hello to anyone."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:91
 translate english_us chapter1_lab_noon_7867b158:
 
     # neon suspicious "В дирекцию? Странно... У нас не было запланированных встреч с правлением."
-    neon suspicious ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:92
-translate english_us chapter1_lab_noon_de524c70:
-
-    # hans "Может, за прибавкой побежал? Или на ковер за какую оплошность вызвали. У них там, наверху, своя погода."
-    hans ""
+    neon suspicious "To executive admin? Strange... We didn't have any meetings scheduled with the board."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:92
 translate english_us chapter1_lab_noon_f1b0c60c:
 
     # hans "А у вас-то как? Всё космический эфир слушаете?"
-    hans ""
+    hans "How about you, though? Still listening in on the cosmic airwaves?"
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:97
 translate english_us chapter1_lab_noon_433bcf30:
 
     # neon neutral "Вроде того. Сегодня в три часа как раз итоговый отчет."
-    neon neutral ""
+    neon neutral "Something like that. My final report is actually at three o'clock today."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:98
 translate english_us chapter1_lab_noon_99489a03:
 
     # hans "О, ученый совет! Держитесь там, доктор."
-    hans ""
+    hans "Oh, the scientific council! Hang in there, Doctor."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:98
 translate english_us chapter1_lab_noon_bed434dd:
 
     # hans "Эти пиджаки любят кровь пускать, но вы девчонка с головой, прорветесь."
-    hans ""
+    hans "Those suits love drawing blood, but you've got a good head on your shoulders. You'll pull through."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:98
 translate english_us chapter1_lab_noon_52e1f2b3:
 
     # hans "Я еще помню, как они старого профессора Циглера на чистую воду выводили с его гравитационными волнами... Ничего, выстоял старик."
-    hans ""
+    hans "I still remember how they put old Professor Ziegler through the wringer over his gravitational waves... Still, the old man held his ground."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:106
 translate english_us chapter1_lab_noon_c205ec39:
 
     # neon pleasant "Спасибо за добрые слова, Ханс. Пойду готовить тезисы."
-    neon pleasant ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:107
-translate english_us chapter1_lab_noon_f37a6cea:
-
-    # hans "Ни пуха!"
-    hans ""
-
-# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:108
-translate english_us chapter1_lab_noon_33650993:
-
-    # neon "К черту..."
-    neon ""
+    neon pleasant "Thanks for the kind words, Hans. I'd better go prep my talking points."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:110
 translate english_us chapter1_lab_noon_b580f834:
 
     # narrator "Очень странно."
-    narrator ""
+    narrator "Very strange."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:110
 translate english_us chapter1_lab_noon_62040164:
 
     # narrator "Я медленно отошла от стойки, еще раз обведя кафетерий взглядом. Маркуса не было."
-    narrator ""
+    narrator "I stepped slowly away from the counter, scanning the cafeteria one last time. Marcus wasn't here."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_4d91b4a5:
 
     # narrator "Тревога, до этого скребшаяся где-то на самом краю сознания, зазвучала набатом."
-    narrator ""
+    narrator "The unease that had been scratching at the edge of my mind now rang like an alarm bell."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_3f0775c7:
 
     # narrator "Маркус. Административное крыло. Закрытая папка. За два часа до моего триумфа."
-    narrator ""
+    narrator "Marcus. The administrative wing. A sealed folder. Two hours before my triumph."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_56aa5b41:
 
     # narrator "Мой ум, натренированный на поиске неочевидных аномалий в сырых массивах данных, мгновенно связал точки воедино. И полученный график мне категорически не нравился."
-    narrator ""
+    narrator "My mind, trained to spot subtle anomalies inside raw datasets, connected the dots immediately. And I didn't like the curve they formed one bit."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_c98bc06e:
 
     # narrator "Я свернула в галерею северного блока."
-    narrator ""
+    narrator "I turned down the north-block gallery."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_24ccbfa5:
 
     # narrator "Комплекс 'Гелиос' был колоссален. Заложенный еще во времена холодной войны как подземный стратегический бункер, он постепенно оброс лабораториями, вычислительными центрами и жилыми ячейками."
-    narrator ""
+    narrator "The Helios Complex was massive. Built back during the Cold War as a strategic underground bunker, it had gradually grown new laboratories, computing centers, and living quarters."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_f073c819:
 
     # narrator "Служебные доступы разделяли сотрудников жестче кастовой системы: моя карта открывала лабораторию, жилой отсек и архив. Административный же ярус оставался за семью замками."
-    narrator ""
+    narrator "Security clearances divided the staff more rigidly than a caste system. My keycard opened the lab, my quarters, and the archive, while the administrative tier remained locked behind seven seals."
 
 # game/game-scripts/chapters/chapter1/3-lab-noon.rpy:119
 translate english_us chapter1_lab_noon_d39580fd:
 
     # narrator "Я ускорила шаг, направляясь в библиотечный зал — единственное место в комплексе, где царила абсолютная тишина."
-    narrator ""
+    narrator "I quickened my pace toward the library hall, the one place in the entire complex that offered complete silence."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:8
+translate english_us chapter1_lab_noon_4dd51bb4:
+
+    # narrator "Гулкое эхо хлопнувшей двери медленно растворилось в монотонном гуле вентиляции, оставив после себя тяжелую, давящую пустоту."
+    narrator "The hollow echo of the slamming door faded into the flat hum of the ventilation, leaving a heavy, oppressive emptiness behind."
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:10
+translate english_us chapter1_lab_noon_296f4b3d:
+
+    # narrator "Правую ладонь всё еще ломило от фантомного ожога статики; в груди ворочался глухой, саднящий ком после немыслимого срыва Алекс. Но прятаться в рефлексию было некогда: нетронутые квартальные ведомости Грубенманна и залитая клавиатура смотрели на меня немым укором."
+    narrator "My right palm still ached from the phantom burn of static, and a raw, dull knot sat in my chest after Alex's unthinkable outburst. Still, there was no time to hide in self-reflection: Grubenmann's untouched quarterly spreadsheets and the ruined keyboard stared back at me in silent reproach."
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:12
+translate english_us chapter1_lab_noon_63da3045:
+
+    # narrator "Общий совет через пару часов. Помощи ждать неоткуда, а мое единственное уцелевшее оружие для главного доклада жизни — копеечная шариковая ручка."
+    narrator "The full council met in a couple of hours. No help was coming, and my only surviving weapon for the most important presentation of my life was a cheap ballpoint pen."
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:14
+translate english_us chapter1_lab_noon_5f347fff:
+
+    # neon irritated "Писать от руки... В двадцать первом веке-то..."
+    neon irritated "Writing by hand... In the twenty-first century..."
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:32
+translate english_us chapter1_lab_noon_9cb02bf0:
+
+    # neon "{=thoughts}Нужно найти Маркуса. Пусть притащит запасную периферию и поможет закрыть квартальные бланки. И вообще, куда он запропастился посреди смены?{/thoughts}"
+    neon "{=thoughts}I need to find Marcus. He can fetch spare peripherals and help close out the quarterly forms. Where the hell did he wander off to in the middle of a shift, anyway?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:79
+translate english_us chapter1_lab_noon_02deb22d:
+
+    # hans "А, Неон! Какими судьбами? Думал, вы оттуда безвылазно сидите."
+    hans "Ah, Neon! What brings you down here? Figured you never left that lab."
+
+# game/game-scripts/chapters/chapter1/3-lab-noon.rpy:93
+translate english_us chapter1_lab_noon_3268f35b:
+
+    # hans "Может, за прибавкой побежал? Или на ковер за какую оплошность вызвали."
+    hans "Maybe he ran off asking for a raise? Or got hauled onto the carpet for some screw-up."
 
