@@ -286,6 +286,9 @@ init python:
     # 4. Английская озвучка (в папке перевода)
     build.classify('game/tl/english_us/audio/voice/**', None)
 
+    # 5. Сгенерированный манифест DLC (поставляется внутри assets.zip, не в основном билде)
+    build.classify('game/dlc_manifest.json', None)
+
     ## Чтобы архивировать файлы, классифицируйте их, например, как 'archive'.
 
     # build.classify('game/**.png', 'archive')
