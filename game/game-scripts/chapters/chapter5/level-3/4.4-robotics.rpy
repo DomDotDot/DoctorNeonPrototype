@@ -61,7 +61,7 @@ init python:
     def ch5_turn_hours(amount):
         # Вращение основной стрелки манометра по кругу от 1 до 12
         store.ch5_clock_hours = (store.ch5_clock_hours + amount - 1) % 12 + 1
-        renpy.play("sfx/multitool_click.opus", channel="sound")
+        # TODO: missing audio: renpy.play("sfx/multitool_click.opus", channel="sound")
         
     def ch5_turn_minutes(amount):
         # Вращение тонкой стрелки манометра
@@ -76,7 +76,7 @@ init python:
             store.ch5_clock_hours = (store.ch5_clock_hours - hours_change - 1) % 12 + 1
         else:
             store.ch5_clock_minutes = new_min
-        renpy.play("sfx/multitool_click.opus", channel="sound")
+        # TODO: missing audio: renpy.play("sfx/multitool_click.opus", channel="sound")
 
 # Экран интерактивной калибровки гидравлики
 screen ch5_hydraulic_puzzle_screen():

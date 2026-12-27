@@ -75,7 +75,7 @@ label chapter4_0_train_dream:
     neon "Нет, дело не в доверии! Я доверяю. Просто... это..."
 
     # Резкий скрежет тормозов
-    play sound "sfx/train_horn_distant.opus" fadein 1.0 volume 0.4
+    # TODO: missing audio: play sound "sfx/train_horn_distant.opus" fadein 1.0 volume 0.4
 
     narrator """
     Под днищем протяжно, с металлическим визгом взвыли тормозные колодки.

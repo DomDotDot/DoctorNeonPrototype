@@ -37,7 +37,7 @@ init python:
         elif lever_name == "yellow":
             store.beta_lever_yellow = not store.beta_lever_yellow
             
-        renpy.play("sfx/multitool_click.opus", channel="sound")
+        # TODO: missing audio: renpy.play("sfx/multitool_click.opus", channel="sound")
         
         # Активация обратного отсчета при первом переключении любого рычага
         if (store.beta_lever_red or store.beta_lever_blue or store.beta_lever_yellow) and not store.ch5_satellite_timer_active:

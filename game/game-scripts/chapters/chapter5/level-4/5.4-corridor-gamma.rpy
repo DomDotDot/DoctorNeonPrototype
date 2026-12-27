@@ -44,7 +44,7 @@ init python:
                 store.ch5_dbd_progress = min(100, store.ch5_dbd_progress + 34)
                 store.ch5_dbd_feedback = _("КОНТАКТ ЗАМКНУТ! Генератор раскручивается.")
                 store.ch5_dbd_feedback_color = "#98d48b"
-            renpy.play("sfx/multitool_click.opus", channel="sound")
+            # TODO: missing audio: renpy.play("sfx/multitool_click.opus", channel="sound")
             # Перемещаем зону на новый участок шкалы для следующей проверки
             store.ch5_dbd_zone_start = random.uniform(0.14, 0.62)
             if store.ch5_dbd_progress >= 100:
