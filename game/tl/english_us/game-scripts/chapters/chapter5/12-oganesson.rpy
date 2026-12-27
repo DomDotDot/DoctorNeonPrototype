@@ -258,3 +258,41 @@ translate english_us chapter5_oganesson_1d3da313:
     # oganesson "..."
     oganesson "..."
 
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:37
+translate english_us chapter5_oganesson_af371ac3:
+
+    # narrator "Она вышла на свет."
+    narrator "She stepped into the light."
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:77
+translate english_us chapter5_oganesson_cdec8e96:
+
+    # oganesson "Именно."
+    oganesson "Precisely."
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:91
+translate english_us chapter5_oganesson_655c126d:
+
+    # oganesson "Превосходно."
+    oganesson "Splendid."
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:145
+translate english_us chapter5_oganesson_6a37a643:
+
+    # oganesson "Хорошая девочка."
+    oganesson "Good girl."
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:149
+translate english_us chapter5_oganesson_7a8ded11:
+
+    # oganesson "Поэтому..."
+    oganesson "Therefore..."
+
+# game/game-scripts/chapters/chapter5/12-oganesson.rpy:170
+translate english_us chapter5_oganesson_346b588a:
+
+    # oganesson "...Для тебя это предложение, от которого ты не могла отказаться."
+    oganesson "...For you, this is an offer you could not refuse."
+

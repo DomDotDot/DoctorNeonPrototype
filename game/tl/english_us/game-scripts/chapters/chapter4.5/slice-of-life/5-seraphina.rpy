@@ -524,7 +524,7 @@ translate english_us chapter4_5_seraphina_flashback_f08ea7dc:
 translate english_us chapter4_5_seraphina_flashback_a293564b:
 
     # nari "Люди слишком непредсказуемы. У них есть свобода воли, а значит — у них всегда есть выбор уйти."
-    nari "People are too unpredictable. They have free will, and that means — they always have the choice to leave."
+    nari "People are too unpredictable. They have free will, and that means they always have the choice to leave."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:187
 translate english_us chapter4_5_seraphina_flashback_91ebfece:
@@ -596,7 +596,7 @@ translate english_us chapter4_5_seraphina_flashback_45eb8bb5:
 translate english_us chapter4_5_seraphina_flashback_c6777ee6:
 
     # illusion "Ты и есть - Серафина."
-    illusion "You are - Seraphina."
+    illusion "You are Seraphina."
 
 # TODO: Translation updated at 2026-10-21 01:27
 
@@ -604,59 +604,61 @@ translate english_us chapter4_5_seraphina_flashback_c6777ee6:
 translate english_us chapter4_5_seraphina_flashback_e6276812:
 
     # narrator "Я переступила порог нашей студии. Место, где мы провели сотни бессонных ночей, перебирая струны и мечтая о большой сцене."
-    narrator ""
+    narrator "I stepped across the threshold of our studio. The place where we'd spent hundreds of sleepless nights strumming strings and dreaming of the Big Stage."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:16
 translate english_us chapter4_5_seraphina_flashback_67ed24e7:
 
     # narrator "Я вернулась... другой. Я натянула на себя чужое лицо, чужой звонкий голос. Теперь я была Лили."
-    narrator ""
+    narrator "I came back... different. I'd pulled on someone else's face, someone else's bright, clear voice. Now I was Lily."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:16
 translate english_us chapter4_5_seraphina_flashback_390038dc:
 
     # narrator "Мое сердце колотилось в горле. Я так долго ждала этой минуты: войти сюда совершенной, безупречной, той, от кого невозможно отвести взгляд. Теперь она обязательно полюбит меня."
-    narrator ""
+    narrator "My heart hammered in my throat. I'd waited so long for this moment: to walk in here flawless, radiant, impossible to look away from. Now she would definitely love me."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:27
 translate english_us chapter4_5_seraphina_flashback_70f40e3b:
 
     # narrator "Серафина сидела на ящике у барабанов, настраивая микрофонную стойку. Услышав скрип двери, она подняла голову — и на ее лице застыло чистое недоумение."
-    narrator ""
-
-# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:31
-translate english_us chapter4_5_seraphina_flashback_a7ec65f5:
-
-    # seraphina "...Лили? А где... где Нари? Вы разве не вместе ушли?"
-    seraphina ""
+    narrator "Seraphina was sitting on a crate by the drums, adjusting a mic stand. Hearing the door creak, she looked up, and pure bewilderment froze across her face."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:33
 translate english_us chapter4_5_seraphina_flashback_239fdd11:
 
     # narrator "Она смотрела прямо в мои новые зеленые глаза, но видела лишь чужую сбежавшую девчонку. И настойчиво искала ту неуклюжую, бледную Нари, которую я только что стерла в подворотне."
-    narrator ""
+    narrator "She looked straight into my new green eyes, yet saw only a runaway stranger. And she kept searching for that clumsy, pale Nari I had just erased in an alley."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:33
 translate english_us chapter4_5_seraphina_flashback_d5fb61f4:
 
     # narrator "Я натянула на губы заученную, сияющую улыбку Лили."
-    narrator ""
+    narrator "I pulled Lily's rehearsed, dazzling smile onto my lips."
 
-# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:41
-translate english_us chapter4_5_seraphina_flashback_17ad33bd:
+# TODO: Translation updated at 2026-12-27 01:22
 
-    # lily "Нари... ах, она задержалась в магазине! Сказала, что скоро придет."
-    lily ""
+# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:31
+translate english_us chapter4_5_seraphina_flashback_afdad13c:
 
-# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:41
-translate english_us chapter4_5_seraphina_flashback_3fc917f5:
+    # seraphina "...Лили? А где... где Нари?"
+    seraphina "...Lily? Where... where's Nari?"
 
-    # lily "Но посмотри на меня, Серафина! Смотри, как я научилась играть твою любимую партию!"
-    lily ""
+# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:48
+translate english_us chapter4_5_seraphina_flashback_48f19318:
 
-# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:41
-translate english_us chapter4_5_seraphina_flashback_c175c167:
+    # lily "Давай же, посмотри!"
+    lily "Come on, watch!"
 
-    # lily "Послушай, ну же!"
-    lily ""
+# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:66
+translate english_us chapter4_5_seraphina_flashback_1487fcf8:
+
+    # narrator "Она отшатнулась, отступила на шаг назад. Я обернулась и перестала играть."
+    narrator "She recoiled, taking a step back. I turned around and stopped playing."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/5-seraphina.rpy:213
+translate english_us chapter4_5_seraphina_flashback_6d39bb95:
+
+    # illusion "Ты и есть — Серафина."
+    illusion "You are Seraphina."
 
