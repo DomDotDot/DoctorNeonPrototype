@@ -251,3 +251,46 @@ translate english_us strings:
     old "ВЕРНУТЬСЯ В ПРИЁМНЫЙ ОТСЕК"
     new "RETURN TO RECEPTION BAY"
 
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:9
+translate english_us ch5_corridor_beta_d0b31e80:
+
+    # narrator "Стойка B гудит ровно. Все три логических каскада на плате замкнуты, затворы открыты."
+    narrator "Rack B hums steadily. All three logic cascades on the board are locked, and the gates stand open."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:15
+translate english_us ch5_corridor_beta_78de7b77:
+
+    # narrator "Узкий технический проход с распахнутой сервисной стойкой на стене. Вместо обычных рубильников внутри закреплена трёхуровневая сигнальная плата с пустыми контактными сокетами, входными шинами и лотком сменных логических чипов."
+    narrator "A narrow maintenance passage with an open service rack bolted to the wall. Instead of standard breaker levers, a three-stage signal circuit board sits inside, fitted with empty contact sockets, input buses, and a tray of swappable logic chips."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:17
+translate english_us ch5_corridor_beta_05582e64:
+
+    # narrator "Рядом на алюминиевой табличке выбита памятка:"
+    narrator "Stamped into an aluminum plate beside it is a service note:"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:21
+translate english_us ch5_corridor_beta_ad2cecda:
+
+    # narrator "«МОДУЛЬ ЛОГИКИ — СТОЙКА B."
+    narrator "'LOGIC MODULE: RACK B."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:23
+translate english_us ch5_corridor_beta_40e5ee9f:
+
+    # narrator "Три каскада синхронизации затворов (I, II, III). Вставьте нужные чипы AND, OR, XOR, NOT, NAND и подайте импульс на целевые выходы, не допуская короткого замыкания."
+    narrator "Three gate synchronization cascades (I, II, III). Slot the required AND, OR, XOR, NOT, and NAND chips to drive every target output high without tripping the short-circuit guard."
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:25
+translate english_us ch5_corridor_beta_079dd4fb:
+
+    # narrator "ВНИМАНИЕ: первое переключение шины или установка чипа запускает аварийный отсчёт — 90 секунд до перегрузки контура. Ошибка при замыкании каскада снимает 5 секунд.»"
+    narrator "WARNING: the first bus toggle or chip insertion arms the emergency countdown, 90 seconds to circuit overload. Locking a faulty cascade deducts 5 seconds.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:29
+translate english_us ch5_corridor_beta_76414cf9:
+
+    # neon "{=thoughts}Три каскада, сменные чипы и девяносто секунд сразу после первого касания. Хорошо, что сама плата открыта — сначала посмотрю схему, потом замкну.{/thoughts}"
+    neon "{=thoughts}Three cascades, swappable chips, and ninety seconds the moment I touch anything. At least the board is exposed so I can read the layout before I commit.{/thoughts}"
+
+

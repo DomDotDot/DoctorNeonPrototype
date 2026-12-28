@@ -161,6 +161,7 @@ init python in dev_minigames:
         st.ch5_corridor_beta_show_timer_dialogue = False
         _silent_give_item("Item_AdminChip")
         if direct:
+            st.ch5_logic_init()
             return {"label": "ch5_corridor_beta_puzzle", "bg": "ch05_bg24_v01"}
         return {"label": "ch5_corridor_beta", "bg": None}
 
@@ -364,9 +365,9 @@ init python in dev_minigames:
             "id": "ch5_nexus_beta",
             "tab": "minigames",
             "chapter": "Глава 5 · Нексус B",
-            "tag": "GUI + Таймер 90с",
-            "title": "Коридор B: Рубильники и таймер",
-            "desc": "Логика трёх реле-затворов без индикаторов и запуск глобального 90-секундного таймера перегрузки.",
+            "tag": "Логическая плата",
+            "title": "Коридор B: Модуль Логики",
+            "desc": "3-каскадная процедурная логическая плата с 5 чипами (AND/OR/XOR/NOT/NAND), защитой от КЗ, двойной фазой A/B и стартом 90с таймера.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_nexus_beta,
         },
@@ -833,24 +834,21 @@ init python in dev_minigames:
                     lines.append(("Правило (спойлер)", renpy.translate_string(pat)))
 
         elif entry_id in ("ch5_nexus_beta", "ch5_hub_nexus", "ch5_hub_nexus_bc"):
-            r = bool(getattr(st, "beta_lever_red", False))
-            b = bool(getattr(st, "beta_lever_blue", False))
-            y = bool(getattr(st, "beta_lever_yellow", False))
             lines.append(("Стойки A / B / C", "{} / {} / {}".format(
                 "OK" if getattr(st, "ch5_corridor_alpha_solved", False) else "—",
                 "OK" if getattr(st, "ch5_corridor_beta_solved", False) else "—",
                 "OK" if getattr(st, "ch5_corridor_gamma_solved", False) else "—",
             )))
-            if show_spoilers:
-                g1 = (r != y)
-                g2 = (b != y)
-                g3 = r
-                lines.append(("Затворы I / II / III", "{} / {} / {}".format(
-                    "ОТКР" if g1 else "закр",
-                    "ОТКР" if g2 else "закр",
-                    "ОТКР" if g3 else "закр",
+            eng_b = getattr(st, "_ch5_logic_engine", None)
+            if eng_b is not None:
+                c_idx = int(getattr(st, "ch5_logic_cascade", 1))
+                lines.append(("Каскад платы B", "{}/3{}".format(c_idx, " (Фаза {})".format(eng_b.phase) if c_idx == 3 else "")))
+                lines.append(("Статус КЗ / Готово", "{} / {}".format(
+                    "АВАРИЯ КЗ" if getattr(st, "ch5_logic_kz", False) else "норма",
+                    "OK" if getattr(st, "ch5_logic_ready", False) else "нет",
                 )))
-                lines.append(("Решение B (спойлер)", "КРАСНЫЙ + СИНИЙ (Жёлтый выкл)"))
+                if show_spoilers:
+                    lines.append(("Решение B (спойлер)", eng_b.get_spoiler_summary()))
 
         elif entry_id == "ch5_nexus_gamma":
             t_idx = int(getattr(st, "ch5_dbd_tumbler", 1))
@@ -1171,6 +1169,50 @@ screen dev_minigame_sandbox_hud():
                                     ysize 30
                                     text_size 13
                                     action Function(dev_minigames.toggle_ch3_daughter_flag)
+
+                            if _hud_id in ("ch5_nexus_beta", "ch5_hub_nexus", "ch5_hub_nexus_bc") and renpy.get_screen("ch5_lever_puzzle_screen"):
+                                frame:
+                                    background Solid(UI_DIVIDER_COLOR)
+                                    xfill True
+                                    ysize 1
+                                    padding (0, 0)
+                                text "Отладка логической платы B:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                hbox:
+                                    spacing 6
+                                    xfill True
+                                    textbutton "Каскад I":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_dev_jump, 1)
+                                    textbutton "Каскад II":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_dev_jump, 2)
+                                    textbutton "Каскад III":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_dev_jump, 3)
+                                hbox:
+                                    spacing 6
+                                    xfill True
+                                    textbutton "Новая схема":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_dev_reroll)
+                                    textbutton "Авто-сборка":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_dev_autosolve)
 
                             if _hud_id == "ch5_nexus_gamma":
                                 frame:

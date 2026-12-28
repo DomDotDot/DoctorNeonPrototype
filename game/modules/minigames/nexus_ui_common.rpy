@@ -113,6 +113,22 @@ init -6 python:
         rem = sec - mins * 60
         return "{:02d}:{:04.1f}".format(mins, rem)
 
+    def nexus_penalize_timer(seconds=5.0):
+        """
+        Снимает штрафные секунды с 90-секундного таймера Нексуса (если он активен)
+        и немедленно проверяет перегрузку контура.
+        """
+        if not getattr(store, "ch5_satellite_timer_active", False):
+            return False
+        try:
+            store.ch5_satellite_timer_start = float(getattr(store, "ch5_satellite_timer_start", renpy.time.time())) - float(seconds)
+            chk = getattr(store, "ch5_check_timer_and_jump", None)
+            if callable(chk):
+                chk()
+            return True
+        except Exception:
+            return False
+
 
 # ==============================================================================
 # Стили и трансформы терминала «Нексус»

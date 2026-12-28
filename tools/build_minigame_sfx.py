@@ -233,6 +233,121 @@ def synth_gen_complete() -> np.ndarray:
     return _normalize(np.stack([clack + turb + chord_l, clack + turb + chord_r], axis=-1), peak_db=-1.5)
 
 
+def synth_logic_chip_snap() -> np.ndarray:
+    """Crisp gold-pin IC socket snap-in click + high electronic lock chirp (~0.20s)."""
+    dur = 0.20
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(101)
+    pin1 = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0003, 0.005) * 0.65
+    t2 = np.maximum(0.0, t - 0.018)
+    g2 = (t >= 0.018).astype(np.float32)
+    pin2 = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t2, 0.0004, 0.007) * g2 * 0.55
+    chirp_l = (
+        0.45 * np.sin(2 * math.pi * 880.0 * t2) * _env_exp(t2, 0.001, 0.045) * g2
+        + 0.30 * np.sin(2 * math.pi * 1318.5 * t2) * _env_exp(t2, 0.001, 0.036) * g2
+    )
+    chirp_r = (
+        0.45 * np.sin(2 * math.pi * 882.0 * t2 + 0.2) * _env_exp(t2, 0.001, 0.045) * g2
+        + 0.30 * np.sin(2 * math.pi * 1321.0 * t2) * _env_exp(t2, 0.001, 0.036) * g2
+    )
+    return _normalize(np.stack([pin1 + pin2 + chirp_l, pin1 + pin2 + chirp_r], axis=-1), peak_db=-3.0)
+
+
+def synth_logic_chip_eject() -> np.ndarray:
+    """Soft reverse unseat click + downward electronic release (~0.18s)."""
+    dur = 0.18
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(102)
+    click = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0004, 0.006) * 0.50
+    f = 720.0 * np.exp(-t * 9.0) + 340.0
+    p = 2 * math.pi * np.cumsum(f) / SR
+    body = 0.42 * np.sin(p) * _env_exp(t, 0.002, 0.055)
+    return _normalize(np.stack([click + body, click * 0.92 + body], axis=-1), peak_db=-4.0)
+
+
+def synth_logic_bus_toggle() -> np.ndarray:
+    """Tactile heavy miniature toggle switch clack + short rail pulse (~0.19s)."""
+    dur = 0.19
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(103)
+    clack = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0004, 0.008) * 0.72
+    thump = 0.52 * np.sin(2 * math.pi * 220.0 * t) * _env_exp(t, 0.001, 0.028)
+    ping = 0.28 * np.sin(2 * math.pi * 1046.5 * t) * _env_exp(t, 0.002, 0.042)
+    return _normalize(np.stack([clack + thump + ping, clack + thump + ping * 0.94], axis=-1), peak_db=-3.2)
+
+
+def synth_logic_phase_switch() -> np.ndarray:
+    """Crisp dual-tone electronic relay chirp for Phase A / Phase B toggle (~0.22s)."""
+    dur = 0.22
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    t2 = np.maximum(0.0, t - 0.045)
+    g2 = (t >= 0.045).astype(np.float32)
+    s1 = 0.48 * np.sin(2 * math.pi * 659.25 * t) * _env_exp(t, 0.001, 0.036)
+    s2 = 0.52 * np.sin(2 * math.pi * 987.77 * t2) * _env_exp(t2, 0.001, 0.058) * g2
+    s2_r = 0.52 * np.sin(2 * math.pi * 990.0 * t2 + 0.2) * _env_exp(t2, 0.001, 0.058) * g2
+    return _normalize(np.stack([s1 + s2, s1 + s2_r], axis=-1), peak_db=-3.2)
+
+
+def synth_logic_cascade_lock() -> np.ndarray:
+    """Heavy mechanical bulkhead latch + rising radiant sci-fi lock chord (~0.62s)."""
+    dur = 0.62
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(104)
+    latch = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0008, 0.015) * 0.72
+    sub_f = 160.0 * np.exp(-t * 14.0) + 64.0
+    sub = 0.55 * np.sin(2 * math.pi * np.cumsum(sub_f) / SR) * _env_exp(t, 0.001, 0.085)
+
+    notes = [(587.33, 0.02, 0.36), (880.0, 0.065, 0.30), (1174.66, 0.11, 0.26), (1760.0, 0.15, 0.16)]
+    c_l = np.zeros_like(t)
+    c_r = np.zeros_like(t)
+    for freq, dly, amp in notes:
+        td = np.maximum(0.0, t - dly)
+        g = (t >= dly).astype(np.float32)
+        env = _env_exp(td, 0.006, 0.20) * g
+        c_l += amp * np.sin(2 * math.pi * freq * td) * env
+        c_r += amp * np.sin(2 * math.pi * (freq * 1.0025) * td + 0.25) * env
+    return _normalize(np.stack([latch + sub + c_l, latch + sub + c_r], axis=-1), peak_db=-1.6)
+
+
+def synth_logic_short_circuit() -> np.ndarray:
+    """Aggressive short-circuit electric arc + dissonant penalty buzz (~0.54s)."""
+    dur = 0.54
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(105)
+    n_l = rng.standard_normal(len(t)).astype(np.float32)
+    n_r = rng.standard_normal(len(t)).astype(np.float32)
+    arc = np.abs(np.sin(2 * math.pi * 72.0 * t) * np.sin(2 * math.pi * 163.0 * t))
+    sp_l = n_l * (0.30 + 0.70 * arc) * _env_exp(t, 0.002, 0.16)
+    sp_r = n_r * (0.30 + 0.70 * arc) * _env_exp(t, 0.002, 0.16)
+
+    # Harsh tritone buzzer dropping slightly
+    f1 = 235.0 * np.exp(-t * 2.5) + 120.0
+    f2 = 332.0 * np.exp(-t * 2.5) + 168.0
+    p1 = 2 * math.pi * np.cumsum(f1) / SR
+    p2 = 2 * math.pi * np.cumsum(f2) / SR
+    buzz = (0.42 * np.tanh(2.5 * np.sin(p1)) + 0.30 * np.tanh(2.0 * np.sin(p2))) * _env_exp(t, 0.003, 0.24)
+    return _normalize(np.stack([sp_l * 0.72 + buzz, sp_r * 0.72 + buzz], axis=-1), peak_db=-1.2)
+
+
+def synth_logic_alarm_start() -> np.ndarray:
+    """Atmospheric dual-pulse Nexus 90s emergency overload klaxon (~0.88s)."""
+    dur = 0.88
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    s_l = np.zeros_like(t)
+    s_r = np.zeros_like(t)
+    for start in (0.0, 0.36):
+        td = np.maximum(0.0, t - start)
+        g = ((t >= start) & (t < start + 0.30)).astype(np.float32)
+        env = np.clip(td / 0.015, 0.0, 1.0) * np.clip((0.30 - td) / 0.045, 0.0, 1.0) * g
+        freq = 540.0 - 95.0 * np.clip(td / 0.28, 0.0, 1.0)
+        ph = 2 * math.pi * np.cumsum(freq) / SR
+        wave_l = (0.55 * np.tanh(1.6 * np.sin(ph)) + 0.22 * np.sin(2.0 * ph)) * env
+        wave_r = (0.55 * np.tanh(1.6 * np.sin(ph * 1.003 + 0.18)) + 0.22 * np.sin(2.0 * ph)) * env
+        s_l += wave_l
+        s_r += wave_r
+    return _normalize(np.stack([s_l, s_r], axis=-1), peak_db=-2.2)
+
+
 def main() -> None:
     _ensure_ffmpeg()
     generators = {
@@ -243,6 +358,13 @@ def main() -> None:
         "gen_tumbler_up.opus": synth_gen_tumbler_up,
         "gen_tumbler_down.opus": synth_gen_tumbler_down,
         "gen_complete.opus": synth_gen_complete,
+        "logic_chip_snap.opus": synth_logic_chip_snap,
+        "logic_chip_eject.opus": synth_logic_chip_eject,
+        "logic_bus_toggle.opus": synth_logic_bus_toggle,
+        "logic_phase_switch.opus": synth_logic_phase_switch,
+        "logic_cascade_lock.opus": synth_logic_cascade_lock,
+        "logic_short_circuit.opus": synth_logic_short_circuit,
+        "logic_alarm_start.opus": synth_logic_alarm_start,
     }
     for filename, fn in generators.items():
         stereo = fn()

@@ -6,6 +6,7 @@ init python:
             elapsed = renpy.time.time() - store.ch5_satellite_timer_start
             if elapsed >= store.ch5_satellite_timer_duration:
                 renpy.hide_screen("global_satellite_timer_screen")
+                renpy.hide_screen("ch5_lever_puzzle_screen")
                 renpy.hide_screen("ch5_dbd_generator_screen")
                 renpy.jump("ch5_satellite_timer_expired")
 
