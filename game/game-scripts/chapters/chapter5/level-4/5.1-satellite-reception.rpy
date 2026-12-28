@@ -1,4 +1,5 @@
 # --- ГЛОБАЛЬНЫЙ ТАЙМЕР НЕКСУСА ---
+# Отрисовка HUD-экрана global_satellite_timer_screen вынесена в game/modules/minigames/nexus_ui_common.rpy.
 init python:
     def ch5_check_timer_and_jump():
         if store.ch5_satellite_timer_active:
@@ -7,23 +8,6 @@ init python:
                 renpy.hide_screen("global_satellite_timer_screen")
                 renpy.hide_screen("ch5_dbd_generator_screen")
                 renpy.jump("ch5_satellite_timer_expired")
-
-    def ch5_render_timer_text(st, at):
-        if store.ch5_satellite_timer_active:
-            elapsed = renpy.time.time() - store.ch5_satellite_timer_start
-            remaining = max(0.0, store.ch5_satellite_timer_duration - elapsed)
-            return Text(__("ВРЕМЯ ДО ПЕРЕГРУЗКИ: {} сек.").format(int(remaining)), color="#e85c48", size=28, outlines=[(2, "#000000", 0, 0)], bold=True), 0.1
-        return Text(""), None
-
-screen global_satellite_timer_screen():
-    zorder 100
-    if ch5_satellite_timer_active:
-        timer 0.1 action Function(ch5_check_timer_and_jump) repeat True
-        
-        vbox:
-            xalign 0.5
-            yalign 0.05
-            add DynamicDisplayable(ch5_render_timer_text)
 
 # --- МОДУЛЬ НЕКСУС: РЕСЕПШЕН ---
 label ch5_satellite_reception:

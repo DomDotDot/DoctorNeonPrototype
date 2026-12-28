@@ -374,9 +374,9 @@ init python in dev_minigames:
             "id": "ch5_nexus_gamma",
             "tab": "minigames",
             "chapter": "Глава 5 · Нексус C",
-            "tag": "Real-time Skill Check",
+            "tag": "DbD 3 Тумблера",
             "title": "Коридор C: DbD-генератор",
-            "desc": "Ручная раскрутка генератора на реакцию (Пробел / клик в зелёную зону). Опционально с активным таймером 90с.",
+            "desc": "Кольцевой DbD Skill Check на 3 хардкорных тумблерах: Classic (0–33%), Glyph (33–66%) и Wiggle (66–100%). Опционально с 90с таймером.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_nexus_gamma,
         },
@@ -853,7 +853,19 @@ init python in dev_minigames:
                 lines.append(("Решение B (спойлер)", "КРАСНЫЙ + СИНИЙ (Жёлтый выкл)"))
 
         elif entry_id == "ch5_nexus_gamma":
+            t_idx = int(getattr(st, "ch5_dbd_tumbler", 1))
+            t_names = {1: "1/3 Classic", 2: "2/3 Glyph", 3: "3/3 Wiggle"}
+            lines.append(("Тумблер", t_names.get(t_idx, "1/3 Classic")))
             lines.append(("Заряд генератора", "{}%".format(getattr(st, "ch5_dbd_progress", 0))))
+            lines.append(("Скорость / Overdrive", "{:.2f}x  ({:.1f}с)".format(
+                float(getattr(st, "ch5_dbd_speed_mult", 1.0)),
+                float(getattr(st, "ch5_dbd_overdrive_rem", 0.0)),
+            )))
+            lines.append(("Perfect / Good / Miss", "{} (цель 4+) / {} / {}".format(
+                int(getattr(st, "ch5_dbd_perfect_hits", 0)),
+                int(getattr(st, "ch5_dbd_good_hits", 0)),
+                int(getattr(st, "ch5_dbd_miss_count", 0)),
+            )))
             lines.append(("Сбросы таймера", "Были" if getattr(st, "ch5_generators_failed_occurred", False) else "Нет (ачивка OK)"))
 
         elif entry_id in ("ch5_sibyl_quiz", "ch5_sibyl_final_only"):
@@ -1159,6 +1171,41 @@ screen dev_minigame_sandbox_hud():
                                     ysize 30
                                     text_size 13
                                     action Function(dev_minigames.toggle_ch3_daughter_flag)
+
+                            if _hud_id == "ch5_nexus_gamma":
+                                frame:
+                                    background Solid(UI_DIVIDER_COLOR)
+                                    xfill True
+                                    ysize 1
+                                    padding (0, 0)
+                                text "Переключение тумблеров DbD-генератора:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                hbox:
+                                    spacing 6
+                                    xfill True
+                                    textbutton "Т1 (0%)":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_dbd_dev_jump, 0.0)
+                                    textbutton "Т2 Glyph":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_dbd_dev_jump, 34.0)
+                                    textbutton "Т3 Wiggle":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_dbd_dev_jump, 67.0)
+                                    textbutton "96%":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_dbd_dev_jump, 96.0)
 
                             if _hud_id in ("ch5_nexus_beta", "ch5_nexus_gamma", "ch5_hub_nexus", "ch5_hub_nexus_bc"):
                                 frame:
