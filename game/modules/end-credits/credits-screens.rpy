@@ -417,7 +417,7 @@ screen credits_recollection_menu():
     zorder 25
     use ui_menu_backdrop(dim_alpha=0.62)
 
-    key "game_menu" action ShowMenu("memory_recollection")
+    key "game_menu" action ShowMenu("credits_screen")
 
     $ vol1_open = persistent.unlock_gallery or getattr(persistent, "credits_vol1_unlocked", False) or getattr(persistent, "cutcene_vol_1_end_unlocked", False) or getattr(persistent, "chapter_5_unlocked", False)
     $ vol2_open = persistent.unlock_gallery or getattr(persistent, "credits_vol2_unlocked", False) or getattr(persistent, "main_menu_level", 0) >= 7
@@ -471,4 +471,4 @@ screen credits_recollection_menu():
             xsize 760
             ysize 50
 
-            textbutton _("Назад") action ShowMenu("memory_recollection") style "twilight_button_secondary" xalign 0.5 yalign 0.5
+            textbutton _("Назад") action ShowMenu("credits_screen") style "twilight_button_secondary" xalign 0.5 yalign 0.5

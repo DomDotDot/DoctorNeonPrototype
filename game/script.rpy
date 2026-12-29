@@ -1,4 +1,5 @@
 label start:
+    $ book_clear_chapter_screen_skip()
     $ persistent.prologue_first_run = False
     $ _prologue_was_skipped = False
 
@@ -16,6 +17,7 @@ label start:
     jump chapter_1
 
 label chapter_0:
+    $ book_clear_chapter_screen_skip()
     $ persistent.prologue_first_run = False
     $ _prologue_was_skipped = False
     $ sync_character_names_for_chapter(0)

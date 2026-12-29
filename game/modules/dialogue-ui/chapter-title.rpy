@@ -663,6 +663,30 @@ transform chapter_hint_appear:
 
 ## 6. Экран показа главы #######################################################
 
+init -2 python:
+    def book_should_skip_chapter_screen():
+        return bool(renpy.session.get("_book_skip_next_chapter_screen", False))
+
+    def book_consume_chapter_screen_skip(chapter_text, title_text):
+        renpy.session["_book_skip_next_chapter_screen"] = False
+        renpy.session["_book_just_skipped_chapter_screen"] = True
+        try:
+            start_chapter_tracking()
+        except Exception:
+            pass
+        try:
+            update_chapter_save_info(chapter_text, title_text)
+        except Exception:
+            pass
+
+    def book_consume_chapter_pause_skip():
+        return bool(renpy.session.pop("_book_just_skipped_chapter_screen", False))
+
+    def book_clear_chapter_screen_skip():
+        renpy.session["_book_skip_next_chapter_screen"] = False
+        renpy.session["_book_just_skipped_chapter_screen"] = False
+
+
 screen chapter_screen(
     chapter_text,
     title_text,
@@ -675,170 +699,177 @@ screen chapter_screen(
     modal True
     zorder 200
 
+    default _skip_ch_screen = (not preview_mode) and book_should_skip_chapter_screen()
     default _ch_epoch = _chapter_time.perf_counter()
 
-    $ _ch_theme = resolve_chapter_theme(bg_color=bg_color, accent_color=accent_color, theme=theme)
-    $ _ch_gpu = not getattr(persistent, "disable_gpu_animations", False)
-
-    if not preview_mode:
-        on "show" action [Function(start_chapter_tracking), Function(update_chapter_save_info, chapter_text, title_text)]
-
-    # Звуковое сопровождение (синхронизировано с 4.5s ритмом и накатом волны)
-    timer 0.0625 action Play("ui_sfx", "audio/sfx/next-chapter.opus")
-    timer 1.25 action Play("ui_sfx1", "audio/sfx/wave-splash.mp3")
-
-    # Автоматическое завершение после полного укрытия экрана волной (#000000)
-    if preview_mode:
-        timer 4.50 action [Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.35))]
+    if _skip_ch_screen:
+        # Запуск главы из Книги Воспоминаний: без показа экрана главы, без звуков и вспышек,
+        # но с корректным обновлением трекера главы и метаданных сохранений.
+        add Solid("#000000")
+        timer 0.001 action [Function(book_consume_chapter_screen_skip, chapter_text, title_text), Hide("chapter_screen", transition=None), Return()]
     else:
-        timer 4.50 action [Hide("chapter_screen", transition=None), Return()]
+        $ _ch_theme = resolve_chapter_theme(bg_color=bg_color, accent_color=accent_color, theme=theme)
+        $ _ch_gpu = not getattr(persistent, "disable_gpu_animations", False)
 
-    # Мгновенный пропуск кликом или клавишами
-    $ _skip_action = ([Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.3))] if preview_mode else [Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.3)), Return()])
-    key "dismiss" action _skip_action
-    key "button_select" action _skip_action
-    if preview_mode:
-        key "game_menu" action _skip_action
+        if not preview_mode:
+            on "show" action [Function(start_chapter_tracking), Function(update_chapter_save_info, chapter_text, title_text)]
 
-    # Полноэкранная невидимая кнопка для пропуска кликом
-    button:
-        style "empty"
-        mouse "default"
-        xfill True
-        yfill True
-        action _skip_action
+        # Звуковое сопровождение (синхронизировано с 4.5s ритмом и накатом волны)
+        timer 0.0625 action Play("ui_sfx", "audio/sfx/next-chapter.opus")
+        timer 1.25 action Play("ui_sfx1", "audio/sfx/wave-splash.mp3")
 
-    # --------------------------------------------------------------------------
-    # СЛОЙ 1: Живой сумеречный GPU-фон (или чистый статичный фолбэк)
-    # --------------------------------------------------------------------------
-    if _ch_gpu:
-        add Solid("#ffffff") id "ch_backdrop_gpu":
-            xsize config.screen_width
-            ysize config.screen_height
-            at chapter_backdrop_gpu_tf(
-                _ch_epoch,
-                _ch_theme["bg_deep_rgb"],
-                _ch_theme["bg_mid_rgb"],
-                _ch_theme["glow_rgb"],
-                _ch_theme["accent_rgb"]
-            )
-    else:
-        frame id "ch_backdrop_static":
+        # Автоматическое завершение после полного укрытия экрана волной (#000000)
+        if preview_mode:
+            timer 4.50 action [Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.35))]
+        else:
+            timer 4.50 action [Hide("chapter_screen", transition=None), Return()]
+
+        # Мгновенный пропуск кликом или клавишами
+        $ _skip_action = ([Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.3))] if preview_mode else [Stop("ui_sfx1", fadeout=0.2), Hide("chapter_screen", transition=Dissolve(0.3)), Return()])
+        key "dismiss" action _skip_action
+        key "button_select" action _skip_action
+        if preview_mode:
+            key "game_menu" action _skip_action
+
+        # Полноэкранная невидимая кнопка для пропуска кликом
+        button:
             style "empty"
+            mouse "default"
             xfill True
             yfill True
-            background Solid(_ch_theme["bg_deep_hex"])
-            at chapter_fade
-        add "gui/main_menu/vignette.png" id "ch_vignette_static":
-            alpha 0.45
-            at chapter_fade
+            action _skip_action
 
-    # --------------------------------------------------------------------------
-    # СЛОЙ 2 и 3: Открытая сумеречная композиция (ветвь позади + типографика)
-    # --------------------------------------------------------------------------
-    fixed:
-        align (0.5, 0.5)
-        xsize 1440
-        ysize 680
-
-        # Деликатный световой силуэт растущей ветви позади заголовка
+        # --------------------------------------------------------------------------
+        # СЛОЙ 1: Живой сумеречный GPU-фон (или чистый статичный фолбэк)
+        # --------------------------------------------------------------------------
         if _ch_gpu:
-            add "chapter_branch_growth" id "ch_branch":
-                xpos 0.5
-                ypos 0.5
-                xoffset 290
-                yoffset -40
-                at chapter_branch_glow_appear(_ch_theme["accent_hex"])
+            add Solid("#ffffff") id "ch_backdrop_gpu":
+                xsize config.screen_width
+                ysize config.screen_height
+                at chapter_backdrop_gpu_tf(
+                    _ch_epoch,
+                    _ch_theme["bg_deep_rgb"],
+                    _ch_theme["bg_mid_rgb"],
+                    _ch_theme["glow_rgb"],
+                    _ch_theme["accent_rgb"]
+                )
         else:
-            add "gui/branch19.png" id "ch_branch":
-                xpos 0.5
-                ypos 0.5
-                xoffset 290
-                yoffset -40
-                at chapter_branch_static_appear(_ch_theme["accent_hex"])
+            frame id "ch_backdrop_static":
+                style "empty"
+                xfill True
+                yfill True
+                background Solid(_ch_theme["bg_deep_hex"])
+                at chapter_fade
+            add "gui/main_menu/vignette.png" id "ch_vignette_static":
+                alpha 0.45
+                at chapter_fade
 
-        # Центрированный текстовый блок в стиле «Сумеречной гортензии»
-        vbox:
+        # --------------------------------------------------------------------------
+        # СЛОЙ 2 и 3: Открытая сумеречная композиция (ветвь позади + типографика)
+        # --------------------------------------------------------------------------
+        fixed:
             align (0.5, 0.5)
-            spacing 16
-            xmaximum 1320
+            xsize 1440
+            ysize 680
 
-            # Номер главы / эпилог тома
-            text chapter_text id "ch_number":
-                style "chapter_number_style"
-                color _ch_theme["accent_hex"]
-                at chapter_number_appear
+            # Деликатный световой силуэт растущей ветви позади заголовка
+            if _ch_gpu:
+                add "chapter_branch_growth" id "ch_branch":
+                    xpos 0.5
+                    ypos 0.5
+                    xoffset 290
+                    yoffset -40
+                    at chapter_branch_glow_appear(_ch_theme["accent_hex"])
+            else:
+                add "gui/branch19.png" id "ch_branch":
+                    xpos 0.5
+                    ypos 0.5
+                    xoffset 290
+                    yoffset -40
+                    at chapter_branch_static_appear(_ch_theme["accent_hex"])
 
-            # Симметричный расходящийся разделитель с центральным гребнем гортензии
-            hbox:
-                xalign 0.5
-                yalign 0.5
-                spacing 18
+            # Центрированный текстовый блок в стиле «Сумеречной гортензии»
+            vbox:
+                align (0.5, 0.5)
+                spacing 16
+                xmaximum 1320
 
-                fixed:
-                    xsize 270
-                    ysize 3
+                # Номер главы / эпилог тома
+                text chapter_text id "ch_number":
+                    style "chapter_number_style"
+                    color _ch_theme["accent_hex"]
+                    at chapter_number_appear
+
+                # Симметричный расходящийся разделитель с центральным гребнем гортензии
+                hbox:
+                    xalign 0.5
                     yalign 0.5
-                    add "gui/theme/divider_line.png" id "ch_ray_left":
+                    spacing 18
+
+                    fixed:
                         xsize 270
                         ysize 3
-                        at chapter_divider_ray(_ch_theme["accent_hex"], _ch_theme["use_native_crest"], 1.0)
+                        yalign 0.5
+                        add "gui/theme/divider_line.png" id "ch_ray_left":
+                            xsize 270
+                            ysize 3
+                            at chapter_divider_ray(_ch_theme["accent_hex"], _ch_theme["use_native_crest"], 1.0)
 
-                fixed:
-                    xsize 220
-                    ysize 64
-                    yalign 0.5
-                    add "gui/theme/hydrangea_divider_crest.png" id "ch_crest":
-                        ysize 62
-                        fit "contain"
-                        at chapter_crest_bloom(_ch_theme["accent_hex"], _ch_theme["use_native_crest"])
+                    fixed:
+                        xsize 220
+                        ysize 64
+                        yalign 0.5
+                        add "gui/theme/hydrangea_divider_crest.png" id "ch_crest":
+                            ysize 62
+                            fit "contain"
+                            at chapter_crest_bloom(_ch_theme["accent_hex"], _ch_theme["use_native_crest"])
 
-                fixed:
-                    xsize 270
-                    ysize 3
-                    yalign 0.5
-                    add "gui/theme/divider_line.png" id "ch_ray_right":
+                    fixed:
                         xsize 270
                         ysize 3
-                        at chapter_divider_ray(_ch_theme["accent_hex"], _ch_theme["use_native_crest"], 0.0)
+                        yalign 0.5
+                        add "gui/theme/divider_line.png" id "ch_ray_right":
+                            xsize 270
+                            ysize 3
+                            at chapter_divider_ray(_ch_theme["accent_hex"], _ch_theme["use_native_crest"], 0.0)
 
-            # Главный заголовок главы (Philosopher-Bold)
-            text title_text id "ch_title":
-                style "chapter_title_style"
-                at chapter_title_appear
+                # Главный заголовок главы (Philosopher-Bold)
+                text title_text id "ch_title":
+                    style "chapter_title_style"
+                    at chapter_title_appear
 
-            # Опциональный подзаголовок (акты главы 4.5 и т.п.)
-            if subtitle_text:
-                text subtitle_text id "ch_subtitle":
-                    style "chapter_subtitle_style"
-                    color _ch_theme["subtitle_hex"]
-                    at chapter_sub_appear
+                # Опциональный подзаголовок (акты главы 4.5 и т.п.)
+                if subtitle_text:
+                    text subtitle_text id "ch_subtitle":
+                        style "chapter_subtitle_style"
+                        color _ch_theme["subtitle_hex"]
+                        at chapter_sub_appear
 
-    # --------------------------------------------------------------------------
-    # СЛОЙ 4: Ненавязчивая подсказка пропуска (уходит под волну в финале)
-    # --------------------------------------------------------------------------
-    text _("Нажмите в любое место для продолжения") id "ch_hint":
-        style "chapter_skip_hint"
-        at chapter_hint_appear
+        # --------------------------------------------------------------------------
+        # СЛОЙ 4: Ненавязчивая подсказка пропуска (уходит под волну в финале)
+        # --------------------------------------------------------------------------
+        text _("Нажмите в любое место для продолжения") id "ch_hint":
+            style "chapter_skip_hint"
+            at chapter_hint_appear
 
-    # --------------------------------------------------------------------------
-    # СЛОЙ 5: Живая диагональная водная GPU-волна с каустикой (или fadeout)
-    # --------------------------------------------------------------------------
-    if _ch_gpu:
-        add Solid("#ffffff") id "ch_wave_gpu":
-            xsize config.screen_width
-            ysize config.screen_height
-            at chapter_wave_gpu_tf(
-                _ch_epoch,
-                _ch_theme["bg_deep_rgb"],
-                _ch_theme["glow_rgb"],
-                _ch_theme["accent_rgb"]
-            )
-    else:
-        add Solid("#000000") id "ch_wave_static":
-            xsize config.screen_width
-            ysize config.screen_height
-            at chapter_static_fadeout
+        # --------------------------------------------------------------------------
+        # СЛОЙ 5: Живая диагональная водная GPU-волна с каустикой (или fadeout)
+        # --------------------------------------------------------------------------
+        if _ch_gpu:
+            add Solid("#ffffff") id "ch_wave_gpu":
+                xsize config.screen_width
+                ysize config.screen_height
+                at chapter_wave_gpu_tf(
+                    _ch_epoch,
+                    _ch_theme["bg_deep_rgb"],
+                    _ch_theme["glow_rgb"],
+                    _ch_theme["accent_rgb"]
+                )
+        else:
+            add Solid("#000000") id "ch_wave_static":
+                xsize config.screen_width
+                ysize config.screen_height
+                at chapter_static_fadeout
 
 
 ## 7. Стили оформления текста («Сумеречная гортензия») #########################

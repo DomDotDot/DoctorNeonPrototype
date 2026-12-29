@@ -251,6 +251,38 @@ screen credits_screen():
                                         text _("Тестировщик и вдохновитель:") font UI_FONT_SEMIBOLD size 20 color UI_TEXT_SECONDARY
                                         text "Overhappy_Avali" font UI_FONT_BOLD size 20 color UI_TEXT_PRIMARY
 
+                            # Повторный просмотр титров (перенесено из прежнего меню Воспоминаний)
+                            $ _vol1_credits_open = getattr(persistent, "unlock_gallery", False) or getattr(persistent, "credits_vol1_unlocked", False) or getattr(persistent, "cutcene_vol_1_end_unlocked", False) or getattr(persistent, "chapter_5_unlocked", False)
+                            $ _vol2_credits_open = getattr(persistent, "unlock_gallery", False) or getattr(persistent, "credits_vol2_unlocked", False) or getattr(persistent, "main_menu_level", 0) >= 7
+
+                            frame:
+                                style "twilight_card"
+                                xfill True
+                                vbox:
+                                    spacing 14
+                                    xfill True
+
+                                    text _("Повторный просмотр титров") style "twilight_section_title" size 23
+                                    text _("Открывается после завершения соответствующего тома истории.") style "twilight_hint_text"
+
+                                    vbox:
+                                        spacing 10
+                                        xfill True
+
+                                        textbutton (_("Том 1 — Синяя Ворона") if _vol1_credits_open else _("Том 1 — Закрыто")):
+                                            sensitive _vol1_credits_open
+                                            action Replay("credits_replay_vol1", locked=False)
+                                            style "twilight_button"
+                                            xsize 560
+                                            xalign 0.5
+
+                                        textbutton (_("Том 2 — Резонирующий Диссонанс") if _vol2_credits_open else _("Том 2 — Закрыто")):
+                                            sensitive _vol2_credits_open
+                                            action Replay("credits_replay_vol2", locked=False)
+                                            style "twilight_button"
+                                            xsize 560
+                                            xalign 0.5
+
             use ui_panel_hydrangeas(tl_size=145, br_size=110)
 
         # Внешний футер строго под рамкой

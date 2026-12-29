@@ -261,10 +261,10 @@ screen main_menu():
 
             use hydrangea_nav_item(_("Новая игра"), DiamondStart(), is_primary=(not _has_continue))
             use hydrangea_nav_item(_("Загрузить"), ShowMenu("load"))
-            use hydrangea_nav_item(_("Выбор глав"), ShowMenu("chapter_select"))
+            use hydrangea_nav_item(_("Выбор глав"), ShowMenu("book_recollection_hub", initial_tab="chapters", _transition=diamond_wipe))
 
-            if renpy.has_screen("memory_recollection"):
-                use hydrangea_nav_item(_("Воспоминания"), ShowMenu("memory_recollection"))
+            if renpy.has_screen("book_recollection_hub") or renpy.has_screen("memory_recollection"):
+                use hydrangea_nav_item(_("Воспоминания"), ShowMenu("book_recollection_hub", initial_tab="gallery", _transition=diamond_wipe))
 
             use hydrangea_nav_item(_("Настройки"), ShowMenu("settings_menu"))
             use hydrangea_nav_item(_("Об игре"), ShowMenu("about_menu"))

@@ -65,124 +65,13 @@ screen gallery_thumbnail_button(item, delay_time=0.25):
             action NullAction()
 
 
-# --- ЭКРАН МЕНЮ ГАЛЕРЕИ ---
+# --- ЭКРАН МЕНЮ ГАЛЕРЕИ (делегирован Книге Воспоминаний) ---
 screen gallery():
     tag menu
-    use ui_menu_backdrop(dim_alpha=0.64)
-    key "game_menu" action ShowMenu("memory_recollection")
+    modal True
+    zorder 25
 
-    default page = 0
-    default has_paginated = False
-
-    $ max_page = (len(gallery_items) - 1) // gal_cells if len(gallery_items) > 0 else 0
-    $ start_index = page * gal_cells
-    $ end_index = min(start_index + gal_cells, len(gallery_items))
-    $ current_items = gallery_items[start_index:end_index]
-
-    fixed:
-        align (0.5, 0.5)
-        xsize 1400
-        ysize 920
-        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
-
-        # Верхняя стеклянная рамка (внутри шапка и сетка 3×3)
-        fixed:
-            xpos 0
-            ypos 0
-            xsize 1400
-            ysize 854
-
-            frame:
-                background UI_FRAME_PANEL
-                xfill True
-                yfill True
-                padding (42, 26)
-
-                fixed:
-                    xfill True
-                    yfill True
-
-                    vbox:
-                        xpos 0
-                        ypos 0
-                        xfill True
-                        spacing 14
-
-                        hbox:
-                            xfill True
-                            yalign 0.5
-                            frame:
-                                background None
-                                padding (UI_HEADER_FLOWER_PAD, 0, 0, 0)
-                                yalign 0.5
-                                text _("Галерея CG") style "twilight_title_text" text_align 0.0
-                            text _("Страница [page+1] из [max_page+1]") style "twilight_hint_text" xalign 1.0 yalign 0.5
-
-                        use ui_section_divider()
-
-                    fixed:
-                        xpos 0
-                        ypos 74
-                        xfill True
-                        ysize 728
-
-                        if len(gallery_items) == 0:
-                            text _("Пока нет открытых иллюстраций.") font UI_FONT_BODY size 22 color UI_TEXT_MUTED align (0.5, 0.5)
-                        else:
-                            grid gal_cols gal_rows:
-                                spacing 18
-                                align (0.5, 0.5)
-
-                                for i, item in enumerate(current_items):
-                                    $ delay_val = i * 0.05 if has_paginated else 0.0
-                                    use gallery_thumbnail_button(item, delay_val) id ("gal_thumb_p" + str(page) + "_" + item.name.replace(" ", "_"))
-
-                                for i in range(gal_cells - len(current_items)):
-                                    null width (gal_thumb_x + 16) height (gal_thumb_y + 16)
-
-            use ui_panel_hydrangeas(tl_size=150, br_size=115)
-
-        # Внешний футер строго под рамкой
-        hbox:
-            xpos 0
-            ypos 872
-            xsize 1400
-            ysize 48
-
-            text _("ESC — Вернуться в Воспоминания") style "twilight_footer_hint_text" yalign 0.5
-
-            hbox:
-                xalign 0.5
-                spacing 16
-                yalign 0.5
-
-                button:
-                    style "twilight_mini_btn"
-                    xsize 52
-                    ysize 44
-                    padding (0, 0)
-                    sensitive (page > 0)
-                    action [SetScreenVariable("page", max(0, page - 1)), SetScreenVariable("has_paginated", True)]
-                    add "gui/icons/ic_left.png" at ui_icon_interactive(22)
-
-                text _("Страница [page+1] / [max_page+1]") font UI_FONT_SEMIBOLD size 19 color UI_TEXT_PRIMARY outlines [ (2, "#050b18e6", 0, 1) ] yalign 0.5
-
-                button:
-                    style "twilight_mini_btn"
-                    xsize 52
-                    ysize 44
-                    padding (0, 0)
-                    sensitive (page < max_page)
-                    action [SetScreenVariable("page", min(max_page, page + 1)), SetScreenVariable("has_paginated", True)]
-                    add "gui/icons/ic_right.png" at ui_icon_interactive(22)
-
-            textbutton _("Назад"):
-                action ShowMenu("memory_recollection")
-                style "twilight_button_secondary"
-                xsize 190
-                ysize 44
-                xalign 1.0
-                yalign 0.5
+    use book_recollection_view(initial_tab="gallery", skip_closed=True)
 
 
 # --- ЭКРАН ПРОСМОТРА (СЛАЙДШОУ) ---
@@ -211,7 +100,7 @@ screen gallery_view(item):
             xfill True
             yfill True
             background None
-            action If(idx < len(unlocked_imgs) - 1, SetScreenVariable("idx", idx + 1), ShowMenu("gallery"))
+            action If(idx < len(unlocked_imgs) - 1, SetScreenVariable("idx", idx + 1), ShowMenu("book_recollection_hub", initial_tab="gallery", skip_closed=True, _transition=Dissolve(0.28)))
 
         if item.name or current_desc:
             frame:
@@ -254,11 +143,11 @@ screen gallery_view(item):
         button:
             style "twilight_utility_btn"
             align (0.975, 0.03)
-            action ShowMenu("gallery")
+            action ShowMenu("book_recollection_hub", initial_tab="gallery", skip_closed=True, _transition=Dissolve(0.28))
             tooltip _("Закрыть просмотр (ESC)")
             add "gui/icons/ic_close.png" at ui_icon_interactive(24)
 
     else:
-        textbutton _("Ошибка: Нет иллюстраций") action ShowMenu("gallery") style "twilight_button" align (0.5, 0.5)
+        textbutton _("Ошибка: Нет иллюстраций") action ShowMenu("book_recollection_hub", initial_tab="gallery", skip_closed=True, _transition=Dissolve(0.28)) style "twilight_button" align (0.5, 0.5)
 
-    key "game_menu" action ShowMenu("gallery")
+    key "game_menu" action ShowMenu("book_recollection_hub", initial_tab="gallery", skip_closed=True, _transition=Dissolve(0.28))
