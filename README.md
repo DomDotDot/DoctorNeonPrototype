@@ -18,7 +18,7 @@
 <!-- BADGES -->
 <!-- STATS_BADGES:START -->
 ![Words](https://img.shields.io/badge/Words-138.8k-blue?style=flat-square&logo=gitbook&logoColor=white)
-![Lines](https://img.shields.io/badge/Lines-6%20232-4c1?style=flat-square)
+![Lines](https://img.shields.io/badge/Lines-6%20233-4c1?style=flat-square)
 ![Chapters](https://img.shields.io/badge/Chapters-11%20-8a2be2?style=flat-square)
 ![Dialogue](https://img.shields.io/badge/Dialogue-33%25-informational?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -245,8 +245,8 @@ To package a standalone release for players (Windows, Linux, macOS):
 | Metric | Value | Ratio |
 | :--- | :---: | :--- |
 | **Total Words** | **138 756** | `100%` |
-| **Total Script Lines** | **6 232** | `100%` |
-| Narration / Description | 92 710 words / 3 291 lines | `66.8%` ███████░░░ |
+| **Total Script Lines** | **6 233** | `100%` |
+| Narration / Description | 92 710 words / 3 292 lines | `66.8%` ███████░░░ |
 | Spoken Dialogue (Characters) | 46 046 words / 2 941 lines | `33.2%` ███░░░░░░░ |
 | Unique Speakers | 104 | — |
 | Script Files (.rpy) | 160 | — |
@@ -265,8 +265,8 @@ To package a standalone release for players (Windows, Linux, macOS):
 | **Chapter 7: Fog of War** | 6 | 310 | 6 675 | `32.5%` ███░░░░░ |
 | **Chapter 8: School Days...?** | 22 | 1 508 | 28 023 | `30.7%` ██░░░░░░ |
 | **Chapter 9: Resonating Dissonance** | 7 | 188 | 4 421 | `24.4%` ██░░░░░░ |
-| **Flashbacks & Memory Fragments** | 13 | 386 | 11 972 | `23.6%` ██░░░░░░ |
-| **TOTAL** | **160** | **6 232** | **138 756** | `33.2%` |
+| **Flashbacks & Memory Fragments** | 13 | 387 | 11 972 | `23.6%` ██░░░░░░ |
+| **TOTAL** | **160** | **6 233** | **138 756** | `33.2%` |
 
 ### Character Dialogue Distribution
 

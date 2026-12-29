@@ -69,7 +69,7 @@ label chapter1_meeting_aftermath_hallway:
         """
 
         stop music fadeout 1.5
-        show alex shadowed at center with dissolve
+        show alex serious at center with dissolve
 
         narrator """
         Слова сорвались с языка ядовитой желчью — слепой удар раненого зверя по первому, кто оказался рядом.
@@ -82,7 +82,7 @@ label chapter1_meeting_aftermath_hallway:
         alex "..."
 
         hide alex with easeoutleft
-        show neon despair at center with move
+        show neon broken at center with move
 
         narrator """
         Я осталась совершенно одна посреди пустого, вылизанного холла дирекции.

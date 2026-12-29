@@ -289,7 +289,7 @@ label chapter1_lab_morning:
         Экран смартфона в ее пальцах погас. Утренняя легкость слетела с ее лица так резко, будто в комнате разом выбили все лампы.
         """
 
-        show alex shadowed with dissolve
+        show alex serious with dissolve
         play music "music/BGM/ElectricityInAir.opus" fadein 3.0 volume 0.5
 
         narrator "Она медленно опустила руки вдоль тела. Пальцы сжались в кулаки — так туго, что побелели костяшки. Голос прозвучал глухо, сдавленно, сквозь еле сдерживаемую дрожь закипающей ярости:"
@@ -366,7 +366,7 @@ label chapter1_lab_morning:
         Как я могу хаять место, которому обязана всем? Тетя бы никогда не привела меня туда, где...
         """
 
-        show alex shadowed with dissolve
+        show alex serious with dissolve
 
         narrator """
         Я не договорила.
@@ -382,7 +382,7 @@ label chapter1_lab_morning:
         Не дожидаясь ответа, Алекс резко развернула и шагнула к выходу.
         """
 
-        show alex shadowed at left with easeoutleft
+        show alex serious at left with easeoutleft
         show neon surprised at center with easeinleft
 
         neon "Постой! Алекс, постой!"
@@ -393,7 +393,7 @@ label chapter1_lab_morning:
 
         play sound "sfx/sfx_zap-hard1.opus" volume 1.8
         show white with Dissolve(0.1)
-        show neon eyehurt with vpunch
+        show neon shadowed with vpunch
         hide white with Dissolve(0.15)
 
         narrator "ШАРАХ!"

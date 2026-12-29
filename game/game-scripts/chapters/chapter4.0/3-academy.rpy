@@ -278,7 +278,7 @@ label chapter4_0_academy:
     call zurich_university_flashback_2 from _call_zurich_university_flashback_2
 
     show black with Dissolve(2.0)
-    show neon eyehurt with dissolve
+    show neon shadowed with dissolve
     play ambient "ambient/AllConsumingFog.opus" fadein 5.0 volume 0.3
 
     narrator """
@@ -306,7 +306,7 @@ label chapter4_0_academy:
     """
 
     show argon suit_surprised at left with dissolve
-    show neon eyehurt at right with dissolve
+    show neon shadowed at right with dissolve
 
     argon "Неон? Эй, Неон, ты в порядке? Ты бледная как стена."
 
