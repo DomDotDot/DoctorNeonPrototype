@@ -348,6 +348,169 @@ def synth_logic_alarm_start() -> np.ndarray:
     return _normalize(np.stack([s_l, s_r], axis=-1), peak_db=-2.2)
 
 
+def synth_hyd_valve_pump() -> np.ndarray:
+    """Short pressurized hydraulic servo impulse (~0.26s)."""
+    dur = 0.26
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    f = 105.0 + 75.0 * np.clip(t / 0.20, 0.0, 1.0)
+    ph = 2 * math.pi * np.cumsum(f) / SR
+    hum = (0.50 * np.sin(ph) + 0.25 * np.sin(2.0 * ph) + 0.14 * np.sin(3.0 * ph)) * _env_exp(t, 0.015, 0.12)
+    rng = np.random.default_rng(201)
+    air = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.010, 0.09) * 0.18
+    return _normalize(np.stack([hum + air, hum * 0.96 + air], axis=-1), peak_db=-4.5)
+
+
+def synth_hyd_valve_vent() -> np.ndarray:
+    """Crisp high-pressure steam vent hiss (~0.30s)."""
+    dur = 0.30
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(202)
+    n_l = rng.standard_normal(len(t)).astype(np.float32)
+    n_r = rng.standard_normal(len(t)).astype(np.float32)
+    # Simple high-pass difference for crisp steam hiss
+    hp_l = np.diff(n_l, prepend=0.0) * _env_exp(t, 0.008, 0.13)
+    hp_r = np.diff(n_r, prepend=0.0) * _env_exp(t, 0.008, 0.13)
+    whistle = 0.14 * np.sin(2 * math.pi * (1650.0 - 450.0 * t) * t) * _env_exp(t, 0.005, 0.09)
+    return _normalize(np.stack([hp_l * 0.65 + whistle, hp_r * 0.65 + whistle], axis=-1), peak_db=-4.5)
+
+
+def synth_hyd_damper_engage() -> np.ndarray:
+    """Heavy pneumatic friction damper lock clunk (~0.22s)."""
+    dur = 0.22
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(203)
+    clack = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0006, 0.012) * 0.65
+    f = 180.0 * np.exp(-t * 16.0) + 68.0
+    thud = 0.62 * np.sin(2 * math.pi * np.cumsum(f) / SR) * _env_exp(t, 0.001, 0.065)
+    lock = 0.26 * np.sin(2 * math.pi * 520.0 * t) * _env_exp(t, 0.002, 0.040)
+    return _normalize(np.stack([clack + thud + lock, clack + thud + lock * 0.94], axis=-1), peak_db=-3.2)
+
+
+def synth_hyd_damper_overheat() -> np.ndarray:
+    """Thermal steam whistle + descending cutout beep (~0.52s)."""
+    dur = 0.52
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(204)
+    steam = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.01, 0.22) * 0.48
+    f = 1280.0 * np.exp(-t * 3.5) + 420.0
+    beep = 0.42 * np.sin(2 * math.pi * np.cumsum(f) / SR) * _env_exp(t, 0.003, 0.18)
+    return _normalize(np.stack([steam + beep, steam * 0.92 + beep], axis=-1), peak_db=-2.2)
+
+
+def synth_hyd_stage_lock() -> np.ndarray:
+    """Satisfying hydraulic seal lock + bright harmonic chime (~0.56s)."""
+    dur = 0.56
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(205)
+    detent = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0008, 0.014) * 0.60
+    sub = 0.48 * np.sin(2 * math.pi * 120.0 * t) * _env_exp(t, 0.002, 0.075)
+    s_l = np.zeros_like(t)
+    s_r = np.zeros_like(t)
+    for freq, dly, amp in ((523.25, 0.015, 0.36), (783.99, 0.055, 0.32), (1046.5, 0.095, 0.28)):
+        td = np.maximum(0.0, t - dly)
+        g = (t >= dly).astype(np.float32)
+        env = _env_exp(td, 0.005, 0.20) * g
+        s_l += amp * np.sin(2 * math.pi * freq * td) * env
+        s_r += amp * np.sin(2 * math.pi * (freq * 1.003) * td + 0.2) * env
+    return _normalize(np.stack([detent + sub + s_l, detent + sub + s_r], axis=-1), peak_db=-1.8)
+
+
+def synth_hyd_shock_warn() -> np.ndarray:
+    """Urgent dual pipe-hammer warning ping before Stage 3 hydraulic shock (~0.58s)."""
+    dur = 0.58
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    out_l = np.zeros_like(t)
+    out_r = np.zeros_like(t)
+    for start, f0 in ((0.0, 880.0), (0.24, 1174.66)):
+        td = np.maximum(0.0, t - start)
+        g = (t >= start).astype(np.float32)
+        env = _env_exp(td, 0.002, 0.095) * g
+        pipe = (0.55 * np.sin(2 * math.pi * f0 * td) + 0.28 * np.sin(2 * math.pi * (f0 * 1.505) * td)) * env
+        knock = 0.45 * np.sin(2 * math.pi * 145.0 * td) * _env_exp(td, 0.001, 0.035) * g
+        out_l += pipe + knock
+        out_r += pipe * 0.96 + knock
+    return _normalize(np.stack([out_l, out_r], axis=-1), peak_db=-1.8)
+
+
+def synth_hyd_glass_creak() -> np.ndarray:
+    """Sharp tense glass micro-fracture stress tick (~0.24s)."""
+    dur = 0.24
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(207)
+    # High crystalline stress partials (2.8kHz, 4.1kHz, 5.7kHz)
+    s_l = np.zeros_like(t)
+    s_r = np.zeros_like(t)
+    for dly, amp in ((0.0, 0.85), (0.048, 0.55), (0.085, 0.35)):
+        td = np.maximum(0.0, t - dly)
+        g = (t >= dly).astype(np.float32)
+        env = _env_exp(td, 0.0005, 0.022) * g
+        cr = (
+            0.45 * np.sin(2 * math.pi * 2840.0 * td)
+            + 0.35 * np.sin(2 * math.pi * 4120.0 * td + 0.6)
+            + 0.25 * np.sin(2 * math.pi * 5680.0 * td + 1.2)
+        ) * env * amp
+        s_l += cr
+        s_r += cr * 0.93
+    snap = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.0003, 0.009) * 0.45
+    return _normalize(np.stack([s_l + snap, s_r + snap], axis=-1), peak_db=-2.0)
+
+
+def synth_hyd_glass_shatter() -> np.ndarray:
+    """Visceral crimson ampoule glass shatter + steel jaws slamming shut (~0.88s)."""
+    dur = 0.88
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(208)
+
+    # Heavy steel clamp crunch impact
+    slam_f = 165.0 * np.exp(-t * 16.0) + 46.0
+    slam = 0.62 * np.sin(2 * math.pi * np.cumsum(slam_f) / SR) * _env_exp(t, 0.001, 0.10)
+    burst_l = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.001, 0.14) * 0.72
+    burst_r = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.001, 0.14) * 0.72
+
+    # Cascading glass shard tinkles (18 scattered crystalline pings)
+    shards_l = np.zeros_like(t)
+    shards_r = np.zeros_like(t)
+    for idx in range(18):
+        dly = 0.008 + float(rng.uniform(0.0, 0.42))
+        freq = float(rng.uniform(2400.0, 7200.0))
+        pan = float(rng.uniform(0.2, 0.8))
+        td = np.maximum(0.0, t - dly)
+        g = (t >= dly).astype(np.float32)
+        ping = np.sin(2 * math.pi * freq * td) * _env_exp(td, 0.0004, 0.045) * g * 0.22
+        shards_l += ping * (1.0 - pan)
+        shards_r += ping * pan
+
+    return _normalize(np.stack([slam + burst_l + shards_l, slam + burst_r + shards_r], axis=-1), peak_db=-1.0)
+
+
+def synth_hyd_clamp_release() -> np.ndarray:
+    """Satisfying full pressure blowdown steam hiss + heavy jaws opening + resolve chord (~1.15s)."""
+    dur = 1.15
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(209)
+
+    # Long hydraulic steam blowdown hiss
+    hiss_l = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.025, 0.36) * 0.55
+    hiss_r = np.diff(rng.standard_normal(len(t)).astype(np.float32), prepend=0.0) * _env_exp(t, 0.025, 0.36) * 0.55
+
+    # Mechanical jaw unlatch clunk at t=0.14s
+    t1 = np.maximum(0.0, t - 0.14)
+    g1 = (t >= 0.14).astype(np.float32)
+    unlatch = 0.55 * np.sin(2 * math.pi * 135.0 * t1) * _env_exp(t1, 0.002, 0.07) * g1
+
+    # Warm scientific completion chord at t=0.22s (D5 - A5 - C#6 - F#6)
+    tc = np.maximum(0.0, t - 0.22)
+    gc = (t >= 0.22).astype(np.float32)
+    c_l = np.zeros_like(t)
+    c_r = np.zeros_like(t)
+    for freq, amp in ((587.33, 0.32), (880.0, 0.26), (1108.73, 0.20), (1479.98, 0.16)):
+        env = _env_exp(tc, 0.025, 0.38) * gc
+        c_l += amp * np.sin(2 * math.pi * freq * tc) * env
+        c_r += amp * np.sin(2 * math.pi * (freq * 1.0025) * tc + 0.25) * env
+
+    return _normalize(np.stack([hiss_l + unlatch + c_l, hiss_r + unlatch + c_r], axis=-1), peak_db=-1.5)
+
+
 def main() -> None:
     _ensure_ffmpeg()
     generators = {
@@ -365,6 +528,15 @@ def main() -> None:
         "logic_cascade_lock.opus": synth_logic_cascade_lock,
         "logic_short_circuit.opus": synth_logic_short_circuit,
         "logic_alarm_start.opus": synth_logic_alarm_start,
+        "hyd_valve_pump.opus": synth_hyd_valve_pump,
+        "hyd_valve_vent.opus": synth_hyd_valve_vent,
+        "hyd_damper_engage.opus": synth_hyd_damper_engage,
+        "hyd_damper_overheat.opus": synth_hyd_damper_overheat,
+        "hyd_stage_lock.opus": synth_hyd_stage_lock,
+        "hyd_shock_warn.opus": synth_hyd_shock_warn,
+        "hyd_glass_creak.opus": synth_hyd_glass_creak,
+        "hyd_glass_shatter.opus": synth_hyd_glass_shatter,
+        "hyd_clamp_release.opus": synth_hyd_clamp_release,
     }
     for filename, fn in generators.items():
         stereo = fn()

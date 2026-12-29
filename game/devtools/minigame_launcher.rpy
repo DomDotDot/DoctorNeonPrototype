@@ -94,21 +94,8 @@ init python in dev_minigames:
         st.ch5_monorail_terminal_seen = True
         st.ch5_robotics_solved = False
         if direct:
-            h = renpy.random.randint(1, 12)
-            m = renpy.random.randint(0, 59)
-            if h == 3 and m == 14:
-                m = 15
-            st.ch5_clock_hours = h
-            st.ch5_clock_minutes = m
-            st.ch5_robotics_last_attempt = None
-            st.ch5_robotics_fail_count = 0
-            st.ch5_robotics_reset_occurred = False
+            st.ch5_hydraulic_init()
             return {"label": "ch5_robot_puzzle", "bg": "ch05_bg17_v01"}
-        st.ch5_clock_hours = None
-        st.ch5_clock_minutes = None
-        st.ch5_robotics_last_attempt = None
-        st.ch5_robotics_fail_count = 0
-        st.ch5_robotics_reset_occurred = False
         return {"label": "ch5_level3_robotics", "bg": None}
 
     def _prep_ch5_hop_bulls_cows(direct):
@@ -335,9 +322,9 @@ init python in dev_minigames:
             "id": "ch5_robotics_hydraulic",
             "tab": "minigames",
             "chapter": "Глава 5 · Ур. 3",
-            "tag": "GUI-пульт",
+            "tag": "Hold & Balance",
             "title": "Гидравлика: калибровка 314 PSI",
-            "desc": "Робототехника. Аналоговый манометр с двумя вентилями (цель: число Пи — 3:14) и сбросом после 2 промахов.",
+            "desc": "Робототехника. 3-этапный физический симулятор Hold-and-Balance на 60 FPS GPU-манометре, целостность ампулы «Цито-В» и Game Over.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_robotics_hydraulic,
         },
@@ -801,15 +788,14 @@ init python in dev_minigames:
         lines = []
 
         if entry_id == "ch5_robotics_hydraulic":
-            h = getattr(st, "ch5_clock_hours", None)
-            m = getattr(st, "ch5_clock_minutes", None)
-            fails = getattr(st, "ch5_robotics_fail_count", 0) or 0
-            if h is not None and m is not None:
-                psi = h * 100 + m
-                lines.append(("Текущее давление", "{:d}:{:02d} ({} PSI)".format(h, m, psi)))
-            lines.append(("Промахов", "{} (сброс каждые 2)".format(fails)))
-            if show_spoilers:
-                lines.append(("Ответ (спойлер)", "3:14 (314 PSI)"))
+            eng_h = getattr(st, "_ch5_hydraulic_engine", None)
+            if eng_h is not None:
+                tgt, tol, _ = eng_h.stage_spec()
+                lines.append(("Этап / Цель", "{}/3  ({:.0f} ± {:.0f} PSI)".format(eng_h.stage, tgt, tol)))
+                lines.append(("Давление / Целостность", "{:.1f} PSI  |  {}%".format(eng_h.psi, int(round(eng_h.integrity)))))
+                lines.append(("Нагрев демпфера", "{}%{}".format(int(round(eng_h.damper_heat)), " (ПЕРЕГРЕВ)" if eng_h.damper_overheated else "")))
+                if show_spoilers:
+                    lines.append(("Профиль стенда", "Дрейф {:+.0f} · Волна {:.2f} Гц".format(eng_h.leak_accel, eng_h.wave_freq)))
 
         elif entry_id == "ch5_hop_bulls_cows":
             lines.append(("Талон / Текущий", "{} / {}".format(
@@ -1131,18 +1117,49 @@ screen dev_minigame_sandbox_hud():
                                 text "Специфичных переменных для текущего экрана нет." font UI_FONT_BODY size 13 color UI_TEXT_MUTED
 
                             # Контекстные dev-кнопки под конкретную мини-игру
-                            if _hud_id == "ch5_robotics_hydraulic":
+                            if _hud_id == "ch5_robotics_hydraulic" and renpy.get_screen("ch5_hydraulic_puzzle_screen"):
                                 frame:
                                     background Solid(UI_DIVIDER_COLOR)
                                     xfill True
                                     ysize 1
                                     padding (0, 0)
-                                textbutton "Выставить 3:13 (1 клик до победы)":
-                                    style "twilight_mini_btn"
+                                text "Отладка гидравлики (314 PSI):" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                hbox:
+                                    spacing 6
                                     xfill True
-                                    ysize 30
-                                    text_size 13
-                                    action Function(dev_minigames.hydraulic_set_near_solution)
+                                    textbutton "Этап I":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_hydraulic_dev_stage, 1)
+                                    textbutton "Этап II":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_hydraulic_dev_stage, 2)
+                                    textbutton "Этап III":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_hydraulic_dev_stage, 3)
+                                hbox:
+                                    spacing 6
+                                    xfill True
+                                    textbutton "Тест Game Over":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_hydraulic_dev_shatter)
+                                    textbutton "Сразу победа":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_hydraulic_dev_win)
 
                             if _hud_id == "ch5_hop_bulls_cows":
                                 frame:
