@@ -191,10 +191,34 @@ label dream_sequence_japan_5:
         А я... Я побежала обратно, в свою комнату. В свою кроватку. Забилась в самый дальний угол, накрылась с головой одеялом.
 
         Я начала молиться, чтобы проснуться. Чтобы все исчезло. Чтобы это был просто сон.
-
-        Из дыма и огня, как демон, выходит она. 'Тетя'.
     """
-    
+
+    # --- КИНЕМАТИКА: ОТКРЫВАНИЕ СЁДЗИ (v02 -> v03 -> v04) ---
+    window hide dissolve
+
+    # Кадр 1: закрытая дверь, силуэт за пылающим сёдзи
+    play ambient "ambient/house_burn.opus" volume 0.28 fadein 1.2
+    scene ch05_cg107_v02 at shoji_door_still with Dissolve(0.6)
+    pause 1.8
+
+    # Кадр 2 (самый затяжной): руки с усилием раздвигают створки, нарастающая мелкая дрожь камеры
+    play sound "sfx/sfx_Rumble.opus" fadein 0.4 volume 1.1
+    # TODO (опционально): заменить на отдельный SFX скрипа деревянного сёдзи при добавлении
+    scene ch05_cg107_v03 at shoji_door_pry_open with Dissolve(0.22)
+    pause 3.6
+
+    # Кадр 3: створки распахнуты настежь, удар и шаг из пламени
+    stop sound fadeout 0.15
+    play sound "sfx/door-slam.opus" volume 1.5
+    $ renpy.music.set_volume(0.62, delay=0.35, channel="ambient")
+    scene ch05_cg107_v04 at shoji_door_burst_open with { "master" : hpunch }
+    with { "effect": hpunch }
+    pause 1.6
+
+    window show dissolve
+
+    narrator "Из дыма и огня, как демон, выходит она. 'Тетя'."
+
     scene ch05_cg107_v01 with { "master" : Dissolve(10.0) }
     with { "effect": dissolve }
     narrator """
@@ -210,6 +234,8 @@ label dream_sequence_japan_5:
         
         Она подхватывает меня на руки...
     """
+
+    stop ambient fadeout 2.5
 
     $ persistent.flashback_dream_5_unlocked = True
 return
