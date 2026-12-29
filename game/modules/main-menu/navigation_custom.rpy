@@ -161,6 +161,8 @@ screen pause_menu():
             ysize 960
 
         # Заголовок паузы и декоративный цветочный разделитель
+        $ _is_first_prologue = bool(getattr(persistent, "prologue_first_run", False))
+
         vbox:
             xpos 56
             ypos 128
@@ -173,7 +175,7 @@ screen pause_menu():
                 color UI_TEXT_PRIMARY
                 outlines [ (2, "#050b18dd", 0, 2) ]
 
-            text (_("ESC — вернуться в тест") if _in_dev_sandbox else (_("ESC — вернуться во флешбек") if _in_replay else _("ESC — вернуться в игру"))):
+            text (_("ESC — вернуться в тест") if _in_dev_sandbox else (_("ESC — вернуться в пролог") if _is_first_prologue else (_("ESC — вернуться во флешбек") if _in_replay else _("ESC — вернуться в игру")))):
                 font UI_FONT_MEDIUM
                 size 18
                 color UI_TEXT_MUTED
@@ -194,7 +196,7 @@ screen pause_menu():
 
             use hydrangea_nav_item(_("Продолжить"), Return(), is_primary=True)
 
-            if not _in_replay:
+            if (not _in_replay) and (not _is_first_prologue):
                 use hydrangea_nav_item(_("Сохранить"), ShowMenu("save", return_screen="pause_menu"))
                 use hydrangea_nav_item(_("Загрузить"), ShowMenu("load", return_screen="pause_menu"))
 
@@ -216,6 +218,8 @@ screen pause_menu():
                 if renpy.has_screen("dev_minigame_launcher"):
                     use hydrangea_nav_item(_("Список мини-игр (F9)"), Show("dev_minigame_launcher"))
                 use hydrangea_nav_item(_("Завершить тест мини-игр"), Function(dev_minigames.exit_sandbox) if hasattr(store, "dev_minigames") else EndReplay(confirm=False), sfx_activate=UI_SFX_BACK)
+            elif _is_first_prologue:
+                use hydrangea_nav_item(_("Пропустить пролог"), Show("prologue_skip_confirm"), sfx_activate=UI_SFX_BACK)
             elif _in_replay:
                 use hydrangea_nav_item(_("Завершить флешбек"), EndReplay(confirm=True), sfx_activate=UI_SFX_BACK)
             else:

@@ -530,11 +530,6 @@ label krypton_firstmeet_flashback:
         Будто он уже тронулся с места и медленно, неумолимо начал переворачиваться вместе с нами двумя в черную воду неба, а в голове загудело всё сильнее и—{nw}
         """
 
-        $ renpy.music.set_audio_filter("music", None, replace=True)
-        stop music
-        stop ambient
-        stop sound
-
         python:
             try:
                 if '_krypton_resonance_start_time' in globals() or '_krypton_resonance_start_time' in locals():
@@ -542,10 +537,30 @@ label krypton_firstmeet_flashback:
                         grant_achievement("frequency_resonance")
             except:
                 pass
-        
+        $ _prologue_was_skipped = False
+
+label krypton_firstmeet_flashback_finale:
+        window hide
+
+        if getattr(persistent, "prologue_first_run", False):
+            $ quick_menu = False
+            $ suppress_overlay = True
+            $ _game_menu_screen = None
+            $ _history = False
+
+        $ renpy.music.set_audio_filter("music", None, replace=True)
+        stop music
+        stop ambient
+        stop sound
+        stop voice
+
         scene white with flash
         play sound "sfx/instant_static.opus" volume 0.125
-        $ persistent.flashback_krypton_3_unlocked = True
+
+        if not getattr(store, "_prologue_was_skipped", False):
+            $ persistent.flashback_krypton_3_unlocked = True
+
+        $ _prologue_was_skipped = False
         $ persistent.prologue_completed = True
 
         if getattr(persistent, "prologue_first_run", False):

@@ -468,7 +468,7 @@ style twilight_utility_btn is button:
     hover_sound UI_SFX_HOVER
     activate_sound UI_SFX_CLICK
 
-# Кнопки в быстром меню (иконочные)
+# Кнопки в быстром меню (иконочные и текстово-иконочные quick_action)
 style twilight_quick_icon_btn is button:
     xsize 42
     ysize 36
@@ -479,6 +479,23 @@ style twilight_quick_icon_btn is button:
     padding (0, 0)
     hover_sound UI_SFX_QUICK_HOVER
     activate_sound UI_SFX_QUICK_CLICK
+
+style twilight_quick_action_btn is button:
+    ysize 36
+    background None
+    hover_background Solid("#74b1fd26")
+    selected_background Solid("#9cd5ff33")
+    insensitive_background None
+    padding (12, 0)
+    hover_sound UI_SFX_QUICK_HOVER
+    activate_sound UI_SFX_QUICK_CLICK
+
+style twilight_quick_action_text is text:
+    font UI_FONT_SEMIBOLD
+    size 18
+    color UI_TEXT_SECONDARY
+    hover_color "#ffffff"
+    yalign 0.5
 
 # Тултипы
 style modern_tooltip_frame is frame:

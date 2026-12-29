@@ -25,14 +25,21 @@ label splashscreen:
     # -----------------------------------------------------------
     if not getattr(persistent, "prologue_completed", False):
         $ persistent.prologue_first_run = True
-        $ quick_menu = False
+        $ _prologue_was_skipped = False
+        $ suppress_overlay = False
+        $ quick_menu = True
+        $ _game_menu_screen = "pause_menu"
+        $ _history = True
         call krypton_firstmeet_flashback from _call_krypton_firstmeet_flashback_prologue
         
         # Фиксация параметров после завершения пролога
+        $ persistent.prologue_first_run = False
         $ persistent.seen_splash = True
         $ persistent.firstlaunch = False
         $ persistent.last_run_version = config.version
         return
+
+    $ persistent.prologue_first_run = False
 
     # -----------------------------------------------------------
     # 1. ТЕХНИЧЕСКИЕ ПРОВЕРКИ (На черном фоне)

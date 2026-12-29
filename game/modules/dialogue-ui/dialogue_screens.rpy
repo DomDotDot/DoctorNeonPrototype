@@ -135,6 +135,114 @@ style say_dialogue:
     adjust_spacing False
 
 
+default _prologue_was_skipped = False
+
+init python:
+    def skip_first_run_prologue():
+        """Безопасно пропускает первый пролог к финальной вспышке и логотипу из любого контекста."""
+        renpy.hide_screen("prologue_skip_confirm")
+        renpy.hide_screen("confirm")
+        store._prologue_was_skipped = True
+        if renpy.context()._menu:
+            renpy.jump_out_of_context("krypton_firstmeet_flashback_finale")
+        else:
+            renpy.jump("krypton_firstmeet_flashback_finale")
+
+
+## Модальное окно подтверждения скипа первого пролога ##########################
+
+screen prologue_skip_confirm():
+    modal True
+    zorder 250
+
+    on "show" action Function(ui_sfx_play, "panel_open")
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Hide("prologue_skip_confirm")]
+
+    add Solid("#050b18cc")
+
+    fixed:
+        align (0.5, 0.5)
+        xsize 780
+        ysize 440
+        at (twilight_panel_in if not getattr(persistent, "disable_gpu_animations", False) else None)
+
+        # Верхняя стеклянная рамка
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 780
+            ysize 372
+
+            frame:
+                background UI_FRAME_PANEL
+                xfill True
+                yfill True
+                padding (48, 34)
+
+                vbox:
+                    spacing 16
+                    xfill True
+                    yalign 0.5
+
+                    hbox:
+                        spacing 14
+                        xalign 0.5
+                        yalign 0.5
+                        add "gui/icons/ic_warning.png" at ui_icon_tf(28, UI_STATUS_WARN)
+                        text _("Пропустить пролог?"):
+                            font UI_FONT_DISPLAY_BOLD
+                            size 34
+                            color UI_TEXT_PRIMARY
+                            yalign 0.5
+
+                    use ui_section_divider(width=540)
+
+                    vbox:
+                        spacing 12
+                        xalign 0.5
+
+                        text _("Пролог знакомит с ключевым воспоминанием и задаёт тон всей истории — пропустив его, вы потеряете важный контекст."):
+                            font UI_FONT_SEMIBOLD
+                            size 21
+                            color UI_TEXT_PRIMARY
+                            text_align 0.5
+                            xalign 0.5
+                            layout "subtitle"
+
+                        text _("Вы всегда сможете перепройти его позже в разделе «Выбор глав»."):
+                            font UI_FONT_BODY
+                            size 18
+                            color UI_TEXT_SECONDARY
+                            text_align 0.5
+                            xalign 0.5
+
+            use ui_panel_hydrangeas(tl_size=135, br_size=105)
+
+        # Внешний футер строго под рамкой
+        hbox:
+            xpos 0
+            ypos 390
+            xsize 780
+            ysize 50
+
+            hbox:
+                xalign 0.5
+                yalign 0.5
+                spacing 24
+
+                textbutton _("Пропустить пролог"):
+                    style "twilight_button_danger"
+                    xsize 280
+                    ysize 50
+                    action Function(skip_first_run_prologue)
+
+                textbutton _("Остаться в прологе"):
+                    style "twilight_button_secondary"
+                    xsize 280
+                    ysize 50
+                    action [Function(ui_sfx_play, "panel_close"), Hide("prologue_skip_confirm")]
+
+
 ## Экран быстрого меню #########################################################
 ##
 ## Минималистичная сумеречно-стеклянная полоса тонких линейных иконок с
@@ -143,6 +251,8 @@ style say_dialogue:
 screen quick_menu():
 
     zorder 100
+
+    $ _is_first_prologue = bool(getattr(persistent, "prologue_first_run", False))
 
     if quick_menu and getattr(persistent, "show_quick_menu", True):
 
@@ -158,59 +268,17 @@ screen quick_menu():
                 spacing 4
                 yalign 0.5
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    action Rollback()
-                    tooltip _("Назад (Rollback)")
-                    add "gui/icons/ic_back.png" at ui_icon_interactive(22)
-
-                button:
-                    style "twilight_quick_icon_btn"
-                    action ShowMenu('history')
-                    tooltip _("История диалогов")
-                    add "gui/icons/ic_history.png" at ui_icon_interactive(22)
-
-                button:
-                    style "twilight_quick_icon_btn"
-                    action Skip()
-                    alternate Skip(fast=True, confirm=True)
-                    tooltip _("Пропуск (ПКМ — быстрый)")
-                    add "gui/icons/ic_skip.png" at ui_icon_interactive(22)
-
-                button:
-                    style "twilight_quick_icon_btn"
-                    action Preference("auto-forward", "toggle")
-                    tooltip _("Авточтение")
-                    add "gui/icons/ic_auto.png" at ui_icon_interactive(22)
-
-                # Тонкий вертикальный разделитель между навигацией и сейвами / меню
-                frame:
-                    background Solid("#6fa6de44")
-                    xsize 1
-                    ysize 22
-                    yalign 0.5
-                    margin (4, 0)
-
-                if not _in_replay:
+                if _is_first_prologue:
+                    # Компактная панель первого пролога: Пропустить пролог | Настройки | Меню паузы
                     button:
-                        style "twilight_quick_icon_btn"
-                        action ShowMenu('save')
-                        tooltip _("Сохранить игру")
-                        add "gui/icons/ic_save.png" at ui_icon_interactive(22)
-
-                    button:
-                        style "twilight_quick_icon_btn"
-                        activate_sound UI_SFX_SAVE
-                        action QuickSave()
-                        tooltip _("Быстрое сохранение")
-                        add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
-
-                    button:
-                        style "twilight_quick_icon_btn"
-                        activate_sound UI_SFX_LOAD
-                        action QuickLoad(confirm=bool(getattr(persistent, "confirm_quick_load", True)))
-                        tooltip _("Быстрая загрузка")
-                        add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
+                        style "twilight_quick_action_btn"
+                        action Show("prologue_skip_confirm")
+                        tooltip _("Пропустить пролог и перейти к главному меню")
+                        hbox:
+                            spacing 8
+                            yalign 0.5
+                            add "gui/icons/ic_skip.png" at ui_icon_interactive(18)
+                            text _("Пропустить пролог") style "twilight_quick_action_text"
 
                     frame:
                         background Solid("#6fa6de44")
@@ -219,17 +287,90 @@ screen quick_menu():
                         yalign 0.5
                         margin (4, 0)
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    action ShowMenu('settings_menu')
-                    tooltip _("Настройки")
-                    add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu('settings_menu')
+                        tooltip _("Настройки")
+                        add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
 
-                button:
-                    style "twilight_quick_icon_btn"
-                    action ShowMenu()
-                    tooltip _("Меню паузы (ESC)")
-                    add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu()
+                        tooltip _("Меню паузы (ESC)")
+                        add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
+                else:
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action Rollback()
+                        tooltip _("Назад (Rollback)")
+                        add "gui/icons/ic_back.png" at ui_icon_interactive(22)
+
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu('history')
+                        tooltip _("История диалогов")
+                        add "gui/icons/ic_history.png" at ui_icon_interactive(22)
+
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action Skip()
+                        alternate Skip(fast=True, confirm=True)
+                        tooltip _("Пропуск (ПКМ — быстрый)")
+                        add "gui/icons/ic_skip.png" at ui_icon_interactive(22)
+
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action Preference("auto-forward", "toggle")
+                        tooltip _("Авточтение")
+                        add "gui/icons/ic_auto.png" at ui_icon_interactive(22)
+
+                    # Тонкий вертикальный разделитель между навигацией и сейвами / меню
+                    frame:
+                        background Solid("#6fa6de44")
+                        xsize 1
+                        ysize 22
+                        yalign 0.5
+                        margin (4, 0)
+
+                    if not _in_replay:
+                        button:
+                            style "twilight_quick_icon_btn"
+                            action ShowMenu('save')
+                            tooltip _("Сохранить игру")
+                            add "gui/icons/ic_save.png" at ui_icon_interactive(22)
+
+                        button:
+                            style "twilight_quick_icon_btn"
+                            activate_sound UI_SFX_SAVE
+                            action QuickSave()
+                            tooltip _("Быстрое сохранение")
+                            add "gui/icons/ic_qsave.png" at ui_icon_interactive(22)
+
+                        button:
+                            style "twilight_quick_icon_btn"
+                            activate_sound UI_SFX_LOAD
+                            action QuickLoad(confirm=bool(getattr(persistent, "confirm_quick_load", True)))
+                            tooltip _("Быстрая загрузка")
+                            add "gui/icons/ic_qload.png" at ui_icon_interactive(22)
+
+                        frame:
+                            background Solid("#6fa6de44")
+                            xsize 1
+                            ysize 22
+                            yalign 0.5
+                            margin (4, 0)
+
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu('settings_menu')
+                        tooltip _("Настройки")
+                        add "gui/icons/ic_settings.png" at ui_icon_interactive(22)
+
+                    button:
+                        style "twilight_quick_icon_btn"
+                        action ShowMenu()
+                        tooltip _("Меню паузы (ESC)")
+                        add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
 
 
 init python:

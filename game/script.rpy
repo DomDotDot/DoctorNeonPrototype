@@ -1,4 +1,7 @@
 label start:
+    $ persistent.prologue_first_run = False
+    $ _prologue_was_skipped = False
+
     # Проверка первого запуска: предупреждение о контенте 18+ и использовании ИИ
     if not getattr(persistent, "first_game_warning_seen", False):
         call new_game_warning_flow from _call_new_game_warning_flow
@@ -13,6 +16,8 @@ label start:
     jump chapter_1
 
 label chapter_0:
+    $ persistent.prologue_first_run = False
+    $ _prologue_was_skipped = False
     $ sync_character_names_for_chapter(0)
     call krypton_firstmeet_flashback from _call_krypton_firstmeet_flashback_ch0
     return
