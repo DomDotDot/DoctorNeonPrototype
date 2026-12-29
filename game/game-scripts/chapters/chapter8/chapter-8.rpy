@@ -1,7 +1,8 @@
 label chapter_8_rpy:
 
     call screen chapter_screen(_("Глава 8"), _("Школьные… дни?"))
-    pause 2.0
+    if not book_consume_chapter_pause_skip():
+        pause 2.0
     
     call chapter8_drown from _call_chapter8_drown
 

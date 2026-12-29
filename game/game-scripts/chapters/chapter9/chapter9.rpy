@@ -1,7 +1,8 @@
 label chapter_9_rpy:
 
     call screen chapter_screen(_("Глава 9"), _("Резонирующий Диссонанс"))
-    pause 2.0
+    if not book_consume_chapter_pause_skip():
+        pause 2.0
 
     call chapter9_requiem from _call_chapter9_requiem
     call chapter9_redmist from _call_chapter9_redmist
