@@ -60,6 +60,12 @@ init -1 python:
             return 0.0
         return 0.25
 
+    def _brightness_guard_cb(trans, st, at):
+        if getattr(persistent, "reduce_flashes", False):
+            trans.matrixcolor = IdentityMatrix()
+            return 0.0
+        return 0.25
+
     def _sway_and_flicker_guard_cb(trans, st, at):
         active = False
         if getattr(persistent, "reduce_screen_shake", False):
@@ -487,4 +493,192 @@ transform air_gust_loop:
             repeat
     parallel:
         function _shake_guard_turbulence_cb
+
+
+################################################################################
+## Кинематика сёдзи (Глава 5, 5-dream-fragment: ch05_cg107_v02 -> v03 -> v04)
+################################################################################
+
+# Этап 1 (v02): Закрытые сёдзи — медленное приближение, затишье перед движением
+transform shoji_door_still:
+    align (0.5, 0.5)
+    subpixel True
+    zoom 1.02
+    xoffset 0 yoffset 0 rotate 0.0
+
+    parallel:
+        easein 1.8 zoom 1.045
+    parallel:
+        ease 0.9 yoffset 2
+        ease 0.9 yoffset -2
+        repeat
+    parallel:
+        function _shake_guard_cb
+
+# Этап 2 (v03): Самый затяжной кадр — руки с усилием раздвигают створки, мелкая дрожь камеры
+transform shoji_door_pry_open:
+    align (0.5, 0.5)
+    subpixel True
+    zoom 1.045
+    xoffset 0 yoffset 0 rotate 0.0
+
+    # Неравномерный наезд с коротким «застреванием» рамы и финальным нажимом
+    parallel:
+        easein 1.25 zoom 1.068
+        pause 0.16
+        easein 1.05 zoom 1.092
+        pause 0.10
+        easein 1.04 zoom 1.115
+
+    # Лёгкий нарастающий крен напряжения
+    parallel:
+        easein 1.8 rotate -0.35
+        easein 1.8 rotate -0.85
+
+    # Двухфазная мелкая дрожь камеры (от тугого трения к резкому горизонтальному рывку)
+    parallel:
+        block:
+            # Фаза А (~1.35 с): мелкий частый тремор сопротивления дерева
+            block:
+                linear 0.045 xoffset 3 yoffset -2
+                linear 0.045 xoffset -3 yoffset 2
+                linear 0.045 xoffset 2 yoffset 2
+                linear 0.045 xoffset -2 yoffset -1
+                linear 0.045 xoffset 3 yoffset 1
+                linear 0.045 xoffset -3 yoffset -2
+                repeat 5
+            # Фаза Б (усиливается до конца кадра): более резкая горизонтальная дрожь раздвигаемых створок
+            block:
+                linear 0.035 xoffset 6 yoffset -2
+                linear 0.035 xoffset -6 yoffset 3
+                linear 0.035 xoffset 5 yoffset -3
+                linear 0.040 xoffset -7 yoffset 2
+                linear 0.035 xoffset 7 yoffset 1
+                linear 0.035 xoffset -5 yoffset -2
+                repeat
+
+    parallel:
+        function _shake_guard_cb
+
+# Этап 3 (v04): Створки распахнуты настежь — ударная отдача, вспышка пламени и наплыв шага
+transform shoji_door_burst_open:
+    align (0.5, 0.5)
+    subpixel True
+    zoom 1.14
+    xoffset 0 yoffset 0 rotate -0.85
+
+    # Быстрая ударная отдача от распахнутых дверей -> медленный неотвратимый наезд
+    parallel:
+        easeout_cubic 0.42 zoom 1.07 rotate 0.0
+        easein 1.60 zoom 1.105
+
+    # Остаточное лёгкое подрагивание от удара и жара пламени
+    parallel:
+        ease 0.25 yoffset 5
+        ease 0.30 yoffset -3
+        ease 0.35 yoffset 0
+        block:
+            ease 1.2 xoffset 4 yoffset -2
+            ease 1.2 xoffset -4 yoffset 2
+            repeat
+
+    # Короткая вспышка света пламени, врывающегося в тёмную комнату
+    parallel:
+        matrixcolor BrightnessMatrix(0.30)
+        easeout 0.65 matrixcolor BrightnessMatrix(0.0)
+
+    parallel:
+        function _shake_guard_cb
+    parallel:
+        function _brightness_guard_cb
+
+
+################################################################################
+## Кинематика вырывания стула (Глава 1, 7-confrontation: ch01_cg37_v01 -> v02)
+################################################################################
+
+# Этап 1 (v01, ~2.30 с): захват, скрежет гнущейся стали и нарастающее напряжение перед срывом болтов
+transform chair_rip_strain:
+    align (0.52, 0.66)
+    subpixel True
+    zoom 1.07
+    xoffset 0 yoffset 0 rotate 0.0
+
+    # Рывок захвата -> тугой наезд под скрежет -> запинка на первом щелчке бетона -> пиковый выжим
+    parallel:
+        easein_cubic 0.28 zoom 1.105
+        easein 0.97 zoom 1.135
+        pause 0.12
+        easein 0.18 zoom 1.150
+        easein_quad 0.75 zoom 1.185
+
+    # Нарастающий тянущий крен вверх-вбок
+    parallel:
+        easein 0.30 rotate -0.45
+        easein 0.95 rotate -1.00
+        easein 1.05 rotate -1.60
+
+    # Двухфазная дрожь камеры: тугая вибрация металла -> бешеный тремор перед разломом бетона
+    parallel:
+        block:
+            # Фаза А (~1.26 с): плотный металлический тремор
+            block:
+                linear 0.030 xoffset 3 yoffset -3
+                linear 0.030 xoffset -3 yoffset 2
+                linear 0.030 xoffset 2 yoffset -4
+                linear 0.030 xoffset -2 yoffset 3
+                linear 0.030 xoffset 4 yoffset -2
+                linear 0.030 xoffset -4 yoffset 3
+                repeat 7
+            # Фаза Б (1.26 с -> срыв): нарастающая резкая тряска срываемого крепления
+            block:
+                linear 0.030 xoffset 7 yoffset -6
+                linear 0.030 xoffset -6 yoffset 5
+                linear 0.030 xoffset 8 yoffset -5
+                linear 0.030 xoffset -7 yoffset 6
+                linear 0.030 xoffset 6 yoffset -7
+                linear 0.030 xoffset -8 yoffset 4
+                repeat
+
+    parallel:
+        function _shake_guard_cb
+
+# Этап 2 (v02): взрывной срыв анкерных болтов — рывок вверх, ударная отдача, вспышка и затухающий афтершок
+transform chair_rip_rupture:
+    align (0.52, 0.66)
+    subpixel True
+    zoom 1.22
+    xoffset 0 yoffset -14 rotate -1.6
+
+    # Резкая отдача камеры от разлёта бетона -> тяжёлый медленный наплыв на вырванное основание
+    parallel:
+        easeout_quint 0.34 zoom 1.09 rotate 0.7 yoffset 7
+        easeout_quad 0.46 zoom 1.105 rotate 0.0 yoffset 0
+        easein 1.50 zoom 1.12
+
+    # Быстро затухающий горизонтальный афтершок от ударной волны (без конфликта с yoffset из блока выше)
+    parallel:
+        linear 0.035 xoffset 10
+        linear 0.035 xoffset -9
+        linear 0.040 xoffset 7
+        linear 0.040 xoffset -6
+        linear 0.045 xoffset 4
+        linear 0.045 xoffset -3
+        linear 0.055 xoffset 2
+        linear 0.065 xoffset 0
+        pause 0.45
+        block:
+            ease 1.4 xoffset 2
+            ease 1.4 xoffset -2
+            repeat
+
+    # Короткая жёсткая вспышка момента разлома
+    parallel:
+        matrixcolor BrightnessMatrix(0.38)
+        easeout 0.38 matrixcolor BrightnessMatrix(0.0)
+
+    parallel:
+        function _shake_guard_cb
+    parallel:
+        function _brightness_guard_cb
 

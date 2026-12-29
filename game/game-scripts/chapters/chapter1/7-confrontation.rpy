@@ -315,19 +315,25 @@ label chapter1_confrontation_path:
         И этой мишенью был Маркус.
         """
 
-        scene ch01_cg37_v01 with { "master" : dissolve }
+        # --- КИНЕМАТИКА: ВЫРЫВАНИЕ ЛИТОГО СТУЛА ИЗ БЕТОНА ---
+        window hide dissolve
+
+        # Этап 1 (0.00 - 1.25 с): захват и скрежет гнущейся стали (без заглушающего fadein 0.5)
+        play sound "sfx/sfx_chair-metal-pull.opus" fadein 0.05 volume 4.5
+        scene ch01_cg37_v01 at chair_rip_strain with { "master" : Dissolve(0.22) }
         with { "effect": dissolve }
-        
-        play sound "sfx/sfx_chair-metal-pull.opus" fadein 0.5 volume 5.0
-        
-        pause 1.5
+        pause 1.25
 
-        play ambient "sfx/sfx_chair-bolt-crack.opus" fadein 0.5 noloop volume 3.0
+        # Этап 2 (1.25 - 2.30 с): треск бетона и щелчки анкерных болтов (пик взрыва на 1.05 с трека)
+        play ambient "sfx/sfx_chair-bolt-crack.opus" noloop volume 3.5
+        pause 1.05
 
-        pause 0.5
-
-        scene ch01_cg37_v02 with { "master" : vpunch }
+        # Этап 3 (2.30 с): срыв болтов и разлёт бетона ровно в пик звука
+        scene ch01_cg37_v02 at chair_rip_rupture with { "master" : vpunch }
         with { "effect": vpunch }
+        pause 1.20
+
+        window show dissolve
 
         narrator """
         Мои пальцы мертвой хваткой впились в спинку литого стула.
