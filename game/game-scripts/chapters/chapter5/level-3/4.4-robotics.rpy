@@ -24,8 +24,9 @@ label ch5_level3_robotics:
             if _hyd_res == "released":
                 jump ch5_robotics_check_calibration
             elif _hyd_res == "shattered":
+                $ track_failure("hydraulic_shatter")
                 $ _hyd_go = ch5_hydraulic_gameover_kwargs()
-                call screen minigame_gameover_screen(**_hyd_go)
+                call show_game_over(**_hyd_go) from _call_show_game_over_ch5_hydraulic
                 if _return == "retry":
                     jump ch5_robot_puzzle
                 jump ch5_robotics_abort

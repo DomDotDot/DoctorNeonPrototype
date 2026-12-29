@@ -40,6 +40,10 @@ translate english_us strings:
     old "Тест CTC сердец"
     new "Heart CTC Test"
 
+    # game/modules/main-menu/sub-menus/settings/tab_data.rpy:568
+    old "Тест Game Over"
+    new "Game Over Test"
+
     old "Консоль Ren'Py (Shift+O)"
     new "Ren'Py Console (Shift+O)"
 

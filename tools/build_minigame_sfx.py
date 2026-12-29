@@ -511,6 +511,43 @@ def synth_hyd_clamp_release() -> np.ndarray:
     return _normalize(np.stack([hiss_l + unlatch + c_l, hiss_r + unlatch + c_r], axis=-1), peak_db=-1.5)
 
 
+def synth_gameover_sting() -> np.ndarray:
+    """Haunting Semitone Resonance Game Over sting (~2.60s): deep sub-impact + crystalline E4/F4 minor-second decay."""
+    dur = 2.60
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+
+    # 1. Soft cinematic sub-drop impact (82 Hz -> 41 Hz E1)
+    sub_f = 82.41 * np.exp(-t * 2.2) + 41.20
+    sub_p = 2 * math.pi * np.cumsum(sub_f) / SR
+    sub = 0.42 * np.sin(sub_p) * _env_exp(t, 0.018, 0.72)
+
+    # 2. Glassy dissonant semitone chord: B2 (123.47), E3 (164.81), E4 (329.63), F4 (349.23 — the semitone!), B4 (493.88)
+    partials = [
+        (123.47, 0.00, 0.28, 1.30),
+        (164.81, 0.02, 0.24, 1.20),
+        (329.63, 0.05, 0.26, 1.05),
+        (349.23, 0.14, 0.24, 0.98),  # Semitone tension entrance!
+        (493.88, 0.08, 0.14, 0.82),
+        (659.25, 0.06, 0.09, 0.55),
+    ]
+    c_l = np.zeros_like(t)
+    c_r = np.zeros_like(t)
+    for freq, dly, amp, dec in partials:
+        td = np.maximum(0.0, t - dly)
+        g = (t >= dly).astype(np.float32)
+        env = _env_exp(td, 0.035, dec) * g
+        # Subtle slow cold shimmer detuning
+        c_l += amp * (np.sin(2 * math.pi * freq * td) + 0.18 * np.sin(2 * math.pi * (freq * 2.0) * td)) * env
+        c_r += amp * (np.sin(2 * math.pi * (freq * 1.0022) * td + 0.35) + 0.18 * np.sin(2 * math.pi * (freq * 2.001) * td)) * env
+
+    # 3. Delicate fading flatline high sine whisper (880 Hz -> silent)
+    t_fl = np.maximum(0.0, t - 0.35)
+    g_fl = (t >= 0.35).astype(np.float32)
+    flat = 0.045 * np.sin(2 * math.pi * 659.25 * t_fl) * _env_exp(t_fl, 0.12, 0.95) * g_fl
+
+    return _normalize(np.stack([sub + c_l + flat, sub + c_r + flat], axis=-1), peak_db=-2.8)
+
+
 def main() -> None:
     _ensure_ffmpeg()
     generators = {
@@ -537,6 +574,7 @@ def main() -> None:
         "hyd_glass_creak.opus": synth_hyd_glass_creak,
         "hyd_glass_shatter.opus": synth_hyd_glass_shatter,
         "hyd_clamp_release.opus": synth_hyd_clamp_release,
+        "gameover_sting.opus": synth_gameover_sting,
     }
     for filename, fn in generators.items():
         stereo = fn()

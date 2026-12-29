@@ -55,8 +55,9 @@ label ch3_bouncer_success:
     jump ch3_cabinet_door
 
 label game_over_bouncer:
-    stop music
-    stop ambient
+    $ gameover_capture_scene()
+    stop music fadeout 1.0
+    stop ambient fadeout 0.8
     scene black with dissolve
     $ track_failure("bouncer_chase")
     
@@ -64,5 +65,13 @@ label game_over_bouncer:
         $ grant_achievement("bouncer_daughter_game_over")
     
     "Часовой" "Попалась." with vpunch
-    pause(2.0)
+    pause(1.0)
+
+    $ _ch3_go = gameover_ch3_bouncer_kwargs()
+    call show_game_over(**_ch3_go) from _call_show_game_over_ch3_bouncer
+
+    if _return == "retry":
+        scene bg chapter_3_start-mainhall with diamond_wipe_fast
+        jump ch3_chase_start
+
     jump chapter_3_rpy

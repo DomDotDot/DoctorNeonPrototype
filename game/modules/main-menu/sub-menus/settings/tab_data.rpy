@@ -559,3 +559,10 @@ screen settings_tab_data():
                                 style "twilight_chip_btn"
                                 action Show("_sys_heart_ctc_preview")
                                 text _("Тест CTC сердец") style "twilight_chip_text" size 17
+
+                            button:
+                                xsize 295
+                                ysize 44
+                                style "twilight_chip_btn"
+                                action Function(gameover_open_dev_preview, "death")
+                                text _("Тест Game Over") style "twilight_chip_text" size 17

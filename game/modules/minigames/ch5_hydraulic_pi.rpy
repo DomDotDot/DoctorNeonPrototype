@@ -778,13 +778,14 @@ init -2 python:
         ch5_hydraulic_get_engine().dev_force_win()
 
     def ch5_hydraulic_gameover_kwargs():
-        """Возвращает локализованные аргументы для модульного экрана minigame_gameover_screen."""
+        """Возвращает локализованные аргументы для общеигрового экрана show_game_over."""
         return {
             "title": __("АМПУЛА «ЦИТО-В» РАЗДАВЛЕНА"),
             "subtitle": __("СТЕНД №4 · РОБОТОТЕХНИКА  //  УТРАТА БИОРЕАГЕНТА"),
             "reason": __("Стекло ампулы «Цито-В» не выдержало критического перепада давления и лопнуло в стальных клешнях манипулятора."),
             "hint": __("Удерживайте давление в безопасном коридоре 110–480 PSI и гасите гидроудар Демпфером (SPACE)."),
-            "icon_path": "gui/minigames/hydraulic/ic_shatter_alert.png",
+            "tone": "failure",
+            "code_tag": "05 // RIG_04_OVERPRESSURE",
             "can_retry": True,
         }
 
