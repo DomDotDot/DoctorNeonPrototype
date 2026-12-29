@@ -25,6 +25,8 @@ label ch5_satellite_reception:
     """
 
 label ch5_satellite_reception_menu:
+    if not renpy.showing("ch05_bg23_v01"):
+        scene ch05_bg23_v01 with dissolve
     
     menu:
         "Осмотреть стойку дежурного" if not ch5_satellite_reception_examined:
