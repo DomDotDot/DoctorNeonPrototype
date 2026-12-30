@@ -716,7 +716,7 @@ screen chapter_screen(
 
         # Звуковое сопровождение (синхронизировано с 4.5s ритмом и накатом волны)
         timer 0.0625 action Play("ui_sfx", "audio/sfx/next-chapter.opus")
-        timer 1.25 action Play("ui_sfx1", "audio/sfx/wave-splash.mp3")
+        timer 1.25 action Play("ui_sfx1", "audio/sfx/wave-splash.opus")
 
         # Автоматическое завершение после полного укрытия экрана волной (#000000)
         if preview_mode:

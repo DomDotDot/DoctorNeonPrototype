@@ -68,7 +68,7 @@ label chapter5_bridge_overload:
 
     # play sound "sfx/station_alarm_critical.opus" loop
     scene ch05_cg65_v02 with flash
-    play music "music/BGM/ExecutionTime.mp3" fadein 5.0
+    play music "music/BGM/ExecutionTime.opus" fadein 5.0
 
     fcs """
         ВНИМАНИЕ. КРИТИЧЕСКИЙ ПЕРЕГРЕВ АКТИВНОЙ ЗОНЫ.
@@ -233,7 +233,7 @@ label chapter5_bridge_overload:
     stop ambient
     stop music
     
-    play music "music/BGM/Stargazer.mp3" fadein 2.5
+    play music "music/BGM/Stargazer.opus" fadein 2.5
     # Звук: Только биение сердца. Медленное. Глухое.
     # TODO: missing audio: play sound "sfx/heartbeat_slow.opus" loop volume 0.8
 

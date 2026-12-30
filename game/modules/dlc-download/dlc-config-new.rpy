@@ -35,11 +35,11 @@ init -999 python:
             "min_dlc_version": "0.8.22", # Минимальная версия dlc_manifest.json для 0.8.22-early
             "required_files": (
                 "audio/music/BGM/NightMare.opus",
-                "audio/music/BGM/Caduceus.mp3",
-                "audio/music/BGM/ExecutionTime.mp3",
-                "audio/music/BGM/Stargazer.mp3",
-                "audio/music/BGM/Serenity.mp3",
-                "audio/ambient/Linger.mp3",
+                "audio/music/BGM/Caduceus.opus",
+                "audio/music/BGM/ExecutionTime.opus",
+                "audio/music/BGM/Stargazer.opus",
+                "audio/music/BGM/Serenity.opus",
+                "audio/ambient/Linger.opus",
             ),
             "folder": ".", # Распаковываем в корень game/
             "manifest": "dlc_manifest.json",

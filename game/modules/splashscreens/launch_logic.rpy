@@ -149,7 +149,7 @@ label _intro_splash_sequence:
     # Сцена 2: Заставка игры (logo3 в центре, расширение) + полоска загрузки
     # Сцена 3: Скольжение логотипа наверх к позиции главного меню
     # --------------------------------------------------------------------------
-    play sound "audio/sfx/logo-reveal.mp3" volume 0.5
+    play sound "audio/sfx/logo-reveal.opus" volume 0.5
     show game_title_logo at splash_logo_full
     show screen splash_loader
 

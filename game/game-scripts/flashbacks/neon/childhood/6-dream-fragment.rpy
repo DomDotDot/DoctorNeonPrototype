@@ -17,7 +17,7 @@ label dream_sequence_japan_6:
 
     # Плавный переход в яркий солнечный день. Контраст с мраком космоса и предыдущих снов.
     scene ch05_cg75_v01 with Fade(2.0, 2.0, 2.0)
-    play music "music/BGM/Serenity.mp3" fadein 5.0 volume 0.5
+    play music "music/BGM/Serenity.opus" fadein 5.0 volume 0.5
 
     neon "{=thoughts}Солнце... какое яркое. Утро того самого дня.{/thoughts}"
 

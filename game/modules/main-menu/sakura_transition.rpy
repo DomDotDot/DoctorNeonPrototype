@@ -97,7 +97,7 @@ screen sakura_wipe_in_screen():
     key "button_select" action NullAction()
 
     # Звуковой эффект порыва весеннего ветра
-    on "show" action Play("sound", "audio/sfx/wind-gust.mp3")
+    on "show" action Play("sound", "audio/sfx/wind-gust.opus")
 
     # Слой 1: Атмосферная розовая вуаль сакуры
     add Solid("#ffaec4") at sakura_mist_in_5s

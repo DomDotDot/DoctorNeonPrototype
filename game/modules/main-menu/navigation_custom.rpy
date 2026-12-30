@@ -104,7 +104,7 @@ screen pause_menu():
     tag menu
     modal True
 
-    on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.mp3")]
+    on "show" action [Function(mark_pause_opened), Play("sound", "audio/sfx/bell-ring.opus")]
     on "replace" action [Function(mark_pause_opened), Function(ui_sfx_play, "panel_open")]
 
     $ _in_dev_sandbox = bool(config.developer and getattr(store, "_dev_sandbox_active", False))

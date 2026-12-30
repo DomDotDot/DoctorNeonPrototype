@@ -1,6 +1,6 @@
 default active_bio_char = None # Текущий выбранный персонаж в меню
 
-# ОГАНЕСОН
+# ОГАНЕCСОН
 default oga_bio = CharBio(
     id="oga",
     name="Опекунша",

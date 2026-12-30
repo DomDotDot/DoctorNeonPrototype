@@ -565,7 +565,7 @@ label krypton_firstmeet_flashback_finale:
 
         if getattr(persistent, "prologue_first_run", False):
             $ persistent.prologue_first_run = False
-            play sound "audio/sfx/logo-reveal.mp3" volume 0.5
+            play sound "audio/sfx/logo-reveal.opus" volume 0.5
             show game_title_logo at splash_logo_full
             $ renpy.pause(3.35, hard=True)
             show game_title_logo at splash_logo_fixed_top

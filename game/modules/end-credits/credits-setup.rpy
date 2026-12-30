@@ -159,7 +159,7 @@ label credits_sequence(volume_id, replay_mode=False):
         $ fade_time = 1.2
     elif volume_id == 2:
         $ persistent.credits_vol2_unlocked = True
-        $ audio_file = "audio/music/BGM/CallYou.mp3"
+        $ audio_file = "audio/music/BGM/CallYou.opus"
         $ my_credits = credits_vol2
         $ featured_cg, all_cg = get_images_from_dir("images/cg/vol2")
         $ duration = 224.0

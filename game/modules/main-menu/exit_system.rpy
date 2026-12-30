@@ -138,7 +138,7 @@ init -1 python:
             # 3. Воспроизводим звуки возгорания
 
             try:
-                renpy.sound.play("audio/sfx/fire-burn.mp3", channel="ui_sfx1")
+                renpy.sound.play("audio/sfx/fire-burn.opus", channel="ui_sfx1")
             except:
                 pass
 

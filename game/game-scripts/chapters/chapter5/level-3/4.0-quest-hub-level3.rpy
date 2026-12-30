@@ -23,7 +23,7 @@ init python:
 
 label ch5_level3_main_hall:
     scene ch05_bg11_v01 with dissolve
-    play music "music/BGM/Caduceus.mp3" loop volume 0.25
+    play music "music/BGM/Caduceus.opus" loop volume 0.25
     
     narrator """
         Уровень 3. Тусклые белые коридоры, сухой больничный свет и ни одного живого человека.
@@ -34,7 +34,7 @@ label ch5_level3_main_hall:
 label ch5_level3_main_hall_menu:
     scene ch05_bg11_v01
     if not renpy.music.is_playing("music"):
-        play music "music/BGM/Caduceus.mp3" loop volume 0.25
+        play music "music/BGM/Caduceus.opus" loop volume 0.25
 
     # Радиовыход Аргона #2: срыв гипер-опеки против гиперконтроля Неон
     if not getattr(store, "ch5_argon_radio2_done", False):

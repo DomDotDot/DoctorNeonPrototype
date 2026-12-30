@@ -134,7 +134,7 @@ init -5 python:
         Использует GPU-шейдер и маску burn_mask.png, обнажая новую сцену
         сквозь языки пламени, тепловые искажения и обугленный край.
         """
-        def __init__(self, time=2.5, mask="gui/burn_mask.png", sound="audio/sfx/fire-burn.mp3", mode="blue", old_widget=None, new_widget=None, **properties):
+        def __init__(self, time=2.5, mask="gui/burn_mask.png", sound="audio/sfx/fire-burn.opus", mode="blue", old_widget=None, new_widget=None, **properties):
             super(FlameBurnTransition, self).__init__(time, **properties)
             self.time = float(time)
             self.mask_path = mask
