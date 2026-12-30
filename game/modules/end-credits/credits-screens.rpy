@@ -305,7 +305,7 @@ screen end_credits(credits_list, slideshow_obj, track_duration, end_msg_offset):
         at credits_side_ui_fade(phase2_time)
 
     # 6. Чистый логотип слева-сверху (уходит перед финалом)
-    add "gui/main_menu/logo3.png":
+    add "gui/main_menu/logo3.avif":
         xpos 55
         ypos 35
         zoom 0.65

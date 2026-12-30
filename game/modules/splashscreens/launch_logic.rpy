@@ -9,8 +9,8 @@ image studio_logo_img = "gui/studio-logo.png"
 
 # Логотип игры (синхронизирован с новогодним ивентом главного меню)
 image game_title_logo = ConditionSwitch(
-    "is_newyear_event_active()", "gui/main_menu/logo3_newyear.png",
-    "True", "gui/main_menu/logo3.png"
+    "is_newyear_event_active()", "gui/main_menu/logo3_newyear.avif",
+    "True", "gui/main_menu/logo3.avif"
 )
 
 # Переменные для отслеживания запуска

@@ -5,11 +5,11 @@
 
 init -5:
     # Объявление спрайтов лепестков сакуры
-    image sakura_petal_1 = "gui/main_menu/sakura/petal_1.png"
-    image sakura_petal_2 = "gui/main_menu/sakura/petal_2.png"
-    image sakura_petal_3 = "gui/main_menu/sakura/petal_3.png"
-    image sakura_petal_cluster = "gui/main_menu/sakura/petal_cluster.png"
-    image sakura_petal_bokeh = "gui/main_menu/sakura/petal_bokeh.png"
+    image sakura_petal_1 = "gui/main_menu/sakura/petal_1.avif"
+    image sakura_petal_2 = "gui/main_menu/sakura/petal_2.avif"
+    image sakura_petal_3 = "gui/main_menu/sakura/petal_3.avif"
+    image sakura_petal_cluster = "gui/main_menu/sakura/petal_cluster.avif"
+    image sakura_petal_bokeh = "gui/main_menu/sakura/petal_bokeh.avif"
 
 
 init python:

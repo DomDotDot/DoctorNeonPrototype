@@ -152,7 +152,7 @@ transform bg1_blue_glow_pulse:
         repeat
 
 image bg_main_menu_1_animated:
-    "gui/main_menu/background-1.jpeg"
+    "gui/main_menu/background-1.avif"
     subpixel True
     matrixcolor ContrastMatrix(1.0) * BrightnessMatrix(0.0)
     block:
@@ -169,7 +169,7 @@ image bg_main_menu_1_animated:
 
 # Медленное динамическое горение: изменение контраста, яркости и тепла пламени
 image bg_main_menu_7_animated:
-    "gui/main_menu/background-7.jpeg"
+    "gui/main_menu/background-7.avif"
     subpixel True
     matrixcolor ContrastMatrix(1.0) * BrightnessMatrix(0.0) * TintMatrix("#ffffff")
     block:

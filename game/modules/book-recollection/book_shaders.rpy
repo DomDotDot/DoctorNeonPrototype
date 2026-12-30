@@ -500,9 +500,9 @@ init -5 python:
             self.side = int(side)
             self.xsize = int(xsize)
             self.ysize = int(ysize)
-            self._albedo = Transform("gui/book/parchment_albedo.png", xysize=(self.xsize, self.ysize))
-            self._normal = Transform("gui/book/parchment_normal.png", xysize=(self.xsize, self.ysize))
-            self._mask = Transform("gui/book/parchment_edge_mask.png", xysize=(self.xsize, self.ysize))
+            self._albedo = Transform("gui/book/parchment_albedo.avif", xysize=(self.xsize, self.ysize))
+            self._normal = Transform("gui/book/parchment_normal.avif", xysize=(self.xsize, self.ysize))
+            self._mask = Transform("gui/book/parchment_edge_mask.avif", xysize=(self.xsize, self.ysize))
 
         def render(self, width, height, st, at):
             w, h = self.xsize, self.ysize
@@ -542,9 +542,9 @@ init -5 python:
             self.epoch = float(epoch)
             self.xsize = int(xsize)
             self.ysize = int(ysize)
-            self._cover = Transform("gui/book/cover_leather_front.png", xysize=(self.xsize, self.ysize))
-            self._paper = Transform("gui/book/parchment_albedo.png", xysize=(self.xsize, self.ysize))
-            self._normal = Transform("gui/book/parchment_normal.png", xysize=(self.xsize, self.ysize))
+            self._cover = Transform("gui/book/cover_leather_front.avif", xysize=(self.xsize, self.ysize))
+            self._paper = Transform("gui/book/parchment_albedo.avif", xysize=(self.xsize, self.ysize))
+            self._normal = Transform("gui/book/parchment_normal.avif", xysize=(self.xsize, self.ysize))
 
         def render(self, width, height, st, at):
             w, h = self.xsize, self.ysize
@@ -556,7 +556,7 @@ init -5 python:
                 # Мягкий 2D-фолбэк без GLSL-шейдера
                 alpha = (1.0 - prog) if not self.reverse else prog
                 r_cov = renpy.display.render.render(
-                    Transform("gui/book/cover_leather_front.png", xysize=(640, 854), alpha=alpha),
+                    Transform("gui/book/cover_leather_front.avif", xysize=(640, 854), alpha=alpha),
                     w, h, st, at
                 )
                 rv = renpy.display.render.Render(w, h)
@@ -596,8 +596,8 @@ init -5 python:
             self.epoch = float(epoch)
             self.xsize = int(xsize)
             self.ysize = int(ysize)
-            self._paper = Transform("gui/book/parchment_albedo.png", xysize=(self.xsize, self.ysize))
-            self._normal = Transform("gui/book/parchment_normal.png", xysize=(self.xsize, self.ysize))
+            self._paper = Transform("gui/book/parchment_albedo.avif", xysize=(self.xsize, self.ysize))
+            self._normal = Transform("gui/book/parchment_normal.avif", xysize=(self.xsize, self.ysize))
 
         def render(self, width, height, st, at):
             w, h = self.xsize, self.ysize

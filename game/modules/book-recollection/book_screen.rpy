@@ -177,13 +177,13 @@ screen book_taped_photo(tab, item):
                         padding (0, 0)
 
                 # Две полупрозрачные полоски состаренного скотча (duct tape) по углам
-                add "gui/book/duct_tape_1.png":
+                add "gui/book/duct_tape_1.avif":
                     xpos -22
                     ypos 8
                     rotate -32
                     alpha 0.90
 
-                add "gui/book/duct_tape_2.png":
+                add "gui/book/duct_tape_2.avif":
                     xpos 330
                     ypos 216
                     rotate -28
@@ -262,7 +262,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
         at (book_focus_blur_tf(zoom_epoch=_book_runtime["phase_epoch"], duration=0.78, focus=(0.669, 0.355)) if (_phase == "zooming" and _gpu) else (book_focus_fallback_tf(duration=0.32) if _phase == "zooming" else None))
 
         # 1. Фон библиотеки + живая GPU-атмосфера (пылинки, свет лампы, виньетка)
-        add "gui/book/library_bg.png":
+        add "gui/book/library_bg.avif":
             xsize config.screen_width
             ysize config.screen_height
             fit "cover"
@@ -301,7 +301,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                     hover_sound UI_SFX_CARD_HOVER
                     tooltip _("Открыть на «Выбор глав»")
                     action Function(book_open_from_closed, "chapters")
-                    add Transform("gui/book/bookmark_hydrangea.png", ysize=84, fit="contain") at book_closed_bookmark_tf
+                    add Transform("gui/book/bookmark_hydrangea.avif", ysize=84, fit="contain") at book_closed_bookmark_tf
 
                 button:
                     xpos 1190
@@ -313,7 +313,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                     hover_sound UI_SFX_CARD_HOVER
                     tooltip _("Открыть на «Галерея CG»")
                     action Function(book_open_from_closed, "gallery")
-                    add Transform("gui/book/bookmark_piano.png", ysize=74, fit="contain") at book_closed_bookmark_tf
+                    add Transform("gui/book/bookmark_piano.avif", ysize=74, fit="contain") at book_closed_bookmark_tf
 
                 button:
                     xpos 1140
@@ -325,7 +325,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                     hover_sound UI_SFX_CARD_HOVER
                     tooltip _("Открыть на «Флешбеки»")
                     action Function(book_open_from_closed, "flashbacks")
-                    add Transform("gui/book/bookmark_lavender.png", ysize=76, fit="contain") at book_closed_bookmark_tf
+                    add Transform("gui/book/bookmark_lavender.avif", ysize=76, fit="contain") at book_closed_bookmark_tf
 
                 # Интерактивная закрытая книга (корешок + обрез страниц + кожаная обложка с лавандой)
                 button:
@@ -347,19 +347,19 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                         at book_closed_hover_tf
 
                         # Обрез стопки страниц справа
-                        add Transform("gui/book/page_edges_stack.png", xzoom=-1.0, xysize=(36, 822)):
+                        add Transform("gui/book/page_edges_stack.avif", xzoom=-1.0, xysize=(36, 822)):
                             xpos 680
                             ypos 16
 
                         # Кожаный корешок слева
-                        add "gui/book/book_spine.png":
+                        add "gui/book/book_spine.avif":
                             xpos 0
                             ypos 0
                             xsize 56
                             ysize 854
 
                         # Лицевая фиолетовая обложка с лавандой и золотыми уголками
-                        add "gui/book/cover_leather_front.png":
+                        add "gui/book/cover_leather_front.avif":
                             xpos 48
                             ypos 0
                             xsize 640
@@ -409,10 +409,10 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                     ysize 880
                     background None
                     padding (0, 0)
-                    add Crop((690, 0, 690, 880), "gui/book/cover_leather_inner.png")
+                    add Crop((690, 0, 690, 880), "gui/book/cover_leather_inner.avif")
 
                 # Правый обрез страниц и правая пергаментная страница (обнажаются из-под обложки)
-                add Transform("gui/book/page_edges_stack.png", xzoom=-1.0, xysize=(34, 816)):
+                add Transform("gui/book/page_edges_stack.avif", xzoom=-1.0, xysize=(34, 816)):
                     xpos 1314
                     ypos 32
                 add BookPaperSurfaceDisplayable(side=1, xsize=628, ysize=816):
@@ -421,7 +421,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
 
                 # Левая половина кожаной обложки проявляется во второй половине раскрытия
                 if not _is_closing:
-                    add Crop((0, 0, 690, 880), "gui/book/cover_leather_inner.png") at book_spread_fade_in(0.35)
+                    add Crop((0, 0, 690, 880), "gui/book/cover_leather_inner.avif") at book_spread_fade_in(0.35)
 
                 # Сама 3D-вращающаяся кожаная обложка (GPU-шейдер custom.book_cover_3d)
                 add BookCover3DDisplayable(
@@ -456,7 +456,7 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
                 padding (0, 0)
 
             # 1. Кожаный форзац с латунными уголками
-            add "gui/book/cover_leather_inner.png":
+            add "gui/book/cover_leather_inner.avif":
                 xpos 270
                 ypos 84
                 xsize 1380
@@ -465,20 +465,20 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
             # 2. НЕАКТИВНЫЕ закладки — физически зажаты между обложкой и страницами!
             #    Слева — пройденные (i < _tab_idx), справа — следующие (i > _tab_idx)
             if _tab_idx > 0:
-                use book_bookmark_tab("chapters", "gui/book/bookmark_hydrangea.png", 84, 210, "left", False, _tab_idx, _("Выбор глав"))
+                use book_bookmark_tab("chapters", "gui/book/bookmark_hydrangea.avif", 84, 210, "left", False, _tab_idx, _("Выбор глав"))
             if _tab_idx > 1:
-                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.png", 72, 405, "left", False, _tab_idx - 1, _("Галерея CG"))
+                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.avif", 72, 405, "left", False, _tab_idx - 1, _("Галерея CG"))
 
             if _tab_idx < 1:
-                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.png", 72, 405, "right", False, 1 - _tab_idx, _("Галерея CG"))
+                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.avif", 72, 405, "right", False, 1 - _tab_idx, _("Галерея CG"))
             if _tab_idx < 2:
-                use book_bookmark_tab("flashbacks", "gui/book/bookmark_lavender.png", 76, 595, "right", False, 2 - _tab_idx, _("Флешбеки"))
+                use book_bookmark_tab("flashbacks", "gui/book/bookmark_lavender.avif", 76, 595, "right", False, 2 - _tab_idx, _("Флешбеки"))
 
             # 3. Стопки обрезов страниц слева и справа
-            add Transform("gui/book/page_edges_stack.png", xysize=(34, 816)):
+            add Transform("gui/book/page_edges_stack.avif", xysize=(34, 816)):
                 xpos 302
                 ypos 116
-            add Transform("gui/book/page_edges_stack.png", xzoom=-1.0, xysize=(34, 816)):
+            add Transform("gui/book/page_edges_stack.avif", xzoom=-1.0, xysize=(34, 816)):
                 xpos 1584
                 ypos 116
 
@@ -492,11 +492,11 @@ screen book_recollection_view(initial_tab=None, skip_closed=False):
 
             # 5. АКТИВНАЯ закладка — лежит поверх кромки левого раскрытого листа!
             if _tab_idx == 0:
-                use book_bookmark_tab("chapters", "gui/book/bookmark_hydrangea.png", 84, 210, "left", True, 0, _("Выбор глав"))
+                use book_bookmark_tab("chapters", "gui/book/bookmark_hydrangea.avif", 84, 210, "left", True, 0, _("Выбор глав"))
             elif _tab_idx == 1:
-                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.png", 72, 405, "left", True, 0, _("Галерея CG"))
+                use book_bookmark_tab("gallery", "gui/book/bookmark_piano.avif", 72, 405, "left", True, 0, _("Галерея CG"))
             else:
-                use book_bookmark_tab("flashbacks", "gui/book/bookmark_lavender.png", 76, 595, "left", True, 0, _("Флешбеки"))
+                use book_bookmark_tab("flashbacks", "gui/book/bookmark_lavender.avif", 76, 595, "left", True, 0, _("Флешбеки"))
 
             # ==================================================================
             # 6. КОНТЕНТ ЛЕВОЙ СТРАНИЦЫ (Книжное оглавление по именам)
