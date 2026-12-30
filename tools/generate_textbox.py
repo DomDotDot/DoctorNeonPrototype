@@ -1,6 +1,10 @@
+import argparse
 import math
 import random
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+DEFAULT_OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 
 # Фиксируем seed для красивой и предсказуемой генерации цветов
 random.seed(42)
@@ -422,12 +426,32 @@ def create_renpy_preview(textbox_img):
     return preview
 
 
-if __name__ == "__main__":
+def main():
+    parser = argparse.ArgumentParser(
+        description="Генератор диалогового окна с синей гортензией и превью 1920x1080."
+    )
+    parser.add_argument(
+        "-o",
+        "--output-dir",
+        type=Path,
+        default=DEFAULT_OUTPUT_DIR,
+        help="Каталог для сохранения textbox.png и preview_1920x1080.png (по умолчанию: tools/output).",
+    )
+    args = parser.parse_args()
+    out_dir = args.output_dir
+    out_dir.mkdir(parents=True, exist_ok=True)
+
     print("Генерация диалогового окна с синей гортензией...")
     textbox = generate_dialogue_box()
-    textbox.save("textbox.png")
-    print("Сохранено: textbox.png (1560x260, прозрачный фон)")
+    textbox_path = out_dir / "textbox.png"
+    textbox.save(textbox_path)
+    print(f"Сохранено: {textbox_path} (1560x260, прозрачный фон)")
 
     preview = create_renpy_preview(textbox)
-    preview.save("preview_1920x1080.png")
-    print("Сохранено: preview_1920x1080.png (превью на экране 1920x1080)")
+    preview_path = out_dir / "preview_1920x1080.png"
+    preview.save(preview_path)
+    print(f"Сохранено: {preview_path} (превью на экране 1920x1080)")
+
+
+if __name__ == "__main__":
+    main()

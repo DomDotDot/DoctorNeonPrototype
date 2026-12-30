@@ -11,7 +11,9 @@
 3. [Установка Git Pre-commit хука (`install_git_hook.py`)](#3-install_git_hookpy)
 4. [Быстрые скрипты обновления (`update_stats.bat` / `update_stats.ps1`)](#4-быстрые-скрипты-обновления)
 5. [Публикатор релизов на GitHub (`release_publisher.py` / `.bat`)](#5-публикатор-релизов-на-github-release_publisherpy--bat)
-6. [CI/CD автоматизация (GitHub Actions)](#6-cicd-автоматизация)
+6. [Генераторы графических и звуковых ассетов (`build_*.py`, `generate_textbox.py`)](#6-генераторы-графических-и-звуковых-ассетов)
+7. [Архив одноразовых скриптов (`legacy/`)](#7-архив-одноразовых-скриптов-legacy)
+8. [CI/CD автоматизация (GitHub Actions)](#8-cicd-автоматизация)
 
 ---
 
@@ -101,7 +103,46 @@ python tools/release_publisher.py --self-test
 
 ---
 
-## 6. CI/CD автоматизация
+## 6. Генераторы графических и звуковых ассетов
+
+Автономные скрипты генерации ассетов и SFX (не используются рантаймом игры, но создают или пересобирают ресурсы проекта):
+
+- **`build_ui_sfx.py`** — пайплайн сборки банка UI SFX в `game/gui/sfx/` из `source_assets/audio/ui_sfx/manifest.json` (`--audition`, `--apply-selection`, `--check`).
+- **`build_minigame_sfx.py`** — процедурный генератор 48 kHz stereo `.opus` звуков для мини-игр главы 5 в `game/gui/minigames/sfx/`.
+- **`build_minigame_hydraulic_assets.py`** — генератор RGBA-спрайтов (4x суперсэмплинг) для мини-игры калибровки гидравлики в `game/gui/minigames/hydraulic/`.
+- **`build_minigame_logic_assets.py`** — генератор векторных PNG-глифов логических вентилей и иконок для модуля логики в `game/gui/minigames/logic/`.
+- **`generate_textbox.py`** — процедурный генератор текстуры диалогового окна (`textbox.png`) и превью (`preview_1920x1080.png`) с гортензией.
+
+### Запуск:
+```bash
+# Проверка/сборка UI SFX:
+python tools/build_ui_sfx.py --check
+python tools/build_ui_sfx.py
+
+# Пересборка звуков и ассетов мини-игр:
+python tools/build_minigame_sfx.py
+python tools/build_minigame_hydraulic_assets.py
+python tools/build_minigame_logic_assets.py
+
+# Генерация диалогового окна (сохраняет в tools/output/ или в путь из --output-dir):
+python tools/generate_textbox.py
+python tools/generate_textbox.py --output-dir ./tools/output
+```
+
+---
+
+## 7. Архив одноразовых скриптов (`legacy/`)
+
+В `tools/legacy/` хранятся исторические одноразовые скрипты и рабочие дампы, ранее лежавшие внутри `game/`:
+- **`legacy/chapter1_tl/`** — скрипты выгрузки/патча перевода главы 1 (`extract.py`, `translate_1.py`–`translate_3.py`, `untranslated.json`).
+- **`legacy/chapter5_tl/`** — рабочий черновик шаблона перевода главы 5 (`en-tl.txt`).
+- **`legacy/chapters_script.txt`** — старый текстовый дамп ранних глав сценария.
+
+Также в корне каталога лежит памятка предрелизных команд консоли Ren'Py — **`version-pre-release.md`**.
+
+---
+
+## 8. CI/CD автоматизация
 
 Проект настроен на непрерывную интеграцию через GitHub Actions:
 - **`.github/workflows/stats_lint.yml`**: При каждом пуше или PR проверяет соответствие статистики в README реальному тексту игры. Для экономии квоты GitHub LFS в шаге `actions/checkout` явно задан флаг `lfs: false`.
