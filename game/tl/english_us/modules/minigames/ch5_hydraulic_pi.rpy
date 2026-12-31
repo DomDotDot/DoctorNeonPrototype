@@ -242,3 +242,98 @@ translate english_us strings:
     # game/modules/minigames/ch5_hydraulic_pi.rpy:1211
     old "НОМИНАЛ ЭТАПА: {:.0f} ± {:.0f} PSI"
     new "STAGE TARGET: {:.0f} ± {:.0f} PSI"
+
+    # Hardcore hydraulic rebalance strings
+    old "Удерживайте СТРАВЛИВАНИЕ (S / DOWN). Красные стены сожмутся вокруг цели — гасите рывки через SPACE!"
+    new "Hold VENT STEAM (S / DOWN). Red danger walls close around the target. Absorb surges with SPACE!"
+
+    old "Красные стены смыкаются вплотную к цели! Гасите резкие скачки и сбросы короткими нажатиями SPACE."
+    new "Red walls are closing right around the target! Absorb sudden spikes and drops with short SPACE taps."
+
+    old "ПЕРЕГРЕВ ДЕМПФЕРА! БЛОКИРОВКА 2.5 СЕК.!"
+    new "DAMPER OVERHEATED! LOCKED FOR 2.5 s!"
+
+    old "Демпфер отключён — удерживайте стрелку вручную на клапанах W/S!"
+    new "Damper offline! Balance the needle manually on the W/S valves!"
+
+    old "ВНИМАНИЕ: РЕЗКИЙ СКАЧОК ВВЕРХ (▲)! ЗАЖМИТЕ SPACE!"
+    new "WARNING: SHARP SURGE UP (▲)! HOLD SPACE!"
+
+    old "Через полсекунды ударит напор вверх — погасите демпфером и сразу отпустите!"
+    new "Pressure spikes upward in half a second. Absorb with Damper, then release!"
+
+    old "ВНИМАНИЕ: РЕЗКИЙ СБРОС ВНИЗ (▼)! ЗАЖМИТЕ SPACE!"
+    new "WARNING: SHARP DROP DOWN (▼)! HOLD SPACE!"
+
+    old "Через полсекунды давление провалится вниз — поймайте удар демпфером!"
+    new "Pressure drops hard in half a second. Catch the jolt with Damper!"
+
+    old "ГИДРОУДАР ПОГАШЕН ДЕМПФЕРОМ! ОТПУСТИТЕ SPACE!"
+    new "SHOCK ABSORBED BY DAMPER! RELEASE SPACE!"
+
+    old "Отличный тайминг — дайте демпферу остыть перед следующим сбросом!"
+    new "Great timing! Let the damper cool before the next surge!"
+
+    old "ПРЯМОЙ ГИДРОУДАР! СТРЕЛКУ СОРВАЛО!"
+    new "DIRECT HYDRAULIC SLAM! NEEDLE THROWN OFF!"
+
+    old "Срочно гасите вылет демпфером [SPACE] и выводите стрелку из красной зоны!"
+    new "Brake the surge with [SPACE] and pull the needle out of the red zone now!"
+
+    old "ОПАСНЫЙ ПЕРЕЖИМ (>{:.0f} PSI)! СТЕКЛО ТРЕЩИТ!"
+    new "DANGER: OVER-PRESSURE (>{:.0f} PSI)! GLASS CRACKING!"
+
+    old "Срочно стравливайте давление (S / DOWN) — ампула лопнет за секунду!"
+    new "Vent pressure right now (S / DOWN)! The ampoule will shatter in a second!"
+
+    old "ПРОВАЛ ДАВЛЕНИЯ (<{:.0f} PSI)! СРЫВ КЛЕШНИ!"
+    new "PRESSURE DROP (<{:.0f} PSI)! CLAMP SLIPPING!"
+
+    old "ЭТАП II · СЖАТИЕ КОРИДОРА — УДЕРЖИТЕ 314 PSI (π)"
+    new "STAGE II · CORRIDOR TIGHTENING: HOLD 314 PSI (PI)"
+
+    old "Красные стены сходятся к 285–343 PSI! Держите 314 ± 15 PSI и ловите удары через SPACE."
+    new "Red walls closing to 285 to 343 PSI! Hold 314 ± 15 PSI and parry shocks with SPACE."
+
+    old "ЭТАП III · ПРЕДЕЛЬНЫЙ РЕЖИМ 314 PSI (π)!"
+    new "STAGE III · CRITICAL LOCK: 314 PSI (PI)!"
+
+    old "Коридор сжат до 294–334 PSI! Быстрые гидроудары каждые ~2 с — берегите демпфер!"
+    new "Corridor narrowed to 294 to 334 PSI! Fast shocks every ~2 s. Watch damper heat!"
+
+    old "Не выходите за сжимающиеся красные стены и гасите гидроудары короткими нажатиями Демпфера (SPACE), не перегревая его."
+    new "Stay inside the closing red walls and absorb pressure shocks with short Damper (SPACE) bursts without overheating."
+
+    old "▲ СКАЧОК ВВЕРХ! ЗАЖМИТЕ [SPACE]"
+    new "▲ SURGE UP! HOLD [SPACE]"
+
+    old "▼ СБРОС ВНИЗ! ЗАЖМИТЕ [SPACE]"
+    new "▼ DROP DOWN! HOLD [SPACE]"
+
+    old "ОПАСНАЯ ЗОНА · УРОН ×5!"
+    new "DANGER ZONE · 5x DAMAGE!"
+
+    old "СЖАТИЕ КОРИДОРА · {:.1f} с"
+    new "WALLS CLOSING · {:.1f} s"
+
+    old "• Не держите Демпфер до 100% — при перегреве он отключится на 2.5 с."
+    new "• Don't hold Damper to 100%. Overheating locks it out for 2.5 s."
+
+    # Parameterized HYD_BALANCE dynamic strings
+    old "ПЕРЕГРЕВ ДЕМПФЕРА! БЛОКИРОВКА {:.1f} СЕК.!"
+    new "DAMPER OVERHEATED! LOCKED FOR {:.1f} s!"
+
+    old "ЭТАП II · СЖАТИЕ КОРИДОРА — УДЕРЖИТЕ {:.0f} PSI (π)"
+    new "STAGE II · CORRIDOR TIGHTENING: HOLD {:.0f} PSI (PI)"
+
+    old "Красные стены сходятся к {:.0f}–{:.0f} PSI! Держите {:.0f} ± {:.0f} PSI и ловите удары через SPACE."
+    new "Red walls closing to {:.0f} to {:.0f} PSI! Hold {:.0f} ± {:.0f} PSI and parry shocks with SPACE."
+
+    old "ЭТАП III · ПРЕДЕЛЬНЫЙ РЕЖИМ {:.0f} PSI (π)!"
+    new "STAGE III · CRITICAL LOCK: {:.0f} PSI (PI)!"
+
+    old "Коридор сжат до {:.0f}–{:.0f} PSI! Быстрые гидроудары — берегите демпфер!"
+    new "Corridor narrowed to {:.0f} to {:.0f} PSI! Fast shocks incoming. Watch damper heat!"
+
+    old "• Не держите Демпфер до 100% — при перегреве он отключится на {:.1f} с."
+    new "• Don't hold Damper to 100%. Overheating locks it out for {:.1f} s."
