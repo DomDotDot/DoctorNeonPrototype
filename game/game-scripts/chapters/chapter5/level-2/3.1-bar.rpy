@@ -58,17 +58,20 @@ label ch5_station_bar_menu:
 
                 if ch5_bar_code_existance_known or ch5_bar_code_known:
                     narrator "Никто даже не поднял глаз, пока я стояла в чужой пропотевшей робе у самой двери подсобки."
-                    
-                    # Экран ввода кода
-                    $ code_attempt = renpy.input(_("Введите четырёхзначный код:"), length=4, allow="0123456789")
-                    
-                    if code_attempt == "2039":
+
+                    call show_keypad_lock(
+                        target_code="2039",
+                        skin="orbital",
+                        worn_digits="",
+                        title=__("ПОДСОБКА БАРА · ЗАМОК"),
+                        subtitle=__("ТРЕБУЕТСЯ 4-ЗНАЧНЫЙ КОД ДОСТУПА"),
+                    ) from _call_show_keypad_ch5_bar
+
+                    if _return == "unlocked":
                         narrator "Замок коротко пискнул, и защёлка отпустила дверь."
                         $ ch5_bar_unlocked = True
                         jump ch5_station_bar_menu
                     else:
-                        # TODO: missing audio: play sound "sfx/ui_error.opus"
-                        narrator "Замок недовольно зуммернул. Неправильный код."
                         jump ch5_station_bar_menu
                 else:
                     narrator "Униформа бармена прикрывает меня от охраны, но кода от двери я всё ещё не знаю."

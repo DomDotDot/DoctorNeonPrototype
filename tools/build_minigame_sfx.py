@@ -548,8 +548,107 @@ def synth_gameover_sting() -> np.ndarray:
     return _normalize(np.stack([sub + c_l + flat, sub + c_r + flat], axis=-1), peak_db=-2.8)
 
 
+# Standard ITU-T DTMF dual-tone frequencies for realistic physical security keypads
+_DTMF_FREQS = {
+    "1": (697.0, 1209.0),
+    "2": (697.0, 1336.0),
+    "3": (697.0, 1477.0),
+    "4": (770.0, 1209.0),
+    "5": (770.0, 1336.0),
+    "6": (770.0, 1477.0),
+    "7": (852.0, 1209.0),
+    "8": (852.0, 1336.0),
+    "9": (852.0, 1477.0),
+    "0": (941.0, 1336.0),
+}
+
+
+def _make_keypad_digit_synth(digit: str):
+    f_lo, f_hi = _DTMF_FREQS[digit]
+    seed = 300 + int(digit)
+
+    def _synth() -> np.ndarray:
+        dur = 0.135
+        t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+        rng = np.random.default_rng(seed)
+        # Crisp tactile mechanical keycap switch click + subtle bottom-out thock
+        click = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0003, 0.0045) * 0.62
+        thock = 0.38 * np.sin(2 * math.pi * 175.0 * t) * _env_exp(t, 0.0008, 0.016)
+        # Subtle clean security-lock DTMF dual-tone beep
+        env = _env_exp(t, 0.002, 0.048)
+        tone_l = 0.34 * (np.sin(2 * math.pi * f_lo * t) + 0.85 * np.sin(2 * math.pi * f_hi * t)) * env
+        tone_r = 0.34 * (np.sin(2 * math.pi * (f_lo * 1.001) * t + 0.12) + 0.85 * np.sin(2 * math.pi * f_hi * t)) * env
+        return _normalize(np.stack([click + thock + tone_l, click + thock + tone_r], axis=-1), peak_db=-4.5)
+
+    return _synth
+
+
+def synth_keypad_clr() -> np.ndarray:
+    """Crisp mechanical keycap click + short descending clear blip (~0.17s)."""
+    dur = 0.17
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(311)
+    click = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0004, 0.0055) * 0.58
+    f = 680.0 * np.exp(-t * 10.5) + 320.0
+    p = 2 * math.pi * np.cumsum(f) / SR
+    blip = 0.42 * np.sin(p) * _env_exp(t, 0.002, 0.055)
+    return _normalize(np.stack([click + blip, click * 0.94 + blip], axis=-1), peak_db=-4.0)
+
+
+def synth_keypad_ok() -> np.ndarray:
+    """Firm mechanical keycap click + clean confirmation relay chirp (~0.16s)."""
+    dur = 0.16
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(312)
+    click = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t, 0.0004, 0.006) * 0.65
+    thock = 0.45 * np.sin(2 * math.pi * 155.0 * t) * _env_exp(t, 0.001, 0.022)
+    chirp = 0.36 * np.sin(2 * math.pi * 1046.5 * t) * _env_exp(t, 0.002, 0.048)
+    return _normalize(np.stack([click + thock + chirp, click + thock + chirp * 0.95], axis=-1), peak_db=-3.8)
+
+
+def synth_keypad_grant() -> np.ndarray:
+    """Security access granted dual chime + heavy electromagnetic deadbolt unlatch (~0.62s)."""
+    dur = 0.62
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(313)
+    # Dual bright access beep: B5 (987.77) -> E6 (1318.51)
+    b1 = 0.44 * np.sin(2 * math.pi * 987.77 * t) * _env_exp(t, 0.002, 0.055) * (t < 0.095).astype(np.float32)
+    t2 = np.maximum(0.0, t - 0.095)
+    g2 = (t >= 0.095).astype(np.float32)
+    b2_l = 0.48 * np.sin(2 * math.pi * 1318.51 * t2) * _env_exp(t2, 0.002, 0.14) * g2
+    b2_r = 0.48 * np.sin(2 * math.pi * 1321.0 * t2 + 0.2) * _env_exp(t2, 0.002, 0.14) * g2
+    # Heavy magnetic deadbolt slide + clunk at t=0.17s
+    t3 = np.maximum(0.0, t - 0.17)
+    g3 = (t >= 0.17).astype(np.float32)
+    clack = rng.standard_normal(len(t)).astype(np.float32) * _env_exp(t3, 0.0008, 0.016) * g3 * 0.72
+    bolt = 0.62 * np.sin(2 * math.pi * 115.0 * t3) * _env_exp(t3, 0.001, 0.065) * g3
+    return _normalize(np.stack([b1 + b2_l + clack + bolt, b1 + b2_r + clack + bolt], axis=-1), peak_db=-1.8)
+
+
+def synth_keypad_deny() -> np.ndarray:
+    """Harsh dual-pulse electronic security denial buzzer (~0.42s)."""
+    dur = 0.42
+    t = np.linspace(0.0, dur, int(SR * dur), endpoint=False, dtype=np.float32)
+    out_l = np.zeros_like(t)
+    out_r = np.zeros_like(t)
+    for start in (0.0, 0.18):
+        td = np.maximum(0.0, t - start)
+        g = ((t >= start) & (t < start + 0.14)).astype(np.float32)
+        env = np.clip(td / 0.004, 0.0, 1.0) * np.clip((0.14 - td) / 0.015, 0.0, 1.0) * g
+        b = (0.48 * np.tanh(2.4 * np.sin(2 * math.pi * 185.0 * td)) + 0.30 * np.tanh(2.0 * np.sin(2 * math.pi * 262.0 * td))) * env
+        out_l += b
+        out_r += b * 0.96
+    return _normalize(np.stack([out_l, out_r], axis=-1), peak_db=-2.2)
+
+
 def main() -> None:
+    import sys
     _ensure_ffmpeg()
+    prefix = ""
+    if "--prefix" in sys.argv:
+        idx = sys.argv.index("--prefix")
+        if idx + 1 < len(sys.argv):
+            prefix = sys.argv[idx + 1]
     generators = {
         "gen_telegraph.opus": synth_gen_telegraph,
         "gen_perfect.opus": synth_gen_perfect,
@@ -575,8 +674,16 @@ def main() -> None:
         "hyd_glass_shatter.opus": synth_hyd_glass_shatter,
         "hyd_clamp_release.opus": synth_hyd_clamp_release,
         "gameover_sting.opus": synth_gameover_sting,
+        "keypad_clr.opus": synth_keypad_clr,
+        "keypad_ok.opus": synth_keypad_ok,
+        "keypad_grant.opus": synth_keypad_grant,
+        "keypad_deny.opus": synth_keypad_deny,
     }
+    for _d in _DTMF_FREQS:
+        generators[f"keypad_d{_d}.opus"] = _make_keypad_digit_synth(_d)
     for filename, fn in generators.items():
+        if prefix and not filename.startswith(prefix):
+            continue
         stereo = fn()
         out_path = OUT_DIR / filename
         _save_opus(stereo, out_path)

@@ -108,7 +108,8 @@ python tools/release_publisher.py --self-test
 Автономные скрипты генерации ассетов и SFX (не используются рантаймом игры, но создают или пересобирают ресурсы проекта):
 
 - **`build_ui_sfx.py`** — пайплайн сборки банка UI SFX в `game/gui/sfx/` из `source_assets/audio/ui_sfx/manifest.json` (`--audition`, `--apply-selection`, `--check`).
-- **`build_minigame_sfx.py`** — процедурный генератор 48 kHz stereo `.opus` звуков для мини-игр главы 5 в `game/gui/minigames/sfx/`.
+- **`build_minigame_sfx.py`** — процедурный генератор 48 kHz stereo `.opus` звуков для мини-игр и кодовых панелей в `game/gui/minigames/sfx/` (поддерживает `--prefix` для выборочной пересборки).
+- **`build_keypad_assets.py`** — обработчик текстур физических 3×4 кодовых панелей из `source_assets/images/minigames/keypad/` в прозрачные RGBA-ассеты `game/gui/minigames/keypad/` (корпуса, 3D-кейкапы `idle`/`hover`/`pressed`, «детективные» потёртые цифры `worn_digit_0..9.png` и светодиоды).
 - **`build_minigame_hydraulic_assets.py`** — генератор RGBA-спрайтов (4x суперсэмплинг) для мини-игры калибровки гидравлики в `game/gui/minigames/hydraulic/`.
 - **`build_minigame_logic_assets.py`** — генератор векторных PNG-глифов логических вентилей и иконок для модуля логики в `game/gui/minigames/logic/`.
 - **`generate_textbox.py`** — процедурный генератор текстуры диалогового окна (`textbox.png`) и превью (`preview_1920x1080.png`) с гортензией.

@@ -347,9 +347,9 @@ init python in dev_minigames:
             "id": "ch5_hop_bulls_cows",
             "tab": "minigames",
             "chapter": "Глава 5 · Ур. 3",
-            "tag": "Ввод PIN",
+            "tag": "3×4 Панель + PIN",
             "title": "Отдел Кадров: «Быки и Коровы»",
-            "desc": "Подбор 4-значного PIN-кода табло (4 уникальные цифры), проверка ачивок ≤7 и ≥15 ходов и талона Автоматона.",
+            "desc": "Физическая 3×4 орбитальная панель с живым журналом попыток, детективными пометками цифр, ачивками ≤7 / ≥15 ходов и талоном Автоматона.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_hop_bulls_cows,
         },
@@ -419,9 +419,9 @@ init python in dev_minigames:
             "id": "ch5_bar_keypad",
             "tab": "puzzles",
             "chapter": "Глава 5 · Ур. 2",
-            "tag": "Код 2039",
+            "tag": "3×4 Код 2039",
             "title": "Бар: кодовый замок подсобки",
-            "desc": "Форма бармена и подсказка года основания Веритаса уже активны — можно сразу тестировать ввод кода 2039.",
+            "desc": "Форма бармена и подсказка года основания Веритаса активны — тест орбитальной 3×4 кодовой панели (2039) с 3D-кейкапами и DTMF.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_bar_keypad,
         },
@@ -469,9 +469,9 @@ init python in dev_minigames:
             "id": "ch3_chemlab_keypad",
             "tab": "puzzles",
             "chapter": "Глава 3 · Завод",
-            "tag": "Код 1984",
+            "tag": "3×4 Код 1984",
             "title": "Глава 3: Код химлаборатории",
-            "desc": "Длинный коридор комбината с открытой подсказкой для проверки ввода кода 1984.",
+            "desc": "Заводская потёртая 3×4 кодовая панель (1984) с реалистично затёртыми кейкапами 1/9/8/4, ретро-ЖК экраном, диодами и DTMF.",
             "init_kind": "ch3",
             "prepare": _prep_ch3_chemlab_keypad,
         },
@@ -899,6 +899,15 @@ init python in dev_minigames:
         elif entry_id == "ch5_bar_keypad":
             lines.append(("Подсобка", "Открыта" if getattr(st, "ch5_bar_unlocked", False) else "Закрыта"))
             if show_spoilers:
+                lines.append(("Код подсобки (спойлер)", "2039"))
+
+        kp_eng = getattr(st, "_keypad_engine", None)
+        if kp_eng is not None:
+            lines.append(("3×4 Панель / Скин", "{} ({})".format(kp_eng.mode, kp_eng.skin)))
+            lines.append(("Буфер ввода", kp_eng.buffer if kp_eng.buffer else "—"))
+            if show_spoilers:
+                lines.append(("Верный код (спойлер)", str(kp_eng.target_code)))
+            if show_spoilers:
                 lines.append(("Код (спойлер)", "2039"))
 
         elif entry_id == "ch5_library_terminal":
@@ -1204,6 +1213,20 @@ screen dev_minigame_sandbox_hud():
                                     ysize 30
                                     text_size 13
                                     action Function(dev_minigames.toggle_hop_ticket_correct)
+
+                            if renpy.get_screen("keypad_modal_screen"):
+                                frame:
+                                    background Solid(UI_DIVIDER_COLOR)
+                                    xfill True
+                                    ysize 1
+                                    padding (0, 0)
+                                text "Отладка 3×4 кодовой панели:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                textbutton "Ввести верный код (Авто)":
+                                    style "twilight_mini_btn"
+                                    xfill True
+                                    ysize 30
+                                    text_size 13
+                                    action Function(keypad_dev_autofill)
 
                             if _hud_id == "ch3_bouncer_chase":
                                 frame:

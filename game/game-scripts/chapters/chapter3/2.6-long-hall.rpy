@@ -25,18 +25,22 @@
                 narrator "На косяке тускло светится мембранная клавиатура электронного замка. Требуется четырехзначный код доступа."
                 menu:
                     "Ввести код.":
-                        if found_code_clue:
-                            $ code_attempt = renpy.input(_("Введите четырехзначный код:"), length=4, allow="0123456789")
-                            
-                            if code_attempt == "1984":
-                                narrator "Замок отозвался сухим щелчком, диод сменился на зеленый. Пароль Петрова подошел."
-                                $ chemlab_door_unlocked = True
-                                jump ch3_explore_long_corridor
-                            else:
-                                narrator "Индикатор мигнул красным, выдав протяжный зуммер ошибки."
-                                jump ch3_explore_long_corridor
-                        else:
+                        call show_keypad_lock(
+                            target_code="1984",
+                            skin="industrial",
+                            worn_digits="1984",
+                            title=__("ХИМЛАБОРАТОРИЯ · ЗАМОК"),
+                            subtitle=__("ТРЕБУЕТСЯ 4-ЗНАЧНЫЙ КОД ДОСТУПА"),
+                        ) from _call_show_keypad_ch3_chemlab
+
+                        if _return == "unlocked":
+                            narrator "Замок отозвался сухим щелчком, диод сменился на зеленый. Пароль Петрова подошел."
+                            $ chemlab_door_unlocked = True
+                            jump ch3_explore_long_corridor
+                        elif not found_code_clue:
                             neon "{=thoughts}Я понятия не имею, какой здесь может быть код. Просто тыкать наугад бессмысленно. Подсказка должна быть где-то здесь.{/thoughts}"
+                            jump ch3_explore_long_corridor
+                        else:
                             jump ch3_explore_long_corridor
                     
                     "Отойти от панели.":
