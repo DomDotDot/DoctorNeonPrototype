@@ -363,11 +363,9 @@ label chapter5_introduction:
 
     # play sound "sfx/station_rumble_low.opus"
 
-    scene ch05_cg13_v02 with vpunch
+    scene black with vpunch
     
     narrator "Металлические плиты под ботинками глухо дрогнули. Лампы под потолком на мгновение просели в мутно-жёлтый свет и снова ровно загудели."
-
-    scene black with dissolve
 
     argon "Почувствовала? Пол ходуном пошёл."
 
@@ -376,8 +374,6 @@ label chapter5_introduction:
     argon "Нет. Слишком ровно тряхнуло, и свет жёлтым мигнул. Мне это не нравится."
 
     argon "{=whisper}Кхм... Ладно, работа есть работа.{/whisper}"
-
-    scene ch05_cg14_v01 with dissolve
 
     argon "{=whisper}Помни легенду. Елена Кеттлер. Если кто прицепится — требуй начальника смены и не лезь на рожон.{/whisper}"
 
