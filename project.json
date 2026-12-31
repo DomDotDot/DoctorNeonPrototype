@@ -2,7 +2,9 @@
   "version": "0.8.8-early",
   "build_update": false,
   "packages": [
-    "win"
+    "win",
+    "mac",
+    "linux"
   ],
   "add_from": true,
   "force_recompile": true,

@@ -204,6 +204,10 @@ init -2 python:
     DBD_T1_END = 33.3333
     DBD_T2_END = 66.6667
 
+    # Аутентичные DbD-окна Perfect: 33.0 мс (Classic / Glyph) и 26.6 мс (Wiggle)
+    DBD_PERFECT_SEC_STD    = 0.033
+    DBD_PERFECT_SEC_WIGGLE = 0.0266
+
     DBD_TUMBLER_CONFIG = {
         1: {
             "mode": "classic",
@@ -213,7 +217,7 @@ init -2 python:
             "miss_penalty": 25.0,
             "omega": 313.0,          # ~1.15 сек / оборот
             "zone_width": 62.0,
-            "perf_width": 16.0,
+            "perf_width": round(313.0 * DBD_PERFECT_SEC_STD, 2),      # 10.33° (~33.0 мс)
             "perf_weight": 1.14,     # Пропорционально 2.0x вкладу (среднее по 3 тумблерам = 1.0)
         },
         2: {
@@ -224,7 +228,7 @@ init -2 python:
             "miss_penalty": 60.0,
             "omega": 248.0,          # ~1.45 сек / оборот (непрерывная игла)
             "zone_width": 64.0,
-            "perf_width": 16.0,
+            "perf_width": round(248.0 * DBD_PERFECT_SEC_STD, 2),      # 8.18° (~33.0 мс)
             "perf_weight": 0.86,     # Пропорционально 1.5x вкладу
         },
         3: {
@@ -235,7 +239,7 @@ init -2 python:
             "miss_penalty": 12.5,
             "omega": 267.0,          # ~1.35 сек / оборот (симметричный маятник)
             "zone_width": 56.0,
-            "perf_width": 16.0,
+            "perf_width": round(267.0 * DBD_PERFECT_SEC_WIGGLE, 2),   # 7.10° (~26.6 мс)
             "perf_weight": 1.00,     # Пропорционально 1.75x вкладу
         },
     }
@@ -244,7 +248,7 @@ init -2 python:
     DBD_WIGGLE_RIGHT_START = 62.0
     DBD_WIGGLE_LEFT_START  = 242.0
     DBD_WIGGLE_ZONE_W      = 56.0
-    DBD_WIGGLE_PERF_W      = 16.0
+    DBD_WIGGLE_PERF_W      = round(267.0 * DBD_PERFECT_SEC_WIGGLE, 2)
 
     # Несохраняемая ссылка на живой экземпляр движка активного экрана
     _ch5_dbd_engine = None
@@ -275,23 +279,27 @@ init -2 python:
             self.reset()
 
         def reset(self):
-            # Определяем доступный бюджет времени от 90с таймера Нексуса (или 60с в песочнице без таймера)
+            # Определяем доступный бюджет времени (потолок калибровки 60с — запас сверх 60с остаётся игроку)
             active_t, rem_t, _, _ = nexus_get_timer_state()
             if active_t and rem_t > 1.0:
-                t_avail = max(30.0, min(90.0, float(rem_t)))
+                t_avail = max(30.0, min(60.0, float(rem_t)))
             else:
                 t_avail = 60.0
 
+            # Каждые 10 секунд калиброванного бюджета требуют +1 Perfect (30с->3, 40с->4, 50с->5, 60с->6)
+            req_perf = max(3, min(6, int(math.floor(t_avail / 10.0 + 1e-6))))
+            self.required_perfects = req_perf
+
             # Точная 2-уравненная автокалибровка:
-            #   Eq1: 3 Perfect + Good за T_avail -> 96.0% (проигрыш!)
-            #   Eq2: 4 Perfect + Good за (T_avail - 10с) -> 100.0% (10с свободного времени!)
+            #   Eq1: (N - 1) Perfect + Good за T_avail -> 96.0% (проигрыш!)
+            #   Eq2: N Perfect + Good за (T_avail - 10с) -> 100.0% (гарантированные 10с окна в конце!)
             m_good_harm = 3.0 / (1.0 / 1.25 + 1.0 / 1.125 + 1.0 / 1.0)
-            r_good = 84.0 / (t_avail + 30.0)
+            r_good = (100.0 - 4.0 * req_perf) / (t_avail + 10.0 * (req_perf - 1))
             self.t_avail = t_avail
             self.base_rate = r_good / m_good_harm
             self.overdrive_window = 6.0
 
-            g_perf = max(6.0, (96.0 - r_good * t_avail) / 3.0)
+            g_perf = max(6.0, 4.0 + 10.0 * r_good)
             mult_gain = (1.75 - m_good_harm) * self.base_rate * self.overdrive_window
             self.base_perf_surge = max(2.0, g_perf - mult_gain)
 
@@ -317,9 +325,9 @@ init -2 python:
             self.needle_vis = 0.0
             self.zone_vis = 0.0
             self.zone_start = 155.0
-            self.zone_width = 62.0
+            self.zone_width = DBD_TUMBLER_CONFIG[1]["zone_width"]
             self.perf_start = 155.0
-            self.perf_width = 16.0
+            self.perf_width = DBD_TUMBLER_CONFIG[1]["perf_width"]
 
             # Вторая дуга для Wiggle
             self.zone2_vis = 0.0
@@ -347,7 +355,7 @@ init -2 python:
             self.abort_requested = False
 
             self.feedback_title = __("ТУМБЛЕР I · CLASSIC DbD")
-            self.feedback_sub = __("Жмите ПРОБЕЛ на идеальном (белом) секторе — минимум 4 Perfect!")
+            self.feedback_sub = __("Жмите ПРОБЕЛ на идеальном (белом) секторе — минимум {} Perfect!").format(self.required_perfects)
             self.feedback_tone = "info"
 
             self._last_perf_t = _dbd_time.perf_counter()
@@ -362,6 +370,7 @@ init -2 python:
             store.ch5_dbd_miss_count = self.miss_count
             store.ch5_dbd_overdrive_rem = self.overdrive_timer
             store.ch5_dbd_base_rate = self.base_rate
+            store.ch5_dbd_required_perfects = self.required_perfects
 
         def _cfg(self, tumbler=None):
             t = self.tumbler if tumbler is None else tumbler
@@ -562,20 +571,24 @@ init -2 python:
                 return
             self.key_press_anim = 1.0
 
+            # Sub-frame дорасчёт позиции иглы к точному perf_counter() нажатия (устраняет 16.7мс лаг 60 FPS)
+            self.tick()
+
             # Вне активного окна проверки (пауза / телеграф / отдача) не штрафуем за случайный ранний клик
-            if self.phase != "active":
+            if self.completed or self.abort_requested or self.phase != "active":
                 return
 
             cfg = self._cfg()
             a = self.needle_deg % 360.0
 
-            # Проверяем попадание в Perfect и Good (с микро-допуском 1.8° на ребро кадра)
-            tol = 1.8
+            # Точный DbD-хитбокс Perfect (33 мс / 26.6 мс в Wiggle) + мягкий краевой допуск Good
+            tol_perf = 0.25
+            tol_good = 1.8
             rel_p = (a - self.perf_start) % 360.0
-            in_perfect = (rel_p <= self.perf_width + tol) or (rel_p >= 360.0 - tol)
+            in_perfect = (rel_p <= self.perf_width + tol_perf) or (rel_p >= 360.0 - tol_perf)
 
             rel_g = (a - self.zone_start) % 360.0
-            in_good = in_perfect or (rel_g <= self.zone_width + tol) or (rel_g >= 360.0 - tol)
+            in_good = in_perfect or (rel_g <= self.zone_width + tol_good) or (rel_g >= 360.0 - tol_good)
 
             if in_perfect:
                 self.perfect_hits += 1
@@ -591,7 +604,7 @@ init -2 python:
                 nexus_play_sfx("gen_perfect", volume=0.95)
 
                 self.feedback_title = __("PERFECT! OVERDRIVE {:.2f}x").format(p_mult)
-                self.feedback_sub = __("Импульс +{:.1f}% · идеальных попаданий: {} / 4+").format(surge, self.perfect_hits)
+                self.feedback_sub = __("Импульс +{:.1f}% · идеальных попаданий: {} / {}+").format(surge, self.perfect_hits, self.required_perfects)
                 self.feedback_tone = "perfect"
 
                 if self.progress >= 100.0:
@@ -993,7 +1006,7 @@ screen ch5_dbd_generator_screen():
     if _wheel_disp is None or _wheel_disp.engine is not _eng:
         $ _wheel_disp = NexusGeneratorWheelDisplayable(_eng, size=430)
 
-    # Лёгкий тик для обновления HUD-телеметрии, проверки 90с таймера и чистого возврата Return("powered")
+    # Лёгкий тик для обновления HUD-телеметрии, проверки 150с таймера и чистого возврата Return("powered")
     timer 0.08 repeat True action [
         If(getattr(store, "ch5_satellite_timer_active", False), Function(ch5_check_timer_and_jump), NullAction()),
         If(_eng.is_ready_to_finish(), Return("powered"), Function(renpy.restart_interaction)),
@@ -1172,8 +1185,9 @@ screen ch5_dbd_generator_screen():
                                                 font UI_FONT_MEDIUM
                                                 size 15
                                                 color NEXUS_TEXT_SECONDARY
-                                            $ _p_col = NEXUS_ACCENT_OK if _eng.perfect_hits >= 4 else NEXUS_ACCENT_GOLD
-                                            text ("{} / 4+".format(_eng.perfect_hits)):
+                                            $ _req_p = getattr(_eng, "required_perfects", 6)
+                                            $ _p_col = NEXUS_ACCENT_OK if _eng.perfect_hits >= _req_p else NEXUS_ACCENT_GOLD
+                                            text ("{} / {}+".format(_eng.perfect_hits, _req_p)):
                                                 font UI_FONT_BOLD
                                                 size 17
                                                 color _p_col
@@ -1269,7 +1283,7 @@ screen ch5_dbd_generator_screen():
                                 xfill True
                                 vbox:
                                     spacing 4
-                                    text _("• На одних Good энергии не хватит — нужно минимум 4 Perfect.") font UI_FONT_BODY size 13 color NEXUS_TEXT_MUTED
+                                    text (__("• На одних Good энергии не хватит — нужно минимум {} Perfect.").format(getattr(_eng, "required_perfects", 6))) font UI_FONT_BODY size 13 color NEXUS_TEXT_MUTED substitute False
                                     text _("• Штраф за промах снимается с общего заряда и может выбить тумблер назад.") font UI_FONT_BODY size 13 color NEXUS_TEXT_MUTED
 
                     # --- 3. Нижняя общая шкала заряда генератора с отметками 33% / 66% ---

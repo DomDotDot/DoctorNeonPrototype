@@ -310,3 +310,15 @@ translate english_us strings:
     # game/modules/minigames/ch5_logic_board.rpy:1746
     old "ПРОВЕРИТЬ [SPACE]"
     new "VERIFY [SPACE]"
+# TODO: Translation updated at 2026-12-31 04:18
+
+translate english_us strings:
+
+    # game/modules/minigames/ch5_logic_board.rpy:510
+    old "Выберите чип внизу и вставьте в сокет. Первый клик запустит 150-секундный отсчёт!"
+    new "Pick a chip below and slot it in. Your first move starts the 150-second countdown!"
+
+    # game/modules/minigames/ch5_logic_board.rpy:569
+    old "АВАРИЙНЫЙ КОНТУР АКТИВИРОВАН — 150 СЕКУНД ДО ПЕРЕГРУЗКИ!"
+    new "EMERGENCY CIRCUIT ARMED! 150 SECONDS TO OVERLOAD!"
+

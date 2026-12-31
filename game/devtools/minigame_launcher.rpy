@@ -33,7 +33,7 @@ init python in dev_minigames:
     show_spoilers = False
     hud_expanded = False
 
-    # Временная пауза 90с таймера «Нексуса» на время открытия модального лаунчера
+    # Временная пауза 150с таймера «Нексуса» на время открытия модального лаунчера
     _paused_timer_remaining = None
 
     # Оригинальные ссылки на хуки достижений (для reload-safe перехвата)
@@ -146,11 +146,26 @@ init python in dev_minigames:
         st.beta_lever_blue = False
         st.beta_lever_yellow = False
         st.ch5_corridor_beta_show_timer_dialogue = False
+        st.ch5_logic_tutorial_seen = bool(direct)
         _silent_give_item("Item_AdminChip")
         if direct:
             st.ch5_logic_init()
             return {"label": "ch5_corridor_beta_puzzle", "bg": "ch05_bg24_v01"}
         return {"label": "ch5_corridor_beta", "bg": None}
+
+    def _prep_ch5_nexus_logic_tutorial(direct):
+        st = renpy.store
+        st.ch5_satellite_clue_found = True
+        st.ch5_monorail_access = True
+        st.ch5_satellite_reception_examined = bool(direct)
+        st.ch5_corridor_alpha_solved = True
+        st.ch5_corridor_beta_solved = False
+        st.ch5_logic_tutorial_seen = False
+        st.ch5_logic_tutorial_completed = False
+        _silent_give_item("Item_AdminChip")
+        if direct:
+            return {"label": "ch5_run_logic_tutorial", "bg": "ch05_bg23_v01"}
+        return {"label": "ch5_satellite_reception", "bg": None}
 
     def _prep_ch5_nexus_gamma(direct):
         st = renpy.store
@@ -168,7 +183,7 @@ init python in dev_minigames:
         if use_timer:
             st.ch5_satellite_timer_active = True
             st.ch5_satellite_timer_start = renpy.time.time()
-            st.ch5_satellite_timer_duration = 90.0
+            st.ch5_satellite_timer_duration = float(getattr(st, "NEXUS_TIMER_DURATION", 150.0))
 
         if direct:
             st.ch5_dbd_init()
@@ -354,7 +369,7 @@ init python in dev_minigames:
             "chapter": "Глава 5 · Нексус B",
             "tag": "Логическая плата",
             "title": "Коридор B: Модуль Логики",
-            "desc": "3-каскадная процедурная логическая плата с 5 чипами (AND/OR/XOR/NOT/NAND), защитой от КЗ, двойной фазой A/B и стартом 90с таймера.",
+            "desc": "3-каскадная процедурная логическая плата с 5 чипами (AND/OR/XOR/NOT/NAND), защитой от КЗ, двойной фазой A/B и стартом 150с таймера.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_nexus_beta,
         },
@@ -364,7 +379,7 @@ init python in dev_minigames:
             "chapter": "Глава 5 · Нексус C",
             "tag": "DbD 3 Тумблера",
             "title": "Коридор C: DbD-генератор",
-            "desc": "Кольцевой DbD Skill Check на 3 хардкорных тумблерах: Classic (0–33%), Glyph (33–66%) и Wiggle (66–100%). Опционально с 90с таймером.",
+            "desc": "Кольцевой DbD Skill Check (33/26.6 мс Perfect, 3–6 Perfect под остаток до 60с): Classic, Glyph и Wiggle. Опционально со 150с таймером.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_nexus_gamma,
         },
@@ -380,6 +395,16 @@ init python in dev_minigames:
         },
 
         # --- Вкладка 2: Коды, терминалы и локальные головоломки ---
+        {
+            "id": "ch5_nexus_logic_tutorial",
+            "tab": "puzzles",
+            "chapter": "Глава 5 · Нексус",
+            "tag": "Обучение (3 шага)",
+            "title": "Планшет Такахаши: Тренажёр чипов",
+            "desc": "Офлайн-обучение без таймера перед Модулем B: AND/OR + шина, XOR/NAND + NOT, защита от КЗ и двойная фаза A/B.",
+            "init_kind": "ch5",
+            "prepare": _prep_ch5_nexus_logic_tutorial,
+        },
         {
             "id": "ch5_sibyl_final_only",
             "tab": "puzzles",
@@ -466,9 +491,9 @@ init python in dev_minigames:
             "id": "ch5_hub_nexus_bc",
             "tab": "hubs",
             "chapter": "Глава 5 · Ур. 4",
-            "tag": "Связка B→C (90с)",
+            "tag": "Связка B→C (150с)",
             "title": "Спутник «Нексус»: забег B → C",
-            "desc": "Коридор A уже пройден — сразу проверяем забег по рубильникам B и генератору C на общем 90-секундном таймере.",
+            "desc": "Коридор A уже пройден — сразу проверяем забег по плате B и генератору C на общем 150-секундном таймере.",
             "init_kind": "ch5",
             "prepare": _prep_ch5_hub_nexus_bc,
         },
@@ -557,7 +582,7 @@ init python in dev_minigames:
                 pass
 
     # -------------------------------------------------------------------------
-    # Управление паузой 90-секундного таймера при открытии окна лаунчера (F9)
+    # Управление паузой 150-секундного таймера при открытии окна лаунчера (F9)
     # -------------------------------------------------------------------------
     def on_launcher_show():
         global _paused_timer_remaining
@@ -565,7 +590,7 @@ init python in dev_minigames:
         if getattr(st, "_dev_sandbox_active", False) and getattr(st, "ch5_satellite_timer_active", False):
             try:
                 elapsed = renpy.time.time() - float(getattr(st, "ch5_satellite_timer_start", renpy.time.time()))
-                duration = float(getattr(st, "ch5_satellite_timer_duration", 90.0))
+                duration = float(getattr(st, "ch5_satellite_timer_duration", getattr(st, "NEXUS_TIMER_DURATION", 150.0)))
                 _paused_timer_remaining = max(0.5, duration - elapsed)
                 st.ch5_satellite_timer_active = False
             except Exception:
@@ -576,7 +601,7 @@ init python in dev_minigames:
         st = renpy.store
         if _paused_timer_remaining is not None and getattr(st, "_dev_sandbox_active", False):
             try:
-                duration = float(getattr(st, "ch5_satellite_timer_duration", 90.0))
+                duration = float(getattr(st, "ch5_satellite_timer_duration", getattr(st, "NEXUS_TIMER_DURATION", 150.0)))
                 st.ch5_satellite_timer_start = renpy.time.time() - (duration - _paused_timer_remaining)
                 st.ch5_satellite_timer_active = True
             except Exception:
@@ -714,7 +739,7 @@ init python in dev_minigames:
         st = renpy.store
         if not getattr(st, "_dev_sandbox_active", False):
             return
-        duration = float(getattr(st, "ch5_satellite_timer_duration", 90.0))
+        duration = float(getattr(st, "ch5_satellite_timer_duration", getattr(st, "NEXUS_TIMER_DURATION", 150.0)))
         st.ch5_satellite_timer_duration = duration
         st.ch5_satellite_timer_start = renpy.time.time() - (duration - float(seconds))
         st.ch5_satellite_timer_active = True
@@ -836,6 +861,10 @@ init python in dev_minigames:
                 if show_spoilers:
                     lines.append(("Решение B (спойлер)", eng_b.get_spoiler_summary()))
 
+        elif entry_id == "ch5_nexus_logic_tutorial":
+            lines.append(("Шаг тренажёра", "{}/3".format(int(getattr(st, "ch5_logic_tut_step", 1)))))
+            lines.append(("Статус шага", "OK" if getattr(st, "ch5_logic_tut_ready", False) else "не собран"))
+
         elif entry_id == "ch5_nexus_gamma":
             t_idx = int(getattr(st, "ch5_dbd_tumbler", 1))
             t_names = {1: "1/3 Classic", 2: "2/3 Glyph", 3: "3/3 Wiggle"}
@@ -845,8 +874,10 @@ init python in dev_minigames:
                 float(getattr(st, "ch5_dbd_speed_mult", 1.0)),
                 float(getattr(st, "ch5_dbd_overdrive_rem", 0.0)),
             )))
-            lines.append(("Perfect / Good / Miss", "{} (цель 4+) / {} / {}".format(
+            req_p = int(getattr(st, "ch5_dbd_required_perfects", 6))
+            lines.append(("Perfect / Good / Miss", "{} (цель {}+) / {} / {}".format(
                 int(getattr(st, "ch5_dbd_perfect_hits", 0)),
+                req_p,
                 int(getattr(st, "ch5_dbd_good_hits", 0)),
                 int(getattr(st, "ch5_dbd_miss_count", 0)),
             )))
@@ -1266,13 +1297,48 @@ screen dev_minigame_sandbox_hud():
                                         text_size 12
                                         action Function(ch5_dbd_dev_jump, 96.0)
 
+                            if renpy.get_screen("ch5_logic_tutorial_screen"):
+                                frame:
+                                    background Solid(UI_DIVIDER_COLOR)
+                                    xfill True
+                                    ysize 1
+                                    padding (0, 0)
+                                text "Отладка тренажёра Такахаши:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                hbox:
+                                    spacing 6
+                                    xfill True
+                                    textbutton "Шаг 1":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_tutorial_dev_jump, 1)
+                                    textbutton "Шаг 2":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_tutorial_dev_jump, 2)
+                                    textbutton "Шаг 3":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_tutorial_dev_jump, 3)
+                                    textbutton "Авто":
+                                        style "twilight_mini_btn"
+                                        xfill True
+                                        ysize 28
+                                        text_size 12
+                                        action Function(ch5_logic_tutorial_dev_autosolve)
+
                             if _hud_id in ("ch5_nexus_beta", "ch5_nexus_gamma", "ch5_hub_nexus", "ch5_hub_nexus_bc"):
                                 frame:
                                     background Solid(UI_DIVIDER_COLOR)
                                     xfill True
                                     ysize 1
                                     padding (0, 0)
-                                text "Управление 90с таймером Нексуса:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
+                                text "Управление 150с таймером Нексуса:" font UI_FONT_MEDIUM size 13 color UI_TEXT_MUTED
                                 hbox:
                                     spacing 6
                                     xfill True
@@ -1394,7 +1460,7 @@ screen dev_minigame_launcher():
                             yalign 0.5
                             for _tid, _tlabel in (
                                 ("minigames", "Мини-игры (6)"),
-                                ("puzzles", "Коды и головоломки (7)"),
+                                ("puzzles", "Коды и головоломки (8)"),
                                 ("hubs", "Квест-хабы (5)"),
                             ):
                                 textbutton _tlabel:
@@ -1485,9 +1551,9 @@ screen dev_minigame_launcher():
                                                 ysize 36
                                                 padding (10, 4)
                                                 selected dev_minigames.gamma_with_timer
-                                                tooltip "Запустить DbD-генератор с уже тикающим 90-секундным таймером"
+                                                tooltip "Запустить DbD-генератор с уже тикающим 150-секундным таймером"
                                                 action Function(dev_minigames.toggle_gamma_with_timer)
-                                                text ("+ Таймер 90с: ВКЛ" if dev_minigames.gamma_with_timer else "+ Таймер 90с: ВЫКЛ") style "twilight_mini_btn_text" size 14
+                                                text ("+ Таймер 150с: ВКЛ" if dev_minigames.gamma_with_timer else "+ Таймер 150с: ВЫКЛ") style "twilight_mini_btn_text" size 14
 
                                         hbox:
                                             xalign 1.0

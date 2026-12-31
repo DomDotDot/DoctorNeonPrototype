@@ -305,3 +305,11 @@ translate english_us strings:
     old "Есть подсказки по стойкам на «Нексусе»?"
     new "Any tips on the racks inside 'Nexus'?"
 
+# TODO: Translation updated at 2026-12-31 04:18
+
+# game/game-scripts/chapters/chapter5/level-3/4.1-research-department.rpy:72
+translate english_us ch5_level3_research_menu_34f65bda:
+
+    # sibyl "Предупреждение: контур нестабилен. Как только вы переключите реле во втором коридоре (B), запустится аварийный таймер на 150 секунд."
+    sibyl "Warning: the circuit is unstable. As soon as you flip the relay in the second corridor (B), a 150-second emergency timer will start."
+

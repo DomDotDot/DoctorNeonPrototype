@@ -206,3 +206,19 @@ translate english_us strings:
     # game/modules/minigames/ch5_generator_dbd.rpy:1320
     old "100% · ПУСК"
     new "100% · IGNITION"
+# TODO: Translation updated at 2026-12-31 04:18
+
+translate english_us strings:
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:358
+    old "Жмите ПРОБЕЛ на идеальном (белом) секторе — минимум {} Perfect!"
+    new "Hit SPACE inside the white Perfect block. You need at least {} Perfect hits!"
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:607
+    old "Импульс +{:.1f}% · идеальных попаданий: {} / {}+"
+    new "Surge +{:.1f}% · Perfect hits: {} / {}+"
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:1286
+    old "• На одних Good энергии не хватит — нужно минимум {} Perfect."
+    new "• Good hits alone won't power the rig. Land at least {} Perfect hits."
+

@@ -1,6 +1,6 @@
 ################################################################################
 ## Единая дизайн-система мини-игр Главы 5 — Индустриальный терминал «Нексус»
-## Semitone Resonance — Общие токены, GPU-фон, звуки, геймпад и 90с HUD-таймер
+## Semitone Resonance — Общие токены, GPU-фон, звуки, геймпад и 150с HUD-таймер
 ################################################################################
 
 init -6 python:
@@ -31,6 +31,7 @@ init -6 python:
     NEXUS_ACCENT_ERR     = "#ff6458"
 
     NEXUS_SFX_DIR = "gui/minigames/sfx/"
+    NEXUS_TIMER_DURATION = 150.0
 
     # GPU-шейдер атмосферного фона терминала (виньетка, тонкие сканлайны, красная тревога)
     renpy.register_shader("custom.nexus_terminal_bg",
@@ -54,7 +55,7 @@ init -6 python:
             // Глубокая сумеречно-стальная основа
             vec3 base_col = mix(vec3(0.038, 0.062, 0.118), vec3(0.015, 0.024, 0.048), vig);
 
-            // Мягкая пульсация красной тревоги по периметру при убывании 90с таймера
+            // Мягкая пульсация красной тревоги по периметру при убывании 150с таймера
             float pulse = 0.62 + 0.38 * sin(u_time * (2.6 + u_alert * 3.8));
             float edge_alert = smoothstep(0.55, 1.35, r) * u_alert * pulse;
             base_col += vec3(0.28, 0.035, 0.045) * edge_alert;
@@ -93,18 +94,18 @@ init -6 python:
 
     def nexus_get_timer_state():
         """
-        Возвращает кортеж (active, remaining_sec, duration_sec, ratio) для 90-секундного
+        Возвращает кортеж (active, remaining_sec, duration_sec, ratio) для 150-секундного
         таймера перегрузки Спутника «Нексус».
         """
         if not getattr(store, "ch5_satellite_timer_active", False):
-            return False, 0.0, 90.0, 0.0
+            return False, 0.0, NEXUS_TIMER_DURATION, 0.0
         try:
-            dur = max(1.0, float(getattr(store, "ch5_satellite_timer_duration", 90.0)))
+            dur = max(1.0, float(getattr(store, "ch5_satellite_timer_duration", NEXUS_TIMER_DURATION)))
             elapsed = renpy.time.time() - float(getattr(store, "ch5_satellite_timer_start", renpy.time.time()))
             rem = max(0.0, dur - elapsed)
             return True, rem, dur, max(0.0, min(1.0, rem / dur))
         except Exception:
-            return False, 0.0, 90.0, 0.0
+            return False, 0.0, NEXUS_TIMER_DURATION, 0.0
 
     def nexus_format_timer(seconds):
         """Форматирует оставшиеся секунды как MM:SS.d."""
@@ -115,7 +116,7 @@ init -6 python:
 
     def nexus_penalize_timer(seconds=5.0):
         """
-        Снимает штрафные секунды с 90-секундного таймера Нексуса (если он активен)
+        Снимает штрафные секунды с 150-секундного таймера Нексуса (если он активен)
         и немедленно проверяет перегрузку контура.
         """
         if not getattr(store, "ch5_satellite_timer_active", False):
@@ -209,7 +210,7 @@ screen nexus_terminal_backdrop(alert_level=0.0):
 
 
 # ==============================================================================
-# Обновлённый глобальный HUD 90-секундного таймера перегрузки «Нексуса»
+# Обновлённый глобальный HUD 150-секундного таймера перегрузки «Нексуса»
 # (сохраняет имя экрана и контракт `ch5_check_timer_and_jump`)
 # ==============================================================================
 

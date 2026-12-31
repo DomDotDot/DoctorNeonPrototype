@@ -69,7 +69,9 @@ label ch5_quest_init:
     $ ch5_core_corridor_open = False
     $ ch5_satellite_timer_active = False
     $ ch5_satellite_timer_start = 0.0
-    $ ch5_satellite_timer_duration = 90.0
+    $ ch5_satellite_timer_duration = 150.0
+    $ ch5_logic_tutorial_seen = False
+    $ ch5_logic_tutorial_completed = False
     
     # Лорные флаги спутника
     $ ch5_ai_asked_alert = False

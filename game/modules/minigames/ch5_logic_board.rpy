@@ -190,6 +190,7 @@ init -2 python:
             "formula": "1 & 1 → 1",
             "short_ru": _("Оба входа = 1"),
             "truth": "0+0→0  ·  0+1→0  ·  1+0→0  ·  1+1→1",
+            "truth_rows": ((0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 1)),
             "desc_ru": _("Выдаёт 1 только когда ОБА входа равны 1."),
         },
         "OR": {
@@ -202,6 +203,7 @@ init -2 python:
             "formula": "1 | 0 → 1",
             "short_ru": _("Хотя бы один = 1"),
             "truth": "0+0→0  ·  0+1→1  ·  1+0→1  ·  1+1→1",
+            "truth_rows": ((0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)),
             "desc_ru": _("Выдаёт 1, если ХОТЯ БЫ ОДИН вход равен 1."),
         },
         "XOR": {
@@ -214,6 +216,7 @@ init -2 python:
             "formula": "A ≠ B → 1",
             "short_ru": _("Входы РАЗНЫЕ"),
             "truth": "0+0→0  ·  0+1→1  ·  1+0→1  ·  1+1→0",
+            "truth_rows": ((0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)),
             "desc_ru": _("Выдаёт 1 только когда входы РАЗНЫЕ (0 и 1)."),
         },
         "NOT": {
@@ -226,6 +229,7 @@ init -2 python:
             "formula": "0 → 1 / 1 → 0",
             "short_ru": _("Инвертор (1-PIN)"),
             "truth": "0 → 1   ·   1 → 0",
+            "truth_rows": ((0, 1), (1, 0)),
             "desc_ru": _("Меняет сигнал на противоположный (ставится в фиолетовый слот)."),
         },
         "NAND": {
@@ -238,6 +242,7 @@ init -2 python:
             "formula": "!(1 & 1)",
             "short_ru": _("Всё, кроме 1 и 1"),
             "truth": "0+0→1  ·  0+1→1  ·  1+0→1  ·  1+1→0",
+            "truth_rows": ((0, 0, 1), (0, 1, 1), (1, 0, 1), (1, 1, 0)),
             "desc_ru": _("Выдаёт 1 всегда, КРОМЕ случая когда оба входа 1."),
         },
     }
@@ -489,6 +494,7 @@ init -2 python:
             self.phase = "A"
             self.selected_chip = None
             self.hover_chip = None
+            self.hover_target = None
 
             self.errors_count = 0
             self.shake_nonce = 0
@@ -501,7 +507,7 @@ init -2 python:
             self.alarm_banner_timer = 0.0
 
             self.banner_title = __("КАСКАД I · ИНИЦИАЛИЗАЦИЯ ЛОГИЧЕСКОЙ ШИНЫ")
-            self.banner_sub = __("Выберите чип внизу и вставьте в сокет. Первый клик запустит 90-секундный отсчёт!")
+            self.banner_sub = __("Выберите чип внизу и вставьте в сокет. Первый клик запустит 150-секундный отсчёт!")
             self.banner_tone = "info"
 
             self._last_perf_t = _lg_time.perf_counter()
@@ -512,6 +518,7 @@ init -2 python:
             self.phase = "A"
             self.selected_chip = None
             self.hover_chip = None
+            self.hover_target = None
             cfg = self.cascades[self.cascade]
 
             if self.cascade == 1:
@@ -549,17 +556,17 @@ init -2 python:
 
         def _arm_nexus_timer(self):
             """
-            Запускает глобальный 90-секундный таймер перегрузки на первом действии
+            Запускает глобальный 150-секундный таймер перегрузки на первом действии
             прямо внутри экрана платы — без выкидывания в диалог и без потери секунд.
             """
             if getattr(store, "ch5_satellite_timer_active", False):
                 return
             store.ch5_satellite_timer_active = True
             store.ch5_satellite_timer_start = renpy.time.time()
-            store.ch5_satellite_timer_duration = 90.0
+            store.ch5_satellite_timer_duration = NEXUS_TIMER_DURATION
             renpy.show_screen("global_satellite_timer_screen")
             self.alarm_banner_timer = 4.6
-            self.banner_title = __("АВАРИЙНЫЙ КОНТУР АКТИВИРОВАН — 90 СЕКУНД ДО ПЕРЕГРУЗКИ!")
+            self.banner_title = __("АВАРИЙНЫЙ КОНТУР АКТИВИРОВАН — 150 СЕКУНД ДО ПЕРЕГРУЗКИ!")
             self.banner_sub = __("Замкните все 3 каскада стойки B и бегите запускать генератор в Коридоре C!")
             self.banner_tone = "err"
             nexus_play_sfx("logic_alarm_start", volume=0.92, channel="ui_sfx1")
@@ -993,12 +1000,79 @@ init -2 python:
             self._sync_store()
             renpy.restart_interaction()
 
-        def set_hover(self, chip_name):
+        def set_hover(self, chip_name, target=None):
             self.hover_chip = chip_name
+            self.hover_target = target
 
-        def clear_hover(self, chip_name):
-            if self.hover_chip == chip_name:
+        def clear_hover(self, chip_name, target=None):
+            if target is not None:
+                if self.hover_target == target:
+                    self.hover_chip = None
+                    self.hover_target = None
+            elif self.hover_chip == chip_name:
                 self.hover_chip = None
+                self.hover_target = None
+
+        def get_hover_inputs(self):
+            """Возвращает текущие входные сигналы (a, b) или (v,) для наведённого сокета/инвертора."""
+            if self.hover_target is None:
+                return None
+            kind, tid = self.hover_target
+            ev = self.evaluate()
+            v = ev["view"]
+            buses = v["buses"]
+            n = v["nodes"]
+
+            if kind == "slot":
+                if self.cascade == 1:
+                    if tid == "S1":
+                        return (buses[0], buses[1])
+                    if tid == "S2":
+                        return (buses[1], buses[2])
+                elif self.cascade == 2:
+                    if tid == "S1":
+                        return (buses[0], buses[1])
+                    if tid == "S2":
+                        return (buses[2], buses[3])
+                    if tid == "S3":
+                        a, b = n.get("INV1"), n.get("INV2")
+                        return (a, b) if (a is not None and b is not None) else None
+                else:
+                    if tid == "S1":
+                        return (buses[0], buses[1])
+                    if tid == "S2":
+                        return (buses[1], buses[2])
+                    if tid == "S3":
+                        return (buses[2], buses[3])
+            elif kind == "inv":
+                if tid == "INV1":
+                    val = n.get("S1")
+                    return (val,) if val is not None else None
+                if tid == "INV2":
+                    val = n.get("S2")
+                    return (val,) if val is not None else None
+            return None
+
+        def get_reference_card_state(self):
+            """Возвращает (chip_name, active_inputs) для живой карточки таблицы истинности."""
+            if self.hover_target is not None:
+                kind, tid = self.hover_target
+                if kind == "slot":
+                    c = self.slots.get(tid)
+                    if c in LOGIC_GATE_META:
+                        return c, self.get_hover_inputs()
+                elif kind == "inv":
+                    c = self.invs.get(tid)
+                    if c in LOGIC_GATE_META:
+                        return c, self.get_hover_inputs()
+                elif kind == "tray":
+                    if tid in LOGIC_GATE_META:
+                        return tid, None
+            if self.hover_chip in LOGIC_GATE_META:
+                return self.hover_chip, None
+            if self.selected_chip in LOGIC_GATE_META:
+                return self.selected_chip, None
+            return None, None
 
         def get_spoiler_summary(self):
             sol_buses, sol_slots, sol_invs = self.cascades[self.cascade]["solution"]
@@ -1200,8 +1274,8 @@ screen _nexus_logic_socket_2pin(eng, sock_id, xpos_val, ypos_val, chip_name, out
         hover_background Solid("#ffffffdd")
         action Function(eng.click_socket, sock_id, False, False)
         alternate Function(eng.click_socket, sock_id, False, True)
-        hovered Function(eng.set_hover, chip_name)
-        unhovered Function(eng.clear_hover, chip_name)
+        hovered Function(eng.set_hover, chip_name, ("slot", sock_id))
+        unhovered Function(eng.clear_hover, chip_name, ("slot", sock_id))
 
         frame:
             background Solid(_bg)
@@ -1248,8 +1322,8 @@ screen _nexus_logic_inv_bay(eng, inv_id, xpos_val, ypos_val, chip_name, out_val)
         hover_background Solid("#e0bcffff")
         action Function(eng.click_socket, inv_id, True, False)
         alternate Function(eng.click_socket, inv_id, True, True)
-        hovered Function(eng.set_hover, "NOT" if _has else None)
-        unhovered Function(eng.clear_hover, "NOT")
+        hovered Function(eng.set_hover, "NOT" if _has else None, ("inv", inv_id))
+        unhovered Function(eng.clear_hover, "NOT", ("inv", inv_id))
 
         frame:
             background Solid(_bg)
@@ -1400,6 +1474,65 @@ screen _nexus_logic_kz_node(xpos_val, ypos_val, kz_val):
                 text ("1 & 1 → {}".format(kz_val)) font UI_FONT_BOLD size 12 color ("#ff5448" if kz_val else "#9eb0c8") xalign 0.5 substitute False
 
 
+screen _nexus_logic_ref_card(chip_name, active_inputs=None, width=362):
+    frame:
+        background Solid(LOGIC_GATE_META[chip_name]["color"] if (chip_name in LOGIC_GATE_META and active_inputs is not None) else NEXUS_BORDER_DIM)
+        padding (1, 1)
+        xsize width
+        yfill True
+        frame:
+            background Solid(NEXUS_CARD_BG)
+            padding (12, 9)
+            xfill True
+            yfill True
+
+            if chip_name is not None and chip_name in LOGIC_GATE_META:
+                $ _rm = LOGIC_GATE_META[chip_name]
+                vbox:
+                    yalign 0.5
+                    spacing 6
+                    xfill True
+
+                    hbox:
+                        xfill True
+                        text (__("СПРАВКА: {}").format(chip_name)) font UI_FONT_BOLD size 15 color _rm["color"] substitute False
+                        text renpy.translate_string(_rm["short_ru"]) font UI_FONT_SEMIBOLD size 13 color NEXUS_TEXT_SECONDARY xalign 1.0 substitute False
+
+                    # Живая таблица истинности с подсветкой текущей активной комбинации входов
+                    hbox:
+                        xfill True
+                        spacing 6
+                        for _row in _rm["truth_rows"]:
+                            if _rm["pins"] == 2:
+                                $ _r_match = (active_inputs == (_row[0], _row[1]))
+                                $ _r_txt = "{}+{}→{}".format(_row[0], _row[1], _row[2])
+                            else:
+                                $ _r_match = (active_inputs == (_row[0],))
+                                $ _r_txt = "{} → {}".format(_row[0], _row[1])
+                            $ _r_bord = _rm["color"] if _r_match else "#2b3f6088"
+                            $ _r_bg = _rm["bg_sel"] if _r_match else "#0a1324cc"
+                            $ _r_fg = "#ffffff" if _r_match else NEXUS_TEXT_SECONDARY
+                            frame:
+                                xfill True
+                                background Solid(_r_bord)
+                                padding (2 if _r_match else 1, 2 if _r_match else 1)
+                                frame:
+                                    xfill True
+                                    background Solid(_r_bg)
+                                    padding (4, 4)
+                                    text _r_txt font UI_FONT_BOLD size (13 if _rm["pins"] == 1 else 12) color _r_fg xalign 0.5 substitute False
+
+                    text renpy.translate_string(_rm["desc_ru"]) font UI_FONT_BODY size 12 color NEXUS_TEXT_MUTED substitute False
+            else:
+                vbox:
+                    yalign 0.5
+                    spacing 5
+                    xfill True
+                    text _("СПРАВОЧНИК ВЕНТИЛЕЙ") font UI_FONT_BOLD size 14 color NEXUS_ACCENT_CYAN
+                    text _("Наведите на любой чип или сокет, чтобы увидеть его таблицу истинности.") font UI_FONT_BODY size 13 color NEXUS_TEXT_SECONDARY
+                    text _("ПКМ по сокету — быстро вернуть чип в лоток.") font UI_FONT_BODY size 12 color NEXUS_TEXT_MUTED
+
+
 # ==============================================================================
 # Главный экран Модуля Логики Коридора B (сохраняет имя `ch5_lever_puzzle_screen`)
 # ==============================================================================
@@ -1413,7 +1546,7 @@ screen ch5_lever_puzzle_screen():
     if _pcb_disp is None or _pcb_disp.engine is not _eng:
         $ _pcb_disp = NexusPCBTracesDisplayable(_eng, width=PCB_W, height=PCB_H)
 
-    # Лёгкий тик для проверки 90с таймера и чистого завершения после 3-го каскада
+    # Лёгкий тик для проверки 150с таймера и чистого завершения после 3-го каскада
     timer 0.08 repeat True action [
         If(getattr(store, "ch5_satellite_timer_active", False), Function(ch5_check_timer_and_jump), NullAction()),
         If(_eng.is_ready_to_finish(), Return("solved"), Function(renpy.restart_interaction)),
@@ -1663,8 +1796,8 @@ screen ch5_lever_puzzle_screen():
                                         background Solid(_cb)
                                         hover_background Solid("#ffffffdd")
                                         action Function(_eng.select_tray_chip, _chip)
-                                        hovered Function(_eng.set_hover, _chip)
-                                        unhovered Function(_eng.clear_hover, _chip)
+                                        hovered Function(_eng.set_hover, _chip, ("tray", _chip))
+                                        unhovered Function(_eng.clear_hover, _chip, ("tray", _chip))
 
                                         frame:
                                             background Solid(_cbg)
@@ -1690,39 +1823,9 @@ screen ch5_lever_puzzle_screen():
                                                 else:
                                                     text _cm["formula"] font UI_FONT_SEMIBOLD size 12 color NEXUS_TEXT_SECONDARY xalign 0.5 substitute False
 
-                        # Живая карточка-шпаргалка таблицы истинности
-                        $ _ref_chip = _eng.hover_chip or _eng.selected_chip
-                        frame:
-                            background Solid(NEXUS_BORDER_DIM)
-                            padding (1, 1)
-                            xsize 362
-                            yfill True
-                            frame:
-                                background Solid(NEXUS_CARD_BG)
-                                padding (14, 10)
-                                xfill True
-                                yfill True
-
-                                if _ref_chip is not None and _ref_chip in LOGIC_GATE_META:
-                                    $ _rm = LOGIC_GATE_META[_ref_chip]
-                                    vbox:
-                                        yalign 0.5
-                                        spacing 5
-                                        xfill True
-                                        hbox:
-                                            xfill True
-                                            text (__("СПРАВКА: {}").format(_ref_chip)) font UI_FONT_BOLD size 15 color _rm["color"] substitute False
-                                            text renpy.translate_string(_rm["short_ru"]) font UI_FONT_SEMIBOLD size 13 color NEXUS_TEXT_SECONDARY xalign 1.0 substitute False
-                                        text _rm["truth"] font UI_FONT_BOLD size 13 color NEXUS_TEXT_PRIMARY substitute False
-                                        text renpy.translate_string(_rm["desc_ru"]) font UI_FONT_BODY size 13 color NEXUS_TEXT_MUTED substitute False
-                                else:
-                                    vbox:
-                                        yalign 0.5
-                                        spacing 5
-                                        xfill True
-                                        text _("СПРАВОЧНИК ВЕНТИЛЕЙ") font UI_FONT_BOLD size 14 color NEXUS_ACCENT_CYAN
-                                        text _("Наведите на любой чип или сокет, чтобы увидеть его таблицу истинности.") font UI_FONT_BODY size 13 color NEXUS_TEXT_SECONDARY
-                                        text _("ПКМ по сокету — быстро вернуть чип в лоток.") font UI_FONT_BODY size 12 color NEXUS_TEXT_MUTED
+                        # Живая карточка-шпаргалка таблицы истинности с подсветкой активной строки
+                        $ _ref_chip, _ref_inputs = _eng.get_reference_card_state()
+                        use _nexus_logic_ref_card(_ref_chip, _ref_inputs, 362)
 
                         # Главная кнопка «ЗАМКНУТЬ КАСКАД»
                         $ _ready = _ev["all_ok"]

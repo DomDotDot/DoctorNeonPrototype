@@ -244,3 +244,29 @@ translate english_us strings:
     old "ВРЕМЯ ДО ПЕРЕГРУЗКИ: {} сек."
     new "TIME UNTIL OVERLOAD: {} sec."
 
+# TODO: Translation updated at 2026-12-31 04:18
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:45
+translate english_us ch5_satellite_reception_menu_aa83ca27:
+
+    # narrator "ВНИМАНИЕ: как только перекинете первый рубильник в коридоре B, пойдёт аварийный отсчёт — 150 секунд до перегрузки контура. Этого хватит, чтобы выставить затворы в B, добежать до C и запустить там пусковой генератор."
+    narrator "WARNING: the moment you throw the first breaker in Corridor B, an emergency countdown starts, giving you 150 seconds before circuit overload. That is enough time to set the gates in B, sprint to C, and crank up the starter generator there."
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:52
+translate english_us ch5_satellite_reception_menu_f033f496:
+
+    # neon "{=thoughts}По порядку: A, B, C. И сто пятьдесят секунд, как только трону рычаги во втором коридоре. Лучше не медлить.{/thoughts}"
+    neon "{=thoughts}In order: A, B, C. And a hundred and fifty seconds the instant I touch the switches in the second corridor. Better not waste time.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:55
+translate english_us ch5_satellite_reception_menu_98294e13:
+
+    # narrator "В нижней части экрана планшета мигала активная вкладка: «Офлайн-тренажёр логической платы стойки B»."
+    narrator "At the bottom of the tablet screen, an active tab blinked: 'Rack B Logic Board Offline Trainer.'"
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.1-satellite-reception.rpy:82
+    old "Открыть тренажёр логической платы (планшет Такахаши)"
+    new "Open the logic board trainer (Takahashi's tablet)"
+

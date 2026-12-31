@@ -294,3 +294,23 @@ translate english_us ch5_corridor_beta_76414cf9:
     neon "{=thoughts}Three cascades, swappable chips, and ninety seconds the moment I touch anything. At least the board is exposed so I can read the layout before I commit.{/thoughts}"
 
 
+# TODO: Translation updated at 2026-12-31 04:18
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:25
+translate english_us ch5_corridor_beta_80f7eb19:
+
+    # narrator "ВНИМАНИЕ: первое переключение шины или установка чипа запускает аварийный отсчёт — 150 секунд до перегрузки контура. Ошибка при замыкании каскада снимает 5 секунд.»"
+    narrator "WARNING: the first bus toggle or chip insertion arms the emergency countdown, 150 seconds to circuit overload. Locking a faulty cascade deducts 5 seconds.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:29
+translate english_us ch5_corridor_beta_7900339b:
+
+    # neon "{=thoughts}Три каскада, сменные чипы и сто пятьдесят секунд сразу после первого касания. Хорошо, что сама плата открыта — сначала посмотрю схему, потом замкну.{/thoughts}"
+    neon "{=thoughts}Three cascades, swappable chips, and a hundred and fifty seconds the moment I touch anything. At least the board is exposed so I can read the layout before I commit.{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-4/5.3-corridor-beta.rpy:33
+translate english_us ch5_corridor_beta_f1112570:
+
+    # narrator "Перед переходом в боевой режим на сервисном дисплее стойки открылся встроенный офлайн-тренажёр логических чипов."
+    narrator "Before switching to live power, the rack's service display launched its built-in offline logic chip trainer."
+

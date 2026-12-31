@@ -42,14 +42,18 @@ label ch5_satellite_reception_menu:
                 «Памятка по перезапуску стоек “Нексуса”:
                 Стойки в коридорах A, B и C держат силовую переборку Ядра. Поднимать строго по порядку: A -> B -> C.
                 
-                ВНИМАНИЕ: как только перекинете первый рубильник в коридоре B, пойдёт аварийный отсчёт — 90 секунд до перегрузки контура. Этого хватит, чтобы выставить затворы в B, добежать до C и запустить там пусковой генератор.
+                ВНИМАНИЕ: как только перекинете первый рубильник в коридоре B, пойдёт аварийный отсчёт — 150 секунд до перегрузки контура. Этого хватит, чтобы выставить затворы в B, добежать до C и запустить там пусковой генератор.
                 
                 Не успеете — реле B и C выбьет обратно, придётся начинать со второго коридора заново.»
             """
             
             $ ch5_satellite_reception_examined = True
             
-            neon "{=thoughts}По порядку: A, B, C. И девяносто секунд, как только трону рычаги во втором коридоре. Лучше не медлить.{/thoughts}"
+            neon "{=thoughts}По порядку: A, B, C. И сто пятьдесят секунд, как только трону рычаги во втором коридоре. Лучше не медлить.{/thoughts}"
+
+            if not getattr(store, "ch5_logic_tutorial_seen", False):
+                narrator "В нижней части экрана планшета мигала активная вкладка: «Офлайн-тренажёр логической платы стойки B»."
+                call ch5_run_logic_tutorial from _call_ch5_run_logic_tutorial_reception
             jump ch5_satellite_reception_menu
         
         "Осмотреть указатели на стенах":
@@ -75,6 +79,10 @@ label ch5_satellite_reception_menu:
             neon "{=thoughts}Обесточенный коридор и ручной пусковой генератор. Хорошо, что предупредили до того, как пойдёт таймер.{/thoughts}"
             jump ch5_satellite_reception_menu
         
+        "Открыть тренажёр логической платы (планшет Такахаши)" if (ch5_satellite_reception_examined or ch5_logic_tutorial_seen) and not ch5_corridor_beta_solved:
+            call ch5_run_logic_tutorial from _call_ch5_run_logic_tutorial_menu
+            jump ch5_satellite_reception_menu
+
         "Пойти в Коридор A (Модуль Паттернов)":
             jump ch5_corridor_alpha
         
