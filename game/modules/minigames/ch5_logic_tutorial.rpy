@@ -414,6 +414,7 @@ init -1 python:
             now = _lgt_time.perf_counter()
             if (
                 renpy.get_screen("dev_minigame_launcher")
+                or renpy.get_screen("nexus_logic_guide_modal")
                 or renpy.get_screen("confirm")
                 or renpy.get_screen("_preferences")
                 or renpy.get_screen("_accessibility")
@@ -549,11 +550,17 @@ screen ch5_logic_tutorial_screen():
         $ _tut_pcb_disp = NexusPCBTracesDisplayable(_eng, width=PCB_W, height=PCB_H)
 
     timer 0.08 repeat True action [
-        If(_eng.is_ready_to_finish(), Return("completed"), Function(renpy.restart_interaction)),
+        If(
+            renpy.get_screen("nexus_logic_guide_modal"),
+            NullAction(),
+            If(_eng.is_ready_to_finish(), Return("completed"), Function(renpy.restart_interaction)),
+        ),
     ]
 
     key "K_ESCAPE" action Return("skipped")
     key "game_menu" action Return("skipped")
+    key "K_h" action Show("nexus_logic_guide_modal", eng=_eng)
+    key "K_F1" action Show("nexus_logic_guide_modal", eng=_eng)
     key "K_SPACE" action Function(_eng.submit_step)
     key "K_RETURN" action Function(_eng.submit_step)
     key "K_KP_ENTER" action Function(_eng.submit_step)
@@ -590,13 +597,12 @@ screen ch5_logic_tutorial_screen():
                 yfill True
 
                 vbox:
-                    spacing 12
-                    xfill True
-                    yfill True
+                    spacing 10
+                    xysize (1480, 824)
 
                     # --- 1. Шапка планшета Такахаши ---
                     hbox:
-                        xfill True
+                        xysize (1480, 54)
                         yalign 0.5
 
                         vbox:
@@ -634,23 +640,24 @@ screen ch5_logic_tutorial_screen():
                                 action Return("skipped")
                                 text __("ПРОПУСТИТЬ [ESC]") style "nexus_exit_btn_text" substitute False
 
-                    # --- 2. Строка-подсказка Такахаши ---
+                    # --- 2. Строка-подсказка Такахаши (фиксированная высота — без прыжков платы) ---
                     $ _b_col = NEXUS_ACCENT_OK if _eng.banner_tone == "ok" else (NEXUS_ACCENT_WARN if _eng.banner_tone == "warn" else NEXUS_ACCENT_CYAN)
                     $ _b_bg = "#102a20ee" if _eng.banner_tone == "ok" else ("#281e10ee" if _eng.banner_tone == "warn" else "#0f1c34ee")
 
                     frame:
                         background Solid(_b_col)
                         padding (1, 1)
-                        xfill True
+                        xysize (1480, 58)
                         frame:
                             background Solid(_b_bg)
-                            padding (16, 7)
-                            xfill True
-                            hbox:
-                                xfill True
+                            padding (16, 6)
+                            xysize (1478, 56)
+                            vbox:
+                                xsize 1446
                                 yalign 0.5
-                                text _eng.banner_title font UI_FONT_BOLD size 15 color _b_col substitute False
-                                text _eng.banner_sub font UI_FONT_BODY size 13 color NEXUS_TEXT_PRIMARY xalign 1.0 substitute False
+                                spacing 2
+                                text _eng.banner_title font UI_FONT_BOLD size 14 color _b_col xsize 1446 substitute False
+                                text _eng.banner_sub font UI_FONT_BODY size 13 color NEXUS_TEXT_PRIMARY xsize 1446 substitute False
 
                     # --- 3. Учебная печатная плата (1480 × 520) ---
                     frame:
@@ -745,17 +752,15 @@ screen ch5_logic_tutorial_screen():
                                 use _nexus_logic_output_gate(__("ЗАТВОР II"), 1188, 214, _view["gates"]["G2"], True, _pa["gates"]["G2"], _pb["gates"]["G2"])
                                 use _nexus_logic_kz_guard(1188, 394, _view["kz"], True, _pa["kz"], _pb["kz"])
 
-                    # --- 4. Нижняя панель: Лоток чипов | Живая таблица истинности | Кнопка шага ---
+                    # --- 4. Нижняя панель: Лоток чипов | Кнопка справочника | Кнопка шага ---
                     hbox:
-                        xfill True
-                        ysize 144
+                        xysize (1480, 144)
                         spacing 16
 
                         frame:
                             background Solid("#091122ee")
                             padding (12, 10)
-                            xsize 858
-                            yfill True
+                            xysize (858, 144)
 
                             hbox:
                                 spacing 12
@@ -775,8 +780,6 @@ screen ch5_logic_tutorial_screen():
                                         background Solid(_cb)
                                         hover_background Solid("#ffffffdd")
                                         action Function(_eng.select_tray_chip, _chip)
-                                        hovered Function(_eng.set_hover, _chip, ("tray", _chip))
-                                        unhovered Function(_eng.clear_hover, _chip, ("tray", _chip))
 
                                         frame:
                                             background Solid(_cbg)
@@ -802,8 +805,7 @@ screen ch5_logic_tutorial_screen():
                                                 else:
                                                     text _cm["formula"] font UI_FONT_SEMIBOLD size 12 color NEXUS_TEXT_SECONDARY xalign 0.5 substitute False
 
-                        $ _ref_chip, _ref_inputs = _eng.get_reference_card_state()
-                        use _nexus_logic_ref_card(_ref_chip, _ref_inputs, 362)
+                        use _nexus_logic_guide_launcher(_eng, 362)
 
                         $ _ready = _ev["all_ok"]
                         $ _kz_warn = _ev["kz_any"]

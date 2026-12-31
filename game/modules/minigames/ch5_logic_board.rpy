@@ -948,6 +948,7 @@ init -2 python:
             if (
                 renpy.get_screen("dev_minigame_launcher")
                 or renpy.get_screen("minigame_skip_confirm")
+                or renpy.get_screen("nexus_logic_guide_modal")
                 or renpy.get_screen("confirm")
                 or renpy.get_screen("_preferences")
                 or renpy.get_screen("_accessibility")
@@ -1200,6 +1201,40 @@ init -2 python:
     def ch5_logic_dev_autosolve():
         ch5_logic_get_engine().dev_autosolve()
 
+    # Несохраняемый буфер паузы 150с таймера на время открытого окна справочника вентилей
+    _nexus_logic_guide_paused_rem = None
+
+    def nexus_logic_guide_on_show():
+        """Открывает справочник вентилей и безопасно ставит 150с таймер «Нексуса» на паузу."""
+        global _nexus_logic_guide_paused_rem
+        try:
+            ui_sfx_play("panel_open")
+        except Exception:
+            pass
+        if _nexus_logic_guide_paused_rem is None and getattr(store, "ch5_satellite_timer_active", False):
+            try:
+                dur = max(1.0, float(getattr(store, "ch5_satellite_timer_duration", getattr(store, "NEXUS_TIMER_DURATION", 150.0))))
+                elapsed = renpy.time.time() - float(getattr(store, "ch5_satellite_timer_start", renpy.time.time()))
+                _nexus_logic_guide_paused_rem = max(0.5, dur - elapsed)
+                store.ch5_satellite_timer_active = False
+            except Exception:
+                _nexus_logic_guide_paused_rem = None
+
+    def nexus_logic_guide_on_hide():
+        """Возобновляет 150с таймер «Нексуса» с точного остатка после закрытия справочника."""
+        global _nexus_logic_guide_paused_rem
+        if _nexus_logic_guide_paused_rem is not None:
+            try:
+                dur = max(1.0, float(getattr(store, "ch5_satellite_timer_duration", getattr(store, "NEXUS_TIMER_DURATION", 150.0))))
+                store.ch5_satellite_timer_start = renpy.time.time() - (dur - _nexus_logic_guide_paused_rem)
+                store.ch5_satellite_timer_active = True
+            except Exception:
+                pass
+        _nexus_logic_guide_paused_rem = None
+
+    def nexus_logic_guide_is_timer_paused():
+        return _nexus_logic_guide_paused_rem is not None
+
 
 # ==============================================================================
 # Вспомогательные компоненты платы (Шина, 2-PIN сокет, 1-PIN слот, Затвор, Чип)
@@ -1275,8 +1310,6 @@ screen _nexus_logic_socket_2pin(eng, sock_id, xpos_val, ypos_val, chip_name, out
         hover_background Solid("#ffffffdd")
         action Function(eng.click_socket, sock_id, False, False)
         alternate Function(eng.click_socket, sock_id, False, True)
-        hovered Function(eng.set_hover, chip_name, ("slot", sock_id))
-        unhovered Function(eng.clear_hover, chip_name, ("slot", sock_id))
 
         frame:
             background Solid(_bg)
@@ -1323,8 +1356,6 @@ screen _nexus_logic_inv_bay(eng, inv_id, xpos_val, ypos_val, chip_name, out_val)
         hover_background Solid("#e0bcffff")
         action Function(eng.click_socket, inv_id, True, False)
         alternate Function(eng.click_socket, inv_id, True, True)
-        hovered Function(eng.set_hover, "NOT" if _has else None, ("inv", inv_id))
-        unhovered Function(eng.clear_hover, "NOT", ("inv", inv_id))
 
         frame:
             background Solid(_bg)
@@ -1475,63 +1506,317 @@ screen _nexus_logic_kz_node(xpos_val, ypos_val, kz_val):
                 text ("1 & 1 → {}".format(kz_val)) font UI_FONT_BOLD size 12 color ("#ff5448" if kz_val else "#9eb0c8") xalign 0.5 substitute False
 
 
-screen _nexus_logic_ref_card(chip_name, active_inputs=None, width=362):
-    frame:
-        background Solid(LOGIC_GATE_META[chip_name]["color"] if (chip_name in LOGIC_GATE_META and active_inputs is not None) else NEXUS_BORDER_DIM)
-        padding (1, 1)
-        xsize width
-        yfill True
+screen _nexus_logic_guide_launcher(eng, width=362):
+    button:
+        xysize (width, 144)
+        padding (0, 0)
+        background Solid(NEXUS_BORDER_CYAN)
+        hover_background Solid("#ffffffdd")
+        hover_sound UI_SFX_HOVER
+        activate_sound UI_SFX_CLICK
+        action Show("nexus_logic_guide_modal", eng=eng)
+
         frame:
-            background Solid(NEXUS_CARD_BG)
-            padding (12, 9)
+            background Solid("#11223ef0")
+            margin (2, 2)
+            padding (14, 10)
             xfill True
             yfill True
 
-            if chip_name is not None and chip_name in LOGIC_GATE_META:
-                $ _rm = LOGIC_GATE_META[chip_name]
-                vbox:
+            vbox:
+                xysize (width - 32, 120)
+                yalign 0.5
+                spacing 7
+
+                hbox:
+                    xysize (width - 32, 26)
                     yalign 0.5
-                    spacing 6
-                    xfill True
 
                     hbox:
-                        xfill True
-                        text (__("СПРАВКА: {}").format(chip_name)) font UI_FONT_BOLD size 15 color _rm["color"] substitute False
-                        text renpy.translate_string(_rm["short_ru"]) font UI_FONT_SEMIBOLD size 13 color NEXUS_TEXT_SECONDARY xalign 1.0 substitute False
+                        spacing 8
+                        yalign 0.5
+                        add "gui/icons/ic_info.png" at ui_icon_tf(18, NEXUS_ACCENT_CYAN)
+                        text _("СПРАВОЧНИК ВЕНТИЛЕЙ"):
+                            font UI_FONT_BOLD
+                            size 14
+                            color NEXUS_ACCENT_CYAN
+                            yalign 0.5
 
-                    # Живая таблица истинности с подсветкой текущей активной комбинации входов
+                    frame:
+                        xalign 1.0
+                        yalign 0.5
+                        background Solid(NEXUS_ACCENT_GOLD)
+                        padding (1, 1)
+                        frame:
+                            background Solid("#2c2411ee")
+                            padding (7, 2)
+                            text "[H]" font UI_FONT_BOLD size 12 color NEXUS_ACCENT_GOLD substitute False
+
+                text _("Открыть таблицы истинности AND, OR, XOR, NOT, NAND и правила КЗ."):
+                    font UI_FONT_BODY
+                    size 13
+                    color NEXUS_TEXT_PRIMARY
+                    xsize (width - 32)
+
+                text _("ПКМ по сокету — вернуть чип в лоток."):
+                    font UI_FONT_BODY
+                    size 12
+                    color NEXUS_TEXT_MUTED
+                    xsize (width - 32)
+
+
+screen _nexus_logic_guide_gate_card(chip_name, eng=None):
+    $ _rm = LOGIC_GATE_META[chip_name]
+    $ _in_tray = (eng is not None and chip_name in eng.get_tray_chips())
+    $ _is_sel = (eng is not None and eng.selected_chip == chip_name)
+    $ _loc = eng.find_chip_location(chip_name) if (eng is not None and _in_tray) else None
+    $ _card_bord = "#ffffff" if _is_sel else (_rm["color"] if (_in_tray or eng is None) else "#2d3f5e99")
+    $ _card_bg = _rm["bg_sel"] if _is_sel else (_rm["bg"] if (_in_tray or eng is None) else "#0b1222e6")
+    $ _cell_w = 124 if _rm["pins"] == 2 else 256
+
+    frame:
+        xysize (554, 172)
+        background Solid(_card_bord)
+        padding (2, 2)
+
+        frame:
+            xysize (550, 168)
+            background Solid(_card_bg)
+            padding (14, 10)
+
+            vbox:
+                xysize (522, 148)
+                spacing 8
+
+                # Шапка карточки: иконка, имя, клавиша, формула и статус в текущем лотке
+                hbox:
+                    xysize (522, 42)
+                    yalign 0.5
+
                     hbox:
-                        xfill True
-                        spacing 6
-                        for _row in _rm["truth_rows"]:
-                            if _rm["pins"] == 2:
-                                $ _r_match = (active_inputs == (_row[0], _row[1]))
-                                $ _r_txt = "{}+{}→{}".format(_row[0], _row[1], _row[2])
+                        spacing 10
+                        yalign 0.5
+                        add Transform(_rm["icon"], xysize=(64, 36), matrixcolor=TintMatrix(_rm["color"])) yalign 0.5
+
+                        vbox:
+                            spacing 1
+                            yalign 0.5
+                            hbox:
+                                spacing 8
+                                yalign 0.5
+                                text chip_name font UI_FONT_BOLD size 18 color _rm["color"] substitute False
+                                text ("[" + _rm["key"] + "]") font UI_FONT_BOLD size 12 color NEXUS_TEXT_MUTED yalign 0.5 substitute False
+                            text renpy.translate_string(_rm["short_ru"]) font UI_FONT_SEMIBOLD size 13 color NEXUS_TEXT_PRIMARY substitute False
+
+                    vbox:
+                        xalign 1.0
+                        yalign 0.5
+                        spacing 3
+                        text _rm["formula"] font UI_FONT_BOLD size 13 color _rm["color"] xalign 1.0 substitute False
+                        if eng is not None:
+                            if _is_sel:
+                                text __("ВЫБРАН") font UI_FONT_BOLD size 11 color "#ffffff" xalign 1.0 substitute False
+                            elif _loc is not None:
+                                text (__("В {}").format(_loc)) font UI_FONT_BOLD size 11 color NEXUS_ACCENT_CYAN xalign 1.0 substitute False
+                            elif _in_tray:
+                                text __("В ЛОТКЕ") font UI_FONT_BOLD size 11 color NEXUS_ACCENT_OK xalign 1.0 substitute False
                             else:
-                                $ _r_match = (active_inputs == (_row[0],))
-                                $ _r_txt = "{} → {}".format(_row[0], _row[1])
-                            $ _r_bord = _rm["color"] if _r_match else "#2b3f6088"
-                            $ _r_bg = _rm["bg_sel"] if _r_match else "#0a1324cc"
-                            $ _r_fg = "#ffffff" if _r_match else NEXUS_TEXT_SECONDARY
-                            frame:
-                                xfill True
-                                background Solid(_r_bord)
-                                padding (2 if _r_match else 1, 2 if _r_match else 1)
-                                frame:
-                                    xfill True
-                                    background Solid(_r_bg)
-                                    padding (4, 4)
-                                    text _r_txt font UI_FONT_BOLD size (13 if _rm["pins"] == 1 else 12) color _r_fg xalign 0.5 substitute False
+                                text __("НЕ В ЛОТКЕ") font UI_FONT_MEDIUM size 11 color "#647a9c" xalign 1.0 substitute False
 
-                    text renpy.translate_string(_rm["desc_ru"]) font UI_FONT_BODY size 12 color NEXUS_TEXT_MUTED substitute False
-            else:
+                # Таблица истинности со строго фиксированной шириной ячеек (без xfill в hbox)
+                hbox:
+                    xysize (522, 36)
+                    spacing 8
+
+                    for _row in _rm["truth_rows"]:
+                        if _rm["pins"] == 2:
+                            $ _r_is_one = (_row[2] == 1)
+                            $ _r_txt = "{} + {} → {}".format(_row[0], _row[1], _row[2])
+                        else:
+                            $ _r_is_one = (_row[1] == 1)
+                            $ _r_txt = "{} → {}".format(_row[0], _row[1])
+                        $ _r_bord = _rm["color"] if _r_is_one else "#2b3f6088"
+                        $ _r_bg = _rm["bg_sel"] if _r_is_one else "#091122dd"
+                        $ _r_fg = "#ffffff" if _r_is_one else "#9ab2d2"
+
+                        frame:
+                            xysize (_cell_w, 34)
+                            background Solid(_r_bord)
+                            padding (1, 1)
+                            frame:
+                                xysize (_cell_w - 2, 32)
+                                background Solid(_r_bg)
+                                padding (4, 4)
+                                text _r_txt font UI_FONT_BOLD size 13 color _r_fg align (0.5, 0.5) substitute False
+
+                text renpy.translate_string(_rm["desc_ru"]):
+                    font UI_FONT_BODY
+                    size 13
+                    color NEXUS_TEXT_SECONDARY
+                    xsize 522
+
+
+screen nexus_logic_guide_modal(eng=None):
+    modal True
+    zorder 240
+
+    on "show" action Function(nexus_logic_guide_on_show)
+    on "hide" action Function(nexus_logic_guide_on_hide)
+
+    key "K_ESCAPE" action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+    key "game_menu" action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+    key "K_h" action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+    key "K_F1" action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+    key "K_SPACE" action NullAction()
+    key "K_RETURN" action NullAction()
+    key "K_KP_ENTER" action NullAction()
+
+    # Затемнённый фон + закрытие кликом вне окна (mouse "default" — без руки на пустом фоне)
+    add Solid("#050b18cc")
+    button:
+        style "empty"
+        xfill True
+        yfill True
+        mouse "default"
+        action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+
+    fixed:
+        align (0.5, 0.5)
+        xysize (1180, 716)
+
+        frame:
+            xysize (1180, 716)
+            background Solid(NEXUS_BORDER_CYAN)
+            padding (2, 2)
+
+            frame:
+                xysize (1176, 712)
+                background Solid(NEXUS_PANEL_BG)
+                padding (26, 20)
+
                 vbox:
-                    yalign 0.5
-                    spacing 5
-                    xfill True
-                    text _("СПРАВОЧНИК ВЕНТИЛЕЙ") font UI_FONT_BOLD size 14 color NEXUS_ACCENT_CYAN
-                    text _("Наведите на любой чип или сокет, чтобы увидеть его таблицу истинности.") font UI_FONT_BODY size 13 color NEXUS_TEXT_SECONDARY
-                    text _("ПКМ по сокету — быстро вернуть чип в лоток.") font UI_FONT_BODY size 12 color NEXUS_TEXT_MUTED
+                    xysize (1124, 672)
+                    spacing 12
+
+                    # 1. Шапка окна справочника
+                    hbox:
+                        xysize (1124, 48)
+                        yalign 0.5
+
+                        hbox:
+                            spacing 12
+                            yalign 0.5
+                            add "gui/icons/ic_info.png" at ui_icon_tf(26, NEXUS_ACCENT_CYAN)
+                            vbox:
+                                spacing 2
+                                text _("СПРАВОЧНИК ЛОГИЧЕСКИХ ВЕНТИЛЕЙ"):
+                                    font UI_FONT_DISPLAY_BOLD
+                                    size 22
+                                    color NEXUS_TEXT_PRIMARY
+                                if nexus_logic_guide_is_timer_paused():
+                                    text _("Аварийный таймер «Нексуса» поставлен на паузу на время чтения справочника."):
+                                        font UI_FONT_MEDIUM
+                                        size 13
+                                        color NEXUS_ACCENT_GOLD
+                                else:
+                                    text _("Яркие ячейки показывают комбинации, дающие 1; подсвечены чипы текущего лотка."):
+                                        font UI_FONT_MEDIUM
+                                        size 13
+                                        color NEXUS_TEXT_SECONDARY
+
+                        button:
+                            xalign 1.0
+                            yalign 0.5
+                            style "nexus_exit_btn"
+                            action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+                            text __("ЗАКРЫТЬ [ESC]") style "nexus_exit_btn_text" substitute False
+
+                    # 2. Ряд 1: AND | OR
+                    hbox:
+                        xysize (1124, 172)
+                        spacing 16
+                        use _nexus_logic_guide_gate_card("AND", eng)
+                        use _nexus_logic_guide_gate_card("OR", eng)
+
+                    # 3. Ряд 2: XOR | NAND
+                    hbox:
+                        xysize (1124, 172)
+                        spacing 16
+                        use _nexus_logic_guide_gate_card("XOR", eng)
+                        use _nexus_logic_guide_gate_card("NAND", eng)
+
+                    # 4. Ряд 3: NOT | Памятка по правилам платы и КЗ
+                    hbox:
+                        xysize (1124, 172)
+                        spacing 16
+                        use _nexus_logic_guide_gate_card("NOT", eng)
+
+                        frame:
+                            xysize (554, 172)
+                            background Solid("#b84440cc")
+                            padding (2, 2)
+
+                            frame:
+                                xysize (550, 168)
+                                background Solid("#191220f2")
+                                padding (14, 10)
+
+                                vbox:
+                                    xysize (522, 148)
+                                    spacing 7
+
+                                    hbox:
+                                        spacing 10
+                                        yalign 0.5
+                                        add Transform("gui/minigames/logic/ic_hazard.png", xysize=(22, 22), matrixcolor=TintMatrix("#ff6e64")) yalign 0.5
+                                        text _("ПРАВИЛА ПЛАТЫ И ЗАЩИТЫ КЗ"):
+                                            font UI_FONT_BOLD
+                                            size 16
+                                            color "#ff9c94"
+
+                                    text _("• 2-PIN сокеты: AND, OR, XOR, NAND · фиолетовый 1-PIN слот: только NOT."):
+                                        font UI_FONT_BODY
+                                        size 13
+                                        color NEXUS_TEXT_PRIMARY
+                                        xsize 522
+
+                                    text _("• Защита КЗ (AND): если обе красные ветки = 1 одновременно, будет перегрузка (-5 сек.)."):
+                                        font UI_FONT_BODY
+                                        size 13
+                                        color NEXUS_TEXT_PRIMARY
+                                        xsize 522
+
+                                    text _("• Фаза A / B (Tab): на сложных каскадах схема должна сработать в обеих фазах."):
+                                        font UI_FONT_BODY
+                                        size 13
+                                        color NEXUS_TEXT_PRIMARY
+                                        xsize 522
+
+                                    text _("Управление: 1–4 шины · Q–T чипы · ПКМ снять чип · Space замкнуть каскад."):
+                                        font UI_FONT_MEDIUM
+                                        size 12
+                                        color NEXUS_TEXT_MUTED
+                                        xsize 522
+
+                    # 5. Футер с кнопкой закрытия
+                    hbox:
+                        xysize (1124, 44)
+                        button:
+                            xalign 0.5
+                            yalign 0.5
+                            xysize (360, 44)
+                            padding (0, 0)
+                            background Solid(NEXUS_BORDER_CYAN)
+                            hover_background Solid("#ffffff")
+                            hover_sound UI_SFX_HOVER
+                            activate_sound UI_SFX_CLICK
+                            action [Function(ui_sfx_play, "panel_close"), Hide("nexus_logic_guide_modal")]
+                            frame:
+                                background Solid("#132948f5")
+                                margin (2, 2)
+                                xfill True
+                                yfill True
+                                text __("ЗАКРЫТЬ СПРАВОЧНИК [H / ESC]") font UI_FONT_BOLD size 15 color NEXUS_TEXT_PRIMARY align (0.5, 0.5) substitute False
 
 
 # ==============================================================================
@@ -1550,12 +1835,18 @@ screen ch5_lever_puzzle_screen():
     # Лёгкий тик для проверки 150с таймера и чистого завершения после 3-го каскада
     timer 0.08 repeat True action [
         If(getattr(store, "ch5_satellite_timer_active", False), Function(ch5_check_timer_and_jump), NullAction()),
-        If(_eng.is_ready_to_finish(), Return("solved"), Function(renpy.restart_interaction)),
+        If(
+            renpy.get_screen("nexus_logic_guide_modal") or renpy.get_screen("minigame_skip_confirm"),
+            NullAction(),
+            If(_eng.is_ready_to_finish(), Return("solved"), Function(renpy.restart_interaction)),
+        ),
     ]
 
     # Горячие клавиши управления платой
     key "K_ESCAPE" action Return("abort")
     key "game_menu" action Return("abort")
+    key "K_h" action Show("nexus_logic_guide_modal", eng=_eng)
+    key "K_F1" action Show("nexus_logic_guide_modal", eng=_eng)
     key "K_SPACE" action Function(_eng.submit_cascade)
     key "K_RETURN" action Function(_eng.submit_cascade)
     key "K_KP_ENTER" action Function(_eng.submit_cascade)
@@ -1598,13 +1889,12 @@ screen ch5_lever_puzzle_screen():
                 yfill True
 
                 vbox:
-                    spacing 12
-                    xfill True
-                    yfill True
+                    spacing 10
+                    xysize (1480, 824)
 
                     # --- 1. Верхняя шапка пульта ---
                     hbox:
-                        xfill True
+                        xysize (1480, 54)
                         yalign 0.5
 
                         vbox:
@@ -1658,23 +1948,24 @@ screen ch5_lever_puzzle_screen():
                                 action Return("abort")
                                 text __("ОТОЙТИ [ESC]") style "nexus_exit_btn_text" substitute False
 
-                    # --- 2. Компактная информационно-тревожная строка состояния ---
+                    # --- 2. Компактная информационно-тревожная строка состояния (фиксированная высота — без прыжков платы) ---
                     $ _b_col = NEXUS_ACCENT_OK if _eng.banner_tone == "ok" else (NEXUS_ACCENT_ERR if _eng.banner_tone == "err" else (NEXUS_ACCENT_WARN if _eng.banner_tone == "warn" else NEXUS_ACCENT_CYAN))
                     $ _b_bg = "#102a20ee" if _eng.banner_tone == "ok" else ("#321116f0" if _eng.banner_tone == "err" else ("#281e10ee" if _eng.banner_tone == "warn" else "#0f1c34ee"))
 
                     frame:
                         background Solid(_b_col)
                         padding (1, 1)
-                        xfill True
+                        xysize (1480, 58)
                         frame:
                             background Solid(_b_bg)
-                            padding (16, 7)
-                            xfill True
-                            hbox:
-                                xfill True
+                            padding (16, 6)
+                            xysize (1478, 56)
+                            vbox:
+                                xsize 1446
                                 yalign 0.5
-                                text _eng.banner_title font UI_FONT_BOLD size 15 color _b_col substitute False
-                                text _eng.banner_sub font UI_FONT_BODY size 14 color NEXUS_TEXT_PRIMARY xalign 1.0 substitute False
+                                spacing 2
+                                text _eng.banner_title font UI_FONT_BOLD size 14 color _b_col xsize 1446 substitute False
+                                text _eng.banner_sub font UI_FONT_BODY size 13 color NEXUS_TEXT_PRIMARY xsize 1446 substitute False
 
                     # --- 3. Главная рабочая область печатной платы (1480 × 520) ---
                     frame:
@@ -1781,18 +2072,16 @@ screen ch5_lever_puzzle_screen():
                                 use _nexus_logic_output_gate(__("ЗАТВОР III"), 1188, 290, _view["gates"]["G3"], True, _pa["gates"]["G3"], _pb["gates"]["G3"])
                                 use _nexus_logic_kz_guard(1188, 406, _view["kz"], True, _pa["kz"], _pb["kz"])
 
-                    # --- 4. Нижняя панель: Лоток DIP-чипов | Живая шпаргалка | Кнопка «ЗАМКНУТЬ» ---
+                    # --- 4. Нижняя панель: Лоток DIP-чипов | Кнопка справочника | Кнопка «ЗАМКНУТЬ» ---
                     hbox:
-                        xfill True
-                        ysize 144
+                        xysize (1480, 144)
                         spacing 16
 
                         # Лоток микрочипов
                         frame:
                             background Solid("#091122ee")
                             padding (12, 10)
-                            xsize 858
-                            yfill True
+                            xysize (858, 144)
 
                             hbox:
                                 spacing 10
@@ -1812,8 +2101,6 @@ screen ch5_lever_puzzle_screen():
                                         background Solid(_cb)
                                         hover_background Solid("#ffffffdd")
                                         action Function(_eng.select_tray_chip, _chip)
-                                        hovered Function(_eng.set_hover, _chip, ("tray", _chip))
-                                        unhovered Function(_eng.clear_hover, _chip, ("tray", _chip))
 
                                         frame:
                                             background Solid(_cbg)
@@ -1839,9 +2126,8 @@ screen ch5_lever_puzzle_screen():
                                                 else:
                                                     text _cm["formula"] font UI_FONT_SEMIBOLD size 12 color NEXUS_TEXT_SECONDARY xalign 0.5 substitute False
 
-                        # Живая карточка-шпаргалка таблицы истинности с подсветкой активной строки
-                        $ _ref_chip, _ref_inputs = _eng.get_reference_card_state()
-                        use _nexus_logic_ref_card(_ref_chip, _ref_inputs, 362)
+                        # Статичная кнопка-карточка открытия отдельного окна «Справочник вентилей»
+                        use _nexus_logic_guide_launcher(_eng, 362)
 
                         # Главная кнопка «ЗАМКНУТЬ КАСКАД»
                         $ _ready = _ev["all_ok"]

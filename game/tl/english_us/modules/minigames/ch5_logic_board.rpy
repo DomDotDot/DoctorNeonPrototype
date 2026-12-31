@@ -338,3 +338,49 @@ translate english_us strings:
     old "На аварийном таймере «Нексуса» останется ровно 70 секунд для запуска генератора в Коридоре C."
     new "The Nexus emergency timer will be set to 70 seconds remaining for the Corridor C generator run."
 
+    # Gate Reference launcher card & modal window
+    old "Открыть таблицы истинности AND, OR, XOR, NOT, NAND и правила КЗ."
+    new "Open truth tables for AND, OR, XOR, NOT, NAND and short-circuit rules."
+
+    old "ПКМ по сокету — вернуть чип в лоток."
+    new "Right-click a socket to return its chip to the tray."
+
+    old "ВЫБРАН"
+    new "SELECTED"
+
+    old "В ЛОТКЕ"
+    new "IN TRAY"
+
+    old "НЕ В ЛОТКЕ"
+    new "NOT IN TRAY"
+
+    old "СПРАВОЧНИК ЛОГИЧЕСКИХ ВЕНТИЛЕЙ"
+    new "LOGIC GATE REFERENCE"
+
+    old "Аварийный таймер «Нексуса» поставлен на паузу на время чтения справочника."
+    new "The Nexus emergency timer is paused while you read the reference."
+
+    old "Яркие ячейки показывают комбинации, дающие 1; подсвечены чипы текущего лотка."
+    new "Bright cells show combinations outputting 1; chips in your current tray are highlighted."
+
+    old "ЗАКРЫТЬ [ESC]"
+    new "CLOSE [ESC]"
+
+    old "ПРАВИЛА ПЛАТЫ И ЗАЩИТЫ КЗ"
+    new "BOARD & SHORT-CIRCUIT RULES"
+
+    old "• 2-PIN сокеты: AND, OR, XOR, NAND · фиолетовый 1-PIN слот: только NOT."
+    new "• 2-PIN sockets: AND, OR, XOR, NAND · purple 1-PIN bay: NOT only."
+
+    old "• Защита КЗ (AND): если обе красные ветки = 1 одновременно, будет перегрузка (-5 сек.)."
+    new "• Short Guard (AND): if both red branches output 1 at once, overload triggers (-5 s)."
+
+    old "• Фаза A / B (Tab): на сложных каскадах схема должна сработать в обеих фазах."
+    new "• Phase A / B (Tab): on later cascades, the circuit must pass both phases."
+
+    old "Управление: 1–4 шины · Q–T чипы · ПКМ снять чип · Space замкнуть каскад."
+    new "Controls: 1-4 buses · Q-T chips · RMB eject chip · Space lock cascade."
+
+    old "ЗАКРЫТЬ СПРАВОЧНИК [H / ESC]"
+    new "CLOSE REFERENCE [H / ESC]"
+
