@@ -160,8 +160,6 @@ label ch5_monorail_departure_cinematic:
         {=thoughts}А ты так и останешься там. В темноте.{/thoughts}
     """
 
-    scene ch05_cg53_v02 with dissolve
-
     neon "{=whisper}Прощай, СИВИЛЛА. Мне правда жаль.{/whisper}"
 
     scene black with Dissolve(1.5)
