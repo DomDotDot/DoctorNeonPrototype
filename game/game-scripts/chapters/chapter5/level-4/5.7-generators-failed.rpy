@@ -1,6 +1,7 @@
 # --- ТАЙМЕР ИСТЁК ---
 label ch5_satellite_timer_expired:
     hide screen global_satellite_timer_screen
+    hide screen minigame_skip_confirm
     hide screen ch5_lever_puzzle_screen
     hide screen ch5_dbd_generator_screen
     # TODO: missing audio: play sound "sfx/alarm_klaxon_single.opus"

@@ -14,59 +14,94 @@ screen input(prompt):
     modal True
     zorder 210
 
+    $ _mg_skip = getattr(store, "_minigame_skip_ctx", None)
+
     on "show" action Function(sys_play_sfx, "panel_open")
     add Solid("#050b18cc")
 
     fixed:
         align (0.5, 0.5)
         xsize 820
-        ysize 370
+        ysize (436 if _mg_skip is not None else 370)
         at (twilight_panel_in if sys_gpu_anim_enabled() else None)
 
-        frame:
-            background sys_safe_panel_bg()
-            xfill True
-            yfill True
-            padding (46, 34)
+        fixed:
+            xpos 0
+            ypos 0
+            xsize 820
+            ysize 370
 
-            vbox:
-                spacing 18
+            frame:
+                background sys_safe_panel_bg()
                 xfill True
-                yalign 0.5
+                yfill True
+                padding (46, 34)
 
-                hbox:
+                vbox:
+                    spacing 18
+                    xfill True
+                    yalign 0.5
+
+                    hbox:
+                        xalign 0.5
+                        yalign 0.5
+                        spacing 12
+                        add "gui/icons/ic_text.png" at ui_icon_tf(26, UI_ACCENT_ICE)
+                        text _("Ввод текста") font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY yalign 0.5
+
+                    use ui_section_divider(width=540)
+
+                    text prompt:
+                        font UI_FONT_MEDIUM
+                        size 20
+                        color UI_TEXT_SECONDARY
+                        xalign 0.5
+                        text_align 0.5
+
+                    frame:
+                        style "twilight_inset_frame"
+                        xfill True
+                        padding (18, 12)
+                        input id "input":
+                            font UI_FONT_BODY
+                            size 22
+                            color UI_TEXT_PRIMARY
+                            xalign 0.0
+
+                    text _("Нажмите Enter для подтверждения"):
+                        font UI_FONT_BODY
+                        size 16
+                        color UI_TEXT_MUTED
+                        xalign 0.5
+
+            use ui_panel_hydrangeas(tl_size=122, br_size=92)
+
+        if _mg_skip is not None:
+            hbox:
+                xpos 0
+                ypos 386
+                xsize 820
+                ysize 50
+
+                button:
+                    style "twilight_button_secondary"
+                    activate_sound UI_SFX_CLICK
                     xalign 0.5
                     yalign 0.5
-                    spacing 12
-                    add "gui/icons/ic_text.png" at ui_icon_tf(26, UI_ACCENT_ICE)
-                    text _("Ввод текста") font UI_FONT_DISPLAY_BOLD size 30 color UI_TEXT_PRIMARY yalign 0.5
-
-                use ui_section_divider(width=540)
-
-                text prompt:
-                    font UI_FONT_MEDIUM
-                    size 20
-                    color UI_TEXT_SECONDARY
-                    xalign 0.5
-                    text_align 0.5
-
-                frame:
-                    style "twilight_inset_frame"
-                    xfill True
-                    padding (18, 12)
-                    input id "input":
-                        font UI_FONT_BODY
-                        size 22
-                        color UI_TEXT_PRIMARY
-                        xalign 0.0
-
-                text _("Нажмите Enter для подтверждения"):
-                    font UI_FONT_BODY
-                    size 16
-                    color UI_TEXT_MUTED
-                    xalign 0.5
-
-        use ui_panel_hydrangeas(tl_size=122, br_size=92)
+                    xsize 310
+                    ysize 48
+                    action Show(
+                        "minigame_skip_confirm",
+                        title=_mg_skip["title"],
+                        desc=_mg_skip["desc"],
+                        confirm_action=Function(minigame_skip_execute_jump, _mg_skip["target_label"]),
+                        extra_note=_mg_skip.get("extra_note"),
+                    )
+                    hbox:
+                        align (0.5, 0.5)
+                        spacing 8
+                        add "gui/icons/ic_skip.png" at ui_icon_tf(18, UI_TEXT_PRIMARY)
+                        text _("Пропустить мини-игру") style "twilight_button_secondary_text" size 18
 
 
 # ==============================================================================

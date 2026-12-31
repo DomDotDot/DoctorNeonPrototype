@@ -173,36 +173,31 @@ label ch5_hop_menu:
             $ store.ch5_hop_guess_count = 0
             
             label ch5_hop_minigame:
-                $ player_guess = renpy.input(_("Введите 4 уникальные цифры (или 'exit' / пусто для выхода):"), length=4, allow="0123456789exitEXIT").strip()
-                
-                if player_guess == "" or player_guess.lower() == 'exit':
-                    jump ch5_hop_menu
-                    
-                if len(player_guess) != 4 or not player_guess.isdigit() or len(set(player_guess)) != 4:
-                    narrator "Ошибка ввода. Требуется ровно 4 УНИКАЛЬНЫЕ цифры (или введите 'exit' для выхода)."
-                    jump ch5_hop_minigame
-                    
-                $ store.ch5_hop_guess_count += 1
-                if store.ch5_hop_guess_count >= 15:
-                    $ grant_achievement("fiasco_bro")
+                call show_keypad_bulls_cows(
+                    secret_pin=store.ch5_hop_pin,
+                    title=__("СЕРВИСНОЕ ТАБЛО · ОТДЕЛ КАДРОВ"),
+                    subtitle=__("ПОДБОР 4-ЗНАЧНОГО PIN-КОДА"),
+                ) from _call_show_keypad_ch5_hop
 
-                $ b_count, c_count = check_bulls_and_cows(store.ch5_hop_pin, player_guess)
-                
-                if b_count == 4:
-                    if store.ch5_hop_guess_count <= 7:
-                        $ grant_achievement("seven_seven_seven_bulls")
-                    # TODO: missing audio: play sound "sfx/access_granted_chime.opus"
-                    narrator "Код принят. Открыто сервисное меню табло."
-                    narrator "Я вручную вбила номер своего талона: [store.ch5_hop_ticket]."
-                    # TODO: missing audio: play sound "sfx/ding_ding.opus"
-                    $ store.ch5_hop_current_ticket = store.ch5_hop_ticket
-                    $ store.ch5_hop_hacked = True
-                    narrator "Табло щёлкнуло и перекинуло номер. Из старого динамика под потолком ровно прозвучало: «Талон [store.ch5_hop_ticket], пройдите к окну»."
-                    jump ch5_hop_menu
+                if _return == "unlocked":
+                    jump ch5_hop_minigame_unlocked
+                elif _return == "skipped":
+                    jump ch5_hop_minigame_skipped
                 else:
-                    # TODO: missing audio: play sound "sfx/error_buzz.opus"
-                    narrator "Отклик: Быки: [b_count], Коровы: [c_count]."
-                    jump ch5_hop_minigame
+                    jump ch5_hop_menu
+
+            label ch5_hop_minigame_skipped:
+                $ minigame_skip_clear_ctx()
+
+            label ch5_hop_minigame_unlocked:
+                # TODO: missing audio: play sound "sfx/access_granted_chime.opus"
+                narrator "Код принят. Открыто сервисное меню табло."
+                narrator "Я вручную вбила номер своего талона: [store.ch5_hop_ticket]."
+                # TODO: missing audio: play sound "sfx/ding_ding.opus"
+                $ store.ch5_hop_current_ticket = store.ch5_hop_ticket
+                $ store.ch5_hop_hacked = True
+                narrator "Табло щёлкнуло и перекинуло номер. Из старого динамика под потолком ровно прозвучало: «Талон [store.ch5_hop_ticket], пройдите к окну»."
+                jump ch5_hop_menu
                     
         "Отойти в коридор":
             jump ch5_level3_main_hall_menu

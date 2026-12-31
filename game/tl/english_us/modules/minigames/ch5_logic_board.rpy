@@ -322,3 +322,19 @@ translate english_us strings:
     old "АВАРИЙНЫЙ КОНТУР АКТИВИРОВАН — 150 СЕКУНД ДО ПЕРЕГРУЗКИ!"
     new "EMERGENCY CIRCUIT ARMED! 150 SECONDS TO OVERLOAD!"
 
+# TODO: Translation updated at 2026-12-31 14:52
+
+translate english_us strings:
+
+    # game/modules/minigames/ch5_logic_board.rpy:1643
+    old "Коридор B: Модуль Логики"
+    new "Corridor B: Logic Module"
+
+    # game/modules/minigames/ch5_logic_board.rpy:1643
+    old "Все три логических каскада стойки B будут замкнуты автоматически, и вы сможете сразу бежать в Коридор C."
+    new "All three logic cascades on Rack B will lock automatically so you can head straight for Corridor C."
+
+    # game/modules/minigames/ch5_logic_board.rpy:1643
+    old "На аварийном таймере «Нексуса» останется ровно 70 секунд для запуска генератора в Коридоре C."
+    new "The Nexus emergency timer will be set to 70 seconds remaining for the Corridor C generator run."
+

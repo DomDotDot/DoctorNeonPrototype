@@ -947,6 +947,7 @@ init -2 python:
             now = _lg_time.perf_counter()
             if (
                 renpy.get_screen("dev_minigame_launcher")
+                or renpy.get_screen("minigame_skip_confirm")
                 or renpy.get_screen("confirm")
                 or renpy.get_screen("_preferences")
                 or renpy.get_screen("_accessibility")
@@ -1636,6 +1637,21 @@ screen ch5_lever_puzzle_screen():
                                         background Solid(_cbg)
                                         padding (14, 7)
                                         text _ctxt font UI_FONT_BOLD size 14 color _cbord substitute False
+
+                            button:
+                                style "nexus_skip_btn"
+                                action Show(
+                                    "minigame_skip_confirm",
+                                    title=_("Коридор B: Модуль Логики"),
+                                    desc=_("Все три логических каскада стойки B будут замкнуты автоматически, и вы сможете сразу бежать в Коридор C."),
+                                    confirm_action=[Function(minigame_skip_consume_confirm), Hide("minigame_skip_confirm"), Return("skipped")],
+                                    extra_note=_("На аварийном таймере «Нексуса» останется ровно 70 секунд для запуска генератора в Коридоре C."),
+                                )
+                                hbox:
+                                    spacing 7
+                                    yalign 0.5
+                                    add "gui/icons/ic_skip.png" at ui_icon_tf(16, NEXUS_ACCENT_GOLD)
+                                    text __("ПРОПУСТИТЬ") style "nexus_skip_btn_text" substitute False
 
                             button:
                                 style "nexus_exit_btn"

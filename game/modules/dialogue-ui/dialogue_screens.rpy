@@ -253,6 +253,7 @@ screen quick_menu():
     zorder 100
 
     $ _is_first_prologue = bool(getattr(persistent, "prologue_first_run", False))
+    $ _mg_skip = getattr(store, "_minigame_skip_ctx", None)
 
     if quick_menu and getattr(persistent, "show_quick_menu", True):
 
@@ -299,6 +300,30 @@ screen quick_menu():
                         tooltip _("Меню паузы (ESC)")
                         add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
                 else:
+                    if _mg_skip is not None:
+                        button:
+                            style "twilight_quick_action_btn"
+                            action Show(
+                                "minigame_skip_confirm",
+                                title=_mg_skip["title"],
+                                desc=_mg_skip["desc"],
+                                confirm_action=Function(minigame_skip_execute_jump, _mg_skip["target_label"]),
+                                extra_note=_mg_skip.get("extra_note"),
+                            )
+                            tooltip _("Пропустить текущий сегмент мини-игры")
+                            hbox:
+                                spacing 8
+                                yalign 0.5
+                                add "gui/icons/ic_skip.png" at ui_icon_interactive(18)
+                                text _("Пропустить мини-игру") style "twilight_quick_action_text"
+
+                        frame:
+                            background Solid("#6fa6de44")
+                            xsize 1
+                            ysize 22
+                            yalign 0.5
+                            margin (4, 0)
+
                     button:
                         style "twilight_quick_icon_btn"
                         action Rollback()
@@ -371,6 +396,32 @@ screen quick_menu():
                         action ShowMenu()
                         tooltip _("Меню паузы (ESC)")
                         add "gui/icons/ic_menu.png" at ui_icon_interactive(22)
+
+    elif quick_menu and (not _is_first_prologue) and (_mg_skip is not None):
+        # Компактный фолбэк-ярлык пропуска мини-игры, если пользователь скрыл quick_menu в настройках
+        frame:
+            background UI_FRAME_QUICK_BAR
+            padding (12, 4)
+            xpos 1656
+            xanchor 1.0
+            ypos 1020
+            yanchor 0.0
+
+            button:
+                style "twilight_quick_action_btn"
+                action Show(
+                    "minigame_skip_confirm",
+                    title=_mg_skip["title"],
+                    desc=_mg_skip["desc"],
+                    confirm_action=Function(minigame_skip_execute_jump, _mg_skip["target_label"]),
+                    extra_note=_mg_skip.get("extra_note"),
+                )
+                tooltip _("Пропустить текущий сегмент мини-игры")
+                hbox:
+                    spacing 8
+                    yalign 0.5
+                    add "gui/icons/ic_skip.png" at ui_icon_interactive(18)
+                    text _("Пропустить мини-игру") style "twilight_quick_action_text"
 
 
 init python:

@@ -222,3 +222,23 @@ translate english_us strings:
     old "• На одних Good энергии не хватит — нужно минимум {} Perfect."
     new "• Good hits alone won't power the rig. Land at least {} Perfect hits."
 
+# TODO: Translation updated at 2026-12-31 14:52
+
+translate english_us strings:
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:1087
+    old "Коридор C: Пусковой генератор"
+    new "Corridor C: Starter Generator"
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:1087
+    old "Разгон 3 тумблеров генератора будет пропущен, таймер остановится, а проход к Ядру откроется."
+    new "The 3-breaker generator spin-up will be skipped, the timer will stop, and the path to the Core will unlock."
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:1087
+    old "Сюжетная сцена после включения прожекторов в Коридоре C проиграется полностью."
+    new "The story scene after the floodlights power on in Corridor C will still play in full."
+
+    # game/modules/minigames/ch5_generator_dbd.rpy:1098
+    old "ПРОПУСТИТЬ"
+    new "SKIP"
+

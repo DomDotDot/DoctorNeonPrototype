@@ -334,3 +334,33 @@ translate english_us strings:
     old "Вернуться в приёмный отсек"
     new "Return to the reception bay"
 
+# TODO: Translation updated at 2026-12-31 14:52
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:181
+translate english_us ch5_corridor_alpha_complete_12689895:
+
+    # narrator "Реле внутри стойки тяжело щёлкнуло. Сервер A ожил с ровным, глухим гулом вентиляторов."
+    narrator "A relay inside the rack clicked shut with a heavy thud. Server A came alive with the low, steady hum of cooling fans."
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:183
+translate english_us ch5_corridor_alpha_complete_10838ec3:
+
+    # narrator "Над рамой зажёгся зелёный огонёк: «СТОЙКА A — В СЕТИ»."
+    narrator "A green indicator lit up above the frame: 'RACK A: ONLINE.'"
+
+# game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:187
+translate english_us ch5_corridor_alpha_complete_ee9e73c2:
+
+    # neon "Первая стойка поднялась. Дальше — коридор B."
+    neon "First rack is up. Next up, Corridor B."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:100
+    old "Коридор A: Модуль Паттернов"
+    new "Corridor A: Pattern Module"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.2-corridor-alpha.rpy:100
+    old "Калибровка последовательности греческого алфавита будет пропущена, и стойка A сразу выйдет в сеть."
+    new "The Greek alphabet sequence calibration will be skipped, and Rack A will come online immediately."
+

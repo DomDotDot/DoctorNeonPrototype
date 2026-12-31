@@ -273,11 +273,20 @@ label ch5_ai_core_verification:
     $ ch5_ai_current_question = 0
     $ ch5_ai_wrong_attempts = 0
     $ store.ch5_sibyl_hint_used = False
+    $ store.ch5_sibyl_riddles_skipped = False
     
 label ch5_ai_core_ask_question:
     
     if ch5_ai_current_question >= 3:
+        $ minigame_skip_clear_ctx()
         jump ch5_ai_core_final_question
+
+    $ minigame_skip_set_ctx(
+        "ch5_sibyl_quiz",
+        _("Ядро ИИ: Верификация СИВИЛЛЫ (3 загадки)"),
+        _("Три текстовые загадки будут пропущены, и вы сразу перейдёте к финальному сюжетному вопросу «Кто вы?»."),
+        "ch5_ai_core_riddles_skipped",
+    )
     
     $ ch5_current_q = ch5_ai_questions[ch5_ai_current_question]
     $ ch5_q_number = ch5_ai_current_question + 1
@@ -316,19 +325,28 @@ label ch5_ai_core_input:
         
         jump ch5_ai_core_input
 
+label ch5_ai_core_riddles_skipped:
+    $ minigame_skip_clear_ctx()
+    $ store.ch5_sibyl_hint_used = True
+    $ store.ch5_sibyl_riddles_skipped = True
+
 # --- ФИНАЛЬНЫЙ ВОПРОС: КТО ВЫ? ---
 label ch5_ai_core_final_question:
+    $ minigame_skip_clear_ctx()
 
     if not getattr(store, 'ch5_sibyl_hint_used', False):
         $ grant_achievement("sibyl_no_hints")
 
     scene ch05_cg52_v05 with dissolve
     
-    sibyl """
-        Три из трёх. Хорошо.
-        
-        Остался последний вопрос. У него нет эталонного ответа в моей памяти — люди всегда запинаются на нём или врут сами себе, каждый по-своему.
-    """
+    if getattr(store, "ch5_sibyl_riddles_skipped", False):
+        sibyl "Пропустим формальности. Остался последний вопрос — у него нет эталонного ответа в моей памяти, люди всегда запинаются на нём или врут сами себе, каждый по-своему."
+    else:
+        sibyl """
+            Три из трёх. Хорошо.
+            
+            Остался последний вопрос. У него нет эталонного ответа в моей памяти — люди всегда запинаются на нём или врут сами себе, каждый по-своему.
+        """
     
     narrator "Свет внутри сферы потемнел, оставив лишь узкое холодное кольцо прямо надо мной."
 

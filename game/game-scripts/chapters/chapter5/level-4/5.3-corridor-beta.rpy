@@ -39,7 +39,10 @@ label ch5_corridor_beta_puzzle:
     call screen ch5_lever_puzzle_screen
     $ res = _return
 
-    if res == "solved":
+    if res == "solved" or res == "skipped":
+        if res == "skipped":
+            $ store.ch5_nexus_bc_skipped = True
+            $ minigame_skip_arm_beta_timer()
         narrator """
             За стеной тяжело лязгнули все три затвора. Стойка B дёрнулась и ровно набрала обороты.
             

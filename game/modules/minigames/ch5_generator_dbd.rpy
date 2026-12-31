@@ -695,6 +695,7 @@ init -2 python:
             # Ставим симуляцию на паузу, если поверх открыто системное/dev-окно (например F9)
             if (
                 renpy.get_screen("dev_minigame_launcher")
+                or renpy.get_screen("minigame_skip_confirm")
                 or renpy.get_screen("confirm")
                 or renpy.get_screen("_preferences")
                 or renpy.get_screen("_accessibility")
@@ -1080,6 +1081,21 @@ screen ch5_dbd_generator_screen():
                                         size 19
                                         color _spd_col
                                         substitute False
+
+                            button:
+                                style "nexus_skip_btn"
+                                action Show(
+                                    "minigame_skip_confirm",
+                                    title=_("Коридор C: Пусковой генератор"),
+                                    desc=_("Разгон 3 тумблеров генератора будет пропущен, таймер остановится, а проход к Ядру откроется."),
+                                    confirm_action=[Function(minigame_skip_consume_confirm), Hide("minigame_skip_confirm"), Return("skipped")],
+                                    extra_note=_("Сюжетная сцена после включения прожекторов в Коридоре C проиграется полностью."),
+                                )
+                                hbox:
+                                    spacing 7
+                                    yalign 0.5
+                                    add "gui/icons/ic_skip.png" at ui_icon_tf(16, NEXUS_ACCENT_GOLD)
+                                    text __("ПРОПУСТИТЬ") style "nexus_skip_btn_text" substitute False
 
                             button:
                                 style "nexus_exit_btn"

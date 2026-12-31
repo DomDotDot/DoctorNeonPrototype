@@ -72,6 +72,9 @@ label ch5_quest_init:
     $ ch5_satellite_timer_duration = 150.0
     $ ch5_logic_tutorial_seen = False
     $ ch5_logic_tutorial_completed = False
+    $ _minigame_skip_ctx = None
+    $ ch5_nexus_bc_skipped = False
+    $ ch5_sibyl_riddles_skipped = False
     
     # Лорные флаги спутника
     $ ch5_ai_asked_alert = False

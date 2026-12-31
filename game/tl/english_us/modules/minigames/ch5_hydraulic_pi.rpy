@@ -337,3 +337,15 @@ translate english_us strings:
 
     old "• Не держите Демпфер до 100% — при перегреве он отключится на {:.1f} с."
     new "• Don't hold Damper to 100%. Overheating locks it out for {:.1f} s."
+# TODO: Translation updated at 2026-12-31 14:52
+
+translate english_us strings:
+
+    # game/modules/minigames/ch5_hydraulic_pi.rpy:1144
+    old "Робототехника: калибровка гидравлики (314 PSI)"
+    new "Robotics: Hydraulic Calibration (314 PSI)"
+
+    # game/modules/minigames/ch5_hydraulic_pi.rpy:1144
+    old "Сегмент калибровки давления будет пропущен: захват сразу отпустит ампулу «Цито-В»."
+    new "This pressure calibration segment will be skipped, and the clamp will immediately release the 'Cyto-V' ampoule."
+

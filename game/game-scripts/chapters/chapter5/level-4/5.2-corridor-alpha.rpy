@@ -97,6 +97,12 @@ label ch5_corridor_alpha:
     $ ch5_alpha_current_round = 0
 
 label ch5_corridor_alpha_puzzle_loop:
+    $ minigame_skip_set_ctx(
+        "ch5_nexus_alpha",
+        _("Коридор A: Модуль Паттернов"),
+        _("Калибровка последовательности греческого алфавита будет пропущена, и стойка A сразу выйдет в сеть."),
+        "ch5_corridor_alpha_skipped",
+    )
     if ch5_alpha_current_round == 5:
         jump ch5_corridor_alpha_final_question
         
@@ -119,6 +125,7 @@ label ch5_corridor_alpha_puzzle_loop:
         "[c3!t]":
             $ selected = c3
         "Вернуться в приёмный отсек":
+            $ minigame_skip_clear_ctx()
             jump ch5_satellite_reception_menu
             
     if selected == correct_answer:
@@ -156,19 +163,26 @@ label ch5_corridor_alpha_final_question:
             $ selected_pattern = f3
             
     if selected_pattern == ch5_alpha_correct_pattern:
-        # TODO: missing audio: play sound "sfx/power_up.opus"
-        narrator """
-            Реле внутри стойки тяжело щёлкнуло. Сервер A ожил с ровным, глухим гулом вентиляторов.
-            
-            Над рамой зажёгся зелёный огонёк: «СТОЙКА A — В СЕТИ».
-        """
-        $ ch5_corridor_alpha_solved = True
-        
-        neon "Первая стойка поднялась. Дальше — коридор B."
-        jump ch5_satellite_reception_menu
+        jump ch5_corridor_alpha_complete
     else:
         # TODO: missing audio: play sound "sfx/alarm_klaxon_single.opus"
         narrator "ОШИБКА ПОДТВЕРЖДЕНИЯ. Неверный шаг последовательности. Полный сброс."
         $ ch5_alpha_rounds, ch5_alpha_correct_pattern, ch5_alpha_final_options = ch5_generate_alpha_puzzle()
         $ ch5_alpha_current_round = 0
         jump ch5_corridor_alpha_puzzle_loop
+
+label ch5_corridor_alpha_skipped:
+    $ minigame_skip_clear_ctx()
+
+label ch5_corridor_alpha_complete:
+    $ minigame_skip_clear_ctx()
+    # TODO: missing audio: play sound "sfx/power_up.opus"
+    narrator """
+        Реле внутри стойки тяжело щёлкнуло. Сервер A ожил с ровным, глухим гулом вентиляторов.
+        
+        Над рамой зажёгся зелёный огонёк: «СТОЙКА A — В СЕТИ».
+    """
+    $ ch5_corridor_alpha_solved = True
+    
+    neon "Первая стойка поднялась. Дальше — коридор B."
+    jump ch5_satellite_reception_menu

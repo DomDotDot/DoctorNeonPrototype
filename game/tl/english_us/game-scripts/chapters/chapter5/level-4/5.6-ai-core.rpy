@@ -1185,3 +1185,21 @@ translate english_us strings:
     old "Я не могу принять этот ответ. Пожалуйста, назовите себя — не прячьтесь за отрицанием."
     new "I cannot accept that answer. Please name yourself; do not hide behind denial."
 
+# TODO: Translation updated at 2026-12-31 14:52
+
+# game/game-scripts/chapters/chapter5/level-4/5.6-ai-core.rpy:343
+translate english_us ch5_ai_core_final_question_84780c90:
+
+    # sibyl "Пропустим формальности. Остался последний вопрос — у него нет эталонного ответа в моей памяти, люди всегда запинаются на нём или врут сами себе, каждый по-своему."
+    sibyl "Let us bypass the formalities. One final question remains. It has no standard answer stored in my memory; humans always hesitate on it or lie to themselves, each in their own way."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-4/5.6-ai-core.rpy:284
+    old "Ядро ИИ: Верификация СИВИЛЛЫ (3 загадки)"
+    new "AI Core: SIBYL Verification (3 Riddles)"
+
+    # game/game-scripts/chapters/chapter5/level-4/5.6-ai-core.rpy:284
+    old "Три текстовые загадки будут пропущены, и вы сразу перейдёте к финальному сюжетному вопросу «Кто вы?»."
+    new "The three text riddles will be skipped, taking you straight to the final story question, 'Who are you?'"
+

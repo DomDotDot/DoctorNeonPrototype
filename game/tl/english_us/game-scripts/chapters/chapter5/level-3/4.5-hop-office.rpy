@@ -576,3 +576,33 @@ translate english_us strings:
     old "Введите 4 уникальные цифры (или 'exit' / пусто для выхода):"
     new "Enter 4 unique digits (or 'exit' / leave blank to quit):"
 
+# TODO: Translation updated at 2026-12-31 14:52
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:213
+translate english_us ch5_hop_minigame_unlocked_6990ccac:
+
+    # narrator "Код принят. Открыто сервисное меню табло."
+    narrator "Code accepted. Queue display service menu unlocked."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:214
+translate english_us ch5_hop_minigame_unlocked_fbbcc4cd:
+
+    # narrator "Я вручную вбила номер своего талона: [store.ch5_hop_ticket]."
+    narrator "I manually entered my ticket number: [store.ch5_hop_ticket]."
+
+# game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:218
+translate english_us ch5_hop_minigame_unlocked_0f2618b1:
+
+    # narrator "Табло щёлкнуло и перекинуло номер. Из старого динамика под потолком ровно прозвучало: «Талон [store.ch5_hop_ticket], пройдите к окну»."
+    narrator "The display clicked and flipped the number. From an old ceiling speaker, a flat voice announced: 'Ticket [store.ch5_hop_ticket], please step up to the window.'"
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:176
+    old "Отдел Кадров: подбор PIN-кода"
+    new "HR Office: Queue Display PIN"
+
+    # game/game-scripts/chapters/chapter5/level-3/4.5-hop-office.rpy:176
+    old "Подбор 4-значного кода («Быки и Коровы») будет пропущен, а табло сразу переведёт очередь на ваш талон."
+    new "The 4-digit PIN puzzle (Bulls and Cows) will be skipped, and the display will immediately switch to your ticket."
+

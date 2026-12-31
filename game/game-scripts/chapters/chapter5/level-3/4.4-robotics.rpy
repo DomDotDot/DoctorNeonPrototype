@@ -21,7 +21,7 @@ label ch5_level3_robotics:
             $ ch5_hydraulic_init()
             call screen ch5_hydraulic_puzzle_screen
             $ _hyd_res = _return
-            if _hyd_res == "released":
+            if _hyd_res == "released" or _hyd_res == "skipped":
                 jump ch5_robotics_check_calibration
             elif _hyd_res == "shattered":
                 $ track_failure("hydraulic_shatter")

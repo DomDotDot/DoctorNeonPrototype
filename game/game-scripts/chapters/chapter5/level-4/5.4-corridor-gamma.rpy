@@ -36,21 +36,25 @@ label ch5_corridor_gamma_generator_loop:
     if _dbd_res == "abort":
         jump ch5_satellite_reception_menu
 
-    if _dbd_res == "powered":
-        # Проверка ачивки "За секунду до Полночи"
-        python:
-            try:
-                if store.ch5_satellite_timer_active:
-                    elapsed = renpy.time.time() - store.ch5_satellite_timer_start
-                    remaining = store.ch5_satellite_timer_duration - elapsed
-                    if 0.0 < remaining <= 1.99:
-                        grant_achievement("second_before_midnight")
-            except:
-                pass
+    if _dbd_res == "powered" or _dbd_res == "skipped":
+        if _dbd_res == "skipped":
+            $ store.ch5_nexus_bc_skipped = True
 
-        # Проверка ачивки "Я НЕ ДУРАК!" (ни одного сброса генераторов)
-        if not getattr(store, 'ch5_generators_failed_occurred', False):
-            $ grant_achievement("not_a_moron")
+        if not getattr(store, "ch5_nexus_bc_skipped", False):
+            # Проверка ачивки "За секунду до Полночи"
+            python:
+                try:
+                    if store.ch5_satellite_timer_active:
+                        elapsed = renpy.time.time() - store.ch5_satellite_timer_start
+                        remaining = store.ch5_satellite_timer_duration - elapsed
+                        if 0.0 < remaining <= 1.99:
+                            grant_achievement("second_before_midnight")
+                except:
+                    pass
+
+            # Проверка ачивки "Я НЕ ДУРАК!" (ни одного сброса генераторов)
+            if not getattr(store, 'ch5_generators_failed_occurred', False):
+                $ grant_achievement("not_a_moron")
 
         $ store.ch5_corridor_gamma_powered = True
         $ ch5_corridor_gamma_solved = True

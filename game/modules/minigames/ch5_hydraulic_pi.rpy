@@ -558,6 +558,7 @@ init -2 python:
             if (
                 renpy.get_screen("dev_minigame_launcher")
                 or renpy.get_screen("minigame_gameover_screen")
+                or renpy.get_screen("minigame_skip_confirm")
                 or renpy.get_screen("confirm")
                 or renpy.get_screen("_preferences")
                 or renpy.get_screen("_accessibility")
@@ -1137,6 +1138,20 @@ screen ch5_hydraulic_puzzle_screen():
                                         background Solid(_sbg)
                                         padding (14, 7)
                                         text _stxt font UI_FONT_BOLD size 14 color _sbord substitute False
+
+                            button:
+                                style "nexus_skip_btn"
+                                action Show(
+                                    "minigame_skip_confirm",
+                                    title=_("Робототехника: калибровка гидравлики (314 PSI)"),
+                                    desc=_("Сегмент калибровки давления будет пропущен: захват сразу отпустит ампулу «Цито-В»."),
+                                    confirm_action=[Function(minigame_skip_consume_confirm), Hide("minigame_skip_confirm"), Return("skipped")],
+                                )
+                                hbox:
+                                    spacing 7
+                                    yalign 0.5
+                                    add "gui/icons/ic_skip.png" at ui_icon_tf(16, NEXUS_ACCENT_GOLD)
+                                    text __("ПРОПУСТИТЬ") style "nexus_skip_btn_text" substitute False
 
                             button:
                                 style "nexus_exit_btn"
