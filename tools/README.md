@@ -113,6 +113,7 @@ python tools/release_publisher.py --self-test
 - **`build_minigame_hydraulic_assets.py`** — генератор RGBA-спрайтов (4x суперсэмплинг) для мини-игры калибровки гидравлики в `game/gui/minigames/hydraulic/`.
 - **`build_minigame_logic_assets.py`** — генератор векторных PNG-глифов логических вентилей и иконок для модуля логики в `game/gui/minigames/logic/`.
 - **`generate_textbox.py`** — процедурный генератор текстуры диалогового окна (`textbox.png`) и превью (`preview_1920x1080.png`) с гортензией.
+- **`build_itch_page_assets.py`** — генератор графики страницы itch.io в стиле «Сумеречная гортензия» (шапка `1236×420`, бесшовный фон `512×512`, CTA-кнопка `Download`, разделитель с гортензией, 5 баннеров разделов и актуальная дорожная карта `roadmap_twilight.png` с 2× суперсэмплингом; `--sync-promo` копирует результат в `source_assets/promo/itch_twilight/`).
 
 ### Запуск:
 ```bash
@@ -128,6 +129,10 @@ python tools/build_minigame_logic_assets.py
 # Генерация диалогового окна (сохраняет в tools/output/ или в путь из --output-dir):
 python tools/generate_textbox.py
 python tools/generate_textbox.py --output-dir ./tools/output
+
+# Генерация комплекта баннеров и темы itch.io (с копированием в source_assets/promo/itch_twilight/):
+python tools/build_itch_page_assets.py
+python tools/build_itch_page_assets.py --sync-promo
 ```
 
 ---
