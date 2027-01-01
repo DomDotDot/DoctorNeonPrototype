@@ -53,6 +53,7 @@ CHARACTERS_DB = {
     "sophie": {"ru": "Софи", "en": "Sophie", "color": "d1c682", "role": "supporting"},
     "meryl": {"ru": "Мэрил Кендрик", "en": "Meryl Kendrick", "color": "e87a90", "role": "supporting"},
     "akari": {"ru": "Учительница Акари", "en": "Teacher Akari", "color": "1885c8", "role": "supporting"},
+    "ayame": {"ru": "Аяме", "en": "Ayame", "color": "5fb3b3", "role": "supporting"},
     "sibyl": {"ru": "СИВИЛЛА", "en": "Sibyl", "color": "663399", "role": "supporting"},
 
     # Special / System Cast
@@ -583,7 +584,7 @@ def generate_statistics_section(data: dict, lang: str = "ru") -> str:
         role = get_character_role(spk)
         char_list.append((disp_name, sdata["lines"], sdata["words"], role))
 
-    char_list.sort(key=lambda x: x[2], reverse=True)
+    char_list.sort(key=lambda x: (-x[2], -x[1], x[0]))
 
     main_char_rows = []
     minor_char_rows = []

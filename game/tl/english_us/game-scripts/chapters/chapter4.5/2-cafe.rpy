@@ -46,7 +46,7 @@ translate english_us chapter4_5_cafe_scene_fd9cab52:
 translate english_us chapter4_5_cafe_scene_3b0c15d9:
 
     # narrator "Из окон лился теплый свет, пахло кофе и выпечкой. Внутри сидели люди — офисные работники, студенты. Идеальное место, чтобы затеряться."
-    narrator "Warm light poured from the windows, smelling of coffee and pastries. People were sitting inside—office workers, students. The perfect place to get lost."
+    narrator "Warm light poured from the windows, smelling of coffee and pastries. People were sitting inside: office workers, students. The perfect place to get lost."
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:29
 translate english_us chapter4_5_cafe_scene_c5b25314:
@@ -106,7 +106,7 @@ translate english_us chapter4_5_cafe_scene_e4a69188:
 translate english_us chapter4_5_cafe_scene_fecfc0ab:
 
     # narrator "Я судорожно выдохнула. Сработало. На несколько минут, на час — я была Сарой Кендрик. Обычной студенткой, которая завтракает в кафе. Я была в безопасности."
-    narrator "I exhaled sharply. It worked. For a few minutes, for an hour—I was Sarah Kendrick. Just a normal student having breakfast at a cafe. I was safe."
+    narrator "I exhaled sharply. It worked. For a few minutes, for an hour, I was Sarah Kendrick. Just a normal student having breakfast at a cafe. I was safe."
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:62
 translate english_us chapter4_5_cafe_scene_ccabb3a2:
@@ -124,37 +124,37 @@ translate english_us chapter4_5_cafe_scene_f564f6f4:
 translate english_us chapter4_5_cafe_scene_39f738b9:
 
     # "Студентка А" "Ты видела десерт о котором говорила Она? 'Розовая Небула'! Говорят, он божественный! Мы просто обязаны его попробовать после концерта!"
-    "Female Student А" "Have you seen the dessert She advertised? 'Pink Nebula'! They say it's divine! We absolutely have to try it after the concert!"
+    "Female Student A" "Have you seen the dessert She advertised? 'Pink Nebula'! They say it's divine! We absolutely have to try it after the concert!"
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:76
 translate english_us chapter4_5_cafe_scene_326de81d:
 
     # "Студентка Б" "Обязательно! Я слышала, Она сама участвовала в разработке рецепта. Представляешь, Она такая же сладкоежка, как и мы!"
-    "Female Student Б" "Absolutely! I heard She helped develop the recipe herself. Imagine that, She has a sweet tooth just like us!"
+    "Female Student B" "Absolutely! I heard She helped develop the recipe herself. Imagine that, She has a sweet tooth just like us!"
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:78
 translate english_us chapter4_5_cafe_scene_b8e28763:
 
     # "Студентка В" "Все девчонки из нашего общежития на него подсели. Клара вчера три порции съела!"
-    "Female Student В" "All the girls in our dorm are hooked on it. Clara ate three servings yesterday!"
+    "Female Student C" "All the girls in our dorm are hooked on it. Clara ate three servings yesterday!"
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:78
 translate english_us chapter4_5_cafe_scene_e0117c8a:
 
     # "Студентка В" "Говорит, помогает ей... э-э... 'сосредоточиться' перед экзаменами."
-    "Female Student В" "Says it helps her... uh... 'focus' before exams."
+    "Female Student C" "Says it helps her... uh... 'focus' before exams."
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:78
 translate english_us chapter4_5_cafe_scene_a88485e2:
 
     # "Студентка В" "Странно, конечно. Но ладно."
-    "Female Student В" "Weird, sure. But whatever."
+    "Female Student C" "Weird, sure. But whatever."
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:86
 translate english_us chapter4_5_cafe_scene_1d363a8d:
 
     # "Студентка А" "Ха-ха, 'сосредоточиться'! Просто вкусно! Да ладно, кто вообще не любит сладкое?"
-    "Female Student А" "Haha, 'focus'! It's just tasty! Come on, who doesn't love sweets?"
+    "Female Student A" "Haha, 'focus'! It's just tasty! Come on, who doesn't love sweets?"
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:88
 translate english_us chapter4_5_cafe_scene_98aceb85:
@@ -196,7 +196,7 @@ translate english_us chapter4_5_cafe_scene_8a588c91:
 translate english_us chapter4_5_cafe_scene_8c7ff9ed:
 
     # "Официантка" "Мы тут посмотрели... Вы, оказывается, наш постоянный клиент! Заглядываете к нам почти каждый день! В честь этого, примите от заведения небольшой комплимент — наш фирменный десерт 'Медовый Астероид'"
-    "Waitress" "We were looking... turns out you're a regular! You pop in almost every day! To celebrate, please accept a little treat on the house — our signature dessert, 'Honey Asteroid'."
+    "Waitress" "We were looking... turns out you're a regular! You pop in almost every day! To celebrate, please accept a little treat on the house: our signature dessert, 'Honey Asteroid'."
 
 # game/game-scripts/chapters/chapter4.5/2-cafe.rpy:110
 translate english_us chapter4_5_cafe_scene_9c5029d7:
@@ -323,4 +323,206 @@ translate english_us chapter4_5_cafe_scene_d8383301:
 
     # narrator "Наконец-то..."
     narrator "Finally..."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:5
+translate english_us chapter4_5_cafe_scene_44d97679:
+
+    # narrator "Я не оборачивалась."
+    narrator "I didn't look back."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:5
+translate english_us chapter4_5_cafe_scene_abb2ae97:
+
+    # narrator "Холодный утренний ветер бил в лицо. Подошвы стучали по мокрому асфальту узких технических проездов между стерильными фасадами. Через два квартала крики садовника растворились в шуме просыпающегося города."
+    narrator "The cold morning wind stung my face. My soles slapped against the wet asphalt of narrow service alleys wedged between sterile facades. Two blocks later, the gardener's shouting vanished into the hum of the waking city."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:5
+translate english_us chapter4_5_cafe_scene_7688b8de:
+
+    # narrator "Нужно было уйти с открытых улиц."
+    narrator "I needed to get off the open streets."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:5
+translate english_us chapter4_5_cafe_scene_d26b3be5:
+
+    # narrator "Пальцы в кармане сжали смартфон Сары. Слова садовника об учетной записи и привязанном счете не выходили из головы. Если этот аппарат принадлежал студентке Академии, ее профиль в городской сети все еще активен."
+    narrator "My fingers closed around Sarah's phone in my pocket. What the gardener said about a registered profile and a linked account stuck with me. If this device belonged to an Academy student, her profile on the city network had to still be active."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:5
+translate english_us chapter4_5_cafe_scene_6397220b:
+
+    # narrator "Риск был огромным, но желудок скрутило голодной судорогой после бессонной ночи в оранжерее."
+    narrator "It was a massive risk, but my stomach cramped with hunger after a sleepless night in the greenhouse."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:17
+translate english_us chapter4_5_cafe_scene_733b1ead:
+
+    # narrator "На углу жилого сектора я приметила стеклянную вывеску кофейни — 'Сахарная Комета'."
+    narrator "On the corner of a residential block, I spotted the glass sign of a coffee shop: 'Sugar Comet'."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:17
+translate english_us chapter4_5_cafe_scene_c66b0022:
+
+    # narrator "Сквозь витрину виднелись ряды мягких диванов, ровный желтый свет и редкие посетители в строгих деловых костюмах. Заведение выглядело достаточно оживленным, чтобы раствориться среди чужих лиц."
+    narrator "Through the front window I saw rows of cushioned booths, steady yellow lighting, and a few patrons in crisp business suits. The place looked lively enough for me to disappear into the crowd."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:17
+translate english_us chapter4_5_cafe_scene_523d3a9d:
+
+    # narrator "Я толкнула стеклянную дверь."
+    narrator "I pushed open the glass door."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:28
+translate english_us chapter4_5_cafe_scene_ae2dcbf6:
+
+    # narrator "Я выбрала угловой столик у стены, откуда просматривался вход."
+    narrator "I picked a corner booth against the wall with a clear view of the entrance."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:28
+translate english_us chapter4_5_cafe_scene_68629dd9:
+
+    # narrator "Девушка в пастельно-розовом фартуке подошла почти сразу, приветливо улыбаясь дежурной улыбкой сферы услуг."
+    narrator "A girl in a pastel-pink apron came over almost right away, flashing the practiced, welcoming smile of the service industry."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:42
+translate english_us chapter4_5_cafe_scene_312af94a:
+
+    # narrator "Официантка указала на матовый черный квадрат сканера, вмонтированный в лакированную столешницу, и отошла к стойке."
+    narrator "The waitress pointed to a matte black scanner square flush-mounted in the lacquered tabletop and headed back to the counter."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:42
+translate english_us chapter4_5_cafe_scene_f5c7921a:
+
+    # narrator "Я вытащила смартфон Сары, открыла вкладку городского идентификатора и опустила экран на сенсор."
+    narrator "I pulled out Sarah's smartphone, opened the city ID tab, and laid the screen against the sensor."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:48
+translate english_us chapter4_5_cafe_scene_60b7f6f8:
+
+    # narrator "Короткий щелчок подтверждения. По зеленой рамке панели побежала строка: 'Заказ принят. Сара Кендрик, ID 774-АЕ-9'."
+    narrator "A crisp confirmation chime sounded. Text scrolled along the green border of the panel: 'Order accepted. Sarah Kendrick, ID 774-AE-9'."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:48
+translate english_us chapter4_5_cafe_scene_a60e60e3:
+
+    # narrator "Сработало. Для цифровой системы города я на этот час стала Сарой Кендрик — послушной учащейся, начавшей день с кофе."
+    narrator "It worked. As far as the city's digital grid was concerned, for the next hour I was Sarah Kendrick, a model student starting her day with coffee."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:54
+translate english_us chapter4_5_cafe_scene_b0316c3d:
+
+    # narrator "За соседним столиком у окна щебетали три девушки в темно-зеленых жакетах Академии Веритас."
+    narrator "At the next table by the window, three girls in dark green Veritas Academy blazers were chattering away."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:68
+translate english_us chapter4_5_cafe_scene_78e66f79:
+
+    # narrator "Они негромко засмеялись, листая экраны планшетов."
+    narrator "They chuckled softly, scrolling across their tablet screens."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:68
+translate english_us chapter4_5_cafe_scene_846f1be4:
+
+    # narrator "Клара. Та самая девушка, о которой Аргон говорил с глухой ненавистью — вернувшаяся с пустыми, выцветшими глазами."
+    narrator "Clara. The same girl Argon had spoken about with quiet bitterness, the one who came back with hollow, washed-out eyes."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:68
+translate english_us chapter4_5_cafe_scene_12c3ef7f:
+
+    # narrator "Сладости, повальное увлечение вкусом, фанатский экстаз... В воздухе висело ощущение искусственного, приторного угара."
+    narrator "Sweets, a citywide flavor craze, fanatical devotion... The whole cafe felt steeped in an artificial, cloying sugar rush."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:80
+translate english_us chapter4_5_cafe_scene_2a56ff57:
+
+    # narrator "Передо мной опустилась тарелка с плотным омлетом и чашка крепкого кофе. Официантка не спешила уходить — во второй руке она держала широкое керамическое блюдо."
+    narrator "A plate with a hearty omelet and a cup of strong coffee landed in front of me. The waitress didn't walk away yet; in her other hand, she held a wide ceramic dish."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:88
+translate english_us chapter4_5_cafe_scene_ea69741b:
+
+    # narrator "Она опустила блюдо на стол."
+    narrator "She set the dish down on the table."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:88
+translate english_us chapter4_5_cafe_scene_0abe9af8:
+
+    # narrator "Высокая стопка толстых оладий утопала в густом янтарном сиропе. Запах меда был плотным, липким, тяжело виснущим в воздухе."
+    narrator "A tall stack of thick pancakes was drowning in dense amber syrup. The cloying, sticky smell of honey hit me right away."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:88
+translate english_us chapter4_5_cafe_scene_cf02167e:
+
+    # narrator "Сара бывала здесь постоянно. Заказывала эту патоку, сидела за похожим столиком... Пока не исчезла."
+    narrator "Sarah came here all the time. Ordered this syrupy mess, sat at a table just like this one... Right up until she vanished."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:104
+translate english_us chapter4_5_cafe_scene_4a4e5e3b:
+
+    # narrator "Официантка кивнула и вернулась к стойке."
+    narrator "The waitress nodded and headed back to the counter."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:104
+translate english_us chapter4_5_cafe_scene_ba527048:
+
+    # narrator "Я сделала глоток эспрессо. Острая, почти вяжущая горечь обожгла язык, вымывая приторный цветочный запах. Я съела омлет, но к медовым оладьям так и не прикоснулась."
+    narrator "I took a sip of espresso. Its sharp, almost astringent bitterness scalded my tongue, cutting through the sickly floral scent. I finished the omelet, but I never touched the honey pancakes."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:104
+translate english_us chapter4_5_cafe_scene_bdc72542:
+
+    # narrator "В памяти невольно всплыл стерильный стол нашей лаборатории. Алекс, жующая сухой пончик из автомата, ее язвительный смех над моими графиками..."
+    narrator "An image of our sterile lab table surfaced uninvited. Alex chewing on a stale vending-machine donut, laughing dryly over my charts..."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:114
+translate english_us chapter4_5_cafe_scene_aa00058b:
+
+    # narrator "Я заставила себя допить остывающий кофе и посмотрела на электронные часы на панели стола."
+    narrator "I forced myself to finish the cooling coffee and glanced at the digital clock on the table display."
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:114
+translate english_us chapter4_5_cafe_scene_762aefe6:
+
+    # narrator "Время подходило. Пора двигаться к Центральному Стадиону. Навстречу Серафине."
+    narrator "It was almost time. Time to head for Central Stadium. Time to face Seraphina."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:40
+translate english_us chapter4_5_cafe_scene_77dcb3bc:
+
+    # "Официантка" "Конечно! Наш 'Галактический завтрак' — это то, что нужно! Оплата по ID на столике. Взгляните!"
+    "Waitress" "Of course! Our 'Galactic Breakfast' is just what you need! Pay by ID right on the table. Take a look!"
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:58
+translate english_us chapter4_5_cafe_scene_cb1b7ada:
+
+    # "Студентка А" "Ты видела десерт, о котором говорила Она? 'Розовая Небула'! Говорят, он божественный! Мы просто обязаны его попробовать после концерта!"
+    "Female Student A" "Have you seen the dessert She talked about? 'Pink Nebula'! Everyone says it's heavenly! We absolutely have to try it after the concert!"
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:88
+translate english_us chapter4_5_cafe_scene_4d39f9ae:
+
+    # "Официантка" "Мы тут посмотрели... Вы, оказывается, наш постоянный клиент! Заглядываете к нам почти каждый день! В честь этого примите от заведения небольшой комплимент — наш фирменный десерт 'Медовый Астероид'!"
+    "Waitress" "We checked your profile... turns out you're one of our regulars! You stop by almost every day! To celebrate, please accept a little treat on the house: our signature dessert, 'Honey Asteroid'!"
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:100
+translate english_us chapter4_5_cafe_scene_6cdc9f44:
+
+    # neon "{=thoughts}Она ела это. Возможно, каждый день...{/thoughts}"
+    neon "{=thoughts}She ate this. Maybe every single day...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:104
+translate english_us chapter4_5_cafe_scene_134c1be7:
+
+    # neon "{=thoughts}Как и все остальные девушки из Академии...{/thoughts}"
+    neon "{=thoughts}Just like all the other girls at the Academy...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/2-cafe.rpy:118
+translate english_us chapter4_5_cafe_scene_3be15a89:
+
+    # neon "{=thoughts}Где ты сейчас, Алекс?.. Ешь ли ты?.. Жива ли?..{/thoughts}"
+    neon "{=thoughts}Where are you right now, Alex?.. Are you even eating?.. Are you alive?..{/thoughts}"
 

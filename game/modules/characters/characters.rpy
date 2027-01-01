@@ -47,6 +47,7 @@ init python:
     c_akari     = "#1885c8" # Убрал 'fd' на конце, hex д.б. 6 или 8 символов
     c_kai       = "#5d19c9" # Кай Ито
     c_nari      = "#863b97"
+    c_ayame     = "#5fb3b3" # Аяме
     
     # Интерфейс / Неизвестные
     c_white     = "#ffffff"
@@ -61,9 +62,16 @@ init python:
 # Базовый шаблон для ВСЕХ персонажей (обычные диалоги)
 define base = Character(None,
     ctc="ctc_blink",
-    ctc_position="nestled",
+    ctc_position="screen-variable",
     what_slow_cps_multiplier=1.0,
     callback=name_callback
+)
+
+# Строковые/эпизодические говорящие ("Девушка", "Охранник", "Часовой" и т.п.)
+# также получают единый CTC справа от имени без изменения автоподсветки спрайтов
+define name_only = Character(kind=adv,
+    ctc="ctc_blink",
+    ctc_position="screen-variable"
 )
 
 # Шаблон для ключевых персонажей (пока пуст)
@@ -82,23 +90,23 @@ define neon = Character(_('Неон'),
     cb_name="neon"
 )
 
-default argon_display_name = "???"
-define argon = Character("[argon_display_name!t]", 
-    kind=base, 
-    image="argon", 
-    color=c_argon, 
-    what_slow_cps_multiplier=0.65, 
-    cb_name="argon"
+define argon = Character("resolve_character_name('argon')",
+    kind=base,
+    image="argon",
+    color=c_argon,
+    what_slow_cps_multiplier=0.65,
+    cb_name="argon",
+    dynamic=True
 )
 
-default oganesson_display_name = "Опекунша"
-define oganesson = Character("[oganesson_display_name!t]",
+define oganesson = Character("resolve_character_name('oganesson')",
     kind=base,
     image="oganesson",
-    color=c_oganesson, 
+    color=c_oganesson,
     what_slow_cps_multiplier=0.75,
     ctc="ctc_oganesson",
-    cb_name="oganesson"
+    cb_name="oganesson",
+    dynamic=True
 )
 define oganesson_young = Character(_('Тетя-гостья'),
     kind=base,
@@ -213,6 +221,13 @@ define nari = Character(_('Нари'),
     cb_name="nari"
 )
 
+define ayame = Character(_('Аяме'),
+    kind=base,
+    image="ayame",
+    color=c_ayame,
+    cb_name="ayame"
+)
+
 
 
 # --- Вспомогательные и Сюжетные ---
@@ -246,8 +261,7 @@ define carol = Character(_('Кэрол'), kind=base, image="carol", color=c_stud
 
 define clara = Character(_('Клара'), kind=base, image="clara", color=c_student4, cb_name="clara")
 
-default mika_display_name = "Мика"
-define mika = Character(_("[mika_display_name!t]"), kind=base, image="mika", color=c_student3, cb_name="mika")
+define mika = Character("resolve_character_name('mika')", kind=base, image="mika", color=c_student3, cb_name="mika", dynamic=True)
 
 # --- Аномик ---
 define guts = Character(_('Гатс'), kind=base, image="guts", color=c_guts, what_slow_cps_multiplier=0.70, cb_name="guts")
@@ -265,63 +279,60 @@ define narrator_nvl = Character(None, kind=nvl)
 define unknown = Character(_('Неизвестный'), kind=base, color=c_white)
 define unknown_f = Character(_('Неизвестная'), kind=base, color=c_white)
 define unknown_char = Character("???", kind=base, color=c_white)
-define fcs = Character(_('АБСУ'), color=c_fcs, voice_tag="fcs")
+define fcs = Character(_('АБСУ'), color=c_fcs, voice_tag="fcs", ctc="ctc_blink", ctc_position="screen-variable")
 
 init python:
     def _dynamic_say_arguments_callback(who, *args, **kwargs):
-        if getattr(persistent, "font_size_large", False):
-            kwargs["what_size"] = 58
-            kwargs["what_line_spacing"] = 4
+        if hasattr(store, "get_dialogue_font_size_level") and hasattr(store, "get_dialogue_font_preset"):
+            lvl = get_dialogue_font_size_level()
+            _preset = get_dialogue_font_preset(lvl)
+            char_px, narr_px, line_sp = _preset[0], _preset[1], _preset[2]
+        else:
+            lvl = 3 if getattr(persistent, "font_size_large", False) else 1
+            char_px, narr_px, line_sp = (48, 43, 4) if lvl == 3 else (33, 28, 0)
+
+        if lvl != 1:
+            is_narrator = (
+                who is getattr(store, "narrator", None)
+                or (getattr(who, "name", None) is None and getattr(who, "image_tag", None) is None)
+            )
+            kwargs["what_size"] = narr_px if is_narrator else char_px
+            if line_sp > 0:
+                kwargs["what_line_spacing"] = line_sp
+
+        if hasattr(store, "get_dialogue_font_family") and hasattr(store, "get_dialogue_font_path"):
+            fam = get_dialogue_font_family()
+            if fam != "default":
+                kwargs["what_font"] = get_dialogue_font_path(fam)
+
+        # Динамический сюжетный выбор CTC-сердца для Серафины и Нари
+        if "ctc" not in kwargs:
+            if who is getattr(store, "seraphina", None) and hasattr(store, "resolve_seraphina_ctc_image"):
+                kwargs["ctc"] = resolve_seraphina_ctc_image()
+            elif who is getattr(store, "nari", None) and hasattr(store, "resolve_nari_ctc_image"):
+                kwargs["ctc"] = resolve_nari_ctc_image()
+
+        # Любой ADV-персонаж (включая сторонние моды и inline ctc=...) на экране say
+        # автоматически направляет свой CTC в screen-variable (справа от имени, фиксированный размер)
+        if (
+            (
+                isinstance(who, str)
+                or (
+                    isinstance(who, renpy.character.ADVCharacter)
+                    and getattr(who, "screen", "say") == "say"
+                    and getattr(who, "mode", "say") == "say"
+                )
+            )
+            and "ctc_position" not in kwargs
+        ):
+            _needs_screen_ctc = ("ctc" in kwargs and kwargs["ctc"] is not None) or (
+                isinstance(who, renpy.character.ADVCharacter)
+                and who.display_args.get("ctc") is not None
+                and who.display_args.get("ctc_position") != "screen-variable"
+            )
+            if _needs_screen_ctc:
+                kwargs["ctc_position"] = "screen-variable"
+
         return args, kwargs
 
     config.say_arguments_callback = _dynamic_say_arguments_callback
-
-    def fix_chapter_names(chap_num):
-        global argon_display_name, oganesson_display_name, mika_display_name
-        
-        if chap_num >= 4:
-            argon_display_name = "Аргон"
-        else:
-            argon_display_name = "???"
-
-        if chap_num >= 4.6:
-            mika_display_name = "Мика Китамура"
-        else:
-            mika_display_name = "Мика"
-
-        if chap_num >= 6:
-            oganesson_display_name = "Оганессон"
-        else:
-            oganesson_display_name = "Опекунша"
-
-# Fix names on loading old saves
-label after_load:
-    python:
-        ret_stack = renpy.get_return_stack()
-        if "_call_chapter_5_rpy" in ret_stack:
-            fix_chapter_names(5)
-            # Отключаем rollback в главе 5, если игрок еще не зашел в серверную
-            if not getattr(store, 'ch5_entered_server_room', False):
-                store._rollback = False
-            else:
-                store._rollback = True
-        elif "_call_chapter_4_5_rpy_act2" in ret_stack:
-            fix_chapter_names(4.6)
-            store._rollback = True
-        elif "_call_chapter_4_5_rpy_act1" in ret_stack:
-            fix_chapter_names(4.5)
-            store._rollback = True
-        elif "_call_chapter_4_rpy" in ret_stack:
-            fix_chapter_names(4)
-            store._rollback = True
-        elif "_call_chapter_3_rpy" in ret_stack:
-            fix_chapter_names(3)
-            # В главе 3 rollback всегда отключен во время квеста
-            store._rollback = False
-        elif "_call_chapter_2_rpy" in ret_stack:
-            fix_chapter_names(2)
-            store._rollback = True
-        elif "_call_chapter_1_rpy" in ret_stack:
-            fix_chapter_names(1)
-            store._rollback = True
-    return

@@ -362,3 +362,139 @@ translate english_us chapter4_5_kai_ito_interlude_833625b3:
     # narrator "В классе была неловкая тишина. Даже Акари-сенсей удивленно моргнула. Она не ожидала такого точного ответа. Она смотрела на меня с новым интересом."
     narrator "Silence hung over the class. Even Akari-sensei blinked in surprise. She hadn't expected such a precise answer. She looked at me with new interest."
 
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:107
+translate english_us chapter4_5_kai_ito_interlude_0102825c:
+
+    # narrator "В аудитории повисла заминка. Акари-сенсей медленно опустила ладонь на кафедру, пристально разглядывая меня сквозь тонкие стекла очков."
+    narrator "The lecture hall went dead quiet. Akari-sensei slowly rested her palm on the lectern, studying me closely through the thin lenses of her glasses."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:115
+translate english_us chapter4_5_kai_ito_interlude_2767b918:
+
+    # narrator "Когда прозвучал сигнал окончания пары и студенты гурьбой повалили к выходу, преподавательница окликнула меня по фамилии."
+    narrator "When the bell rang to end the lecture and the students poured toward the exit, the teacher called out my last name."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:126
+translate english_us chapter4_5_kai_ito_interlude_ca4c5e77:
+
+    # akari @ excited "Я впечатлена твоим ответом, Кай. Правда."
+    akari @ excited "I'm impressed by your answer, Kai. Truly."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:126
+translate english_us chapter4_5_kai_ito_interlude_4b735885:
+
+    # akari @ excited "Не думала, что ты настолько глубоко погружен в тему энтомологии."
+    akari @ excited "I had no idea you were this deeply invested in entomology."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:126
+translate english_us chapter4_5_kai_ito_interlude_4b74cdc9:
+
+    # akari @ excited "Я бы хотела предложить тебе индивидуальный исследовательский проект. Это поможет подтянуть текущий балл перед экзаменационной сессией."
+    akari @ excited "I'd like to offer you an independent research project. It will help raise your grade before final exams."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:134
+translate english_us chapter4_5_kai_ito_interlude_1ce6fd40:
+
+    # narrator "Она обратилась ко мне по имени. Заметила. Выделила из всей этой серой массы зубрил."
+    narrator "She called me by my first name. She noticed me. Singled me out from that whole gray crowd of bookworms."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:160
+translate english_us chapter4_5_kai_ito_interlude_a8e5da98:
+
+    # narrator "Восемь вечера."
+    narrator "Eight in the evening."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:110
+translate english_us chapter4_5_kai_ito_interlude_81e99f27:
+
+    # narrator "В ее взгляде промелькнуло не просто удивление — медленный, цепкий интерес коллекционера, который вдруг заметил редкий экземпляр там, где раньше видел пустое место."
+    narrator "What crossed her eyes wasn't mere surprise. It was the slow, calculating interest of a collector who just spotted a rare specimen where she used to see empty space."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:118
+translate english_us chapter4_5_kai_ito_interlude_cff0e33a:
+
+    # narrator "В опустевшей аудитории сразу стало тихо и душно. Багровый закат заливал пустые ряды парт вязким янтарным светом."
+    narrator "The emptied classroom immediately felt quiet and stuffy. A crimson sunset flooded the vacant rows of desks with thick amber light."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:127
+translate english_us chapter4_5_kai_ito_interlude_6bd88c13:
+
+    # narrator "Она не остановилась на приличном расстоянии у доски. Акари-сенсей подошла прямо к моей парте, бесцеремонно войдя в мое личное пространство, и наклонилась так низко, что ее лицо оказалось почти на уровне моего."
+    narrator "She didn't stop at a proper distance by the board. Akari-sensei walked straight up to my desk, stepping right into my personal space without hesitation, and leaned down so low her face was nearly level with mine."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:129
+translate english_us chapter4_5_kai_ito_interlude_2138571e:
+
+    # narrator "Меня обдало густым, приторно-сладким ароматом ее взрослых духов — теплым, тяжелым, похожим на переспелый мед. Или это действительно мёд? Ее голос упал почти до бархатного полушепота, от которого пульс мгновенно застучал в горле."
+    narrator "A cloying, overly sweet wave of grown-up perfume washed over me, warm and syrupy, like overripe honey. Or was it actually honey? Her voice dropped to a soft, low murmur that sent my pulse hammering in my throat."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:145
+translate english_us chapter4_5_kai_ito_interlude_e4efa923:
+
+    # narrator "Ее теплая ладонь мягко, но настойчиво опустилась мне на плечо и задержалась там слишком долго — большой палец едва ощутимо скользнул у самой ключицы, прямо по краю расстегнутого воротника рубашки. Я замер, ощущая, как жар мгновенно заливает щеки и уши. Голова пошла кругом от пьянящей гордости, и где-то глубоко под ней едва слышно скреблась липкая, неловкая мысль: учителя так близко не стоят. Так не касаются."
+    narrator "Her warm hand settled gently yet insistently on my shoulder and lingered there too long, her thumb brushing right beside my collarbone along the edge of my unbuttoned shirt collar. I froze as heat flooded my cheeks and ears. My head spun with dizzying pride, yet deep underneath it, a clammy, uncomfortable thought scratched at my mind: teachers don't stand this close. They don't touch you like this."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:149
+translate english_us chapter4_5_kai_ito_interlude_c442dcd7:
+
+    # akari "Проект довольно сложный..."
+    akari "The project is quite complex..."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:155
+translate english_us chapter4_5_kai_ito_interlude_8ec1f24c:
+
+    # narrator "Говоря это, она медленно провела пальцами вниз по моей руке и на секунду прикоснулась к тонкой коже запястья, прямо над бешено колотящимся пульсом. Сквозь стекла очков ее глаза блестели мягко, почти ласково — и пугающе пристально, словно она любовалась тем, как я краснею и теряю дар речи."
+    narrator "As she spoke, she slowly slid her fingers down my arm and paused for a second over the thin skin of my wrist, right above my racing pulse. Behind her glasses, her eyes shone softly, almost tenderly, yet stayed unsettlingly fixed on me, as if she were enjoying watching me blush and lose my words."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:157
+translate english_us chapter4_5_kai_ito_interlude_7fe57d3c:
+
+    # narrator "Ко мне? Домой, поздно вечером, наедине? Преподавательница Академии? Кровь ударила в виски от самолюбивого восторга, разом заглушая смутное, тревожное чувство, что прямо сейчас переступают черту, которую взрослая женщина и учительница переступать не имеет права."
+    narrator "To my place? Late at night, alone? An Academy teacher? Blood rushed to my temples in a burst of smug thrill, drowning out the vague, uneasy feeling that a line was being crossed right now, one an adult woman and a teacher had no right to cross."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:162
+translate english_us chapter4_5_kai_ito_interlude_b8b58d6e:
+
+    # akari "Вот и договорились. Зайду к восьми. До вечера, Кай."
+    akari "It's settled then. I'll come by at eight. See you tonight, Kai."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:164
+translate english_us chapter4_5_kai_ito_interlude_3096b05d:
+
+    # kai "{=thoughts}Наконец-то... Наконец-то кто-то увидел мою истинную силу!{/thoughts}"
+    kai "{=thoughts}Finally... Finally someone has seen my true power!{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:166
+translate english_us chapter4_5_kai_ito_interlude_d1d018fd:
+
+    # narrator "Ее пальцы нехотя соскользнули с моего запястья, оставив после себя странное горячее покалывание и тяжелый шлейф сладких духов."
+    narrator "Her fingers slid reluctantly off my wrist, leaving behind a strange hot tingle and a cloying trail of sweet perfume."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:170
+translate english_us chapter4_5_kai_ito_interlude_4443408b:
+
+    # narrator "Она вышла из аудитории, а я остался стоять у закатного окна с бешено стучащим сердцем, сжимая в потном кулаке лямку рюкзака. Плечо и ключица все еще горели от ее прикосновения."
+    narrator "She walked out of the classroom, leaving me standing by the sunset-lit window with my heart hammering, gripping my backpack strap in a sweaty fist. My shoulder and collarbone still burned from her touch."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:179
+translate english_us chapter4_5_kai_ito_interlude_3f7cc70d:
+
+    # narrator "Последние полчаса я не находил себе места в тихой, полутемной квартире — щеки все еще горели от воспоминаний о пустом классе, а в животе странно смешивались самодовольное предвкушение и глухой, необъяснимый мандраж."
+    narrator "For the past half hour, I'd been pacing around my quiet, dimly lit apartment. My cheeks still burned at the memory of that empty classroom, while smug excitement tangled in my stomach with a dull, inexplicable dread."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:181
+translate english_us chapter4_5_kai_ito_interlude_ade927ec:
+
+    # narrator "Резкий двойной звонок в прихожей прорезал тишину. Я бросился к двери, торопливо поправил воротник рубашки влажными пальцами и повернул защелку замка."
+    narrator "A sharp double ring from the entryway sliced through the quiet. I hurried to the door, hastily straightened my shirt collar with damp fingers, and turned the latch."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/2-kai.rpy:186
+translate english_us chapter4_5_kai_ito_interlude_35ca2fe3:
+
+    # narrator "В полумраке лестничной площадки стояла она. От нее снова пахнуло той же душной, липкой сладостью, но за стеклами очков не осталось ни капли дневного тепла — лишь мертвая, хищная улыбка, от которой у меня на долю секунды похолодело внутри."
+    narrator "She stood in the dim light of the landing. That same stifling, sticky sweetness drifted off her again, yet not a trace of the afternoon's warmth remained behind her glasses, only a dead, cold smile that turned my insides to ice for a split second."
+

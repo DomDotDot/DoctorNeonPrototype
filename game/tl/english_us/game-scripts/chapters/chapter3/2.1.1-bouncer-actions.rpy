@@ -208,3 +208,169 @@ translate english_us strings:
     old "Вернуться."
     new "Go back."
 
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:33
+translate english_us ch3_bouncer_plead_91b15b07:
+
+    # "Часовой" "..."
+    "Sentry" "..."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:34
+translate english_us ch3_bouncer_plead_43a05dad:
+
+    # narrator "Он даже не повернул головы. Тяжелый каменный взгляд уперся в противоположную стену. Уговоры здесь бессильны."
+    narrator "He didn't even turn his head. His heavy, stony gaze stayed fixed on the opposite wall. Pleading won't work here."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:42
+translate english_us ch3_provoke_verbal_ca3b97ca:
+
+    # "Часовой" "Чего уставилась, умница?"
+    "Sentry" "What are you staring at, smartass?"
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:44
+translate english_us ch3_provoke_verbal_05c890cf:
+
+    # "Часовой" "Ч-чего? Кончай умничать, а то я тебе твою гипотезу в глотку засуну."
+    "Sentry" "W-what? Cut the smart talk, or I'll shove that hypothesis right down your throat."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:45
+translate english_us ch3_provoke_verbal_11d9005c:
+
+    # narrator "Жвачка в его челюстях замерла, кулаки сжались. Первый укол попал в цель."
+    narrator "He stopped chewing his gum, and his fists balled up. The first jab hit its mark."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:52
+translate english_us ch3_provoke_secret_8434ee7f:
+
+    # neon @ smirk "Как там твоя дочь? Туман уже выжег легкие, или она всё еще лежит в коме?"
+    neon @ smirk "How's your daughter doing? Has the Fog burned out her lungs yet, or is she still lying in a coma?"
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:55
+translate english_us ch3_provoke_secret_5b1756e6:
+
+    # narrator "Удар пришелся точно в незащищенное место. Обветренное лицо перекосило от ярости."
+    narrator "That struck right where he had no armor. His weathered face twisted with rage."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:61
+translate english_us ch3_provoke_sheet_a14076d0:
+
+    # narrator "Я подошла к нему вплотную, пряча тяжелый пыльный брезент за спиной."
+    narrator "I stepped right up to him, hiding the heavy, dusty tarp behind my back."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:64
+translate english_us ch3_provoke_sheet_92026f8c:
+
+    # narrator "Резким движением я вскинула руки и набросила грубую ткань прямо ему на голову."
+    narrator "In one sharp motion, I swung my arms up and threw the rough canvas straight over his head."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:66
+translate english_us ch3_provoke_sheet_b6ad7833:
+
+    # narrator "Великан взревел, вслепую размахивая ручищами и сдирая с лица запутавшуюся дерюгу."
+    narrator "The giant roared, swinging his huge arms blindly as he clawed at the tangled canvas over his face."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:67
+translate english_us ch3_provoke_sheet_c5edca2b:
+
+    # narrator "Я рванула к боковому выходу, но тяжелая ладонь вцепилась в ворот моего халата. Меня с рывком оторвало от бетонного пола."
+    narrator "I bolted for the side exit, only for a heavy hand to clamp onto the collar of my lab coat and yank me clean off the concrete floor."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:72
+translate english_us ch3_provoke_sheet_af087946:
+
+    # narrator "Он с размаху опустил меня на ноги. В глазах потемнело от удара."
+    narrator "He dropped me hard onto my feet. Black spots swam across my vision from the jolt."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:74
+translate english_us ch3_provoke_sheet_80838034:
+
+    # narrator "Он сплюнул под ноги и вернулся на позицию у створки. Он был на взводе. Еще одно усилие — и он окончательно потеряет самообладание."
+    narrator "He spat at his boots and went back to his post by the door. He was wound tight. One more push, and he'd lose control completely."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:9
+    old "Прощупать слабые места верзилы."
+    new "Test the brute's weak spots."
+
+    # game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:12
+    old "Набросить брезент на часового."
+    new "Throw the tarp over the sentry."
+
+    # game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:15
+    old "Сказать о его дочери."
+    new "Bring up his daughter."
+
+    # game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:18
+    old "Отойти назад в тень."
+    new "Slip back into the shadows."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:24
+translate english_us ch3_bouncer_plead_80ace4c3:
+
+    # "Часовой" "Гатс сказал ждать. Значит, будешь ждать."
+    "Sentry" "Guts said to wait. So you wait."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:27
+translate english_us ch3_bouncer_plead_66d2088b:
+
+    # "Часовой" "Проблемы начнутся, если ты не заткнешься. Я сказал нет."
+    "Sentry" "You're gonna have problems if you don't shut your mouth. I said no."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:30
+translate english_us ch3_bouncer_plead_a58f205c:
+
+    # "Часовой" "Проваливай от меня, пока я добрый."
+    "Sentry" "Get out of my face while I'm still feeling nice."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:53
+translate english_us ch3_provoke_secret_098d8a09:
+
+    # "Часовой" "Что ты сказала?!"
+    "Sentry" "What did you just say?!"
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:54
+translate english_us ch3_provoke_secret_29f37035:
+
+    # neon "И про то, как тебе нужны деньги на 'Сон'. Думаешь, Гатс тебе поможет? Он бросит тебя, как только ты перестанешь быть ему нужен. Как и все остальные."
+    neon "And about how badly you need money for 'Dream.' You think Guts is going to help you? He'll toss you aside the second you stop being useful. Just like everyone else."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:56
+translate english_us ch3_provoke_secret_2829006c:
+
+    # "Часовой" "ЗАМОЛЧИ!"
+    "Sentry" "SHUT UP!"
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:65
+translate english_us ch3_provoke_sheet_2aa8a590:
+
+    # "Часовой" "А?! Какого черта?!"
+    "Sentry" "Huh?! What the hell?!"
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:70
+translate english_us ch3_provoke_sheet_b2299668:
+
+    # "Часовой" "СЛУШАЙ СЮДА, ЕСЛИ ЕЩЕ РАЗ ЧТО-ТО ПОДОБНОЕ СОТВОРИШЬ — КИШКИ РАСПОРЮ. БОСС НА ЭТО ДАЖЕ НЕ ПОСМОТРИТ."
+    "Sentry" "LISTEN TO ME, YOU PULL A STUNT LIKE THAT AGAIN AND I'LL GUT YOU. THE BOSS WON'T EVEN BLINK."
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:71
+translate english_us ch3_provoke_sheet_dd98e849:
+
+    # "Часовой" "ЯСНО?!" with vpunch
+    "Sentry" "GOT IT?!" with vpunch
+
+# game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:73
+translate english_us ch3_provoke_sheet_90c88138:
+
+    # "Часовой" "...тебе очень повезло, что ты так на нее похожа..."
+    "Sentry" "...you're damn lucky you look so much like her..."
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter3/2.1.1-bouncer-actions.rpy:9
+    old "Подстрекать часового."
+    new "Provoke the sentry."
+

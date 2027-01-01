@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## Версия игры.
 
-define config.version = "0.8.7-early"
+define config.version = "0.8.25-stable"
 
 ## Текст, помещённый в экран "Об игре". Поместите текст между тройными скобками.
 ## Для отделения абзацев оставляйте между ними пустую строку.
@@ -100,9 +100,14 @@ define config.exit_transition = dissolve
 define config.intra_transition = dissolve
 
 
-## Переход, используемый после загрузки слота сохранения.
+## Переход, используемый после загрузки слота сохранения (из главного меню и паузы).
 
-define config.after_load_transition = dissolve
+define config.after_load_transition = diamond_wipe
+
+
+## Переход при запуске флешбека / воспоминания (Replay) из главного меню.
+
+define config.enter_replay_transition = diamond_wipe
 
 
 ## Используется при входе в главное меню после того, как игра закончится.
@@ -238,7 +243,7 @@ init python:
     build.classify('**/*.disabled', 'dev')
 
     build.classify('game/devtools/**', 'dev')
-    build.classify('build-compilers/**', None)
+    build.classify('installer/**', None)
     build.classify('**/renpy_warp_*.rpe*', None)
     build.classify('**/*.rpe.py', None)
     build.classify('game/cache/**', None)
@@ -249,6 +254,16 @@ init python:
     build.classify('README.md', None)
     build.classify('README.ru.md', None)
     build.classify('LICENSE', None)
+    build.classify('*.md', None)
+    build.classify('errors.txt', None)
+    build.classify('traceback.txt', None)
+    build.classify('log.txt', None)
+    build.classify('*.txt', None)
+    build.classify('audio_errors.txt', None)
+    build.classify('image_errors.txt', None)
+    build.classify('project.json', None)
+    build.classify('progressive_download.txt', None)
+    build.classify('game/modules/characters/characters-old.txt', None)
 
     # Изображения и исходники
     build.classify('game/dev-images/**', 'dev') # Backup rule if move failed
@@ -270,6 +285,9 @@ init python:
     
     # 4. Английская озвучка (в папке перевода)
     build.classify('game/tl/english_us/audio/voice/**', None)
+
+    # 5. Сгенерированный манифест DLC (поставляется внутри assets.zip, не в основном билде)
+    build.classify('game/dlc_manifest.json', None)
 
     ## Чтобы архивировать файлы, классифицируйте их, например, как 'archive'.
 

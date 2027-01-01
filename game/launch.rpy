@@ -2,6 +2,10 @@ label splashscreen:
     # Обновление иконки окна при запуске (если игра уже пройдена)
     $ update_window_icon()
 
+    # Восстановление режима «Без рамок» и выбранного размера окна
+    if hasattr(store, "apply_saved_display_mode"):
+        $ apply_saved_display_mode()
+
     # Принудительная смена языка по команде из лаунчера
     python:
         import os
@@ -17,6 +21,27 @@ label splashscreen:
         $ renpy.load(save_name)
 
     # -----------------------------------------------------------
+    # 0. ПЕРВЫЙ ЗАПУСК: КИНЕМАТОГРАФИЧНЫЙ ПРОЛОГ
+    # -----------------------------------------------------------
+    if not getattr(persistent, "prologue_completed", False):
+        $ persistent.prologue_first_run = True
+        $ _prologue_was_skipped = False
+        $ suppress_overlay = False
+        $ quick_menu = True
+        $ _game_menu_screen = "pause_menu"
+        $ _history = True
+        call krypton_firstmeet_flashback from _call_krypton_firstmeet_flashback_prologue
+        
+        # Фиксация параметров после завершения пролога
+        $ persistent.prologue_first_run = False
+        $ persistent.seen_splash = True
+        $ persistent.firstlaunch = False
+        $ persistent.last_run_version = config.version
+        return
+
+    $ persistent.prologue_first_run = False
+
+    # -----------------------------------------------------------
     # 1. ТЕХНИЧЕСКИЕ ПРОВЕРКИ (На черном фоне)
     # -----------------------------------------------------------
     scene black
@@ -26,8 +51,8 @@ label splashscreen:
         import os
         launched_from_launcher = os.environ.get('BN_LAUNCHER') == '1'
 
-    # Сначала проверяем обновления (если у вас есть эта функция и нет лаунчера)
-    if not launched_from_launcher:
+    # Сначала проверяем обновления (если включено в настройках и игра запущена без лаунчера)
+    if not launched_from_launcher and getattr(persistent, "auto_check_updates", True):
         if hasattr(store, 'check_for_updates'):
             $ check_for_updates()
 
@@ -63,7 +88,7 @@ label splashscreen:
                     call screen language_selection_screen
                 $ persistent.firstlaunch = False
 
-            # Предупреждения о контенте и ИИ перенесены на первое нажатие «Новая игра»
+            # Предупреждения о контенте и ИИ перенесены на первое нажатие "Новая игра"
             # TODO: Настройки доступности (размер текста и т.д)
             # call screen accessibility_settings 
         else:

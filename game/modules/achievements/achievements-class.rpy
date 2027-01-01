@@ -52,6 +52,14 @@ init -2 python:
         except:
             pass
 
+    def _sync_console_access_safe():
+        fn = getattr(store, "sync_konami_console_access", None)
+        if callable(fn):
+            try:
+                fn()
+            except Exception:
+                pass
+
     # =========================================================================
     # КЛАСС ДОСТИЖЕНИЯ
     # =========================================================================
@@ -95,11 +103,6 @@ init -2 python:
             if self.icon:
                 if renpy.loadable(self.icon) or renpy.has_image(self.icon):
                     return self.icon
-                # Fallback для Linux/Android при различиях в регистре символов имени файла
-                if "absolutesilence.png" in self.icon.lower():
-                    for alt in ("images/achievements/absolutesIlence.png", "images/achievements/absolutesilence.png"):
-                        if renpy.loadable(alt) or renpy.has_image(alt):
-                            return alt
             if self.is_unlocked():
                 return "ach_default_icon_unlocked"
             return "ach_default_icon_locked"
@@ -130,6 +133,9 @@ init -2 python:
             }
             persistent.achievements_progress[self.id] = self.max_progress
             renpy.save_persistent()
+
+            if self.id == "konami_code":
+                _sync_console_access_safe()
 
             if notify:
                 show_achievement_notification(self)
@@ -210,6 +216,8 @@ init -2 python:
                 "timestamp": time.time()
             }
             renpy.save_persistent()
+            if str(ach_id) == "konami_code":
+                _sync_console_access_safe()
             if notify and not getattr(persistent, "hide_achievement_notifications", True):
                 prefix = renpy.translate_string(_("Достижение получено: {}"))
                 renpy.notify(prefix.format(ach_id))
@@ -312,6 +320,7 @@ init -2 python:
         _persistent_initialized = False
         renpy.save_persistent()
         _safe_init_achievements_persistent()
+        _sync_console_access_safe()
         renpy.notify(_("Прогресс достижений сброшен."))
         _safe_restart_interaction()
         return None
@@ -425,7 +434,7 @@ init -2 python:
     def toggle_sensitive_mode_with_check():
         _safe_init_achievements_persistent()
         if "pathological_interest" not in persistent.achievements and not persistent.sensitive_mode:
-            if renpy.showing("cg-36-1") or renpy.showing("cg-36-1a") or renpy.showing("featured_cg-36-1b"):
+            if renpy.showing("cg-36-1") or renpy.showing("cg-36-1a") or renpy.showing("cg-36-1b_featured"):
                 grant_achievement("pathological_interest")
         persistent.sensitive_mode = not persistent.sensitive_mode
         renpy.save_persistent()

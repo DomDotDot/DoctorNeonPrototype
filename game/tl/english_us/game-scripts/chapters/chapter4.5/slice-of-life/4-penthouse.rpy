@@ -358,7 +358,7 @@ translate english_us chapter4_5_seraphina_penthouse_0cf6a8db:
 translate english_us chapter4_5_seraphina_penthouse_73a6f7b3:
 
     # narrator "Она улыбнулась. Той самой улыбкой с плакатов — ослепительной и пустой. Её глаза вспыхнули красным, заливая комнату зловещим светом."
-    narrator "She smiled. That same smile from the posters—dazzling and empty. Her eyes flared red, flooding the room with ominous light."
+    narrator "She smiled. That same smile from the posters, dazzling and empty. Her eyes flared red, flooding the room with ominous light."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:171
 translate english_us chapter4_5_seraphina_penthouse_fe20c4c3:
@@ -496,7 +496,7 @@ translate english_us chapter4_5_seraphina_penthouse_d9548cae:
 translate english_us chapter4_5_seraphina_penthouse_fd783e05:
 
     # seraphina "Мы будем идеальны. Ты — умная, я — красивая... я — Селестия. Мы будем сиять вечно."
-    seraphina "We'll be perfect. You — smart, me — beautiful... Celestia. We will shine forever."
+    seraphina "We'll be perfect. You're the smart one, I'm the pretty one... I'm Celestia. We'll shine forever."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:151
 translate english_us chapter4_5_seraphina_penthouse_4cf89f5d:
@@ -563,4 +563,332 @@ translate english_us chapter4_5_seraphina_penthouse_8126243e:
 
     # narrator "Она небрежно выдернула самый крупный осколок из сустава, отбросила его на пол и повернулась к двери, услышав шаги снаружи."
     narrator "She casually plucked the largest shard out of her joint, tossed it on the floor, and turned toward the door at the sound of footsteps outside."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:9
+translate english_us chapter4_5_seraphina_penthouse_92e0263d:
+
+    # narrator "Просторная гостиная пентхауса утопала в густом полумраке. Единственным источником света оставались холодные огни ночного Веритаса за панорамным остеклением."
+    narrator "The spacious penthouse living room lay sunk in deep twilight. The only light came from the cold glow of Veritas at night beyond the panoramic windows."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:49
+translate english_us chapter4_5_seraphina_penthouse_e4e61bf2:
+
+    # narrator "Тонкая ножка бокала с сухим треском лопнула в ее пальцах."
+    narrator "The slender stem of the wine glass snapped between her fingers with a dry crack."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:49
+translate english_us chapter4_5_seraphina_penthouse_71be2fc4:
+
+    # narrator "Бордовая лужа растеклась по полированному камню, капая на белый ковер."
+    narrator "A burgundy puddle spread across the polished stone, dripping onto the white rug."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:49
+translate english_us chapter4_5_seraphina_penthouse_5640af9a:
+
+    # narrator "Неон не просто вырвалась из павильона. Она нанесла удар. Она натравила Чистильщиков прямо на инкубатор."
+    narrator "Neon hadn't just broken out of the pavilion. She had struck back. She had sicked the Cleaners straight onto the incubator."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:67
+translate english_us chapter4_5_seraphina_penthouse_031fad3e:
+
+    # narrator "Ее плечи затряслись от бессильной, клокочущей злобы. Лицо исказила судорога."
+    narrator "Her shoulders shook with impotent, boiling fury. A spasm twisted her face."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:76
+translate english_us chapter4_5_seraphina_penthouse_eb4a2e42:
+
+    # narrator "Она с диким визгом запустила тяжелый хрустальный графин прямо в трехметровое настенное зеркало."
+    narrator "With a wild shriek, she hurled a heavy crystal decanter straight at the ten-foot wall mirror."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:76
+translate english_us chapter4_5_seraphina_penthouse_c2af5bd9:
+
+    # narrator "Но ярость мгновенно сменилась жалобным, плаксивым изломом голоса — капризом брошенного ребенка."
+    narrator "Yet her rage fractured in an instant into a pitiful, whiny crack, like the tantrum of an abandoned child."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:84
+translate english_us chapter4_5_seraphina_penthouse_8e8472af:
+
+    # seraphina flustered "Ненавижу... Ненавижу-ненавижу-НЕНАВИЖУ ЭТО ЧУВСТВО!"
+    seraphina flustered "I hate it... Hate, hate, HATE THIS FEELING!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:102
+translate english_us chapter4_5_seraphina_penthouse_45249a76:
+
+    # narrator "Ее грудь тяжело вздымалась."
+    narrator "Her chest heaved."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:102
+translate english_us chapter4_5_seraphina_penthouse_05aea6c2:
+
+    # narrator "Шатаясь на высоких каблуках, она подошла вплотную к разбитому зеркалу."
+    narrator "Swaying in her high heels, she walked right up to the shattered mirror."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:102
+translate english_us chapter4_5_seraphina_penthouse_befbd7d5:
+
+    # narrator "В паутине трещин множилось ее фарфоровое лицо."
+    narrator "Her porcelain face multiplied across the web of cracks."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:102
+translate english_us chapter4_5_seraphina_penthouse_bf6ca07b:
+
+    # narrator "Серафина медленно провела пальцем по 'щеке', зашептав с жуткой, ядовитой нежностью."
+    narrator "Seraphina slowly traced a finger along the 'cheek,' whispering with eerie, venomous tenderness."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:159
+translate english_us chapter4_5_seraphina_penthouse_4740dba9:
+
+    # narrator "Но ее веки даже не дрогнули."
+    narrator "Yet her eyelids didn't even twitch."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:169
+translate english_us chapter4_5_seraphina_penthouse_6b754714:
+
+    # narrator "Ни единого вздоха боли. Ни малейшего спазма в зрачках."
+    narrator "Not a single gasp of pain. Not the slightest flinch in her eyes."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:185
+translate english_us chapter4_5_seraphina_penthouse_698243fb:
+
+    # narrator "В коридоре за входной дверью послышался глухой металлический лязг. Иллюзия растаяла. Зрачки Серафины сузились в узкие вертикальные щели."
+    narrator "A dull metallic clatter sounded in the hallway outside the front door. The illusion melted away. Seraphina's pupils narrowed into thin vertical slits."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:191
+translate english_us chapter4_5_seraphina_penthouse_7d3c4303:
+
+    # narrator "Дверь пентхауса снесло направленным подрывом."
+    narrator "A shaped charge blew the penthouse door off its hinges."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:191
+translate english_us chapter4_5_seraphina_penthouse_f2eab179:
+
+    # narrator "В комнату с грохотом влетела светошумовая граната. Ослепительная магниевая вспышка, оглушительный удар по ушам."
+    narrator "A flashbang clattered into the room. A blinding magnesium flash, then a deafening concussive blast."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:191
+translate english_us chapter4_5_seraphina_penthouse_62c13f59:
+
+    # narrator "Оперативники Департамента в тяжелых штурмовых экзоскелетах ворвались внутрь, мгновенно беря сектор под перекрестный прицел лазерных целеуказателей."
+    narrator "Department operatives in heavy assault exoskeletons stormed inside, instantly sweeping the sector with overlapping laser sights."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:217
+translate english_us chapter4_5_seraphina_penthouse_ba9aaf5c:
+
+    # narrator "Ее глаза налились густым багровым светом."
+    narrator "Thick crimson light flooded her eyes."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:15
+translate english_us chapter4_5_seraphina_penthouse_3761cd8a:
+
+    # narrator "Серафина лениво качнула хрустальную ножку. Темная жидкость омыла стенки бокала, оставляя густые, похожие на венозную кровь подтеки. Она поднесла край к губам, сделала глоток и тут же брезгливо скривилась."
+    narrator "Seraphina lazily swirled the crystal stem. The dark liquid coated the inside of the glass, leaving thick streaks like venous blood. She raised the rim to her lips, took a sip, and immediately wrinkled her nose in disgust."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:19
+translate english_us chapter4_5_seraphina_penthouse_1b0b7ed5:
+
+    # narrator "Она откинулась на кожу кресла, приложила наманикюренный ноготь к виску и вслушалась во внутренний, недоступный человеческому уху гул."
+    narrator "She leaned back against the leather armchair, pressed a manicured nail to her temple, and listened to an inner hum beyond the range of human hearing."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:22
+translate english_us chapter4_5_seraphina_penthouse_070cea9a:
+
+    # seraphina "Так что с Акари-сенсей? Ее поймали...?"
+    seraphina "So, what happened to Akari-sensei? Did they catch her...?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:24
+translate english_us chapter4_5_seraphina_penthouse_fb13c94a:
+
+    # seraphina "Выбыла. Какой позор."
+    seraphina "Out of the game. What a disgrace."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:26
+translate english_us chapter4_5_seraphina_penthouse_3a05e09a:
+
+    # seraphina "Ну... когда-нибудь это должно было случиться. Я ведь говорила ей: 'Не заигрывайся в докторшу, милая'. Но кто слушает звезду, когда она не на сцене. Да?"
+    seraphina "Well... it was bound to happen sooner or later. I told her, 'Don't get carried away playing doctor, sweetie.' But who listens to a star when she isn't on stage, right?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:28
+translate english_us chapter4_5_seraphina_penthouse_368b7ddb:
+
+    # seraphina "У нас вакансия открыта. Кто сдал Акари?"
+    seraphina "We've got an opening now. Who ratted out Akari?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:31
+translate english_us chapter4_5_seraphina_penthouse_9ebb38ee:
+
+    # narrator "В тишине пентхауса повисла пауза. Серафина замерла, поднеся к губам бокал, но глоток вина застрял у нее в горле."
+    narrator "The penthouse went still. Seraphina froze with the glass raised to her lips, the sip of wine catching mid-swallow."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:46
+translate english_us chapter4_5_seraphina_penthouse_79d3fd16:
+
+    # seraphina envious2 "Опять она! Опять эта... невыносимая, упрямая... и... великолепная дура!"
+    seraphina envious2 "Her again! Always that... insufferable, stubborn... and... magnificent fool!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:56
+translate english_us chapter4_5_seraphina_penthouse_8ba9af02:
+
+    # seraphina envious3 "Я хочу... я хочу стереть ее. Раздавить. Выключить ей звук."
+    seraphina envious3 "I want... I want to erase her. Crush her. Hit mute on her."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:58
+translate english_us chapter4_5_seraphina_penthouse_0be06cdd:
+
+    # seraphina envious3 "Но почему... почему мне так больно от одной мысли, что ее не будет?"
+    seraphina envious3 "Then why... why does it hurt so much just thinking about her being gone?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:65
+translate english_us chapter4_5_seraphina_penthouse_6342cbea:
+
+    # narrator "Звон разорванного серебра, колючий ливень стеклянных брызг, осыпавший паркет и край ониксового столика, и темные винные кляксы на белом ковре."
+    narrator "The ring of tearing silvered glass, a jagged shower of shards raining across the parquet floor and the edge of the onyx table, and dark wine splatters across the white rug."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:75
+translate english_us chapter4_5_seraphina_penthouse_15b8de2d:
+
+    # seraphina flustered "Я же дала тебе все!"
+    seraphina flustered "I gave you everything!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:93
+translate english_us chapter4_5_seraphina_penthouse_c03218ca:
+
+    # narrator "Опустилась на колени прямо на хрустящие осколки — острые грани с легкостью пропороли тонкие чулки и врезались в белую кожу бедер и коленей, оставляя алые точки на шелке подола, но она даже не поморщилась. Прижалась пылающей щекой прямо к треснувшему стеклу."
+    narrator "She dropped to her knees straight onto the crunching shards. Razor edges sliced easily through her sheer stockings and bit into the pale skin of her thighs and knees, dotting the silk hem with scarlet, yet she didn't even wince. She pressed her burning cheek directly against the cracked glass."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:123
+translate english_us chapter4_5_seraphina_penthouse_0485c376:
+
+    # narrator "Она с нажимом провела ногтем по бритвенно-острой грани трещины, соскребая серебряную амальгаму вместе с тонкой полоской собственной кожи."
+    narrator "She pressed her fingernail hard along the razor-sharp edge of a crack, scraping off the silver backing along with a thin strip of her own skin."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:126
+translate english_us chapter4_5_seraphina_penthouse_67f8b2c3:
+
+    # seraphina "Я сброшу ее со сцены. Только скажи 'Разрешаю'. Ну пожалуйста~"
+    seraphina "I'll push her right off the stage. Just say 'Go ahead.' Pretty please~"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:128
+translate english_us chapter4_5_seraphina_penthouse_148bfb49:
+
+    # seraphina "И тогда я займу твое сердце той, кто тебе дорог."
+    seraphina "And then I'll fill your heart as the one you actually care about."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:133
+translate english_us chapter4_5_seraphina_penthouse_02fc1d5a:
+
+    # narrator "Ее глаза вспыхнули безумной, голодной надеждой. Она говорила так, будто предлагает самый дорогой подарок в мире."
+    narrator "Her eyes lit up with frantic, hungry hope. She spoke as if she were offering the most precious gift in the world."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:136
+translate english_us chapter4_5_seraphina_penthouse_e95932dd:
+
+    # seraphina "Я стану любой, кем ты хочешь. Ну Неон, не сопротивляйся~"
+    seraphina "I'll become anyone you want. Come on, Neon, don't fight it~"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:140
+translate english_us chapter4_5_seraphina_penthouse_5a6378ad:
+
+    # seraphina "Ну пожалуйста... Просто скажи 'да'. И я прощу тебе все. Даже Акари..."
+    seraphina "Please... Just say 'yes.' And I'll forgive you for everything. Even Akari..."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:142
+translate english_us chapter4_5_seraphina_penthouse_f8b0ba26:
+
+    # seraphina "...Просто впусти меня в себя~"
+    seraphina "...Just let me inside you~"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:146
+translate english_us chapter4_5_seraphina_penthouse_cfcc77b3:
+
+    # narrator "Она с размаху вогнала раскрытую ладонь прямо в острую россыпь зеркальных обломков на краю столика."
+    narrator "She drove her open palm straight down into the jagged scatter of mirror shards along the edge of the table."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:148
+translate english_us chapter4_5_seraphina_penthouse_e07ee4ee:
+
+    # narrator "Тяжелые клинья стекла впились в плоть. Длинный зазубренный осколок с сырым, мерзким хрустом пробил сухожилия между костяшками и пропорол ладонь насквозь, выйдя окровавленным жалом с тыльной стороны кисти."
+    narrator "Heavy wedges of glass sank into her flesh. A long, serrated shard punched through the tendons between her knuckles with a wet, sickening crunch and tore straight through her palm, jutting out the back of her hand like a bloodied stinger."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:150
+translate english_us chapter4_5_seraphina_penthouse_394f9b75:
+
+    # narrator "Из рваных краев раны густо, тяжело хлынула темно-алая кровь — стекая глянцевыми ручьями по мраморно-бледному запястью, пропитывая белоснежный шелк рукава и срываясь крупными каплями прямо на полированный черный оникс."
+    narrator "Dark crimson blood welled thick and heavy from the torn edges of the wound, running in glossy streams down her marble-pale wrist, soaking the snow-white silk of her sleeve, and splashing in fat drops onto the polished black onyx."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:156
+translate english_us chapter4_5_seraphina_penthouse_37200aca:
+
+    # narrator "Она неспешно подняла пронзенную кисть к лицу, позволяя багровым струйкам ползти к локтю."
+    narrator "She unhurriedly raised her skewered hand to her face, letting crimson rivulets creep toward her elbow."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:158
+translate english_us chapter4_5_seraphina_penthouse_25828a91:
+
+    # narrator "Повернула руку так и эдак, рассматривая торчащее из разорванного мяса лезвие стекла с тем же пустым, тупым любопытством, с каким ребенок разглядывает оторванную лапку сломанной куклы."
+    narrator "She turned her hand this way and that, inspecting the blade of glass jutting from the torn flesh with the same blank, dull curiosity a child shows looking at a snapped limb on a broken doll."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:166
+translate english_us chapter4_5_seraphina_penthouse_49787a4c:
+
+    # narrator "Она спокойно ухватилась чистыми пальцами за скользкий от крови край осколка и медленно, без единой судороги на лице, вытянула зазубренное лезвие из разорванной плоти. Стекло вышло с тошнотворным, влажным хлюпаньем; вслед за ним хлынула свежая порция темно-алой крови, окатывая костяшки и брызгая на шелк."
+    narrator "Calmly, she gripped the blood-slippery edge of the shard with her clean fingers and slowly drew the jagged blade out of the torn flesh without a single flinch. The glass slid free with a nauseating, wet squelch, followed by a fresh surge of dark crimson blood washing over her knuckles and spattering the silk."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:168
+translate english_us chapter4_5_seraphina_penthouse_7fb5a47f:
+
+    # narrator "Она брезгливо стряхнула окровавленную стекляшку под ноги, точно сломанный ноготь."
+    narrator "She flicked the bloodstained piece of glass onto the floor with mild distaste, like a broken fingernail."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:192
+translate english_us chapter4_5_seraphina_penthouse_656f6305:
+
+    # narrator "Серафина плавно повернулась к лесу наведенных стволов и красных точек лазерных прицелов."
+    narrator "Seraphina turned smoothly toward the forest of aimed rifle barrels and red laser dots."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:194
+translate english_us chapter4_5_seraphina_penthouse_59865252:
+
+    # narrator "Взрывная волна растрепала ее светлые локоны, и она с ленивым, жутковатым кокетством заправила прядь за ухо развороченной, мокрой от крови ладонью — небрежно размазав густой алый след по бледному виску и щеке. Тяжелые капли сорвались с кончиков ее пальцев на белые кружева платья."
+    narrator "The shockwave had tousled her blonde curls, and with lazy, eerie coquetry she tucked a lock behind her ear using her mangled, blood-soaked hand, casually smearing a thick scarlet streak across her pale temple and cheek. Heavy drops fell from her fingertips onto the white lace of her dress."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:196
+translate english_us chapter4_5_seraphina_penthouse_30dcae3c:
+
+    # narrator "Она даже не зажмурилась от вспышки. Ее немигающий взгляд скользнул по замершим бойцам с легкой, снисходительной скукой."
+    narrator "She didn't even squint against the flash. Her unblinking gaze drifted across the frozen soldiers with light, condescending boredom."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:204
+translate english_us chapter4_5_seraphina_penthouse_2c97a27a:
+
+    # narrator "Она улыбнулась — той самой сияющей, безупречной улыбкой с билбордов, теперь перечеркнутой влажным кровавым мазком на щеке и пустой, как оскал черепа."
+    narrator "She smiled, that same radiant, flawless billboard smile, now slashed across the cheek by a wet smear of blood and as hollow as a skull's grin."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:208
+translate english_us chapter4_5_seraphina_penthouse_75eb58c9:
+
+    # narrator "Она набрала полную грудь воздуха и игриво прижала окровавленный пальчик к нижней губе, оставив на коже яркую красную метку."
+    narrator "She drew a deep breath and playfully pressed one bloodstained fingertip to her lower lip, leaving a bright red mark on her skin."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:210
+translate english_us chapter4_5_seraphina_penthouse_c80e58b1:
+
+    # narrator "Из ее горла полилась одна-единственная вибрирующая, бритвенно-высокая нота — ультразвуковой импульс, пробивающий кость и выворачивающий человеческую нервную систему наизнанку."
+    narrator "A single vibrating, razor-high note poured from her throat, an ultrasonic pulse that pierced bone and turned the human nervous system inside out."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:244
+translate english_us chapter4_5_seraphina_penthouse_5aceb5e0:
+
+    # narrator "За темными забралами шлемов сорвались захлебывающиеся, полные животного ужаса крики — и в ту же секунду чужие пальцы сами, вопреки воле хозяев, вдавили спусковые крючки."
+    narrator "Choked screams of pure animal terror tore out from behind their dark helmet visors, and in that very instant their fingers squeezed the triggers against their own will."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/4-penthouse.rpy:246
+translate english_us chapter4_5_seraphina_penthouse_459977f2:
+
+    # narrator "Оперативники в упор развернули стволы штурмовых винтовок прямо в грудь и глотки напарников. Оглушительные очереди порвали тишину пентхауса; треск пробитой керамики, горячие брызги крови на панорамных окнах, хриплое бульканье и тяжелые удары рушащихся на залитый алым паркет тел — все это потонуло в ее звонком, восторженном, искреннем детском смехе."
+    narrator "At point-blank range, the operatives swung their assault rifles straight into their squadmates' chests and throats. Deafening bursts shredded the silence of the penthouse; the crack of shattered ceramic armor, hot sprays of blood across the panoramic windows, rasping gurgles, and the heavy thuds of bodies collapsing onto the crimson-soaked parquet all vanished beneath her bright, ecstatic, genuinely childlike laughter."
 

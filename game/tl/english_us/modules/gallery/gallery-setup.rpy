@@ -847,7 +847,7 @@ translate english_us strings:
 
     # game/modules/gallery/gallery-setup.rpy:203
     old "'Эй, ну мы же в школьном коридоре!'"
-    new ""
+    new "'Hey, we're in a school hallway!'"
 
     # game/modules/gallery/gallery-setup.rpy:203
     old "Как та, что на видео."
@@ -892,4 +892,24 @@ translate english_us strings:
     # game/modules/gallery/gallery-setup.rpy:203
     old "'Эй, ну мы же не в школьном коридоре!'"
     new "Hey, we're not in a school hallway!"
+
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/gallery/gallery-setup.rpy:257
+    old "Сквозь узкую щель репетиционного зала."
+    new "Through the narrow gap of the rehearsal hall."
+
+    # game/modules/gallery/gallery-setup.rpy:257
+    old "Ночная набережная Лиммат."
+    new "The Limmat embankment at night."
+
+    # game/modules/gallery/gallery-setup.rpy:257
+    old "'Первый ряд, пятое место.'"
+    new "'First row, fifth seat.'"
+
+    # game/modules/gallery/gallery-setup.rpy:257
+    old "'А давай после концерта... сбежим в Планетарий!'"
+    new "'Hey, how about after the concert... we sneak off to the Planetarium!'"
 

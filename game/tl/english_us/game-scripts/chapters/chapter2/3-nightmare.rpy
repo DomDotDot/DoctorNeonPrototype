@@ -136,7 +136,7 @@ translate english_us nightmare_sequence_91d906b1:
 translate english_us nightmare_sequence_0cf4a5f5:
 
     # narrator "Теперь обе они стоят передо мной — Алекс, неподвижная и скрытая тенью, и она, чье присутствие ощущается тяжелым и неотвратимым. И я слышу ее голос."
-    narrator "Now they both stand before me—Alex, motionless and hidden in shadow, and her, whose presence feels heavy and inevitable. And I hear her voice."
+    narrator "Now they both stand before me: Alex, motionless and hidden in shadow, and her, whose presence feels heavy and inevitable. And I hear her voice."
 
 # game/game-scripts/chapters/chapter2/3-nightmare.rpy:68
 translate english_us nightmare_sequence_91173069:
@@ -293,4 +293,176 @@ translate english_us nightmare_sequence_0280aab9:
 
     # narrator "А меня выбрасывает из сна, как пробку из бутылки. Вспышка синего света..."
     narrator "And I'm thrown out of the dream like a cork from a bottle. A flash of blue light..."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:7
+translate english_us nightmare_sequence_594613d2:
+
+    # narrator "Горная деревушка встретила меня глухой, могильной тишиной."
+    narrator "The mountain village met me with a dead, tomb-like silence."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:7
+translate english_us nightmare_sequence_9980166f:
+
+    # narrator "Узкие кривые улочки жались к склону, зажатые между трехэтажными домами из темного грубого камня. Оконные ставни везде были заколочены или плотно пригнаны на ночь, отсекая промозглый сквозняк ущелья."
+    narrator "Narrow, crooked lanes hugged the slope, wedged between three-story houses of dark, rough-hewn stone. Every shutter was bolted or latched tight for the night, shutting out the damp draft blowing down the gorge."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:7
+translate english_us nightmare_sequence_475f34a0:
+
+    # narrator "Ни огонька в мансардах, ни лая дворовых псов, ни шороха шин по мокрому гравию. Лишь монотонный перестук дождевых капель, срывающихся с медных водосточных желобов на щербатый булыжник под ногами."
+    narrator "Not a light in the attic windows, not a barking dog, not the crunch of tires over wet gravel. Only the steady patter of raindrops falling from copper gutters onto the pitted cobblestones underfoot."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:17
+translate english_us nightmare_sequence_d832104a:
+
+    # narrator "На перекрестках тускло гудели круглые плафоны уличных фонарей."
+    narrator "Round streetlamp globes buzzed faintly at the intersections."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:17
+translate english_us nightmare_sequence_b7892a82:
+
+    # narrator "Старые натриевые лампы заливали переулки резким, болезненным янтарным светом, выхватывая из темноты слоистую влажную взвесь."
+    narrator "Old sodium lamps bathed the alleys in a harsh, sickly amber glow, picking out layered banks of damp mist in the dark."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:17
+translate english_us nightmare_sequence_050871ed:
+
+    # narrator "В этих конусах искусственного свечения белесая пелена казалась тяжелой, густой и ядовито-желтой."
+    narrator "Inside those cones of artificial light, the pale haze looked dense, heavy, and toxic yellow."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:25
+translate english_us nightmare_sequence_aa437623:
+
+    # neon "{=thoughts}Желтый... туман?!{/thoughts}"
+    neon "{=thoughts}Yellow... fog?!{/thoughts}"
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:27
+translate english_us nightmare_sequence_cac51d43:
+
+    # narrator "Легкие сдавило судорогой. Пальцы сами собой взметнулись к лицу."
+    narrator "My lungs locked in a spasm. My hands flew up to my face on instinct."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:27
+translate english_us nightmare_sequence_bc3295a3:
+
+    # narrator "Неужели токсин прорвался сюда?! Прямо в жилые долины?!"
+    narrator "Had the toxin breached all the way out here?! Right into the inhabited valleys?!"
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:27
+translate english_us nightmare_sequence_92d8c8b5:
+
+    # narrator "Я вжалась лопатками в ледяную шершавую кладку стены, натянула мокрый ворот халата до самых глаз и зажмурилась, панически удерживая остатки воздуха в груди."
+    narrator "I pressed my shoulder blades flat against the freezing, rough stonework, yanked the wet collar of my lab coat up to my eyes, and squeezed them shut, holding the last scraps of air in my chest in sheer panic."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:38
+translate english_us nightmare_sequence_c7cbff73:
+
+    # narrator "Секунды падали медленно, как стылые капли с крыши. В висках стучала кровь, кислородное голодание жгло трахею."
+    narrator "The seconds ticked down slowly, like cold drips falling off the eaves. Blood pounded in my temples, and oxygen starvation seared my windpipe."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:38
+translate english_us nightmare_sequence_c6e644b9:
+
+    # narrator "Не выдержав, я сделала крошечный, осторожный вдох через плотную ткань."
+    narrator "Unable to hold out any longer, I drew a tiny, cautious breath through the thick fabric."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:38
+translate english_us nightmare_sequence_d7a556c1:
+
+    # narrator "Обоняние не уловило ни едкой серы, ни кислотного привкуса, ни запаха щелочи."
+    narrator "There was no acrid sulfur, no acidic tang, no chemical bite of alkali."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:38
+translate english_us nightmare_sequence_4e4da428:
+
+    # narrator "Обычная влажная прохлада альпийской ночи. Прелые листья, сырой известняк и остывающий асфальт."
+    narrator "Just the ordinary damp chill of an Alpine night. Fallen leaves, wet limestone, and cooling asphalt."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:48
+translate english_us nightmare_sequence_ee106798:
+
+    # neon "{=thoughts}Натрий... Лампы высокого давления... Спектральная линия дублета на пятистах восьмидесяти девяти нанометрах... Банальное рассеяние Рэлея на водяных микрокаплях.{/thoughts}"
+    neon "{=thoughts}Sodium... High-pressure vapor lamps... Spectral doublet at five hundred eighty-nine nanometers... Ordinary Rayleigh scattering off water microdroplets.{/thoughts}"
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:50
+translate english_us nightmare_sequence_01b033df:
+
+    # narrator "Я опустила руку и шумно перевела дыхание, чувствуя, как по шее сбегает холодная струйка пота."
+    narrator "I lowered my hand and let out a loud, shaky exhale as a cold trickle of sweat ran down my neck."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:50
+translate english_us nightmare_sequence_ff505e33:
+
+    # narrator "Фух. Обычный оптический обман. Физика атмосферы, не более."
+    narrator "Phew. A simple optical illusion. Atmospheric physics, nothing more."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:60
+translate english_us nightmare_sequence_e94d4d69:
+
+    # narrator "Впрочем, моя физическая реальность от этого не стала легче."
+    narrator "Not that my actual situation was any better for it."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:60
+translate english_us nightmare_sequence_316ebae1:
+
+    # narrator "Одежда промокла насквозь, холод добрался до самых костей, а челюсти сводило мелкой судорогой. Стучаться в чужие дома беглянке в изодранном лабораторном халате и босиком было чистым безумием: добропорядочные швейцарцы первым делом нажали бы кнопку вызова полиции."
+    narrator "My clothes were soaked through, the chill had seeped straight to the bone, and my teeth chattered nonstop. Knocking on strangers' doors as a fugitive barefoot in a torn lab coat would be pure madness. Law-abiding Swiss citizens would dial the police before I finished a sentence."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:60
+translate english_us nightmare_sequence_fdd92818:
+
+    # narrator "Прижимаясь к заборам, я брела вдоль центрального переулка вверх по подъему, пока плотная застройка не оборвалась у самого подножия отвесной скалы."
+    narrator "Hugging the fences, I trudged up the slope along the main alley until the tight cluster of houses abruptly ended at the foot of a sheer cliff face."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:70
+translate english_us nightmare_sequence_051b8fb2:
+
+    # narrator "Прямо в массиве чернел арочный створ старого штольного прохода."
+    narrator "Cut straight into the rock wall gaped the dark arched mouth of an old mine tunnel."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:70
+translate english_us nightmare_sequence_c4f2c954:
+
+    # narrator "Я шагнула под свод, спасаясь от ледяной мороси. Десяток шагов в темноту по скользким шпалам — и вдруг гранитные стены туннеля мягко озарились впереди."
+    narrator "I stepped beneath the arch to escape the freezing drizzle. A dozen paces into the dark along wet wooden ties, the granite tunnel walls ahead suddenly brightened with a soft glow."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:70
+translate english_us nightmare_sequence_6a1a44d3:
+
+    # narrator "Глубина проема не тонула во тьме."
+    narrator "The depths of the passage weren't buried in darkness."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:70
+translate english_us nightmare_sequence_f35f9ff1:
+
+    # narrator "Напротив: скопившийся там плотный пар светился ровным, мягким молочным сиянием, словно за каменной толщей наступил ясный солнечный полдень."
+    narrator "Instead, the thick mist pooled inside shimmered with an even, milky radiance, as if bright noon sunlight were waiting just beyond the rock."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:70
+translate english_us nightmare_sequence_aff24919:
+
+    # narrator "Сбитая с толку этим невозможным теплым заревом, я прибавила шаг, торопясь выйти навстречу свету."
+    narrator "Bewildered by that impossible warm glow, I quickened my pace, hurrying toward the light."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:30
+translate english_us nightmare_sequence_d32320c6:
+
+    # narrator "В ушах набатом зазвучал надломленный, яростный голос Алекс из нашей утренней ссоры в лаборатории: \n 'Нижний уровень накрыло желтым туманом... Он поднимается, Неон! А веришь... если источником была бы я?!'"
+    narrator "Alex's raw, furious voice from our morning fight in the lab rang in my ears like an alarm bell: \n 'The lower level is flooded with yellow fog... It's rising, Neon! Would you believe... what if I were the source?!'"
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:55
+translate english_us nightmare_sequence_b3b601a5:
+
+    # narrator "Под ребрами болезненно кольнуло от вины, но рассудок тут же выставил привычный щит рационализации: на Алекс просто навалилось всё разом — разгром ее полевого сектора, ссылка в архив, уведомление о сокращении... На таком нервном пределе легко принять плотный промышленный смог в низине за катастрофу."
+    narrator "Guilt jabbed beneath my ribs, yet my mind immediately raised its usual shield of rationalization. Everything had simply hit Alex all at once: her field sector dismantled, exiled to the archives, handed a termination notice... Stretched that thin, anyone could mistake heavy industrial smog in the lowlands for an apocalypse."
+
+# game/game-scripts/chapters/chapter2/3-nightmare.rpy:57
+translate english_us nightmare_sequence_9c229f4c:
+
+    # narrator "Людям свойственно видеть предвестники конца света в любом редком атмосферном явлении, когда собственная жизнь трещит по швам."
+    narrator "People have a habit of seeing omens of the end of the world in any strange weather phenomenon when their own lives are coming apart at the seams."
 

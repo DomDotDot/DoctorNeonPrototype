@@ -149,9 +149,13 @@ label chapter8_basketball:
 
     show anna school_smile at right with dissolve
 
-    anna "(Прыскает от смеха) Софи, тебя выбили мячом, катящимся со скоростью два километра в час. Прими это с достоинством."
+    narrator "Анна прыснула от смеха."
 
-    sophie "(Краснеет) Анна! Ты на чьей стороне?!"
+    anna "Софи, тебя выбили мячом, катящимся со скоростью два километра в час. Прими это с достоинством."
+
+    narrator "Софи густо покраснела."
+
+    sophie "Анна! Ты на чьей стороне?!"
 
     hide sophie with easeoutright
     hide anna with dissolve

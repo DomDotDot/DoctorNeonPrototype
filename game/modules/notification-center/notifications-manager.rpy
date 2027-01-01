@@ -72,6 +72,10 @@ init -999 python:
         
         # Если нужно всплывающее окно прямо сейчас (для важных обновлений)
         if force_popup:
+            try:
+                ui_sfx_play("notify")
+            except Exception:
+                pass
             renpy.show_screen("update_popup_screen", note=new_note)
             
         renpy.restart_interaction()

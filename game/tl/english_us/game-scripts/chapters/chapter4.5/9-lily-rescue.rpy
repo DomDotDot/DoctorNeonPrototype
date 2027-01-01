@@ -10,7 +10,7 @@ translate english_us chapter4_5_lily_cafe_b7de50f7:
 translate english_us chapter4_5_lily_cafe_59417992:
 
     # narrator "Лили взяла меня за руку. Сначала робко, едва касаясь пальцами, а потом — увереннее, переплетая свои пальцы с моими."
-    narrator "Lily took my hand. Shyly at first, barely touching with her fingers, then—more confidently, intertwining her fingers with mine."
+    narrator "Lily took my hand. Shyly at first, barely brushing my fingers, then more confidently, lacing her fingers through mine."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:6
 translate english_us chapter4_5_lily_cafe_36876b68:
@@ -82,7 +82,7 @@ translate english_us chapter4_5_lily_cafe_e611f053:
 translate english_us chapter4_5_lily_cafe_5910b1b2:
 
     # narrator "И в её глазах... в них пропал тот лихорадочный, умоляющий блеск, который я видела раньше."
-    narrator "And in her eyes... that feverish, pleading glint I saw earlier disappeared."
+    narrator "And in her eyes... that feverish, pleading gleam I saw earlier disappeared."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
 translate english_us chapter4_5_lily_cafe_a3f04631:
@@ -310,7 +310,7 @@ translate english_us chapter4_5_lily_cafe_47914760:
 translate english_us chapter4_5_lily_cafe_c6f9aeb4:
 
     # narrator "Глаза Эми загорелись странным, ревнивым блеском. Она увидела наше единение. Она увидела этот кайф на лице Лили."
-    narrator "Amy's eyes lit up with a strange, jealous glint. She saw our unity. She saw that high on Lily's face."
+    narrator "Amy's eyes lit up with a strange, jealous sheen. She saw our unity. She saw that high on Lily's face."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:138
 translate english_us chapter4_5_lily_cafe_fd01bbb9:
@@ -606,7 +606,6 @@ translate english_us chapter4_5_lily_cafe_825f513f:
     # lily "Кстати, о серьезном. Девочки, Неон-сан — подруга моего отца. Она помогала ему найти меня."
     lily "Speaking of serious stuff. Girls, Neon-san is my father's friend. She helped him find me."
 
-
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:269
 translate english_us chapter4_5_lily_cafe_578b535d:
 
@@ -719,7 +718,7 @@ translate english_us chapter4_5_lily_cafe_8cc710dd:
 translate english_us chapter4_5_lily_cafe_4225b852:
 
     # neon "В другой раз. Обещаю. А сейчас — мы идем к Аргону."
-    neon "Another time. I promise. But right now—we're going to Argon."
+    neon "Another time. I promise. But right now, we're going to Argon."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:317
 translate english_us chapter4_5_lily_cafe_e5e4779e:
@@ -773,7 +772,7 @@ translate english_us chapter4_5_lily_cafe_6f320e16:
 translate english_us chapter4_5_lily_cafe_9b5546b2:
 
     # narrator "Их слова были полны заботы. Их жесты — дружелюбия."
-    narrator "Their words were full of care. Their gestures—friendliness."
+    narrator "Their words were full of care. Their gestures, full of friendliness."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:333
 translate english_us chapter4_5_lily_cafe_bb61d1cd:
@@ -785,7 +784,7 @@ translate english_us chapter4_5_lily_cafe_bb61d1cd:
 translate english_us chapter4_5_lily_cafe_47390b24:
 
     # narrator "Их доброта была липкой, как мед. Их забота — удушающей, как паутина."
-    narrator "Their kindness was sticky like honey. Their care—suffocating like a spiderweb."
+    narrator "Their kindness was sticky like honey. Their care was suffocating like a spiderweb."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:343
 translate english_us chapter4_5_lily_cafe_e4a29f0f:
@@ -827,7 +826,7 @@ translate english_us chapter4_5_lily_cafe_61fc169c:
 translate english_us chapter4_5_lily_cafe_e67c974c:
 
     # neon "...Хорошо. Хорошо, Лили. Только на одну ночь. Но утром — мы сразу идем к твоему отцу."
-    neon "...Alright. Alright, Lily. Just for one night. But in the morning—we go straight to your father."
+    neon "...Alright. Alright, Lily. Just for one night. But in the morning, we go straight to your father."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:359
 translate english_us chapter4_5_lily_cafe_98112b5a:
@@ -1013,13 +1012,13 @@ translate english_us chapter4_5_lily_studio_3681496f:
 translate english_us chapter4_5_lily_studio_0e6152fd:
 
     # narrator "В одном правом углу — один матрас на полу, заваленные одеялами и одеждой. В другом — барабанная установка, накрытая брезентом."
-    narrator "In the right corner—a mattress on the floor, piled with blankets and clothes. In the other—a drum kit covered with a tarp."
+    narrator "In the right corner sat a mattress on the floor, piled with blankets and clothes. In the other stood a drum kit covered with a tarp."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:440
 translate english_us chapter4_5_lily_studio_33e082a0:
 
     # narrator "Рядом — пара усилителей и микрофонная стойка."
-    narrator "Nearby—a couple of amps and a mic stand."
+    narrator "Nearby were a couple of amps and a mic stand."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:450
 translate english_us chapter4_5_lily_studio_826217b7:
@@ -1313,13 +1312,13 @@ translate english_us chapter4_5_lily_studio_47b72b4b:
 translate english_us chapter4_5_lily_studio_e6e466cd:
 
     # narrator "Гортанные мышцы окаменели — тот самый горький чай. Я схватилась за горло, пытаясь издать хоть звук, но — ничего. Тишина"
-    narrator "My throat muscles had turned to stone—that bitter tea. I grabbed my throat, trying to make a sound, but—nothing. Silence."
+    narrator "My throat muscles had turned to stone from that bitter tea. I grabbed my throat, trying to make a sound, yet nothing came out. Silence."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:580
 translate english_us chapter4_5_lily_studio_cfee6515:
 
     # narrator "Руки Эми и Кэрол на моих плечах вдруг сжались, как стальные тиски, вдавливая меня в стул."
-    narrator "Amy and Carol's hands on my shoulders suddenly tightened like steel vices, pressing me into the chair."
+    narrator "Amy and Carol's hands on my shoulders suddenly clamped down like iron shackles, pressing me into the chair."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:588
 translate english_us chapter4_5_lily_studio_08bcd9eb_1:
@@ -1429,7 +1428,6 @@ translate english_us chapter4_5_lily_studio_b8eedfe8:
     # lily "'Я дам тебе приют и дом,"
     lily "'I'll give you shelter, give you home,"
 
-
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:638
 translate english_us chapter4_5_lily_studio_a99853d2:
 
@@ -1470,7 +1468,7 @@ translate english_us chapter4_5_lily_studio_ef3d0198:
 translate english_us chapter4_5_lily_studio_2e2b9672:
 
     # narrator "Эми и Кэрол, больше не притворяясь, рывком опрокинули меня, а затем грубо прижали к полу. Я не могла сопротивляться — мое тело плавилось в истоме."
-    narrator "Amy and Carol, dropping the act, jerked me over and pinned me roughly to the floor. I couldn't resist—my body was melting in languor."
+    narrator "Amy and Carol, dropping the act, jerked me over and pinned me roughly to the floor. I couldn't resist, my body melting in languor."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:657
 translate english_us chapter4_5_lily_studio_1c2c6c64:
@@ -1574,7 +1572,6 @@ translate english_us chapter4_5_lily_studio_f7fc429b:
     # narrator "Она закрыла глаза, жадно втягивая воздух, ожидая того самого тепла. Того самого покоя."
     narrator "She closed her eyes, greedily sucking in air, waiting for that same warmth. That same peace."
 
-
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:700
 translate english_us chapter4_5_lily_studio_a5aa9616:
 
@@ -1675,7 +1672,7 @@ translate english_us chapter4_5_lily_studio_4725a325:
 translate english_us chapter4_5_lily_studio_7fd7450a:
 
     # narrator "Она наклонилась, ее лицо оказалось в нескольких сантиметрах от моего. Ее красные глаза изучали меня с хищным любопытством, вдыхая мой страх и возбуждение."
-    narrator "She leaned in, her face inches from mine. Her red eyes studied me with predatory curiosity, inhaling my fear and arousal."
+    narrator "She leaned in, her face inches from mine. Her red eyes studied me with hungry curiosity, inhaling my fear and arousal."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:757
 translate english_us chapter4_5_lily_studio_c6b0af2e:
@@ -1707,13 +1704,13 @@ translate english_us chapter4_5_lily_studio_366ff8df:
 translate english_us chapter4_5_lily_studio_b43e2bd6:
 
     # narrator "Гортанные мышцы окаменели — тот самый горький чай. Я схватилась за горло, пытаясь издать хоть звук, но — ничего. Тишина."
-    narrator "My throat muscles had turned to stone by that bitter tea. I grabbed my throat, trying to make a sound, but—nothing. Silence."
+    narrator "My throat muscles had turned to stone from that bitter tea. I grabbed my throat, trying to make a sound, yet nothing came out. Silence."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:578
 translate english_us chapter4_5_lily_studio_85023ad6:
 
     # narrator "Руки Эми и Кэрол на моих плечах вдруг сжались, как стальные тиски, вдавливая меня в пол."
-    narrator "Amy and Carol's hands on my shoulders suddenly tightened like steel vices, pressing me into the chair."
+    narrator "Amy and Carol's hands on my shoulders suddenly clamped down like iron shackles, pressing me into the floor."
 
 # game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:628
 translate english_us chapter4_5_lily_studio_7fcb2686:
@@ -1768,4 +1765,614 @@ translate english_us chapter4_5_lily_studio_2338c850:
 
     # lily "Почему...? Почему холодно?!"
     lily "Why...? Why is it so cold?!"
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:6
+translate english_us chapter4_5_lily_cafe_1b6c6c15:
+
+    # narrator "Мы шли по вечерним улицам. В мокром асфальте двоились неоновые вывески закрывающихся лавок."
+    narrator "We walked down the evening streets. The neon signs of closing shops doubled across the wet asphalt."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:6
+translate english_us chapter4_5_lily_cafe_bd29bdb2:
+
+    # narrator "Лили шла рядом, вцепившись в мою ладонь. Ее пальцы сначала подрагивали, но с каждым шагом сжимались все крепче, переплетаясь с моими."
+    narrator "Lily walked beside me, holding tightly onto my hand. Her fingers trembled at first, but with every step her grip grew firmer, lacing between mine."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:6
+translate english_us chapter4_5_lily_cafe_2596952f:
+
+    # narrator "Между нашими ладонями возникло странное, почти физически ощутимое притяжение."
+    narrator "A strange, almost tangible pull formed between our palms."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:14
+translate english_us chapter4_5_lily_cafe_2b3c3cf2:
+
+    # neon "{=thoughts}Это ощущение...{/thoughts}"
+    neon "{=thoughts}This feeling...{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
+translate english_us chapter4_5_lily_cafe_339faff3:
+
+    # narrator "Внутри меня всегда жила холодная, звенящая пустота. Абсолютный вакуум, в котором тонули любые внешние волны."
+    narrator "Inside me there had always been a cold, ringing emptiness. An absolute vacuum where any outside wave simply drowned."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
+translate english_us chapter4_5_lily_cafe_c602c11f:
+
+    # narrator "Но для Лили этот вакуум оказался спасением."
+    narrator "Yet to Lily, that vacuum was salvation."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
+translate english_us chapter4_5_lily_cafe_2f8a5f5b:
+
+    # narrator "Я чувствовала, как под ее кожей утихает бешеная, болезненная дрожь. Словно буря в ее висках натыкалась на мою глухую тишину и бессильно захлебывалась."
+    narrator "I could feel the frantic, painful tremor beneath her skin begin to fade, as if the storm pounding behind her temples slammed into my dead silence and choked out helplessly."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
+translate english_us chapter4_5_lily_cafe_e0a3ff4d:
+
+    # narrator "Ее пальцы расслабились, натяжение в плечах спало."
+    narrator "Her fingers went loose, and the stiffness dropped out of her shoulders."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:18
+translate english_us chapter4_5_lily_cafe_8d39a2f9:
+
+    # narrator "Она посмотрела на меня снизу вверх — с замутненным, жадным облегчением человека, которому после долгих пыток вкололи мощный анальгетик."
+    narrator "She looked up at me with the hazy, desperate relief of someone injected with a heavy painkiller after hours of torture."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:36
+translate english_us chapter4_5_lily_cafe_c8e2b3fd:
+
+    # narrator "Ее голос звучал сонно, почти заплетающимся языком. Она привалилась к моему плечу, не размыкая пальцев."
+    narrator "Her voice came out drowsy, nearly slurred. She leaned into my shoulder without letting go of my fingers."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:40
+translate english_us chapter4_5_lily_cafe_c69a9421:
+
+    # narrator "Но этот контакт работал в обе стороны."
+    narrator "But the connection worked both ways."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:40
+translate english_us chapter4_5_lily_cafe_c5215f28:
+
+    # narrator "Пока моя тишина гасила ее внутренний ад, в мою кровь просачивалась вязкая, сладковатая истома."
+    narrator "While my silence extinguished the hell inside her, a syrupy, sweet lethargy seeped into my blood."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:40
+translate english_us chapter4_5_lily_cafe_aad02d87:
+
+    # narrator "Мысли замедлялись, словно застревая в патоке. Острая память о Саре, долг перед Аргоном, настороженность — все это теряло четкость, отступая на задний план."
+    narrator "My thoughts slowed down, bogged down in molasses. The sharp memory of Sarah, my promise to Argon, my guard: all of it blurred, receding into the background."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:40
+translate english_us chapter4_5_lily_cafe_3f4bb7a1:
+
+    # narrator "Оставалось лишь монотонное биение пульса в соединенных ладонях."
+    narrator "Nothing remained except the steady throb of a pulse between our joined palms."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:52
+translate english_us chapter4_5_lily_cafe_8a9ebf22:
+
+    # narrator "Слова давались с трудом. Язык казался чужим и тяжелым."
+    narrator "Words came slowly. My tongue felt heavy and foreign."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:52
+translate english_us chapter4_5_lily_cafe_5b9cad86:
+
+    # narrator "Лили слабо улыбнулась уголками губ."
+    narrator "The corners of Lily's mouth lifted in a faint smile."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:62
+translate english_us chapter4_5_lily_cafe_c0123798:
+
+    # narrator "Мы брели вперед на автопилоте. Мой привычный анализ, подозрительность, логика — все растворялось в густом наркотическом оцепенении."
+    narrator "We drifted forward on autopilot. My usual analysis, my suspicion, my logic, all of it dissolved into a thick, narcotic stupor."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:705
+translate english_us chapter4_5_lily_studio_bc18fdd8:
+
+    # narrator "Она смотрела на меня с яростью капризного чудовища, чья единственная игрушка внезапно отказалась подчиняться."
+    narrator "She glared at me with the fury of a spoiled monster whose one and only toy had suddenly refused to obey."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:732
+translate english_us chapter4_5_lily_studio_86f58202:
+
+    # narrator "Чужая память ударила по моему сознанию, как молот:"
+    narrator "Someone else's memory slammed into my mind like a sledgehammer:"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:732
+translate english_us chapter4_5_lily_studio_74781aad:
+
+    # narrator "Темный сырой переулок под дождем... Отчаянный девичий крик... Удар камнем... Раздавленный на мостовой телефон, по которому чей-то голос кричал: 'Лили, дочка, ты где?!'..."
+    narrator "A dark, rain-soaked alley... A girl's frantic scream... The crack of a stone... A crushed phone lying on the pavement, a voice shouting through the cracked speaker: 'Lily, sweetheart, where are you?!'..."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:732
+translate english_us chapter4_5_lily_studio_a1b96abb:
+
+    # narrator "Это были чужие воспоминания. Память о настоящей Лили, чью жизнь только что пытались заставить меня забыть."
+    narrator "Those weren't my memories. They belonged to the real Lily, the girl whose life I had just been forced to forget."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:732
+translate english_us chapter4_5_lily_studio_817fd6a3:
+
+    # narrator "Но в этот же миг я почувствовала, как чужая хищная воля заглянула глубже — туда, куда не могла заглянуть даже я сама."
+    narrator "Yet in that same instant, I felt that ravenous alien will dig deeper, reaching somewhere not even I could see."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:732
+translate english_us chapter4_5_lily_studio_868e3b56:
+
+    # narrator "На долю секунды в глазах Нари вспыхнул нечеловеческий шок — осознание бездны, которую она потревожила."
+    narrator "For a split second, inhuman shock flashed across Nari's eyes as she realized what kind of abyss she had just disturbed."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:34
+translate english_us chapter4_5_lily_cafe_07dd21d1:
+
+    # lily "{=whisper}Рядом с тобой... тихо.{/whisper}"
+    lily "{=whisper}Next to you... it's quiet.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:38
+translate english_us chapter4_5_lily_cafe_9157b621:
+
+    # lily "{=whisper}Голоса в голове... они замолчали... Так хорошо...{/whisper}"
+    lily "{=whisper}The voices in my head... they went quiet... It feels so good...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:60
+translate english_us chapter4_5_lily_cafe_2d8d2f69:
+
+    # narrator "Она хихикнула — глупо и блаженно."
+    narrator "She let out a silly, blissful giggle."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:84
+translate english_us chapter4_5_lily_cafe_0e7c2a33:
+
+    # narrator "Лили смотрела на меня расфокусированным взглядом, на ее губах застыла глупая, счастливая улыбка."
+    narrator "Lily stared at me with unfocused eyes, a dopey, happy smile frozen on her lips."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:86
+translate english_us chapter4_5_lily_cafe_532d5b01:
+
+    # narrator "Я смотрела на нее и видела... ничего. Никаких подозрений. Никакой опасности. Только свет."
+    narrator "I looked back at her and saw... nothing. No suspicion. No danger. Only light."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:119
+translate english_us chapter4_5_lily_cafe_4a0f9ac2:
+
+    # amy "Кэрол, смотри! Они держатся за ручки! Как мило!"
+    amy "Carol, look! They're holding hands! How cute!"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:122
+translate english_us chapter4_5_lily_cafe_713d1b62:
+
+    # narrator "Глаза Эми вспыхнули странным, хищно-ревнивым блеском. Ее взгляд приковался к нашим переплетенным пальцам, к затуманенному блаженству на лице Лили — и в этом взгляде проскользнул откровенный, собственнический голод."
+    narrator "Amy's eyes flared with a strange, fiercely jealous shine. Her gaze locked onto our intertwined fingers and the dazed bliss on Lily's face, and an unmistakable, possessive hunger flashed behind it."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:124
+translate english_us chapter4_5_lily_cafe_45dce870:
+
+    # narrator "Она подалась вперед слишком близко, почти вплотную к моему плечу. Она захотела того же."
+    narrator "She leaned in far too close, nearly brushing my shoulder. She wanted the exact same thing."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:127
+translate english_us chapter4_5_lily_cafe_63cb14f2:
+
+    # amy "Эй! Я тоже хочу! Нечестно! Возьмите и меня в круг!"
+    amy "Hey! I want in too! No fair! Let me join the circle!"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:129
+translate english_us chapter4_5_lily_cafe_ba7b49b2:
+
+    # narrator "С лихорадочной, совсем не детской жадностью она накрыла наши сцепленные руки своими слишком горячими ладонями, вжимаясь пальцами в мои костяшки."
+    narrator "With a feverish, anything-but-childish greed, she covered our locked hands with her overly hot palms, pressing her fingers down against my knuckles."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:168
+translate english_us chapter4_5_lily_cafe_48291186:
+
+    # narrator "На долю секунды я увидела в ее глазах не 'свет', а темную, раздраженную злобу. Она посмотрела на Эми с ненавистью."
+    narrator "For a split second, what I saw in her eyes wasn't 'light,' but dark, snapping malice. She shot Amy a look of pure hatred."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:178
+translate english_us chapter4_5_lily_cafe_c08ed3dd:
+
+    # neon "{=thoughts}Что... что это сейчас было?{/thoughts}"
+    neon "{=thoughts}What... what just happened?{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:180
+translate english_us chapter4_5_lily_cafe_1e5c1e12:
+
+    # neon "{=thoughts}Я... я как будто спала наяву. Я забыла обо всем. Об Аргоне, о расследовании... про труп в общежитии.{/thoughts}"
+    neon "{=thoughts}I... it was like I was sleepwalking. I forgot everything. Argon, the investigation... the body in the dorm.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:182
+translate english_us chapter4_5_lily_cafe_945cfa73:
+
+    # neon "{=thoughts}Я была просто девушкой, которая идет в кафе с подругой.{/thoughts}"
+    neon "{=thoughts}I was just a girl going to a cafe with a friend.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:184
+translate english_us chapter4_5_lily_cafe_d6aba756:
+
+    # neon "{=thoughts}Я почти поверила, что так может быть всегда.{/thoughts}"
+    neon "{=thoughts}I almost believed it could always be like this.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:186
+translate english_us chapter4_5_lily_cafe_eecbd6b9:
+
+    # neon "{=thoughts}Мне было... слишком хорошо. Ненормально хорошо.{/thoughts}"
+    neon "{=thoughts}I felt... too good. Unnaturally good.{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:196
+translate english_us chapter4_5_lily_cafe_5c50a1d8:
+
+    # narrator "'Почему она смеется? У нее уродливый смех.'"
+    narrator "'Why is she laughing? Her laugh is hideous.'"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:198
+translate english_us chapter4_5_lily_cafe_ed622604:
+
+    # narrator "'Почему у нее есть друзья, а у меня нет?'"
+    narrator "'Why does she get to have friends while I have no one?'"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:208
+translate english_us chapter4_5_lily_cafe_83a67f9c:
+
+    # narrator "Все три пары глаз устремились на меня. Я почувствовала себя экспонатом под микроскопом."
+    narrator "All three pairs of eyes fixed on me. I felt like a specimen pinned under a microscope."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:211
+translate english_us chapter4_5_lily_cafe_624fbfcc:
+
+    # carol "Сара?! То есть... Неон! Так это вы ее спасли?! Ничего себе! Спасибо вам огромное!"
+    carol "Sarah?! I mean... Neon! So you're the one who saved her?! No way! Thank you so much!"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:236
+translate english_us chapter4_5_lily_cafe_b942c713:
+
+    # narrator "Но Эми вдруг придвинулась вплотную, прижавшись ко мне плечом, и настойчиво толкнула меня локтем — ее ладонь на миг задержалась на моем предплечье чуть дольше и теплее, чем полагалось бы малознакомому человеку."
+    narrator "Suddenly, Amy scooted right up against me, pressing her shoulder into mine and nudging me insistently with her elbow. Her hand rested on my forearm a second too long, warmer than a near-stranger's touch had any right to be."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:245
+translate english_us chapter4_5_lily_cafe_5895bc93:
+
+    # narrator "Кэрол подмигнула мне, но ее взгляд скользнул вниз и на секунду со странной, ревнивой жадностью задержался на моих пальцах. Я невольно улыбнулась — может, я и правда зря нагнетаю?"
+    narrator "Carol winked at me, though her eyes flicked down and caught on my fingers for a second with a strange, jealous hunger. I couldn't help smiling back. Maybe I really was overthinking things."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:246
+translate english_us chapter4_5_lily_cafe_0465706c:
+
+    # narrator "В ту же секунду Лили снова вцепилась в мою руку, тесно обвивая мое запястье своими пальцами и притягивая его к себе."
+    narrator "In the same instant, Lily grabbed my hand again, curling her fingers tightly around my wrist and pulling it toward herself."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:266
+translate english_us chapter4_5_lily_cafe_eeabb352:
+
+    # narrator "Лили хихикнула, но потом снова посмотрела на меня, и ее взгляд стал серьезным."
+    narrator "Lily giggled, then looked back at me, her eyes turning serious."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:278
+translate english_us chapter4_5_lily_cafe_80bd5d23:
+
+    # narrator "Лицо Лили мгновенно изменилось, стало умоляющим."
+    narrator "Lily's face changed in an instant, turning pleading."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:305
+translate english_us chapter4_5_lily_cafe_100ced6f:
+
+    # narrator "Она бросила короткий, умоляющий взгляд на своих подруг. Эми и Кэрол тут же, как по команде, поднялись и сомкнулись вокруг меня с обеих сторон, отрезая шаг к выходу."
+    narrator "She shot a quick, pleading glance at her friends. As if on cue, Amy and Carol stood up and closed in on either side of me, blocking my path to the exit."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:308
+translate english_us chapter4_5_lily_cafe_e82ce19e:
+
+    # narrator "Эми шагнула прямо в мое личное пространство слева, обеими руками обхватив мое предплечье. Ее ладони были липко-горячими, а пальцы мягко, но настойчиво вжались в рукав."
+    narrator "Amy stepped straight into my personal space on the left, wrapping both hands around my forearm. Her palms were clammy and hot, her fingers pressing softly but firmly into my sleeve."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:312
+translate english_us chapter4_5_lily_cafe_5e4c804e:
+
+    # narrator "Кэрол бесшумно придвинулась с другого бока и положила тяжелую, слишком теплую ладонь мне на плечо, медленно, по-хозяйски сжимая его и наклоняясь так близко, что ее приторные духи ударили мне в нос."
+    narrator "Carol slipped in silently on my other side and set a heavy, overly warm hand on my shoulder, squeezing it slowly and possessively as she leaned close enough for her syrupy perfume to hit my nose."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:317
+translate english_us chapter4_5_lily_cafe_1cf04dfe:
+
+    # narrator "Они обступили меня вплотную, прижимаясь плечами и руками с пугающей, навязчивой близостью. Три пары больших, блестящих, голодных глаз смотрели прямо на меня, не мигая."
+    narrator "They boxed me in shoulder to shoulder with an eerie, stifling closeness. Three pairs of wide, bright, hungry eyes stared straight into mine without blinking."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:319
+translate english_us chapter4_5_lily_cafe_36c6dd5d:
+
+    # narrator "Их голоса сочились сладкой, удушающей заботой. Их пальцы не отпускали мои плечи и запястья, поглаживая ткань блузки с приторной, ревнивой нежностью."
+    narrator "Their voices dripped with sweet, suffocating concern. Their fingers never left my shoulders and wrists, stroking the fabric of my blouse with sickening, jealous tenderness."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:321
+translate english_us chapter4_5_lily_cafe_e5e50610:
+
+    # narrator "Я чувствовала себя... в клетке."
+    narrator "I felt like I was... in a cage."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:323
+translate english_us chapter4_5_lily_cafe_d69ee512:
+
+    # narrator "Их доброта была липкой, как горячий мед. Их забота — удушающей, как мокрая паутина на лице."
+    narrator "Their kindness was sticky like hot honey. Their concern was suffocating like wet cobwebs across my face."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:347
+translate english_us chapter4_5_lily_cafe_1ffc10a5:
+
+    # narrator "Эми и Кэрол радостно захлопали в ладоши, но пальцы Эми перед этим на секунду крепче сжали мою руку, а Кэрол с хищным, торжествующим облегчением скользнула ладонью по моей спине."
+    narrator "Amy and Carol clapped happily, though right before she let go, Amy squeezed my arm a fraction tighter, and Carol slid her palm down my back with fierce, triumphant relief."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:349
+translate english_us chapter4_5_lily_cafe_c0260557:
+
+    # narrator "Их восторг казался... чрезмерным. Нездоровым. Будто я не просто согласилась переночевать, а добровольно переступила порог капкана."
+    narrator "Their delight felt... excessive. Unhealthy. As if I hadn't just agreed to stay the night, but willingly stepped into a trap."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:351
+translate english_us chapter4_5_lily_cafe_0d7ded51:
+
+    # narrator "Я сделала шаг назад, но сделала его сама."
+    narrator "I had taken a step backward, and I'd done it all on my own."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:366
+translate english_us chapter4_5_lily_studio_5fa7c3ee:
+
+    # narrator "Мы шли вчетвером по пустым, блестящим от воды улицам. Эми и Кэрол приторно щебетали, то и дело прижимаясь ко мне с обеих сторон, задевая мои плечи и руки слишком теплыми ладонями — будто нежно, но неумолимо подталкивали меня вперед, не давая свернуть в сторону."
+    narrator "The four of us walked down empty streets glistening with rain. Amy and Carol chattered sweetly, constantly brushing against me from both sides, nudging my shoulders and arms with overly warm hands as if gently but relentlessly herding me forward so I couldn't turn off."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:368
+translate english_us chapter4_5_lily_studio_4962c080:
+
+    # narrator "А Лили... она снова вплела свои пальцы в мои. Крепко, до легкой боли, как в тот раз после ареста. Будто боялась, что я вырвусь и растворюсь в ночи."
+    narrator "And Lily... she laced her fingers through mine again. Hard enough to ache, just like after the arrest. As if she were terrified I'd pull free and vanish into the night."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:391
+translate english_us chapter4_5_lily_studio_c1e70e33:
+
+    # narrator "Лили замерла с ключом в замке. Она медленно обернулась ко мне. На ее лице было искреннее, детское недоумение."
+    narrator "Lily froze with the key in the lock. She slowly turned toward me, genuine, childlike confusion on her face."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:399
+translate english_us chapter4_5_lily_studio_c9c5f400:
+
+    # neon "{=thoughts}Что? Лили — музыкант. В этом городе невозможно не знать Серафину!{/thoughts}"
+    neon "{=thoughts}What? Lily's a musician. It's impossible to live in this city and not know Seraphina!{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:428
+translate english_us chapter4_5_lily_studio_e7844e38:
+
+    # narrator "В правом углу — матрас на полу, заваленный одеялами и одеждой. В другом — барабанная установка, накрытая брезентом."
+    narrator "In the right corner sat a mattress on the floor, buried under blankets and clothes. In the other stood a drum kit draped in a tarp."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:468
+translate english_us chapter4_5_lily_studio_cc549181:
+
+    # narrator "Эми плюхнулась рядом с Лили, напротив меня. А Кэрол пошла к чайнику."
+    narrator "Amy plopped down next to Lily, across from me, while Carol went to put the kettle on."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:475
+translate english_us chapter4_5_lily_studio_d457b44a:
+
+    # narrator "Лили рассмеялась, перехватывая инициативу."
+    narrator "Lily laughed, taking over the conversation."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:489
+translate english_us chapter4_5_lily_studio_3f7a7677:
+
+    # narrator "Кэрол бесшумно подошла со спины, едва не коснувшись грудью моего плеча, и поставила передо мной дымящуюся чашку. Только передо мной — девушки пить не стали. Ее пальцы на мгновение задержались на спинке моего стула."
+    narrator "Carol crept up silently behind me, her chest nearly brushing my shoulder as she set a steaming cup in front of me. Only in front of me; the other girls weren't drinking. Her fingers rested on the back of my chair for a brief moment."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:498
+translate english_us chapter4_5_lily_studio_5704744f:
+
+    # narrator "Я сделала глоток. Обычный, теплый черный чай — согревающий после дождя, ничего странного. Уютная, почти домашняя сцена, в которой было слишком легко ослабить бдительность."
+    narrator "I took a sip. Ordinary warm black tea, comforting after the rain, nothing strange about it. A cozy, almost domestic scene where it was far too easy to let my guard down."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:500
+translate english_us chapter4_5_lily_studio_dbc821e2:
+
+    # narrator "Лили сразу же вскочила."
+    narrator "Lily immediately jumped to her feet."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:514
+translate english_us chapter4_5_lily_studio_a386df84:
+
+    # narrator "Она села напротив меня. Эми и Кэрол тихо встали и подошли со спины."
+    narrator "She sat down across from me. Amy and Carol quietly rose and stepped behind my chair."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:516
+translate english_us chapter4_5_lily_studio_c51d0190:
+
+    # narrator "Их ладони коснулись меня на удивление мягко, почти нежно — будто они собирались обнять меня. Пальцы плавно, невесомо скользнули по плечам и предплечьям, медленно просовываясь под руки, словно разглаживая скатерть. Тихий, убаюкивающий, дружеский жест."
+    narrator "Their hands touched me with surprising softness, almost tenderly, as if they were about to hug me. Their fingers glided lightly over my shoulders and forearms, slowly slipping beneath my arms like someone smoothing out a tablecloth. A quiet, soothing, friendly gesture."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:559
+translate english_us chapter4_5_lily_studio_64f88474:
+
+    # neon "{=thoughts}Лили! Осторожно!{/thoughts}"
+    neon "{=thoughts}Lily! Watch out!{/thoughts}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:562
+translate english_us chapter4_5_lily_studio_f9e30831:
+
+    # narrator "Я дернулась вперед и раскрыла рот, чтобы выкрикнуть предупреждение — но в ту же долю секунды нежность за моей спиной оборвалась, точно кто-то щелкнул выключателем."
+    narrator "I jerked forward and opened my mouth to shout a warning, but in that exact fraction of a second, the gentleness behind me snapped off as if someone had flipped a switch."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:564
+translate english_us chapter4_5_lily_studio_b09d035b:
+
+    # narrator "Эми и Кэрол вмиг превратились в пустых, мертвых кукол."
+    narrator "In an instant, Amy and Carol turned into hollow, lifeless dolls."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:566
+translate english_us chapter4_5_lily_studio_07dc9aca:
+
+    # narrator "Ладонь Кэрол с чудовищной, механической силой впечаталась мне в рот, наглухо заглушив крик. Ее рука была жесткой и безжизненной — будто это двигалась даже не сама Кэрол, а чужая воля дернула за веревки пустой оболочки."
+    narrator "Carol's palm slammed over my mouth with monstrous, mechanical force, smothering my scream completely. Her hand felt stiff and dead, as though it weren't even Carol moving, just someone else yanking the strings of an empty shell."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:568
+translate english_us chapter4_5_lily_studio_0b74e3ba:
+
+    # narrator "В то же мгновение Эми рванула меня назад и всем весом вдавила в пол, мертвой хваткой заламывая плечи и руки. Ласковое прикосновение обернулось стальным капканом — я не могла пошевелить ни единым мускулом."
+    narrator "At the same instant, Amy wrenched me backward and pinned me to the floor with her full weight, wrenching my shoulders and arms in a dead grip. Their gentle touch had snapped shut like a steel bear trap. I couldn't move a single muscle."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:582
+translate english_us chapter4_5_lily_studio_3a82c17b:
+
+    # narrator "Пчела взлетела с ее рукава, сделала короткий круг в желтом свете гирлянды и опустилась прямо мне на шею."
+    narrator "The bee lifted off her sleeve, traced a short circle through the yellow glow of the string lights, and landed straight on my neck."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:584
+translate english_us chapter4_5_lily_studio_bd4b3210:
+
+    # narrator "В ту же самую точку."
+    narrator "In the exact same spot."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:586
+translate english_us chapter4_5_lily_studio_923bb1f1:
+
+    # narrator "Кожу пронзил резкий, обжигающий укус — точно такой же, как от той мошки в офисе Серафины. Только на этот раз, прижатая к полу пустыми куклами, я не могла даже поднять руку, чтобы прихлопнуть тварь."
+    narrator "A sharp, searing sting pierced my skin, identical to the gnat in Seraphina's office. Only this time, pinned to the floor by empty dolls, I couldn't even lift a hand to swat the thing."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:588
+translate english_us chapter4_5_lily_studio_be304bf9:
+
+    # narrator "Пчела тут же испарилась без следа."
+    narrator "The bee vanished on the spot without a trace."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:624
+translate english_us chapter4_5_lily_studio_923c34c8:
+
+    # lily "И будем мы сиять вдвоем~'"
+    lily "And we will shine, never alone~'"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:646
+translate english_us chapter4_5_lily_studio_e60e2997:
+
+    # narrator "Эми и Кэрол, больше не пряча остекленевших, пустых взглядов, рывком перевернули меня на спину и намертво впечатали плечами в пыльные доски пола. Я не могла сопротивляться — мое тело плавилось в постыдной, лихорадочной истоме, пока яд выкачивал последние силы из сведенных судорогой мышц."
+    narrator "No longer hiding their glazed, vacant stares, Amy and Carol flipped me onto my back with a sharp yank and pinned my shoulders flat against the dusty floorboards. I couldn't fight back. My body was melting into a shameful, feverish stupor as the venom drained the last of the strength from my cramping muscles."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:648
+translate english_us chapter4_5_lily_studio_cabfd603:
+
+    # narrator "Лили аккуратно поставила гитару. И медленно, с хищным, неторопливым наслаждением подошла ко мне."
+    narrator "Lily carefully set the guitar aside, then walked toward me slowly, savoring every unhurried step."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:655
+translate english_us chapter4_5_lily_studio_70b07797:
+
+    # lily "Дыра исчезла. Ты заполнила ее. И Оно замолчало."
+    lily "The hole vanished. You filled it. And It went silent."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:661
+translate english_us chapter4_5_lily_studio_c706cd59:
+
+    # narrator "Она перешагнула через меня и медленно опустилась, оседлав мои бедра и намертво пригвоздив всем своим весом к дощатому полу. Ее школьная юбка задралась, открывая бедра, и она медленно, устраиваясь удобнее, ерзнула на мне."
+    narrator "She stepped over me and lowered herself slowly, straddling my hips and pinning me solidly to the floorboards with her full weight. Her school skirt rode up along her thighs as she shifted leisurely, settling herself over me."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:663
+translate english_us chapter4_5_lily_studio_677240da:
+
+    # narrator "Воздух с сипением вырвался из моих легких. Она с властным, собственническим нажимом потерлась о меня тазом — взад-вперед. Я чувствовала сквозь тонкую ткань ее белья мягкое, горячее давление, плотно вжатое прямо мне в пах. Это было не сексуально. Это было территориально — как животное трется о дерево, оставляя свой запах. Она помечала меня, заявляя права собственности на это тело, которое от яда предательски отзывалось на каждое ее движение новой волной влажного жара."
+    narrator "Breath wheezed out of my lungs. With commanding, possessive pressure, she ground her hips against me, back and forth. Through the thin fabric of her underwear, I felt a soft, hot pressure pressed tightly against my crotch. It wasn't sexual. It was territorial, like an animal rubbing against a tree to leave its scent. She was marking me, staking ownership over a body that, under the venom's pull, treacherously answered every shift of her hips with another wave of damp heat."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:665
+translate english_us chapter4_5_lily_studio_6b280cab:
+
+    # narrator "Она подалась вперед, перехватывая мои прижатые к полу руки и с дрожащей, оставляющей синяки силой впечатывая мои запястья в дерево. Ее пальцы хищно, до хруста в костяшках переплелись с моими."
+    narrator "She leaned down, taking over my pinned hands and driving my wrists into the wood with trembling, bruising strength. Her fingers laced ruthlessly through mine until my knuckles cracked."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:678
+translate english_us chapter4_5_lily_studio_746aa950:
+
+    # lily "{=whisper}Давай... Ну же... Сделай мне тихо...{/whisper}"
+    lily "{=whisper}Come on... Do it... Make it quiet for me...{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:683
+translate english_us chapter4_5_lily_studio_7d95a8b2:
+
+    # narrator "Она зажмурилась, судорожно втягивая носом воздух, жадно приникая ближе и ожидая той спасительной, обволакивающей пустоты, что накрыла нас на бульваре."
+    narrator "She squeezed her eyes shut, drawing in a ragged breath through her nose as she pressed closer, waiting for that saving, enveloping emptiness that had washed over us on the boulevard."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:685
+translate english_us chapter4_5_lily_studio_bfd27395:
+
+    # narrator "Ее пальцы побелели и мелко задрожали — она вдавливала мои запястья в пол до хруста в суставах, пытаясь силой 'включить' меня, как сломанный прибор."
+    narrator "Her fingers went white and began to tremble as she ground my wrists into the floor until the joints popped, trying to force me 'on' like a broken machine."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:689
+translate english_us chapter4_5_lily_studio_0b91945f:
+
+    # narrator "Сквозь лихорадочный жар отравленной крови в моей груди поднимался лишь ледяной ужас и непримиримое отвращение. Мой разум кричал 'НЕТ'. Мой внутренний вакуум наглухо захлопнулся, превратившись в глухую, ледяную каменную стену."
+    narrator "Through the feverish burn of my poisoned blood, all that rose in my chest was icy dread and unyielding revulsion. My mind screamed 'NO.' My inner vacuum slammed shut, hardening into a blank, freezing stone wall."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:697
+translate english_us chapter4_5_lily_studio_b3f51cc1:
+
+    # narrator "Она распахнула веки. В ее налитых кровью алых глазах забилась слепая, захлебывающаяся паника, смешанная с бешеной яростью."
+    narrator "Her eyes snapped open. Blind, choking panic surged in her bloodshot crimson gaze alongside rabid fury."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:699
+translate english_us chapter4_5_lily_studio_aed74474:
+
+    # narrator "Она снова начала неистово, грубо тереться о меня тазом, вжимаясь бедрами все сильнее в отчаянной попытке вызвать физическую реакцию и разбудить то 'предательское тепло'. Ее пальцы впивались в мои плечи и запястья до острой боли, а лихорадочное, палящее дыхание хлестало мне в шею и губы, пока она срывалась на визгливый крик."
+    narrator "She began grinding her hips against me again, frantically and roughly, bearing down harder in a desperate bid to force a physical response and wake that 'treacherous heat.' Her fingers dug into my shoulders and wrists hard enough to sting while her feverish, scalding breath lashed against my neck and lips, her voice cracking into a shrill scream."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:710
+translate english_us chapter4_5_lily_studio_10e220a5:
+
+    # lily "НУ ПОЧЕМУ?! ПОЧЕМУ ТЫ НЕ ПУСКАЕШЬ МЕНЯ?!"
+    lily "WHY?! WHY WON'T YOU LET ME IN?!"
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:717
+translate english_us chapter4_5_lily_studio_91d93c1e:
+
+    # narrator "И в следующую секунду паника в ее чертах остыла, сменившись мертвой, расчетливой жестокостью. Она поняла, что 'по любви' не выйдет. Ее голос упал до зловещего шепота."
+    narrator "Then, a second later, the panic drained from her face, replaced by cold, calculating cruelty. She realized 'love' wasn't going to work. Her voice dropped to a sinister whisper."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:730
+translate english_us chapter4_5_lily_studio_42c840ad:
+
+    # narrator "Она склонилась вплотную, заслоняя свет в нескольких сантиметрах от моего лица. Багровые глаза с хищным, болезненным любопытством изучали меня, жадно вдыхая мой страх и отравленное, постыдное возбуждение."
+    narrator "She leaned right down, blocking out the light inches from my face. Her crimson eyes studied me with cruel, sick curiosity, greedily drinking in my terror and poisoned, shameful arousal."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:734
+translate english_us chapter4_5_lily_studio_fb32832c:
+
+    # lily "Открой ротик~ Ах, да. Ты даже пошевелиться не можешь..."
+    lily "Open wide~ Oh, right. You can't even move..."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:740
+translate english_us chapter4_5_lily_studio_4278886a:
+
+    # narrator "Она тихо, лихорадочно рассмеялась — и ее губы с жестокой силой врезались в мои."
+    narrator "She let out a quiet, feverish laugh, and then her lips slammed violently against mine."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:742
+translate english_us chapter4_5_lily_studio_d7b99775:
+
+    # narrator "Это не было поцелуем. Это было грубое, удушающее, паразитическое вторжение."
+    narrator "It wasn't a kiss. It was a crude, suffocating, parasitic invasion."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:744
+translate english_us chapter4_5_lily_studio_ec9ded24:
+
+    # narrator "Сквозь сомкнутые зубы в меня хлынул густой, удушливый мрак."
+    narrator "Through my clenched teeth, a thick, choking blackness poured straight into me."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:754
+translate english_us chapter4_5_lily_studio_5f230600:
+
+    # narrator "Сквозь дурман яда, сквозь ледяной вакуум... Нари впилась в запертые, ампутированные пласты моей памяти."
+    narrator "Through the haze of venom, through the freezing vacuum... Nari sank her teeth into the locked, amputated layers of my memory."
+
+# game/game-scripts/chapters/chapter4.5/9-lily-rescue.rpy:756
+translate english_us chapter4_5_lily_studio_990c56cf:
+
+    # narrator "Она увидела то, что было будто вырезано из моего сознания: далекий дом в Японии, мерцающие золотые нити душ в руках матери, оборванные связи и пустоту, оставленную распадом."
+    narrator "She saw what felt as though it had been carved right out of my mind: a distant house in Japan, shimmering golden threads of souls held in my mother's hands, severed bonds, and the emptiness left behind by decay."
 

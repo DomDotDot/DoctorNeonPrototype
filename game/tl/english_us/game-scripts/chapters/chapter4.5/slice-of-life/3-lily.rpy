@@ -424,7 +424,7 @@ translate english_us chapter4_5_lily_flashback_e9e98c56:
 translate english_us chapter4_5_lily_flashback_627339d2:
 
     # lily "Но... зачем прятаться? Улица же пустая, можно прост-{nw}"
-    lily "But... why hide? The street is empty, we can just-{nw}"
+    lily "But... why hide? The street is empty, we can just...{nw}"
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:197
 translate english_us chapter4_5_lily_flashback_6b8b6213:
@@ -436,7 +436,7 @@ translate english_us chapter4_5_lily_flashback_6b8b6213:
 translate english_us chapter4_5_lily_flashback_ecb09f98:
 
     # lily "Ай! Нари, мне боль-{nw}"
-    lily "Ouch! Nari, that hur-{nw}"
+    lily "Ouch! Nari, that hur...{nw}"
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:203
 translate english_us chapter4_5_lily_flashback_041f8570:
@@ -448,7 +448,7 @@ translate english_us chapter4_5_lily_flashback_041f8570:
 translate english_us chapter4_5_lily_flashback_09d10173:
 
     # narrator "Ее ладонь — холодная, липкая с силой зажала мне рот, вдавливая голову в кирпичи."
-    narrator "Her palm—cold, clammy—slammed over my mouth, pressing my head into the bricks."
+    narrator "Her palm, cold and clammy, slammed over my mouth, pressing my head into the bricks."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:203
 translate english_us chapter4_5_lily_flashback_4355a2d3:
@@ -598,4 +598,169 @@ translate english_us chapter4_5_lily_flashback_bdb04eb4:
 translate english_us chapter4_5_lily_flashback_92fc3504:
 
     # lily "{=thoughts}Спасите... кто-нибудь... папа... Я не хочу..."
-    lily "{=thoughts}Help... somebody... Daddy... I don't want to..."
+    lily "{=thoughts}Help... somebody... Daddy... I don't want to..."# TODO: Translation updated at 2026-10-21 01:27
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:21
+translate english_us chapter4_5_lily_flashback_7d3a5784:
+
+    # narrator "Я чувствую себя воровкой, незваной гостьей. Я ворвалась в их мир, в их дружбу..."
+    narrator "I feel like a thief, an uninvited guest. I barged into their world, into their friendship..."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:142
+translate english_us chapter4_5_lily_flashback_097b7b8c:
+
+    # lily "{=whisper}Папочка... прости меня. Я была такой дурой. Ты... ты был прав во всем.{/whisper}"
+    lily "{=whisper}Daddy... forgive me. I was such a fool. You... you were right about everything.{/whisper}"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:161
+translate english_us chapter4_5_lily_flashback_a63876c2:
+
+    # narrator "На душе стало так легко. Впервые за эти два дня. Я возвращалась домой. Я поступила правильно."
+    narrator "My heart felt so light. For the first time in two days. I was going home. I'd done the right thing."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:197
+translate english_us chapter4_5_lily_flashback_e5eb568a:
+
+    # narrator "Не дав мне закончить, она с силой рванула меня в темный, сырой проем между домами, куда едва долетали капли начинающегося дождя. Удар спиной о холодную кирпичную стену выбил воздух из легких."
+    narrator "Before I could finish, she yanked me hard into a dark, damp gap between the buildings, where the first drops of rain barely reached. My back slammed against the cold brick wall, knocking the wind out of my lungs."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:206
+translate english_us chapter4_5_lily_flashback_647757e8:
+
+    # narrator "В кармане пальто вдруг надрывно завибрировал телефон — папа, встревоженный моим сорванным голосом, тут же перезванивал. Я инстинктивно потянулась к нему, но Нари с нечеловеческой, выворачивающей суставы силой заломила мое запястье за спину."
+    narrator "My phone suddenly buzzed frantically in my coat pocket. Dad, alarmed by how broken my voice had sounded, was calling right back. I reached for it on instinct, but Nari wrenched my wrist behind my back with inhuman, joint-twisting strength."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:208
+translate english_us chapter4_5_lily_flashback_8584e9b8:
+
+    # narrator "В плече сухо хрустнуло — белая вспышка боли полоснула по нервам. Телефон вырвался из ослабевших пальцев, с громким стуком ударился о мокрую мостовую, и от удара сам собой включился динамик громкой связи."
+    narrator "Something snapped dryly in my shoulder, sending a white flash of pain ripping through my nerves. The phone slipped from my numb fingers, hit the wet pavement with a loud clatter, and switched onto speakerphone from the impact."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:211
+translate english_us chapter4_5_lily_flashback_01035d08:
+
+    # argon "Лили, дочка, ты где?! Алло?! Лили, ответь мне!"
+    argon "Lily, sweetheart, where are you?! Hello?! Lily, answer me!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:214
+translate english_us chapter4_5_lily_flashback_53c34574:
+
+    # narrator "Нари даже не вздрогнула. Ее каблук с сухим, беспощадным хрустом впечатался прямо в светящийся экран — папин голос захлебнулся в треске стекла и оборвался навсегда."
+    narrator "Nari didn't even flinch. Her heel came down straight onto the glowing screen with a dry, merciless crunch. Dad's voice choked out in the crack of glass and cut off forever."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:216
+translate english_us chapter4_5_lily_flashback_0dc2d8e4:
+
+    # narrator "Я дернулась всем телом, пытаясь закричать и оттолкнуть ее, но ее свободная рука выхватила из-под ног тяжелый обломок камня. Глухой, оглушающий удар обрушился вскользь по виску. Мир перед глазами взорвался белыми искрами и поплыл."
+    narrator "I thrashed with everything I had, trying to scream and shove her off, but her free hand snatched a heavy chunk of stone from the ground. A dull, deafening blow glanced across my temple. White sparks burst across my vision, and the world swam."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:222
+translate english_us chapter4_5_lily_flashback_826418c9:
+
+    # narrator "Ноги подкосились. Я сползла бы на мокрый асфальт, если бы она не перехватила меня за горло, намертво впечатывая затылок в шершавый кирпич."
+    narrator "My knees buckled. I would have slid straight onto the wet asphalt if she hadn't caught me by the throat, pinning the back of my head hard against the rough brick."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:224
+translate english_us chapter4_5_lily_flashback_a45880a7:
+
+    # narrator "Ее ладонь была ледяной и липкой, как мокрая глина. Воздух с хрипом застрял в пережатой трахее; я судорожно царапала ее запястье, но пальцы не слушались, а в ушах стоял тупой звон после удара."
+    narrator "Her palm felt freezing and clammy, like wet clay. A rasping wheeze caught in my crushed windpipe; I clawed frantically at her wrist, but my fingers wouldn't obey, and a dull ringing from the blow filled my ears."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:226
+translate english_us chapter4_5_lily_flashback_97f163db:
+
+    # narrator "Я подняла глаза сквозь пелену слез и крови — и меня прошил парализующий ужас."
+    narrator "I looked up through a blur of tears and blood, and paralyzing terror shot through me."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:228
+translate english_us chapter4_5_lily_flashback_c2fc2b8d:
+
+    # narrator "На лице Нари не осталось ни прежней робости, ни тепла. В тусклом свете далекого фонаря белки ее глаз медленно заливала густая багровая краснота, а губы кривились от ядовитой, выжигающей нутро горечи."
+    narrator "Not a trace of Nari's old shyness or warmth remained on her face. In the dim glow of a distant streetlight, a thick crimson red slowly flooded the whites of her eyes while her lips twisted with a corrosive, venomous bitterness."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:232
+translate english_us chapter4_5_lily_flashback_4cd9c999:
+
+    # nari "Уезжаешь?.. Бросаешь всё и просто вернешься к нему?"
+    nari "Leaving?.. Throwing it all away to just run back to him?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:234
+translate english_us chapter4_5_lily_flashback_702ed931:
+
+    # nari "Ты ведь даже не старалась, Лили... Ты просто взяла гитару — и она сразу посмотрела на тебя. Как на чудо."
+    nari "You didn't even try, Lily... You just picked up a guitar, and she immediately looked at you like you were a miracle."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:236
+translate english_us chapter4_5_lily_flashback_bc314a90:
+
+    # nari "У тебя есть голос. У тебя есть талант. У тебя есть отец, который ждет тебя дома. У тебя есть право быть настоящей — а у меня только пустая тень!"
+    nari "You have a voice. You have talent. You have a father waiting for you at home. You get to be real, and all I have is an empty shadow!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:238
+translate english_us chapter4_5_lily_flashback_422d6a7d:
+
+    # nari "Нет. Ты никуда не уйдешь. Отдай мне это. Твое лицо, твои руки, твое место рядом с Серафиной... теперь всё это будет моим!"
+    nari "No. You're not going anywhere. Give it to me. Your face, your hands, your place beside Seraphina... it's all going to be mine now!"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:242
+translate english_us chapter4_5_lily_flashback_e6ff8dbf:
+
+    # narrator "Ее ледяные пальцы со скрежетом впились мне в щеки — до хруста в челюсти, до крови на прокушенных губах насильно разжимая сведенные судорогой зубы."
+    narrator "Her freezing fingers dug brutally into my cheeks, straining my jaw until it popped, drawing blood from my bitten lips as she pried my clenched teeth apart."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:244
+translate english_us chapter4_5_lily_flashback_6c6d3118:
+
+    # narrator "Ее лицо надвинулось вплотную, закрывая мокрое ночное небо. И ее губы с жестокой, удушающей силой накрыли мои."
+    narrator "Her face loomed right over mine, blotting out the wet night sky. Then her lips slammed onto mine with cruel, suffocating force."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:246
+translate english_us chapter4_5_lily_flashback_216ce3a8:
+
+    # narrator "Это был мой первый поцелуй. И это было чудовищно омерзительно — беспощадное, ломающее вторжение, от которого выворачивало душу."
+    narrator "It was my first kiss. And it was utterly revolting, a merciless, breaking invasion that turned my soul inside out."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:248
+translate english_us chapter4_5_lily_flashback_b158001a:
+
+    # narrator "Я пыталась задохнуться, прикусить ей губу, лишь бы не пустить внутрь, но прямо изо рта Нари в мою глотку хлынуло нечто леденящее, живое и бесформенное — вязкая черная слизь и едкий дым с привкусом сырой кладбищенской земли."
+    narrator "I tried to hold my breath, tried to bite her lip, anything to keep her out, but straight from Nari's mouth something freezing, alive, and shapeless poured down my throat: viscous black slime and acrid smoke tasting of damp graveyard dirt."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:250
+translate english_us chapter4_5_lily_flashback_b2d845ad:
+
+    # narrator "Оно распирало горло, заливало легкие и растекалось по венам, горячее и ледяное одновременно, вгрызаясь в мысли, в память, в каждую клетку тела."
+    narrator "It forced my throat wide, flooded my lungs, and spread through my veins, scalding and freezing all at once, chewing into my thoughts, my memories, every cell in my body."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:252
+translate english_us chapter4_5_lily_flashback_4b323be2:
+
+    # narrator "Черная масса вытесняла воздух, вытравливала боль и слезы, переписывала сам мой пульс под чужую волю, заживо выскребая Лили из ее собственного тела."
+    narrator "The black mass pushed out the air, burned away the pain and tears, rewrote my very pulse to someone else's will, scraping Lily alive out of her own body."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:258
+translate english_us chapter4_5_lily_flashback_fde6a8e8:
+
+    # narrator "Свет уличного фонаря над крышами начал дробиться и гаснуть, расплываясь, как грязное пятно на черной воде."
+    narrator "The glow of the streetlight above the rooftops fractured and dimmed, blurring like a dirty stain on black water."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:260
+translate english_us chapter4_5_lily_flashback_c77bd439:
+
+    # narrator "Мои пальцы, еще мгновение назад судорожно царапавшие мокрый кирпич до сломанных ногтей, бессильно разжались и повисли плетью."
+    narrator "My fingers, scratching frantically at the wet brick until my nails snapped just a second ago, went limp and fell slack."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:262
+translate english_us chapter4_5_lily_flashback_65974d08:
+
+    # narrator "Я проваливалась в глухую, бездонную тьму, чувствуя, как чужое отчаянное сознание примеряет мою кожу, мой голос и мое еще теплое тело. Я тонула в чужой пустоте. В тишине. В одиночестве."
+    narrator "I sank into a hollow, bottomless dark, feeling someone else's desperate mind try on my skin, my voice, and my still-warm body. I was drowning in someone else's emptiness. In silence. All alone."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/3-lily.rpy:265
+translate english_us chapter4_5_lily_flashback_d87a6238:
+
+    # lily "{=thoughts}Спасите... кто-нибудь... папа... Она внутри меня... Я не хочу... не хочу исчезать...{/thoughts}"
+    lily "{=thoughts}Help... somebody... Dad... She's inside me... I don't want to... I don't want to disappear...{/thoughts}"
+

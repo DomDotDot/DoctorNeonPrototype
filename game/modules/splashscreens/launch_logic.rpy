@@ -7,14 +7,19 @@ define config.end_splash_transition = Dissolve(1.2)
 # Логотип студии
 image studio_logo_img = "gui/studio-logo.png"
 
-# Логотип игры
-image game_title_logo = "gui/main_menu/logo3.png"
+# Логотип игры (синхронизирован с новогодним ивентом главного меню)
+image game_title_logo = ConditionSwitch(
+    "is_newyear_event_active()", "gui/main_menu/logo3_newyear.avif",
+    "True", "gui/main_menu/logo3.avif"
+)
 
 # Переменные для отслеживания запуска
 default persistent.firstlaunch = True
 default persistent.last_run_version = None 
 default persistent.seen_splash = False
 default persistent.first_game_warning_seen = False
+default persistent.prologue_completed = False
+default persistent.prologue_first_run = False
 
 
 # ------------------------------------------------------------------------------
@@ -31,14 +36,16 @@ transform splash_studio_fade:
 
 
 # ------------------------------------------------------------------------------
-# 2. Трансформация логотипа игры (Расширение по центру -> Скольжение наверх)
+# 2. Трансформация логотипа игры (Расширение по центру -> Скольжение в левый сайдбар)
 # ------------------------------------------------------------------------------
 transform splash_logo_full:
-    xalign 0.5
+    xpos 0.5
+    xanchor 0.5
     ypos 0.5
     yanchor 0.5
     alpha 0.0
     zoom 0.94
+    subpixel True
     # Фаза 1: Плавное проявление и медленное кинематографичное расширение
     parallel:
         easein 0.8 alpha 1.0
@@ -46,17 +53,19 @@ transform splash_logo_full:
         ease 2.2 zoom 1.0
     # Фаза 2: Пауза после завершения полосы загрузки
     pause 0.2
-    # Фаза 3: Плавное скольжение наверх к позиции логотипа в главном меню (ypos 25, yanchor 0.0)
-    easein_cubic 0.85 ypos 25 yanchor 0.0
+    # Фаза 3: Плавный перелёт ровно в позицию логотипа левого сайдбара (xpos 235, ypos 38, zoom 0.68)
+    easein_cubic 0.85 xpos 235 xanchor 0.5 ypos 38 yanchor 0.0 zoom 0.68
 
 
 # Фиксированное положение логотипа на позиции главного меню
 transform splash_logo_fixed_top:
-    xalign 0.5
-    ypos 25
+    xpos 235
+    xanchor 0.5
+    ypos 38
     yanchor 0.0
     alpha 1.0
-    zoom 1.0
+    zoom 0.68
+    subpixel True
 
 
 # ------------------------------------------------------------------------------
@@ -72,8 +81,8 @@ init python:
         elif t < 1.6:
             msg = "VERIFYING DLC INTEGRITY & SHADERS • 88%"
         else:
-            msg = "SYSTEM INITIALIZED // READY 100%"
-        return Text(msg, substitute=False, size=11, bold=True, color="#94a3b8", font=gui.text_font), 0.05
+            msg = "RESONANCE READY • 100%"
+        return Text(msg, substitute=False, size=18, font=UI_FONT_MEDIUM, color=UI_TEXT_SECONDARY), 0.05
 
 transform splash_loader_container:
     alpha 0.0
@@ -85,10 +94,10 @@ transform splash_loader_container:
 transform splash_bar_progress:
     xsize 0
     pause 0.2
-    easein 0.5 xsize 120
-    ease 0.6 xsize 270
-    ease 0.4 xsize 380
-    easeout 0.3 xsize 440
+    easein 0.5 xsize 140
+    ease 0.6 xsize 310
+    ease 0.4 xsize 440
+    easeout 0.3 xsize 500
 
 screen splash_loader():
     zorder 105
@@ -97,25 +106,24 @@ screen splash_loader():
         align (0.5, 0.88)
         vbox:
             align (0.5, 0.5)
-            spacing 6
+            spacing 10
 
-            # Кибер-строка статуса
             hbox:
                 align (0.5, 0.5)
                 spacing 10
-                text "SYS.INIT //" size 11 bold True color "#00d4ff" font gui.text_font
+                text "INIT //" size 18 font UI_FONT_BOLD color UI_ACCENT_ICE
                 add DynamicDisplayable(loader_status)
 
-            # Тонкая неоновая полоска прогресса
+            # Тонкая ледяно-голубая полоска прогресса
             frame:
-                background Solid("#111827")
-                xsize 440
-                ysize 3
+                background Solid("#0c1830")
+                xsize 500
+                ysize 4
                 padding (0, 0)
-                
+
                 frame at splash_bar_progress:
-                    background Solid("#00d4ff")
-                    ysize 3
+                    background Solid(UI_ACCENT_ICE)
+                    ysize 4
 
 
 # ------------------------------------------------------------------------------
@@ -141,7 +149,7 @@ label _intro_splash_sequence:
     # Сцена 2: Заставка игры (logo3 в центре, расширение) + полоска загрузки
     # Сцена 3: Скольжение логотипа наверх к позиции главного меню
     # --------------------------------------------------------------------------
-    play sound "audio/sfx/logo-reveal.mp3" volume 0.5
+    play sound "audio/sfx/logo-reveal.opus" volume 0.5
     show game_title_logo at splash_logo_full
     show screen splash_loader
 
@@ -153,6 +161,7 @@ label _intro_splash_sequence:
     hide screen splash_loader
     show game_title_logo at splash_logo_fixed_top
 
+    $ config.end_splash_transition = Dissolve(1.2)
     $ persistent.seen_splash = True
     return
 
@@ -164,14 +173,14 @@ label new_game_warning_flow:
     $ _warning_step = 1
     while _warning_step <= 2:
         if _warning_step == 1:
-            call screen content_warning_screen with dissolve
+            call screen age_warning with dissolve
             $ _res = _return
             if _res == "cancel":
                 $ MainMenu(confirm=False)()
             else:
                 $ _warning_step = 2
         elif _warning_step == 2:
-            call screen content_warning with dissolve
+            call screen ai_disclaimer with dissolve
             $ _res = _return
             if _res == "back":
                 $ _warning_step = 1
@@ -180,6 +189,6 @@ label new_game_warning_flow:
 
     $ persistent.first_game_warning_seen = True
     $ renpy.save_persistent()
-    if renpy.has_screen("content_warning") and hasattr(store, "save_ai_disclaimer_notification"):
+    if renpy.has_screen("ai_disclaimer") and hasattr(store, "save_ai_disclaimer_notification"):
         $ save_ai_disclaimer_notification()
     return

@@ -28,7 +28,7 @@ translate english_us chapter1_lab_morning_307339d4:
 translate english_us chapter1_lab_morning_9665cfb1:
 
     # narrator "Экран пестрел бессмысленной мешаниной символов – результат ее ночного 'творчества' лицом в клавиатуру."
-    narrator "The screen was a meaningless jumble of characters—the result of her nightly 'creative work' via face-plant."
+    narrator "The screen was a meaningless jumble of characters, the result of her nightly 'creative work' via face-plant."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:23
 translate english_us chapter1_lab_morning_d13fc313:
@@ -94,7 +94,7 @@ translate english_us chapter1_lab_morning_0366c7ef:
 translate english_us chapter1_lab_morning_4e8f21cc:
 
     # narrator "Ее рука автоматически потянулась к ящику стола и извлекла личную USB-флешку – нарушение всех мыслимых правил безопасности компании."
-    narrator "Her hand automatically reached into her desk drawer and pulled out a personal USB flash drive—a violation of every conceivable company security protocol."
+    narrator "Her hand automatically reached into her desk drawer and pulled out a personal USB flash drive, a violation of every conceivable company security protocol."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:46
 translate english_us chapter1_lab_morning_1ee567d2:
@@ -172,7 +172,7 @@ translate english_us chapter1_lab_morning_893f1b86:
 translate english_us chapter1_lab_morning_6960b364:
 
     # narrator "Мысль не успела оформиться. Тишину лаборатории разорвал оглушительный грохот – как будто кто-то с ноги вышиб дверь."
-    narrator "The thought didn't have time to form. The lab's silence was shattered by a deafening crash—as if someone had kicked the door in."
+    narrator "The thought didn't have time to form. The lab's silence was shattered by a deafening crash, as if someone had kicked the door in."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:81
 translate english_us chapter1_lab_morning_05c5d724:
@@ -190,7 +190,7 @@ translate english_us chapter1_lab_morning_efd32d5f:
 translate english_us chapter1_lab_morning_9177575a:
 
     # narrator "Яркая, шумная, полная жизни – и совершенно неуместная в этой стерильной лаборатории."
-    narrator "Bright, loud, full of life—and completely out of place in this sterile laboratory."
+    narrator "Bright, loud, full of life, and completely out of place in this sterile laboratory."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:81
 translate english_us chapter1_lab_morning_d1d95aa2:
@@ -214,7 +214,7 @@ translate english_us chapter1_lab_morning_cc48a7e9:
 translate english_us chapter1_lab_morning_cbfe1413:
 
     # narrator "Неон и Алекс – подруги поневоле, связавшие себя годами совместной работы, обедов, перекуров и взаимных прикрытий перед начальством."
-    narrator "Neon and Alex—friends by circumstance, bound by years of working together, lunches, smoke breaks, and covering for each other with the bosses."
+    narrator "Neon and Alex, friends by circumstance, bound by years of working together, lunches, smoke breaks, and covering for each other with the bosses."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:81
 translate english_us chapter1_lab_morning_ba0b4aec:
@@ -232,7 +232,7 @@ translate english_us chapter1_lab_morning_0b2644f7:
 translate english_us chapter1_lab_morning_d64a0fc7:
 
     # narrator "Не зависть – нет. Скорее, глухая ярость от несправедливости, от того, что ее собственные титанические усилия как будто обесценивались легкостью, с которой Алекс порхала по жизни и по карьерной лестнице, пока их пути не разошлись."
-    narrator "Not envy—no. More like a dull rage at the injustice of it all, at how her own titanic efforts seemed devalued by the ease with which Alex fluttered through life and up the career ladder, until their paths diverged."
+    narrator "Not envy, no. More like a dull rage at the injustice of it all, at how her own titanic efforts seemed devalued by the ease with which Alex fluttered through life and up the career ladder, until their paths diverged."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:81
 translate english_us chapter1_lab_morning_1d3ba947:
@@ -244,7 +244,7 @@ translate english_us chapter1_lab_morning_1d3ba947:
 translate english_us chapter1_lab_morning_ebffb05e:
 
     # alex "Опаньки! А я думала, ты уже дома дрыхнешь! Решила зайти птичек за окном послушать, пока начальства нет, а тут – сюрприз!"
-    alex "Ayo! And here I thought you'd be crashed out at home! Figured I'd pop in to listen to the birds while the bosses are away, and look what I find—a surprise!"
+    alex "Ayo! And here I thought you'd be crashed out at home! Figured I'd pop in to listen to the birds while the bosses are away, and look what I find: a surprise!"
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:108
 translate english_us chapter1_lab_morning_5ac79d8f:
@@ -466,7 +466,7 @@ translate english_us chapter1_lab_morning_d4b983d7:
 translate english_us chapter1_lab_morning_b4e05e90:
 
     # neon pouty "Но я действительн- {nw}"
-    neon pouty "But I really did—{nw}"
+    neon pouty "But I really did...{nw}"
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:193
 translate english_us chapter1_lab_morning_6b30f19b:
@@ -562,13 +562,13 @@ translate english_us chapter1_lab_morning_1b85b1a6:
 translate english_us chapter1_lab_morning_5daa126f:
 
     # narrator "Алекс убрала телефон, снова улыбаясь, но уже с деловым блеском в глазах."
-    narrator "Alex put her phone away, smiling again, but this time with a business-like glint in her eyes."
+    narrator "Alex put her phone away, smiling again, this time all business."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:230
 translate english_us chapter1_lab_morning_f254bc33:
 
     # alex happy "Ладно, пофиг. Пока у меня есть ты - мне ничего не страшно!"
-    alex happy "Fine, whatever. As long as we are together - I'm not afraid of anything!"
+    alex happy "Fine, whatever. As long as we're together, I'm not afraid of anything!"
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:230
 translate english_us chapter1_lab_morning_d7a059c2:
@@ -828,7 +828,7 @@ translate english_us chapter1_lab_morning_415e074b:
 translate english_us chapter1_lab_morning_d7a908f4:
 
     # narrator "Алекс убрала телефон, тряхнула кудрями, прогоняя страх. Она снова улыбнулась, но уже с деловым блеском в глазах."
-    narrator "Alex put her phone away and shook her curls, shaking off the fear. She smiled again, but this time with a businesslike glint in her eyes."
+    narrator "Alex put her phone away and shook her curls, shaking off the fear. She smiled again, looking all business."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:296
 translate english_us chapter1_lab_morning_3ef5380a:
@@ -940,19 +940,19 @@ translate english_us chapter1_lab_morning_67bdff8d:
 translate english_us chapter1_lab_morning_7f4d5bd5:
 
     # narrator "Неон и Алекс – подруги поневоле, связавшие себя годами совместной работы, обедов и взаимных прикрытий перед начальством."
-    narrator "Neon and Alex — involuntary friends bound together by years of teamwork, lunches, and covering for each other in front of management."
+    narrator "Neon and Alex, involuntary friends bound together by years of teamwork, lunches, and covering for each other in front of management."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:84
 translate english_us chapter1_lab_morning_7b2c6bee:
 
     # narrator "Не зависть – нет. Скорее, глухая ярость от несправедливости, от того, что ее собственные титанические усилия как будто обесценивались легкостью, с которой Алекс порхала по жизни, пока их пути не разошлись."
-    narrator "Not envy — no. Rather, a muffled rage at the injustice, at the fact that her own titanic efforts seemed to be devalued by the ease with which Alex fluttered through life until their paths diverged."
+    narrator "Not envy, no. Rather, a muffled rage at the injustice, at the fact that her own titanic efforts seemed to be devalued by the ease with which Alex fluttered through life until their paths diverged."
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:106
 translate english_us chapter1_lab_morning_43597a19:
 
     # alex "А я думала, ты уже дома дрыхнешь! Решила зайти птичек за окном послушать, пока начальства нет, а тут – сюрприз!"
-    alex "And I thought you were already crashing at home! Decided to drop by and listen to the birds outside while the bosses are gone, and here – a surprise!"
+    alex "And I thought you were already crashing at home! Decided to drop by and listen to the birds outside while the bosses are gone, and look: a surprise!"
 
 # game/game-scripts/chapters/chapter1/2-lab-morning.rpy:107
 translate english_us chapter1_lab_morning_720ee0d6:
@@ -1251,4 +1251,866 @@ translate english_us chapter1_lab_morning_79b886da:
 
     # narrator "На секунду всё приостановилось. А потом Алекс взорвалась хохотом. Громким, заразительным, без малейшего стеснения."
     narrator "For a moment, everything stopped. Then Alex burst into laughter. Loud, contagious, without the slightest hint of embarrassment."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:5
+translate english_us chapter1_lab_morning_5b1aa3a5:
+
+    # narrator "Пронзительный визг будильника вонзился в череп, выдернув меня из вязкого, липкого небытия. Я вскинулась, судорожно хватая ртом воздух."
+    narrator "The shrill screech of my alarm pierced straight through my skull, dragging me out of heavy, sticky oblivion. I shot upright, gasping frantically for air."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:12
+translate english_us chapter1_lab_morning_9811aef0:
+
+    # narrator "Голова гудела чугунным колоколом. Щека намертво прилипла к пластиковым клавишам. Клавиатура... была мокрой."
+    narrator "My head rang like a cast-iron bell. My cheek was stuck fast to the plastic keys. The keyboard... was wet."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:12
+translate english_us chapter1_lab_morning_e8334389:
+
+    # narrator "Слюна. Господи... Я торопливо отерла подбородок рукавом халата, сгорая от нелепого стыда."
+    narrator "Drool. Good grief... I hurriedly wiped my chin with my lab coat sleeve, burning with absurd embarrassment."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:12
+translate english_us chapter1_lab_morning_5f9c20af:
+
+    # narrator "Экран монитора встретил меня диким узором из бессмысленных символов — ночным автографом моего собственного лица."
+    narrator "The monitor greeted me with a wild smear of gibberish, my own face's overnight autograph."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:24
+translate english_us chapter1_lab_morning_caa15234:
+
+    # narrator "Я попыталась отодвинуть клавиатуру в сторону, но кнопки застряли намертво. Впрочем, досада испарилась в ту же секунду, когда взгляд упал на угол экрана."
+    narrator "I tried to shove the keyboard aside, only to find the keys jammed solid. Still, the annoyance vanished the instant my eyes fell on the corner of the screen."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:28
+translate english_us chapter1_lab_morning_26f09888:
+
+    # narrator "Дрожащей рукой я дернула мышь, забыв обо всем на свете."
+    narrator "With a trembling hand, I jerked the mouse, forgetting everything else in the world."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:28
+translate english_us chapter1_lab_morning_23027a6b:
+
+    # narrator "Поверх рабочих окон сияло системное уведомление: \n 'ДЕШИФРОВКА ЗАВЕРШЕНА УСПЕШНО'"
+    narrator "Glowing right on top of my work windows was a system alert: \n 'DECRYPTION COMPLETED SUCCESSFULLY'"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:37
+translate english_us chapter1_lab_morning_f5331dab:
+
+    # narrator "Победный вопль сам вырвался из груди. Я подскочила на ноги, едва не опрокинув тяжелое кресло, готовая кружиться по лаборатории, как девчонка."
+    narrator "A triumphant shout tore straight out of me. I jumped to my feet, nearly tipping over the heavy chair, ready to spin around the lab like a little kid."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:39
+translate english_us chapter1_lab_morning_47c6065e:
+
+    # narrator "Чистый, пьянящий восторг затопил сознание. Это был триумф. Мой абсолютный, неоспоримый триумф."
+    narrator "Pure, heady elation flooded my head. This was triumph. My absolute, undeniable triumph."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:43
+translate english_us chapter1_lab_morning_911f4664:
+
+    # narrator "Но как иначе прикажете выживать в моем темпе? Сдавать казенный накопитель на вахту в восемнадцать ноль-ноль и униженно выпрашивать его для ночных смен? Абсурд."
+    narrator "How else am I supposed to work at my pace? Check an issued drive in at the security desk at eighteen hundred and beg for it back for night shifts? Ridiculous."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:43
+translate english_us chapter1_lab_morning_6aa3abc1:
+
+    # narrator "Плевать на их циркуляры. Когда я положу эти данные на стол совету директоров, все их бюрократические инструкции рассыплются в прах."
+    narrator "To hell with their memos. The second I lay this data in front of the board of directors, all their bureaucratic red tape will turn to dust."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:43
+translate english_us chapter1_lab_morning_5fb68281:
+
+    # narrator "Первый человек в истории, расшифровавший искусственный сигнал из глубокого космоса. Научное бессмертие — вот что это значит."
+    narrator "The first person in history to decode an artificial signal from deep space. Scientific immortality, plain and simple."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:43
+translate english_us chapter1_lab_morning_fda57fe9:
+
+    # narrator "И все же... на краю сознания царапнула странная деталь."
+    narrator "And yet... a strange detail scratched at the back of my mind."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:57
+translate english_us chapter1_lab_morning_d281fd23:
+
+    # neon suspicious "Стоп. А я... разве нажимала 'ОК'? Во сне, что ли?"
+    neon suspicious "Wait. Did I... actually click 'OK'? In my sleep, or what?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:59
+translate english_us chapter1_lab_morning_fbc9b2d9:
+
+    # narrator "Сон...? Ах, да. Тот странный, щемящий сон. Девушка с шелковыми волосами цвета метели и полночи. Ее взгляд..."
+    narrator "A dream...? Oh, right. That strange, aching dream. A girl with silken hair the color of snowstorms and midnight. Her eyes..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:59
+translate english_us chapter1_lab_morning_e50de7fe:
+
+    # narrator "Я потерла виски. Кто она? Почему этот образ отзывается в груди такой живой, физической болью? Просто бред переутомленного мозга. Но почему тогда от этого бреда так зябко?"
+    narrator "I rubbed my temples. Who is she? Why does that image stir such a sharp, physical ache in my chest? Just a worn-out brain misfiring. So why does it leave me feeling so cold?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:59
+translate english_us chapter1_lab_morning_48d796ff:
+
+    # narrator "Мысль ускользнула. Стерильную тишину коридора разорвал оглушительный грохот — будто кто-то выбил дверь ногой с разбега."
+    narrator "The thought slipped away. The sterile quiet of the hall shattered with a deafening bang, as if someone had taken a running kick at the door."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:70
+translate english_us chapter1_lab_morning_5d44d897:
+
+    # narrator "Я подпрыгнула на месте, сердце испуганно метнулось к горлу."
+    narrator "I jumped clean out of my skin, my heart leaping into my throat."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:70
+translate english_us chapter1_lab_morning_981aa8bc:
+
+    # narrator "В дверном проеме, залитая ярким утренним светом, стояла Алекс."
+    narrator "Standing in the doorway, bathed in bright morning light, was Alex."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:78
+translate english_us chapter1_lab_morning_c14f80fd:
+
+    # narrator "Она ворвалась в мою лабораторию, как солнечный ураган, вдребезги разнося стерильный покой."
+    narrator "She swept into my lab like a sunlit hurricane, blowing its sterile calm to pieces."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:78
+translate english_us chapter1_lab_morning_16fa1ef3:
+
+    # narrator "Я инстинктивно втянула голову в плечи. Яркая, громкая, бурлящая жизнью — совершенный антипод всему этому серому бетону."
+    narrator "I instinctively hunched my shoulders. Bright, loud, bursting with energy, the exact opposite of all this gray concrete."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:78
+translate english_us chapter1_lab_morning_39b4dba5:
+
+    # narrator "Она окинула помещение хозяйским взглядом, словно проверяла свои владения. Мне полагалось бы возмутиться, но стоило ей заглянуть мне в глаза с неподдельной тревогой, как всё раздражение растаяло без следа."
+    narrator "She swept the room with a proprietary glance, as if inspecting her own turf. I ought to have snapped at her, yet the moment she met my eyes with genuine concern, every trace of irritation melted away."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:89
+translate english_us chapter1_lab_morning_cdf159f7:
+
+    # alex @ flirty "Хотя чему я удивляюсь? Ключи-то на вахте так и не появились..."
+    alex @ flirty "Though why am I surprised? Your keys still haven't turned up at the front desk..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:91
+translate english_us chapter1_lab_morning_210e0e71:
+
+    # narrator "Я всё еще прижимала ладонь к груди, пытаясь унять бешеный пульс."
+    narrator "I was still pressing a palm to my chest, trying to slow my racing pulse."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:96
+translate english_us chapter1_lab_morning_c26608ad:
+
+    # narrator "Она пропустила мою жалобу мимо ушей, подошла вплотную и бесцеремонно оглядела меня с головы до ног."
+    narrator "She ignored my complaint completely, stepped right up, and looked me over from head to toe without ceremony."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:100
+translate english_us chapter1_lab_morning_8f09da2c:
+
+    # alex worried "Господи, Неон, ты в зеркало давно заглядывала? Синяки под глазами скоро до ключиц дойдут!"
+    alex worried "Jeez, Neon, when's the last time you looked in a mirror? Those dark circles under your eyes are gonna hit your collarbones soon!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:100
+translate english_us chapter1_lab_morning_62de35e7:
+
+    # alex worried "Ты целую неделю из этой норы носа не кажешь! Там, снаружи, вообще-то солнце светит и люди живут!"
+    alex worried "You haven't poked your nose out of this burrow for a whole week! There's actually sunshine and real people out there, you know!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:107
+translate english_us chapter1_lab_morning_c3ab5203:
+
+    # narrator "Я не сдержала слабой улыбки. Алекс в своем репертуаре."
+    narrator "I couldn't help a faint smile. Classic Alex."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:109
+translate english_us chapter1_lab_morning_b8828663:
+
+    # neon shy "Парни? Алекс, ты в своем уме?"
+    neon shy "Guys? Alex, have you lost your mind?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:119
+translate english_us chapter1_lab_morning_0f4022ab:
+
+    # alex "Эх, Неон, Неон... Ничего-то ты не понимаешь в простых радостях жизни."
+    alex "Oh, Neon, Neon... You really don't get the simple pleasures of life."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:121
+translate english_us chapter1_lab_morning_525fadc4:
+
+    # narrator "Она комично надула губы, но уже через секунду ее лицо озарилось лукавой улыбкой."
+    narrator "She pouted dramatically, though a second later a sly smile lit up her face."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:123
+translate english_us chapter1_lab_morning_8c45a441:
+
+    # alex happy "Ты же хвасталась, что сегодня добьешь этот проклятый сигнал!"
+    alex happy "You were bragging you'd finally crack that damn signal today!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:129
+translate english_us chapter1_lab_morning_5d4bc33a:
+
+    # alex smug questioning "Ну и как? Поймала своих зеленых человечков за хвост?"
+    alex smug questioning "So? Did you catch your little green men by the tail?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:131
+translate english_us chapter1_lab_morning_608f7b14:
+
+    # narrator "При упоминании открытия во мне вновь проснулась строгая собранность."
+    narrator "Mention of the discovery snapped my focus right back into place."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:133
+translate english_us chapter1_lab_morning_e8ca7190:
+
+    # neon neutral "Да. Дешифровка завершена. Полный успех. Только вот..."
+    neon neutral "Yes. Decryption's done. Total success. It's just..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:139
+translate english_us chapter1_lab_morning_f8762375:
+
+    # alex concerned "Что? Что стряслось?"
+    alex concerned "What? What happened?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:141
+translate english_us chapter1_lab_morning_2f4007c3:
+
+    # neon @ shy "Да нет... ерунда. Показалось."
+    neon @ shy "No, it's... nothing. Just my imagination."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:142
+translate english_us chapter1_lab_morning_843b075c:
+
+    # neon "Главная катастрофа в том, что я, кажется, угробила рабочую клавиатуру. Пока спала."
+    neon "The real disaster is that I think I fried my work keyboard. While I was asleep."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:144
+translate english_us chapter1_lab_morning_1d57a18c:
+
+    # alex sad "Угробила? Чем?!"
+    alex sad "Fried it? With what?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:149
+translate english_us chapter1_lab_morning_5b64a0d9:
+
+    # narrator "Я отвела взгляд, чувствуя, как уши предательски заливает краской."
+    narrator "I looked away, feeling heat rush straight to the tips of my ears."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:151
+translate english_us chapter1_lab_morning_92261d13:
+
+    # narrator "Секундная пауза — и лаборатория содрогнулась от хохота. Громкого, раскатистого, до слез."
+    narrator "One silent second passed, and then the lab shook with laughter. Loud, rolling, laugh-till-you-cry laughter."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:154
+translate english_us chapter1_lab_morning_897e9ff7:
+
+    # alex laugh "ПХА-ХА-ХА-ХА! СЛЮНОЙ?! Ты серьезно?!"
+    alex laugh "BWA-HA-HA-HA! DROOL?! Are you serious?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:154
+translate english_us chapter1_lab_morning_a2a9fe7d:
+
+    # alex laugh "Ученый с мировым именем залила технику слюнями во сне?!"
+    alex laugh "A world-class scientist shorted out her hardware by drooling on it in her sleep?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:154
+translate english_us chapter1_lab_morning_0d0d93ab:
+
+    # alex laugh "Ой, не могу... держите меня!"
+    alex laugh "Oh man, I can't... somebody hold me!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:162
+translate english_us chapter1_lab_morning_aa386842:
+
+    # alex laugh tear "Фух... ха-ха..."
+    alex laugh tear "Phew... haha..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:162
+translate english_us chapter1_lab_morning_b14b0ea4:
+
+    # alex laugh tear "Всё, Неон, ты сделала мой день!"
+    alex laugh tear "Okay, Neon, you officially made my day!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:168
+translate english_us chapter1_lab_morning_2df47d96:
+
+    # narrator "Она промокнула пальцем выступившие от смеха слезы."
+    narrator "She dabbed away the tears of laughter with a fingertip."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:172
+translate english_us chapter1_lab_morning_216854aa:
+
+    # narrator "Я насупилась, чувствуя, как пылают щеки."
+    narrator "I scowled, my cheeks burning hot."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:174
+translate english_us chapter1_lab_morning_65fa8671:
+
+    # neon pouty "Но я же не специальн— {nw}"
+    neon pouty "Hey, I didn't do it on purp...{nw}"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:176
+translate english_us chapter1_lab_morning_5fdb3e89:
+
+    # alex wink "Да ладно тебе дуться."
+    alex wink "Aw, don't sulk."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:190
+translate english_us chapter1_lab_morning_9cd96ce8:
+
+    # narrator "Сухой, звонкий треск разряда. Лазурная искра сверкнула между пальцами так ярко, что на миг затмила дневной свет."
+    narrator "A dry, crisp snap of static. An azure spark flashed between our fingers so brightly it drowned out the daylight for a split second."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:190
+translate english_us chapter1_lab_morning_cacc1382:
+
+    # narrator "Алекс вскрикнула и отдернула руку, тряся обожженной кистью."
+    narrator "Alex yelped and yanked her hand back, shaking out her stung fingers."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:198
+translate english_us chapter1_lab_morning_9d33db8e:
+
+    # neon shy "Прости... прости, пожалуйста! Я не хотела."
+    neon shy "Sorry... I'm really sorry! I didn't mean to."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:200
+translate english_us chapter1_lab_morning_f8825ab3:
+
+    # alex pleading "Господи, Неон, почему ты вечно под напряжением?"
+    alex pleading "God, Neon, why are you always carrying a live charge?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:200
+translate english_us chapter1_lab_morning_a702dcaf:
+
+    # alex pleading "Каждое прикосновение — словно за оголенный провод хватаешься!"
+    alex pleading "Every time I touch you, it's like grabbing a bare wire!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:206
+translate english_us chapter1_lab_morning_a68adf1d:
+
+    # neon neutral "Это... воздух в помещении пересушен. И синтетика халата накапливает статику."
+    neon neutral "It's... the air in here is way too dry. And synthetic lab coats build up static."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:208
+translate english_us chapter1_lab_morning_106bab3a:
+
+    # alex "Ага, конечно, воздух."
+    alex "Yeah, sure, blame the air."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:208
+translate english_us chapter1_lab_morning_005164c1:
+
+    # alex "Ты просто ходячий конденсатор! Скоро лампочки во рту зажигать начнешь."
+    alex "You're a walking capacitor! Pretty soon you'll be lighting up bulbs in your mouth."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:208
+translate english_us chapter1_lab_morning_840b8cca:
+
+    # alex "Может, потому ты так и светишься, когда говоришь про свои созвездия?"
+    alex "Maybe that's why you glow like that whenever you talk about your constellations?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:216
+translate english_us chapter1_lab_morning_d7cfe365:
+
+    # narrator "Она посмотрела на меня с теплой, обеспокоенной нежностью."
+    narrator "She looked at me with warm, worried affection."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:216
+translate english_us chapter1_lab_morning_099401fc:
+
+    # narrator "А я потерла плечо в месте разряда. Там разлилось странное, невесомое онемение — словно на долю секунды гравитация в этой точке перестала существовать."
+    narrator "I rubbed my shoulder where the spark had struck. A strange, weightless numbness spread across the spot, as if gravity had briefly ceased to exist right there."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:222
+translate english_us chapter1_lab_morning_c9b3c5f5:
+
+    # neon "{=thoughts}Будто само пространство противится тому, чтобы я сближалась с людьми.{/thoughts}"
+    neon "{=thoughts}Like space itself pushes back whenever I get close to anyone.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:228
+translate english_us chapter1_lab_morning_cb434d60:
+
+    # narrator "Я вздохнула, стряхивая морок. Реальность с ее горящими дедлайнами была куда настойчивее."
+    narrator "I sighed, shaking off the eerie feeling. Reality and its burning deadlines were far more insistent."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:230
+translate english_us chapter1_lab_morning_df8f5e46:
+
+    # neon surprised "Черт... Отчеты! Грубенманн с меня шкуру спустит."
+    neon surprised "Shit... The reports! Grubenmann is going to skin me alive."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:231
+translate english_us chapter1_lab_morning_84e162d1:
+
+    # neon "Я планировала сдать их с утра, но теперь... сама видишь. Клавиатура пала жертвой науки."
+    neon "I meant to turn them in this morning, but now... look at this. My keyboard fell in the line of scientific duty."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:233
+translate english_us chapter1_lab_morning_7c1e1a6b:
+
+    # narrator "Алекс закатила глаза и достала смартфон, проверяя расписание. Ее улыбка мгновенно погасла."
+    narrator "Alex rolled her eyes and pulled out her phone to check the schedule. Her smile died on the spot."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:235
+translate english_us chapter1_lab_morning_bd13bac6:
+
+    # alex concerned "А общее собрание через три часа... М-да. Дело дрянь."
+    alex concerned "And the general meeting's in three hours... Yeah. That's rough."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:237
+translate english_us chapter1_lab_morning_fceca480:
+
+    # narrator "Она торопливо пролистала ленту уведомлений, и брови ее сошлись к переносице. Веселье сменилось глубокой, затаенной тревогой."
+    narrator "She scrolled quickly through her notification feed, brows knitting together. All the lightness drained away, replaced by deep, guarded dread."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:239
+translate english_us chapter1_lab_morning_76d83b60:
+
+    # alex slight shocked "Ох..."
+    alex slight shocked "Oh..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:241
+translate english_us chapter1_lab_morning_ad046188:
+
+    # neon "Что там? Шеф уже строчит гневные депеши?"
+    neon "What is it? Is the boss already firing off angry emails?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:243
+translate english_us chapter1_lab_morning_d8f6e178:
+
+    # alex "Если бы... Хуже."
+    alex "I wish... Worse."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:253
+translate english_us chapter1_lab_morning_e0eae58b:
+
+    # narrator "Она понизила голос до шепота, тревожно оглядываясь на вентиляционную решетку."
+    narrator "She dropped her voice to a whisper, glancing nervously toward the air vent."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:255
+translate english_us chapter1_lab_morning_123abb5d:
+
+    # alex "Хоть бы эта дрянь не добралась до нашего плато..."
+    alex "I just hope that stuff never reaches our plateau..."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:44
+translate english_us chapter1_lab_morning_0b372efe:
+
+    # narrator "Я машинально потянулась к разъему системного блока — но моей рабочей синей флешки с битым уголком на месте не оказалось. Наверное, сама выдернула ее на автомате перед тем, как вырубилась, или засунула в карман другого халата."
+    narrator "I reached automatically for the tower's USB port, only to find my blue work drive with the chipped corner gone. I must have pulled it out on autopilot before passing out, or shoved it into another lab coat pocket."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:46
+translate english_us chapter1_lab_morning_61bae1d9:
+
+    # narrator "Не тратя время на поиски, пальцы выдвинули потайной ящик стола и достали запасную личную USB-флешку — грубейшее нарушение всех регламентов безопасности комплекса."
+    narrator "Not wasting time hunting for it, my fingers slid open my hidden desk drawer and pulled out a spare personal flash drive, a blatant violation of every security regulation in the complex."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:56
+translate english_us chapter1_lab_morning_013796da:
+
+    # narrator "Ночью я успела запустить только сырой предпросмотр, а окно финального экспорта всегда висело в ожидании подтверждения оператора."
+    narrator "Last night I'd only started the raw preview, and the final export window always waited for operator confirmation."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:90
+translate english_us chapter1_lab_morning_162d881e:
+
+    # alex "А я думала, ты уже дома дрыхнешь! Дай, думаю, забегу в тишине посидеть, пока начальство не выползло, а тут — сюрприз!"
+    alex "And here I thought you'd be passed out at home! Figured I'd sneak in for some peace and quiet before the brass crawled out, and look: surprise!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:91
+translate english_us chapter1_lab_morning_1e923273:
+
+    # alex @ flirty "Хотя чего я удивляюсь? Ключи-то на вахте не висят..."
+    alex @ flirty "Though why am I surprised? Your keys aren't hanging at the security desk..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:95
+translate english_us chapter1_lab_morning_0330c22f:
+
+    # neon "Ты меня когда-нибудь до инфаркта доведешь..."
+    neon "You're going to give me a heart attack one of these days..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:99
+translate english_us chapter1_lab_morning_73d3fff3:
+
+    # alex concerned "Опять всю ночь у монитора торчала, да? Признавайся!"
+    alex concerned "You camped out in front of the monitor all night again, didn't you? Fess up!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:106
+translate english_us chapter1_lab_morning_e6763608:
+
+    # alex worried "Нельзя же так, подруга! С таким траурным видом тебя ни один нормальный парень на кофе не позовет! А тебе всего двадцать два!"
+    alex worried "You can't keep doing this to yourself! Looking like a walking funeral, no decent guy is ever gonna ask you out for coffee! And you're only twenty-two!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:113
+translate english_us chapter1_lab_morning_1b43872f:
+
+    # neon shy "У меня тут фундаментальный прорыв, способный перевернуть мир, а ты мне про свидания заладила."
+    neon shy "I'm sitting on a breakthrough that could turn the world upside down, and you're lecturing me about dates."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:115
+translate english_us chapter1_lab_morning_6eb760f8:
+
+    # neon shy "И... моя жизнь — здесь, Алекс. В этих цифрах. Все остальное — для меня просто шум."
+    neon shy "Besides... my life is right here, Alex. In these numbers. Everything else is just static to me."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:118
+translate english_us chapter1_lab_morning_e486825f:
+
+    # neon irritated "И прекрати причитать, будто моя бабушка. Мы почти ровесницы."
+    neon irritated "And quit fussing over me like my grandmother. We're practically the same age."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:171
+translate english_us chapter1_lab_morning_407f5023:
+
+    # alex relaxed "Какая же ты всё-таки невозможная! В быту — сущее стихийное бедствие! Обожаю!"
+    alex relaxed "Honestly, you're impossible! Outside of equations, you're a walking natural disaster! I love it!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:182
+translate english_us chapter1_lab_morning_65d5c33a:
+
+    # narrator "Она с широкой улыбкой шагнула ко мне, чтобы просто поправить перекошенный после сна воротник моего халата и застегнуть верхнюю пуговицу."
+    narrator "She stepped toward me with a bright smile, just reaching to straighten my rumpled lab coat collar and fasten the top button."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:184
+translate english_us chapter1_lab_morning_0c400a21:
+
+    # narrator "Но каблук её ботинка предательски чиркнул по ножке лабораторного стула. Потеряв равновесие на долю секунды, Алекс качнулась вперёд и машинально ухватилась за оба лацкана, притягивая себя ко мне почти вплотную."
+    narrator "Then the heel of her boot clipped the leg of a lab stool. Losing her balance for a split second, Alex pitched forward and reflexively grabbed both of my lapels, pulling herself flush against me."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:186
+translate english_us chapter1_lab_morning_a1627560:
+
+    # narrator "Её тёплые пальцы случайно скользнули под ворот — прямо по голой коже у ключицы и яремной ямки. Я затаила дыхание."
+    narrator "Her warm fingers slipped accidentally beneath my collar, brushing bare skin right along my collarbone and the hollow of my throat. I stopped breathing."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:188
+translate english_us chapter1_lab_morning_9a90b87c:
+
+    # narrator "Наши лица неожиданно оказались в паре сантиметров друг от друга: от неё пахло сладким кофе и живым теплом, светлая прядь защекотала мне щёку, а дыхание коснулось приоткрытых губ."
+    narrator "Suddenly our faces were only inches apart: she smelled of sweet coffee and living warmth, a stray blonde curl tickled my cheek, and her breath brushed my parted lips."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:191
+translate english_us chapter1_lab_morning_006bc1d6:
+
+    # alex "Ой, держи меня, физик... чуть не..."
+    alex "Whoa, catch me, physicist... almost..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:193
+translate english_us chapter1_lab_morning_4c3b3d1b:
+
+    # narrator "Вся её весёлость на миг осеклась — глаза расширились, поймав внезапную, неловкую близость, когда моё сердце уже отчаянно колотилось о рёбра."
+    narrator "All her playfulness faltered for an instant. Her eyes went wide at the sudden, awkward closeness while my heart hammered hard against my ribs."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:236
+translate english_us chapter1_lab_morning_0711859e:
+
+    # neon "{=thoughts}Этот разряд возникает только рядом с ней. И только когда внутри всё переворачивается...{/thoughts}"
+    neon "{=thoughts}That shock only ever happens around her. And only when everything inside me flips upside down...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:259
+translate english_us chapter1_lab_morning_60615373:
+
+    # alex worried "Сегодня ночью еще один сектор в низине перевели на экстренный режим. Полная эвакуация."
+    alex worried "Last night they put another sector down in the valley on emergency lockdown. Full evacuation."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:261
+translate english_us chapter1_lab_morning_defec0a1:
+
+    # alex worried "Говорят, нижний уровень накрыло тем самым желтым туманом... Он поднимается, Неон."
+    alex worried "Word is the lower level got blanketed by that yellow fog... It's rising, Neon."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:263
+translate english_us chapter1_lab_morning_b5a08c03:
+
+    # alex worried "Третий жилой кластер за этот месяц. Зона отчуждения расползается прямо у нас под боком."
+    alex worried "Third residential cluster this month. The exclusion zone is spreading right on our doorstep."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:269
+translate english_us chapter1_lab_morning_7f936e81:
+
+    # alex "Похоже, скоро всех сгонят в верхние бункеры. Если вообще пустят."
+    alex "Sounds like they'll herd everyone into the upper bunkers soon. If they even let us in."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:274
+translate english_us chapter1_lab_morning_61ef0f23:
+
+    # narrator "Я устало потерла переносицу. Опять эти апокалиптические страшилки."
+    narrator "I wearily rubbed the bridge of my nose. More doomsday gossip."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:277
+translate english_us chapter1_lab_morning_0132aecc:
+
+    # neon irritated "Алекс, ну прекрати нагнетать. Ты всерьез веришь каждому вбросу из сети?"
+    neon irritated "Alex, stop hyping yourself up. Do you seriously buy every rumor floating around online?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:279
+translate english_us chapter1_lab_morning_c8007bdc:
+
+    # neon irritated "Обычные техногенные выбросы из промзоны и сезонный смог, помноженные на истерику в мессенджерах. Ни я, ни кто-либо здесь в глаза не видели никакого 'желтого тумана'."
+    neon irritated "Routine industrial runoff and seasonal smog, amplified by group-chat hysteria. Neither I nor anyone else up here has laid eyes on any 'yellow fog.'"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:285
+translate english_us chapter1_lab_morning_d269ab6d:
+
+    # narrator "Я ожидала, что она привычно надуется или отмахнется шуткой."
+    narrator "I expected her to pout like usual or brush it off with a joke."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:287
+translate english_us chapter1_lab_morning_89baedc3:
+
+    # narrator "Но Алекс не шевельнулась."
+    narrator "Instead, Alex didn't move a muscle."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:289
+translate english_us chapter1_lab_morning_553b206b:
+
+    # narrator "Экран смартфона в ее пальцах погас. Утренняя легкость слетела с ее лица так резко, будто в комнате разом выбили все лампы."
+    narrator "The phone screen went dark in her fingers. Every shred of morning warmth vanished from her face so abruptly it felt like every light in the room had blown at once."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:295
+translate english_us chapter1_lab_morning_6ee6af7d:
+
+    # narrator "Она медленно опустила руки вдоль тела. Пальцы сжались в кулаки — так туго, что побелели костяшки. Голос прозвучал глухо, сдавленно, сквозь еле сдерживаемую дрожь закипающей ярости:"
+    narrator "She slowly dropped her arms to her sides. Her fingers curled into fists so hard her knuckles turned white. Her voice came out flat and tight, barely holding back the tremor of boiling fury:"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:297
+translate english_us chapter1_lab_morning_fddbecc1:
+
+    # alex "А веришь... если источником была бы... я?"
+    alex "Would you believe it... if the source was... me?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:299
+translate english_us chapter1_lab_morning_9a25379a:
+
+    # narrator "Я на мгновение осеклась от этого чужого, надтреснутого тона, но тут же заставила себя опереться на трезвую, холодную логику."
+    narrator "Her unfamiliar, cracked tone threw me off for a second, yet I immediately fell back on cold, sober logic."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:302
+translate english_us chapter1_lab_morning_f029f4c0:
+
+    # neon disagreement "Алекс, послушай себя. Дружба тут совершенно ни при чем."
+    neon disagreement "Alex, listen to yourself. Friendship has nothing to do with this."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:304
+translate english_us chapter1_lab_morning_27e4fbb6:
+
+    # neon disagreement "Наука не работает на 'верю — не верю'. Если бы у подножия действительно разворачивалась катастрофа такого масштаба — весь ученый мир уже стоял бы на иголках!"
+    neon disagreement "Science doesn't run on blind faith. If a disaster of that scale were really unfolding down in the valley, the entire scientific community would already be on edge!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:306
+translate english_us chapter1_lab_morning_837bc038:
+
+    # neon disagreement "Гудели бы закрытые каналы, летели бы экстренные сводки по кафедрам. Уж я-то, сидя в исследовательском центре 'Гелиоса', точно знала бы об этом первой."
+    neon disagreement "Restricted channels would be lighting up, emergency bulletins flying across every department. Sitting right here inside the Helios research center, I'd definitely be the first to know."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:310
+translate english_us chapter1_lab_morning_8708c232:
+
+    # narrator "Слова 'ученый мир' полоснули воздух, как скальпель."
+    narrator "The words 'scientific community' cut cleanly like a scalpel."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:312
+translate english_us chapter1_lab_morning_acdf43a4:
+
+    # narrator "Алекс дернулась, точно от пощечины. Я слишком поздно прикусила язык, вспомнив, кем она была до того, как ее полевую группу тихо пустили под нож 'оптимизации' и сослали в подвальный архив."
+    narrator "Alex flinched as if I'd slapped her. Too late, I bit my tongue, remembering who she had been before management quietly axed her field team under 'optimization' and exiled her to the basement archive."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:315
+translate english_us chapter1_lab_morning_e3124c0a:
+
+    # neon "{=thoughts}Черт...{/thoughts}"
+    neon "{=thoughts}Damn it...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:319
+translate english_us chapter1_lab_morning_4b7ea6b7:
+
+    # alex "Ах, 'ученый мир'?! Уж ты-то бы знала?!"
+    alex "Oh, the 'scientific community'?! You'd definitely know?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:321
+translate english_us chapter1_lab_morning_2df5b1c5:
+
+    # narrator "С ее губ сорвался короткий, злой, надломленный смешок. Плотина, которую она месяцами держала на замке."
+    narrator "A short, bitter, broken laugh tore from her lips. The dam she had kept locked tight for months finally gave way."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:324
+translate english_us chapter1_lab_morning_a14de39a:
+
+    # alex determined "Да твой хваленый 'Гелиос' — это стайка самодовольных дебилов в герметичном информационном пузыре!"
+    alex determined "Your precious Helios is just a bunch of smug idiots sealed inside an airtight echo chamber!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:326
+translate english_us chapter1_lab_morning_40aee484:
+
+    # alex determined "Вы сидите в своей бетонной башне, радостно хлопаете друг другу в ладоши и делите гранты, пока внизу задыхаются и дохнут люди! Живете в блаженном невежестве — хотя достаточно просто разуть глаза и в окно посмотреть!"
+    alex determined "You sit up here in your concrete tower, patting each other on the back and carving up grant money while people choke and die down below! Living in blissful ignorance when all you have to do is open your eyes and look out a damn window!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:332
+translate english_us chapter1_lab_morning_a2bc6b81:
+
+    # alex pleading "Думаешь, почему наш полевой сектор расформировали и заткнули мне рот этим вонючим архивом?! Почему мне на прошлой неделе положили на стол уведомление о полном сокращении?!"
+    alex pleading "Why do you think they dissolved our field unit and gagged me down in that stinkhole archive?! Why did they drop a termination notice on my desk last week?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:334
+translate english_us chapter1_lab_morning_a5665687:
+
+    # alex pleading "Я молчала, Неон! Всё в себе держала, улыбалась как дура — лишь бы тебе перед защитой нервы не мотать, лишь бы нашу дружбу этим дерьмом не пачкать!"
+    alex pleading "I kept my mouth shut, Neon! Swallowed all of it, smiled like an idiot just so I wouldn't stress you out before your presentation, just so I wouldn't drag our friendship through this crap!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:337
+translate english_us chapter1_lab_morning_7d74eb79:
+
+    # narrator "Она с размаху провела ребром ладони поперек собственной шеи. Ее глаза лихорадочно блестели от гнева и невыплаканных слез."
+    narrator "She sliced the edge of her hand sharply across her throat. Her eyes shone brightly with anger and unshed tears."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:340
+translate english_us chapter1_lab_morning_27b16bcd:
+
+    # alex serious "Но мне уже вот так — по самое горло всё это! Весь этот ваш 'храм науки', построенный на чужих костях, их лицемерные рожи, мое сокращение!"
+    alex serious "Well, I've had it right up to here with all of it! Your whole 'temple of science' built on other people's bones, their hypocritical faces, my layoff!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:342
+translate english_us chapter1_lab_morning_d2b9f90a:
+
+    # alex serious "Я тошноту сдерживаю каждый раз, когда прикладываю пропуск на входе! Я не хочу больше себя с ними ассоциировать — ни на секунду!"
+    alex serious "I have to fight back nausea every time I swipe my badge at the gate! I don't want my name tied to them for one second longer!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:344
+translate english_us chapter1_lab_morning_66501f67:
+
+    # alex serious "И знаешь, что самое паршивое?! Смотреть, как ты боготворишь эту гниль и превращаешься в такую же слепую, непроницаемую дуру! Даже ты — единственный, как мне казалось, понимающий человек — в упор меня не слышишь!"
+    alex serious "And you know the worst part?! Watching you worship this rot and turn into the same blind, thick-skulled fool as the rest of them! Even you, the one person I thought actually got it, refuse to hear a word I'm saying!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:350
+translate english_us chapter1_lab_morning_cc5372ed:
+
+    # narrator "Меня словно окатили жидким азотом."
+    narrator "It felt like someone had dumped liquid nitrogen over my head."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:352
+translate english_us chapter1_lab_morning_6b1037a9:
+
+    # narrator "Я смотрела на нее во все глаза и не узнавала. Яростная, издерганная, срывающаяся на крик — это было настолько пугающе непохоже на мою солнечную Алекс, что земля уходила из-под ног."
+    narrator "I stared at her wide-eyed, barely recognizing her. Furious, frayed raw, voice breaking into a shout, she looked so terrifyingly unlike my bright, warm Alex that the floor felt like it was dropping out from under me."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:354
+translate english_us chapter1_lab_morning_bdb45cb9:
+
+    # narrator "Сокращение?.. Кости?.. О чем она вообще говорит?!"
+    narrator "A layoff?.. Bones?.. What on earth was she talking about?!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:358
+translate english_us chapter1_lab_morning_d53998f7:
+
+    # neon doubt "Алекс... остынь, прошу тебя. Что ты такое несешь?"
+    neon doubt "Alex... calm down, please. What are you saying?"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:360
+translate english_us chapter1_lab_morning_1dd0d69d:
+
+    # neon doubt "Я не могу просто так поливать 'Гелиос' грязью... Сюда меня привела моя тетя. Она протянула мне руку в самый темный, безнадежный момент моей жизни, помогла устроиться в этот комплекс..."
+    neon doubt "I can't just drag Helios through the mud... My aunt brought me here. She reached out to me during the darkest, most hopeless stretch of my life and helped get me a place at this complex..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:364
+translate english_us chapter1_lab_morning_194209f4:
+
+    # neon shy "Благодаря ей и 'Гелиосу' я смогла исполнить свою заветную детскую мечту — прикоснуться к звездам."
+    neon shy "Because of her and Helios, I finally got to live out my childhood dream and reach for the stars."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:366
+translate english_us chapter1_lab_morning_70d86823:
+
+    # neon shy "Как я могу хаять место, которому обязана всем? Тетя бы никогда не привела меня туда, где..."
+    neon shy "How can I trash the place I owe everything to? My aunt would never have brought me somewhere that..."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:372
+translate english_us chapter1_lab_morning_012cc1ac:
+
+    # narrator "Я не договорила."
+    narrator "I trailed off."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:374
+translate english_us chapter1_lab_morning_b245a897:
+
+    # narrator "Алекс медленно опустила голову. Золотистые пряди упали вперед, наглухо скрывая ее глаза в густой тени. Ее кулачки у бедер мелко, судорожно дрожали."
+    narrator "Alex slowly lowered her head. Golden strands fell forward, burying her eyes in deep shadow. Her small fists trembled violently at her sides."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:377
+translate english_us chapter1_lab_morning_87a608dd:
+
+    # alex "{=whisper}Ты вообще себя слышишь?!..{/whisper}"
+    alex "{=whisper}Do you even hear yourself?!..{/whisper}"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:379
+translate english_us chapter1_lab_morning_b8c0db47:
+
+    # alex serious "Дура!"
+    alex serious "Idiot!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:382
+translate english_us chapter1_lab_morning_0876941d:
+
+    # narrator "Не дожидаясь ответа, Алекс резко развернула и шагнула к выходу."
+    narrator "Without waiting for an answer, Alex spun around sharply and strode toward the door."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:388
+translate english_us chapter1_lab_morning_b4086989:
+
+    # neon "Постой! Алекс, постой!"
+    neon "Wait! Alex, wait!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:391
+translate english_us chapter1_lab_morning_59ca8d98:
+
+    # narrator "Паника ударила в виски быстрее мысли. Я рванулась следом, выбрасывая руку вперед, и мои пальцы намертво сомкнулись на ее запястье, удерживая ее у самого порога."
+    narrator "Panic hit my temples faster than thought. I lunged after her, shooting an arm out, and my fingers clamped tight around her wrist to hold her right at the doorway."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:399
+translate english_us chapter1_lab_morning_21800a80:
+
+    # narrator "ШАРАХ!"
+    narrator "CRACK!"
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:402
+translate english_us chapter1_lab_morning_16db0cfe:
+
+    # narrator "Между нашими ладонями взорвалась ослепительная, злая вспышка."
+    narrator "A blinding, violent flash exploded between our hands."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:404
+translate english_us chapter1_lab_morning_ec742af2:
+
+    # narrator "Но на этот раз всё вывернулось наизнанку. Чудовищный, выжигающий нервы разряд со всей дури ударил прямо в меня — прошил от кончиков пальцев до самой ключицы раскаленной иглой так, что в глазах потемнело, а дыхание перехватило судорогой."
+    narrator "Yet this time, everything flipped inside out. A brutal, nerve-searing charge slammed straight into me, driving like a white-hot needle from my fingertips to my collarbone until my vision blacked out and my lungs locked in spasm."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:407
+translate english_us chapter1_lab_morning_5970e053:
+
+    # neon "А-ахх!.."
+    neon "A-ahhh!.."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:410
+translate english_us chapter1_lab_morning_6939bf74:
+
+    # narrator "А Алекс... даже не вздрогнула."
+    narrator "And Alex... didn't even flinch."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:412
+translate english_us chapter1_lab_morning_8213299e:
+
+    # narrator "Она не почувствовала ровным счетом ничего. Обернувшись лишь вполоборота, она с ледяной, злой резкостью вырвала собственную руку из моих обожженных, сведенных спазмом пальцев."
+    narrator "She hadn't felt a single thing. Turning only halfway back, she wrenched her arm out of my seared, cramped fingers with icy, furious force."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:421
+translate english_us chapter1_lab_morning_0f316317:
+
+    # narrator "Тяжелая дверь лаборатории с оглушительным грохотом захлопнулась, едва не осыпав штукатурку с косяка."
+    narrator "The heavy lab door slammed shut with a thunderous crash that nearly shook plaster loose from the frame."
+
+# game/game-scripts/chapters/chapter1/2-lab-morning.rpy:423
+translate english_us chapter1_lab_morning_c158f9f3:
+
+    # narrator "Я осталась стоять посреди тишины, баюкая у груди онемевшую, горящую огнем правую кисть."
+    narrator "I stood alone in the quiet, cradling my numb, burning right hand against my chest."
 

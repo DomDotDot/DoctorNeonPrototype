@@ -28,7 +28,7 @@ label chapter4_5_seraphina_flashback:
         Серафина сидела на ящике у барабанов, настраивая микрофонную стойку. Услышав скрип двери, она подняла голову — и на ее лице застыло чистое недоумение.
     """
 
-    seraphina "...Лили? А где... где Нари? Вы разве не вместе ушли?"
+    seraphina "...Лили? А где... где Нари?"
     
     narrator """
         Она не узнала меня.
@@ -39,14 +39,16 @@ label chapter4_5_seraphina_flashback:
     """
     
     lily """
-        Нари... ах, она задержалась в магазине! Сказала, что скоро придет.
+        Нари... Ах, да... Снова сглупила.
         
-        Но посмотри на меня, Серафина! Смотри, как я научилась играть твою любимую партию!
+        Она ушла за дополнительными покупками. Сейчас придёт!
         
-        Послушай, ну же!
+        Но смотри! Смотри, как я научилась играть! Для тебя!
+        
+        Давай же, посмотри!
     """
 
-    scene featured_10cg-1-1 with fade
+    scene 10cg-1-1_featured with fade
     
     narrator """
     Я начала играть. Ту самую мелодию, которую мы сочиняли вместе, когда я была ещё другой. Эту песню знала только она и я.
@@ -61,16 +63,16 @@ label chapter4_5_seraphina_flashback:
         
         Ужас.
 
-        Она отшатнулась, отступала на шаг назад. Я обернулась и перестала играть.
+        Она отшатнулась, отступила на шаг назад. Я обернулась и перестала играть.
     """
 
-    scene featured_10cg-1-2 with dissolve
+    scene 10cg-1-2_featured with dissolve
 
     lily "Серафина? Что-то не так?"
 
     seraphina "Ты... ты не Лили. И... и твои глаза..."
 
-    scene featured_10cg-2 with dissolve
+    scene 10cg-2_featured with dissolve
     
     seraphina """
     Что ты сделала с Нари? С Лили? Где моя подруга?!
@@ -92,7 +94,7 @@ label chapter4_5_seraphina_flashback:
         Ноги подкосились и меня не держали. Я сползла по стене, обхватив голову руками.
     """
 
-    scene featured_10cg-3-1 with fade
+    scene 10cg-3-1_featured with fade
 
     lily """
         Нет... нет... Серафина... подожди...
@@ -149,7 +151,7 @@ label chapter4_5_seraphina_flashback:
         И сквозь этот жалкий стон, в моей расколотой голове, раздался знакомый, ехидный шепот.
     """
 
-    scene featured_10cg-3-2 with dissolve
+    scene 10cg-3-2_featured with dissolve
     play music "ambient/Seraphina.opus" fadein 5.0 fadeout 5.0 volume 0.35 noloop
 
     illusion """
@@ -176,7 +178,7 @@ label chapter4_5_seraphina_flashback:
     В тот вечер я поняла одну простую вещь. Люди — это просто сменные детали.
     """
 
-    scene featured_10cg-3-1 with dissolve
+    scene 10cg-3-1_featured with dissolve
 
     nari """
     Люди слишком непредсказуемы. У них есть свобода воли, а значит — у них всегда есть выбор уйти.
@@ -208,7 +210,7 @@ label chapter4_5_seraphina_flashback:
 
     scene black with Dissolve(0.125)
 
-    illusion "Ты и есть - Серафина."
+    illusion "Ты и есть — Серафина."
     
     $ persistent.prestory_seraphina_unlocked = True
 return

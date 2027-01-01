@@ -66,3 +66,11 @@ translate english_us strings:
     old "Развороченный Улей"
     new "The Ransacked Hive"
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/gallery/flashback-setup.rpy:181
+    old "Предыстория Настоящей Серафины"
+    new "True Seraphina Story"
+

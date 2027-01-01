@@ -44,4 +44,41 @@ translate english_us strings:
 
     # game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:19
     old "Установить Заряженную батарею"
-    new "Install the Charged battery"
+    new "Install the Charged battery"# TODO: Translation updated at 2026-12-26 03:11
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:5
+translate english_us ch5_level2_elevator_bc9fdbe4:
+
+    # narrator "Лифт работает. Индикаторы на панели горят ровным зелёным светом."
+    narrator "The elevator is running. The panel indicators glow a steady green."
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:12
+translate english_us ch5_level2_elevator_571f0720:
+
+    # narrator "Я подошла к дверям лифта. Панель вызова потухла — питание снято."
+    narrator "I stepped up to the elevator doors. The call panel was dark, power completely cut."
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:13
+translate english_us ch5_level2_elevator_ac06c8e7:
+
+    # neon "Лестничный пролёт наглухо перекрыт гермодверями. Единственный путь наверх — эта шахта."
+    neon "The stairwell is sealed tight behind blast doors. This shaft is the only way up."
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:14
+translate english_us ch5_level2_elevator_aeeef250:
+
+    # narrator "Я заглянула в технический щиток рядом со створками. Крышка была откинута, слот пуст."
+    narrator "I peered into the utility panel beside the doors. The cover hung open, and the battery slot was empty."
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:15
+translate english_us ch5_level2_elevator_170c6218:
+
+    # neon "Кто-то вытащил резервную батарею. Придётся найти замену и зарядить её, иначе на третий уровень не подняться."
+    neon "Someone pulled the backup battery. I'll have to find a replacement and charge it, or I'm not getting up to Level 3."
+
+# game/game-scripts/chapters/chapter5/level-2/3.4-elevator.rpy:23
+translate english_us ch5_level2_elevator_0338f879:
+
+    # narrator "Я с усилием загнала тяжёлую батарею в паз. Щёлкнуло реле, за обшивкой глухо загудел привод, и на панели зажёгся зелёный сигнал."
+    narrator "I shoved the heavy battery hard into the slot. A relay clicked, the drive motor hummed dully behind the paneling, and the green indicator lit up on the call board."
+

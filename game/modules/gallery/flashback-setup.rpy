@@ -19,6 +19,7 @@ default persistent.prestory_kai_unlocked = False
 default persistent.prestory_lily_unlocked = False
 default persistent.prestory_penthouse_unlocked = False
 default persistent.prestory_seraphina_unlocked = False
+default persistent.prestory_ayame_unlocked = False
 
 default persistent.cutcene_vol_1_end_unlocked = False
 
@@ -41,7 +42,7 @@ init python:
         def get_thumbnail_displayable(self):
             if self.is_unlocked():
                 if self.thumb:
-                    return Transform(self.thumb, fit="cover", size=(384, 216))
+                    return Transform(self.thumb, fit="cover", size=(352, 198))
                 else:
                     return renpy.displayable("gallery_locked_thumb")
             else:
@@ -124,7 +125,7 @@ init python:
     add_flashback(
         _("Фрагмент 4"), 
         "dream_sequence_japan_4", 
-        thumb="featured_7a-cg-2",
+        thumb="7a-cg-2_featured",
         condition="flashback_dream_4_unlocked"
     ),
 
@@ -145,7 +146,7 @@ init python:
     add_flashback(
         _("Предыстория Нари"), 
         "chapter4_5_nari_flashback", 
-        thumb="featured_cg-34",
+        thumb="cg-34_featured",
         condition="prestory_nari_unlocked"
     ),
 
@@ -159,14 +160,14 @@ init python:
     add_flashback(
         _("Предыстория Лили"), 
         "chapter4_5_lily_flashback", 
-        thumb="featured_10cg-1-1",
+        thumb="10cg-1-1_featured",
         condition="prestory_lily_unlocked"
     ),
 
     add_flashback(
         _("Пентхаус"), 
         "chapter4_5_seraphina_penthouse", 
-        thumb="featured_5cg-3",
+        thumb="5cg-3_featured",
         condition="prestory_penthouse_unlocked"
     ),
 
@@ -175,6 +176,13 @@ init python:
         "chapter4_5_seraphina_flashback", 
         thumb="10cg-3-3",
         condition="prestory_seraphina_unlocked"
+    ),
+
+    add_flashback(
+        _("Предыстория Настоящей Серафины"), 
+        "chapter4_5_ayame_rehab", 
+        thumb="10cg-3-3",
+        condition="prestory_ayame_unlocked"
     ),
 
     add_flashback(

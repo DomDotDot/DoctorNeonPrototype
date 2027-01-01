@@ -22,3 +22,27 @@ translate english_us strings:
     old "Пока нет открытых CG."
     new "There is no CGs."
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/gallery/gallery-screens.rpy:52
+    old "Закрыто"
+    new "Locked"
+
+    # game/modules/gallery/gallery-screens.rpy:119
+    old "Страница [page+1] из [max_page+1]"
+    new "Page [page+1] of [max_page+1]"
+
+    # game/modules/gallery/gallery-screens.rpy:130
+    old "Пока нет открытых иллюстраций."
+    new "No illustrations unlocked yet."
+
+    # game/modules/gallery/gallery-screens.rpy:258
+    old "Закрыть просмотр (ESC)"
+    new "Close Viewer (ESC)"
+
+    # game/modules/gallery/gallery-screens.rpy:262
+    old "Ошибка: Нет иллюстраций"
+    new "Error: No illustrations found"
+

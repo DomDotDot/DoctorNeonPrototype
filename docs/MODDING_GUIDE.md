@@ -240,3 +240,45 @@ volume = get_mod_setting("my_modular_mod", "sfx_volume_multiplier", 80)
 ```
 Когда игрок меняет значения в меню настроек (`⚙`), переменные в вашем экране обновляются на лету!
 
+### UI/UX SFX Mod API (Пользовательские звуковые пакеты интерфейса):
+Моды могут регистрировать собственные звуковые профили интерфейса (автоматически появляются в Настройки → Звук → «Звуки интерфейса (UI)» при включённом стороннем контенте) или точечно переопределять отдельные события:
+
+```renpy
+init 50 python:
+    # 1. Регистрация полноценного UI SFX пака
+    register_ui_sfx_pack(
+        pack_id="my_cyber_sfx",
+        title="Cyber UI",
+        mod_id="my_modular_mod",
+        events_map={
+            "nav_hover": {
+                "variants": [
+                    "audio/my_mod/hover_00.opus",
+                    "audio/my_mod/hover_01.opus",
+                    "audio/my_mod/hover_02.opus",
+                ],
+                "strategy": "melodic_sweep",  # melodic_sweep | shuffle_no_repeat | directional | slider_pitch | fixed
+                "volume": 0.80,
+                "cooldown_ms": 42,
+            },
+            "card_click": {
+                "variants": ["audio/my_mod/click_00.opus", "audio/my_mod/click_01.opus"],
+                "strategy": "shuffle_no_repeat",
+                "volume": 0.90,
+            },
+        },
+    )
+
+    # 2. Точечная подмена одного события (перекрывает активную тему)
+    override_ui_sfx_event(
+        "confirm",
+        variants=["audio/my_mod/confirm_00.opus", "audio/my_mod/confirm_01.opus"],
+        strategy="directional",
+        volume=0.95,
+        mod_id="my_modular_mod",
+    )
+```
+
+Доступные стандартные `event_id`: `nav_hover`, `nav_click`, `hover`, `click`, `confirm`, `back`, `danger`, `tab`, `card_hover`, `card_click`, `toggle_on`, `toggle_off`, `slider_tick`, `panel_open`, `panel_close`, `save`, `load`, `choice_hover`, `choice_select`, `quick_hover`, `quick_click`, `achievement`, `notify`, `locked`.
+
+

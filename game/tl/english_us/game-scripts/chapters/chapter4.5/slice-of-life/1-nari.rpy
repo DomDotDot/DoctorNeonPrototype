@@ -160,7 +160,7 @@ translate english_us chapter4_5_nari_flashback_65358b79:
 translate english_us chapter4_5_nari_flashback_b6079aeb:
 
     # narrator "Потом, когда всё было готово, мы сидели на полу, ели дешевую лапшу быстрого приготовления. Денег на нормальную еду не осталось — все ушло на лампочки и счета за квартиру."
-    narrator "Later, when everything was ready, we sat on the floor eating cheap instant noodles. There was no money left for real food—it all went to light bulbs and rent."
+    narrator "Later, when everything was ready, we sat on the floor eating cheap instant noodles. There was no money left for real food; it all went to light bulbs and rent."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:63
 translate english_us chapter4_5_nari_flashback_06725ee2:
@@ -184,7 +184,7 @@ translate english_us chapter4_5_nari_flashback_c1f0b08f:
 translate english_us chapter4_5_nari_flashback_5c0309c0:
 
     # narrator "Два сердечка — белое и красное — были сплавлены вместе. Грубая работа, стекло мутноватое. Но она смотрела на нее как на бриллиант."
-    narrator "Two hearts—white and red—fused together. Rough work, the glass was cloudy. But she looked at it like it was a diamond."
+    narrator "Two hearts, white and red, fused together. Rough work, the glass was cloudy. But she looked at it like it was a diamond."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:77
 translate english_us chapter4_5_nari_flashback_6f61758b:
@@ -238,7 +238,7 @@ translate english_us chapter4_5_nari_flashback_081987ef:
 translate english_us chapter4_5_nari_flashback_d4fe31ce:
 
     # narrator "Она показала на свою шею. Там был черный бархатный чокер с вырезом в форме сердца."
-    narrator "She pointed to her neck. There was a black velvet choker with a heart-shaped cutout."
+    narrator "She pointed to her neck. There was a black velour choker with a heart-shaped cutout."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:105
 translate english_us chapter4_5_nari_flashback_07d66cae:
@@ -382,7 +382,7 @@ translate english_us chapter4_5_nari_flashback_ef6d1a93:
 translate english_us chapter4_5_nari_flashback_9382e85c:
 
     # narrator "Я принесла полотенца. Я заварила чай из нашего старого электрочайника. Я делала то, что делаю всегда — заботилась о комфорте."
-    narrator "I brought towels. I brewed tea in our old electric kettle. I did what I always do—took care of the comfort."
+    narrator "I brought towels. I brewed tea in our old electric kettle. I did what I always do: took care of the comfort."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:162
 translate english_us chapter4_5_nari_flashback_f6cd161b:
@@ -400,7 +400,7 @@ translate english_us chapter4_5_nari_flashback_68fef82f:
 translate english_us chapter4_5_nari_flashback_8040df61:
 
     # narrator "Таким ярким, что голубые глаза Серафины рядом с ними казались блеклыми, а мои цвета грязи — просто темными пятнами."
-    narrator "So bright that Seraphina's blue eyes seemed faded next to them, and mine—the color of mud—were just dark spots."
+    narrator "So bright that Seraphina's blue eyes seemed faded next to them, and mine, the color of mud, were just dark spots."
 
 # game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:180
 translate english_us chapter4_5_nari_flashback_96569360:
@@ -1189,4 +1189,86 @@ translate english_us chapter4_5_nari_flashback_0e88fbf9:
 
     # narrator "Я думала, это мир говорит мне: 'Твое место в тени'."
     narrator "I thought it was the world telling me: 'Your place is in the shadows'."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_634cba4d:
+
+    # narrator "Я стояла на краю глубокого строительного котлована на окраине Старого района."
+    narrator "I stood at the edge of a deep excavation pit on the outskirts of the Old Quarter."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_bc114437:
+
+    # narrator "Внизу, в сырой низине, клубился плотный, тяжелый туман. Он не рассеивался ветром, а лежал на дне ямы неподвижным пластом, пахнущим сыростью."
+    narrator "Down below, in the damp hollow, a dense, heavy fog churned. The wind didn't disperse it; it lay across the bottom of the pit in a motionless layer, smelling of damp earth."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_7eb3073b:
+
+    # narrator "Холодный воздух жег легкие. Но внутри, под слоем тоски, клокотало нечто уродливое и жадное."
+    narrator "The cold air burned my lungs. Yet inside, beneath layers of despair, something ugly and greedy seethed."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_b6adda29:
+
+    # narrator "Я не хотела просто разбиться. Я хотела стереть саму себя — и вернуться кем-то, кого Серафина больше никогда не сможет променять на чужой талант."
+    narrator "I didn't just want to fall to my death. I wanted to erase myself and come back as someone Seraphina could never trade away for someone else's talent."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_a6bc9ea2:
+
+    # narrator "В тумане внизу замерцали два белесых блика, а затем из мглы проступили светящиеся багровые огоньки."
+    narrator "Two pale gleams flickered in the fog below, and then glowing crimson sparks emerged from the gloom."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:426
+translate english_us chapter4_5_nari_flashback_ae133108:
+
+    # narrator "Фигура, сотканная из клубящейся серой дымки, поднялась навстречу. Словно сам туман, впитавший мое отчаяние, обрел форму и голос. Мой собственный голос, вывернутый наизнанку."
+    narrator "A figure woven from swirling gray haze rose to meet me. As if the fog itself had soaked up my despair and taken on a shape and a voice. My own voice, turned inside out."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:488
+translate english_us chapter4_5_nari_flashback_301fa03f:
+
+    # narrator "Я вспомнила приоткрытую дверь балкона. Руки Серафины на плечах Лили."
+    narrator "I remembered the half-open balcony door. Seraphina's hands on Lily's shoulders."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:488
+translate english_us chapter4_5_nari_flashback_390c178f:
+
+    # narrator "Мне не было жаль Нари."
+    narrator "I felt no pity for Nari."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:136
+translate english_us chapter4_5_nari_flashback_427911f8:
+
+    # seraphina "Прошу, не бойся показывать это."
+    seraphina "Please, don't be afraid to show it."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:455
+translate english_us chapter4_5_nari_flashback_39ff0701:
+
+    # illusion "Ты хочешь, чтобы она любила тебя тоже? По-настоящему? Чтобы та, кого ты любишь, наконец увидела тебя... да?"
+    illusion "You want her to love you too? For real? For the one you love to finally see you... yes?"
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:466
+translate english_us chapter4_5_nari_flashback_36791f2c:
+
+    # narrator "Тень качнулась ко мне, но замерла, будто наткнулась на невидимую стену."
+    narrator "The shadow swayed toward me, then froze, as if it had run into an invisible wall."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:485
+translate english_us chapter4_5_nari_flashback_a2f8eff3:
+
+    # narrator "Я не пыталась спорить. Я просто хотела, чтобы боль прекратилась. Страха не было — было лишь ледяное оцепенение и жажда сбросить с себя имя неудачницы."
+    narrator "I didn't try to argue. I just wanted the pain to stop. There was no fear, only an icy numbness and a craving to shed the name of a loser."
+
+# game/game-scripts/chapters/chapter4.5/slice-of-life/1-nari.rpy:495
+translate english_us chapter4_5_nari_flashback_978b44b6:
+
+    # narrator "Тогда я думала, что дело было в 'её' пальцах, в 'её' таланте и в моей бездарности. Не видя правды, в отчаянии, я просто согласилась."
+    narrator "Back then, I thought it was 'her' fingers, 'her' talent, and my own lack of any. Blind to the truth, lost in despair, I simply agreed."
 

@@ -112,19 +112,19 @@ translate english_us ch3_part2_the_cage_880ebb67:
 translate english_us ch3_part2_the_cage_0eaa68ab:
 
     # narrator "Его лицо заросло темной щетиной, а в уголках глаз залегли глубокие морщины — не от ударов, а от тысяч часов, проведенных вглядываясь в холст, и от горечи разочарования, оставившей свой след."
-    narrator "His face was covered in dark stubble, and deep wrinkles were etched into the corners of his eyes—not from blows, but from thousands of hours spent staring at a canvas, and from the bitterness of disappointment that had left its mark."
+    narrator "His face was covered in dark stubble, and deep wrinkles were etched into the corners of his eyes, not from blows, but from thousands of hours spent staring at a canvas and from the bitterness of disappointment that had left its mark."
 
 # game/game-scripts/chapters/chapter3/4-argon.rpy:42
 translate english_us ch3_part2_the_cage_e3ed7f8b:
 
     # narrator "Но больше всего мое внимание привлекли его руки. Мощные, с длинными пальцами — это были руки создателя, а не разрушителя."
-    narrator "But what drew my attention most were his hands. Powerful, with long fingers—they were the hands of a creator, not a destroyer."
+    narrator "But what drew my attention most were his hands. Powerful, with long fingers, they were the hands of a creator, not a destroyer."
 
 # game/game-scripts/chapters/chapter3/4-argon.rpy:42
 translate english_us ch3_part2_the_cage_b3c2fb64:
 
     # narrator "Кожа была испещрена сеткой мелких порезов от резцов, под ногтями навечно въелась краска — синяя, багровая, охра, а на костяшках белели пятна старых химических ожогов."
-    narrator "The skin was crisscrossed with a network of small cuts from chisels, paint—blue, crimson, ocher—was permanently embedded under his nails, and the white stains of old chemical burns marked his knuckles."
+    narrator "The skin was crisscrossed with a network of small cuts from chisels; blue, crimson, and ocher paint was permanently embedded under his nails, and the white stains of old chemical burns marked his knuckles."
 
 # game/game-scripts/chapters/chapter3/4-argon.rpy:42
 translate english_us ch3_part2_the_cage_68c927f6:
@@ -183,8 +183,8 @@ translate english_us ch3_part2_the_cage_b2048e7f:
 # game/game-scripts/chapters/chapter3/4-argon.rpy:78
 translate english_us ch3_part2_the_cage_fcf46456:
 
-    # neon disargeement "С этого завода! Меня здесь держат силой!"
-    neon disargeement "From this factory! I'm being held here by force!"
+    # neon disagreement "С этого завода! Меня здесь держат силой!"
+    neon disagreement "From this factory! I'm being held here by force!"
 
 # game/game-scripts/chapters/chapter3/4-argon.rpy:79
 translate english_us ch3_part2_the_cage_c7cd9231:
@@ -309,8 +309,8 @@ translate english_us ch3_part2_the_cage_e0bcc40b:
 # game/game-scripts/chapters/chapter3/4-argon.rpy:122
 translate english_us ch3_part2_the_cage_8631f723:
 
-    # neon disargeement "Но вы не можете просто... сидеть здесь и гнить!"
-    neon disargeement "But you can't just... sit here and rot!"
+    # neon disagreement "Но вы не можете просто... сидеть здесь и гнить!"
+    neon disagreement "But you can't just... sit here and rot!"
 
 # game/game-scripts/chapters/chapter3/4-argon.rpy:123
 translate english_us ch3_part2_the_cage_2263badb:
@@ -388,5 +388,231 @@ translate english_us ch3_part2_the_cage_e6e7e6d6:
 translate english_us ch3_part2_the_cage_b5eeb1c6:
 
     # narrator "В его глазах впервые за все время разговора появилась живая эмоция. Надежда? Нет — желание. Это был мой крючок."
-    narrator "For the first time in our conversation, a real emotion appeared in his eyes. Hope? No—desire. That was my hook."
+    narrator "For the first time in our conversation, a real emotion appeared in his eyes. Hope? No, desire. That was my hook."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:5
+translate english_us ch3_part2_the_cage_7cd90cb1:
+
+    # narrator "Комната напоминала берлогу отшельника, добровольно замуровавшего себя заживо."
+    narrator "The room looked like the den of a hermit who had walled himself in alive by choice."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:5
+translate english_us ch3_part2_the_cage_f06ff720:
+
+    # narrator "У стены лежал продавленный матрас, заваленный истрепанными томами по истории искусств, чертежными альбомами и техническими справочниками. В углу грудилась гора пустой стеклотары из-под технической бормотухи и денатурата."
+    narrator "A sagging mattress lay against the wall, buried under battered art history volumes, sketchbooks, and technical manuals. In the corner sat a pile of empty glass bottles that had once held industrial rotgut and denatured alcohol."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:5
+translate english_us ch3_part2_the_cage_e77da21d:
+
+    # narrator "Но центром этого убежища был массивный деревянный мольберт."
+    narrator "At the center of this hideout, though, stood a heavy wooden easel."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:5
+translate english_us ch3_part2_the_cage_8a53fcb3:
+
+    # narrator "На холсте застыл мрачный, давящий пейзаж Аномика: ржавые трубы химкомбината под небом, окутанные ядовито-желтой взвесью. Мазки мастихина выдавали виртуозную технику, пропитанную болезненной, выстраданной глубиной."
+    narrator "Frozen on the canvas was a bleak, oppressive landscape of Anomic: rusted smokestacks of the chemical plant rising beneath a sky choked with toxic yellow haze. The palette-knife strokes showed masterly technique, steeped in a raw, hard-won depth."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:5
+translate english_us ch3_part2_the_cage_d5fad220:
+
+    # narrator "Человек, живущий здесь, не просто прятался от мира — он маниакально фиксировал его агонию."
+    narrator "Whoever lived here wasn't just hiding from the world. He was obsessively documenting its death throes."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:19
+translate english_us ch3_part2_the_cage_c2ae41ab:
+
+    # narrator "В дальнем темном углу шевельнулась тень."
+    narrator "In the far, dark corner, a shadow shifted."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:19
+translate english_us ch3_part2_the_cage_f46a2641:
+
+    # narrator "Мужчина стоял у верстака, не оборачиваясь, словно заранее знал о моем появлении."
+    narrator "A man stood by the workbench without turning around, as if he had known I'd show up."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:29
+translate english_us ch3_part2_the_cage_9316f19f:
+
+    # narrator "Широкие плечи безнадежно ссутулились под весом невидимого ярма. Это было мощное, кряжистое тело созидателя — скульптора или кузнеца, привыкшего ворочать тяжелый гранит и металл."
+    narrator "His broad shoulders slumped hopelessly under an invisible yoke. It was the solid, stocky frame of a maker, a sculptor or a blacksmith used to wrestling heavy granite and steel."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:29
+translate english_us ch3_part2_the_cage_995bf540:
+
+    # narrator "Но сейчас в его осанке сквозила лишь въевшаяся в суставы, многолетняя апатия."
+    narrator "Now, though, all his posture gave off was a years-deep apathy settled straight into his joints."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:29
+translate english_us ch3_part2_the_cage_8176b1e1:
+
+    # narrator "Старый свитер пестрел въевшимися пятнами масляной краски и растворителя. Лицо заросло жесткой седеющей щетиной, а серые, словно шлаковая пыль, глаза смотрели сквозь меня с ледяным безразличием."
+    narrator "His old sweater was blotched with ground-in stains of oil paint and thinner. Coarse, graying stubble covered his face, and his eyes, gray as slag dust, looked right through me with icy indifference."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:29
+translate english_us ch3_part2_the_cage_edc1a9dd:
+
+    # narrator "Особенно выделялись его руки: широкие ладони с длинными чуткими пальцами, покрытые сеткой мелких шрамов от резцов и следами химических ожогов."
+    narrator "His hands stood out most of all: broad palms with long, nimble fingers, webbed with tiny chisel scars and marked by chemical burns."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:79
+translate english_us ch3_part2_the_cage_e2219bc3:
+
+    # narrator "Он находился здесь не месяц и не два. Он провел в этих руинах долгие годы. Он знал каждую балку, каждый дренажный коллектор и каждый тупик на километры вокруг."
+    narrator "He hadn't been here for just a month or two. He had spent years in these ruins. He knew every girder, every drainage culvert, and every dead end for miles around."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:79
+translate english_us ch3_part2_the_cage_47949984:
+
+    # narrator "И он был живым воплощением абсолютного, безнадежного застоя. Пассивного эскапизма, разъедающего человека страшнее любого кислотного тумана."
+    narrator "And he was the living picture of total, hopeless stagnation. A passive escapism that ate a person away worse than any acid fog."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:79
+translate english_us ch3_part2_the_cage_fb96c5e4:
+
+    # narrator "Уговаривать его идеалами или просить о сострадании было бесполезно — в нем выгорело всё живое."
+    narrator "Appealing to his ideals or begging for compassion was pointless. Everything living inside him had burned out."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:79
+translate english_us ch3_part2_the_cage_55d6325f:
+
+    # narrator "Я перевела взгляд на гору бутылок в углу. Мутная кустарная брага, вонючий технический денатурат с сивушными маслами, разрушающими печень и нервы."
+    narrator "I shifted my gaze to the heap of bottles in the corner. Cloudy homemade swill and foul industrial denatured alcohol loaded with fusel oils that wrecked your liver and nerves."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:23
+translate english_us ch3_part2_the_cage_649218f8:
+
+    # narrator "Сквозь мутное стекло виднелись двор комбината и клубы вечного тумана за стенами — того самого тумана, который сожрал этот город."
+    narrator "Through the grimy glass, I could see the plant yard and the endless plumes of Fog rolling beyond its walls, the very same Fog that had swallowed this city whole."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:29
+translate english_us ch3_part2_the_cage_a1250983:
+
+    # neon "{=whisper}Глупо... Я думала, что смогу сбежать. Думала, что найду... выход.{/whisper}"
+    neon "{=whisper}Stupid... I thought I could escape. Thought I'd find... a way out.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:31
+translate english_us ch3_part2_the_cage_84c0ef7e:
+
+    # neon "{=whisper}А в итоге просто сменила одну клетку на другую, поменьше.{/whisper}"
+    neon "{=whisper}And in the end, I just traded one cage for a smaller one.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:33
+translate english_us ch3_part2_the_cage_304de469:
+
+    # neon "{=whisper}Я виновата... Алекс... Маркус... Я просто... устала бежать.{/whisper}"
+    neon "{=whisper}It's my fault... Alex... Marcus... I'm just... tired of running.{/whisper}"
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:48
+translate english_us ch3_part2_the_cage_4284c320:
+
+    # narrator "Я резко обернулась. Он медленно повернулся на свет керосиновой лампы."
+    narrator "I whipped around. He slowly turned into the light of the kerosene lamp."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:66
+translate english_us ch3_part2_the_cage_1de43093:
+
+    # argon "Я не мешаю его ублюдкам таскать железо, он не лезет ко мне с глупостями и не мешает рисовать. Ты, судя по шуму, который устроила, — новый экспонат в нашем музее отчаяния."
+    argon "I stay out of his bastards' way while they haul scrap, and he keeps his nonsense to himself and lets me paint. Judging by the racket you raised, you're the latest exhibit in our museum of despair."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:69
+translate english_us ch3_part2_the_cage_97a2ae27:
+
+    # narrator "Он сделал несколько тяжелых, шаркающих шагов к мольберту и взял кисть — не для того, чтобы рисовать, а просто вертя ее в покрытых шрамами и краской пальцах, как старый знакомый предмет."
+    narrator "He took a few heavy, shuffling steps to the easel and picked up a brush, not to paint, just turning it over in his scarred, paint-stained fingers like an old familiar habit."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:75
+translate english_us ch3_part2_the_cage_fb4385c5:
+
+    # narrator "Он поднял кисть и постучал деревянным кончиком себе в висок."
+    narrator "He raised the brush and tapped the wooden handle against his temple."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:77
+translate english_us ch3_part2_the_cage_57ecdc00:
+
+    # neon disagreement "С этого завода! Меня здесь держат силой!"
+    neon disagreement "From this factory! They're holding me here against my will!"
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:80
+translate english_us ch3_part2_the_cage_42584f35:
+
+    # argon "А меня — нет."
+    argon "They're not holding me."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:84
+translate english_us ch3_part2_the_cage_7df1a915:
+
+    # argon "За стенами этого завода — тот же завод, только больше. Те же вышибалы в чистых мундирах и дорогих костюмах, те же ржавые решетки правил."
+    argon "Outside these walls is the exact same factory, just bigger. Same thugs in crisp uniforms and expensive suits, same rusty bars of rules."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:86
+translate english_us ch3_part2_the_cage_80c7ea96:
+
+    # argon "Зачем менять одну клетку на другую? Я выбрал свою нору. Мне здесь спокойно."
+    argon "Why trade one cage for another? I picked my hole. I've got peace and quiet here."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:104
+translate english_us ch3_part2_the_cage_a37a8c50:
+
+    # argon "Надежда? Ах... 'надежда' — это самообман. Иллюзия, которую продают тем, у кого больше нечего украсть."
+    argon "Hope? Hah... 'hope' is just lying to yourself. An illusion they sell to people who've got nothing left to steal."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:117
+translate english_us ch3_part2_the_cage_0fb3a798:
+
+    # narrator "Он даже не посмотрел на меня — продолжил разглядывать свой холст."
+    narrator "He didn't even look at me. He just kept studying his canvas."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:126
+translate english_us ch3_part2_the_cage_30321f27:
+
+    # argon "Нет, спасибо. Мой нейтралитет — отличный бронежилет. Такой расклад событий меня вполне устраивает."
+    argon "No thanks. Staying neutral is damn good body armor. This setup works just fine for me."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:129
+translate english_us ch3_part2_the_cage_95c09249:
+
+    # neon disagreement "Но вы не можете просто... сидеть здесь среди пустых бутылок и гнить!"
+    neon disagreement "You can't just... sit here surrounded by empty bottles and rot!"
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:138
+translate english_us ch3_part2_the_cage_c2ee9ae1:
+
+    # narrator "Он отвернулся, давая понять, что разговор окончен. В его хриплом, надтреснутом голосе звенела такая отчаянная, застарелая тоска, что мороз продирал по коже."
+    narrator "He turned away, making it clear the conversation was over. A raw, deep-seated grief rang in his raspy, cracked voice, chilling me to the bone."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:146
+translate english_us ch3_part2_the_cage_f25dee22:
+
+    # narrator "Но у каждого эскаписта есть свой способ побега. Тот самый крючок, на котором держится его иллюзорное бегство от реальности."
+    narrator "Still, every escapist has their own way out. That one hook holding their little flight from reality together."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:155
+translate english_us ch3_part2_the_cage_7cbfa93d:
+
+    # narrator "Он слегка прищурился и медленно повернул голову, впервые сфокусировав на мне прямой взгляд. В его глазах мелькнул слабый проблеск интереса."
+    narrator "His eyes narrowed slightly as he slowly turned his head, fixing a direct gaze on me for the first time. A faint spark of interest showed in his eyes."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:157
+translate english_us ch3_part2_the_cage_36c7888c:
+
+    # neon "Я видела ваши запасы. Они на донышке, а до следующей подачки от Гатса, как я понимаю, еще долго. Вы пьете суррогат — яд, от которого слепнут и дрожат пальцы."
+    neon "I saw your stash. You're down to the dregs, and from what I gather, it'll be a while before Guts tosses you another handout. You're drinking bootleg poison that makes people go blind and ruins their hands."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:161
+translate english_us ch3_part2_the_cage_dbc59049:
+
+    # neon irritated "Я не просто 'ученая'. У меня есть знания. Я могу сделать то, что вы пьете. Не эту бормотуху и технический денатурат, а... нечто получше. Чище. Крепче."
+    neon irritated "I'm not just a 'scientist.' I know what I'm doing. I can make what you drink. Not this rotgut and industrial thinner, but... something better. Cleaner. Stronger."
+
+# game/game-scripts/chapters/chapter3/4-argon.rpy:166
+translate english_us ch3_part2_the_cage_726a8f5a:
+
+    # narrator "В его потухших глазах впервые за все время разговора вспыхнул острый, голодный блеск. Надежда? Нет — желание. Это был мой крючок."
+    narrator "For the first time since we'd started talking, a sharp, hungry light flared in his dull eyes. Hope? No, craving. That was my hook."
 

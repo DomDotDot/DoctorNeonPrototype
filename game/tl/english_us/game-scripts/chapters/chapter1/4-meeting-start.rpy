@@ -10,7 +10,7 @@ translate english_us chapter1_meeting_start_a02383c9:
 translate english_us chapter1_meeting_start_e7719191:
 
     # narrator "Тишина здесь была другой – не производственной, а властной."
-    narrator "The silence here was different—not of industry, but of power."
+    narrator "The silence here was different, not of industry, but of power."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
 translate english_us chapter1_meeting_start_26290967:
@@ -28,7 +28,7 @@ translate english_us chapter1_meeting_start_59ce7ea1:
 translate english_us chapter1_meeting_start_403afb83:
 
     # narrator "Вот и он – большой зал заседаний номер один."
-    narrator "And there it was—the large meeting room number one."
+    narrator "And there it was: the large meeting room number one."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
 translate english_us chapter1_meeting_start_be5e3e8f:
@@ -136,7 +136,7 @@ translate english_us chapter1_meeting_start_c5c998ed:
 translate english_us chapter1_meeting_start_15b4261e:
 
     # narrator "Мысль о том, как она будет выглядеть, зачитывая свои каракули перед этой респектабельной публикой, заставила ее похолодеть. Это было бы не просто непрофессионально – это было бы унизительно."
-    narrator "The thought of how she would look, reading her scribbles in front of this respectable audience, made her blood run cold. It wouldn't just be unprofessional—it would be humiliating."
+    narrator "The thought of how she would look, reading her scribbles in front of this respectable audience, made her blood run cold. It wouldn't just be unprofessional; it would be humiliating."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:36
 translate english_us chapter1_meeting_start_521cd598:
@@ -220,7 +220,7 @@ translate english_us chapter1_meeting_start_4ce91796:
 translate english_us chapter1_meeting_start_e94bad99:
 
     # marcus "{=whisper} У меня все готово, а мне сегодня еще нужно успеть в город по неотложным делам."
-    marcus "I'm all set, and I still need to go into town on urgent business today."
+    marcus "{=whisper} I'm all set, and I still need to go into town on urgent business today."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:104
 translate english_us chapter1_meeting_start_3afb91df:
@@ -430,7 +430,7 @@ translate english_us chapter1_meeting_start_af72f91a:
 translate english_us chapter1_meeting_start_a134fbf7:
 
     # cro "Во-первых, где официальные отчеты о ваших исследованиях за последний квартал, подписанные и сданные в установленный срок – сегодня до полудня? \n Их нет. Следовательно, официально, для руководства вы {i}ничем конкретным{/i} не занимались."
-    cro "First of all, where are the official, signed reports on your research for the last quarter, submitted by the deadline—noon today? \n They are not here. Therefore, officially, as far as management is concerned, you were not engaged in {i}anything specific{/i}."
+    cro "First of all, where are the official, signed reports on your research for the last quarter, submitted by the deadline of noon today? \n They are not here. Therefore, officially, as far as management is concerned, you were not engaged in {i}anything specific{/i}."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:197
 translate english_us chapter1_meeting_start_a5022500:
@@ -478,7 +478,7 @@ translate english_us chapter1_meeting_start_8de25299:
 translate english_us chapter1_meeting_start_b84631e7:
 
     # narrator "Маркус не просто украл ее данные – он провернул все это у нее за спиной, подготовился, обеспечил себе поддержку на самом верху."
-    narrator "Marcus hadn't just stolen her data—he'd orchestrated this whole thing behind her back, prepared himself, and secured support from the very top."
+    narrator "Marcus hadn't just stolen her data. He'd orchestrated this whole thing behind her back, prepared himself, and secured support from the very top."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:223
 translate english_us chapter1_meeting_start_9c2aa046:
@@ -502,13 +502,13 @@ translate english_us chapter1_meeting_start_6515220c:
 translate english_us chapter1_meeting_start_aeb70d03:
 
     # narrator "Слова, графики, восторженные комментарии директоров – все это сливалось в один невыносимый белый шум."
-    narrator "The words, the graphs, the enthusiastic comments from the directors—it all merged into a single, unbearable white noise."
+    narrator "The words, the graphs, the enthusiastic comments from the directors, it all merged into a single, unbearable white noise."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:223
 translate english_us chapter1_meeting_start_87f19d43:
 
     # narrator "Она сидела, раздавленная, обманутая, опустошенная. Ее открытие, ее мечта – все было растоптано."
-    narrator "She sat there, crushed, betrayed, hollowed out. Her discovery, her dream—all of it had been trampled."
+    narrator "She sat there, crushed, betrayed, hollowed out. Her discovery, her dream, all of it had been trampled."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:242
 translate english_us chapter1_meeting_start_9d62c649:
@@ -526,13 +526,13 @@ translate english_us chapter1_meeting_start_c53894fb:
 translate english_us chapter1_meeting_start_2aebb9be:
 
     # narrator "В ушах все еще стоял гул – смесь голоса Маркуса, комментариев директоров и ее собственных бессвязных мыслей."
-    narrator "A buzz still echoed in her ears—a mix of Mark's voice, the directors' comments, and her own incoherent thoughts."
+    narrator "A buzz still echoed in her ears: a tangle of Mark's voice, the directors' comments, and her own incoherent thoughts."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:242
 translate english_us chapter1_meeting_start_8cb92d73:
 
     # narrator "Пустота. Ледяная, всепоглощающая пустота. Ее мечта, ее годы труда – все обратилось в прах, украдено и растоптано."
-    narrator "Emptiness. A cold, all-consuming emptiness. Her dream, her years of labor—all turned to dust, stolen and trampled."
+    narrator "Emptiness. A cold, all-consuming emptiness. Her dream, her years of labor, all turned to dust, stolen and trampled."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:242
 translate english_us chapter1_meeting_start_f915d06b:
@@ -570,13 +570,13 @@ translate english_us chapter1_meeting_start_a965b435:
 translate english_us chapter1_meeting_start_1e352ff5:
 
     # narrator "Облегчения – потому что Марк, ее тихий, исполнительный ассистент, кажется, наконец-то сделал что-то значительное."
-    narrator "Relief — because Mark, her quiet, dutiful assistant, finally seemed to have done something substantial."
+    narrator "Relief, because Mark, her quiet, dutiful assistant, finally seemed to have done something substantial."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:128
 translate english_us chapter1_meeting_start_f13f401b:
 
     # narrator "Беспокойства – потому что это означало, что ее собственное открытие может померкнуть на его фоне."
-    narrator "Anxiety — because it meant her own discovery might fade into the background."
+    narrator "Anxiety, because it meant her own discovery might fade into the background."
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:148
 translate english_us chapter1_meeting_start_4593bc0d:
@@ -606,7 +606,7 @@ translate english_us chapter1_meeting_start_07136c0c:
 translate english_us chapter1_meeting_start_f69f7f92:
 
     # cro "Во-первых, где официальные отчеты о ваших исследованиях за последний квартал, подписанные и сданные в установленный срок – сегодня до полудня?"
-    cro "First of all, where are the official reports on your research for the last quarter, signed and submitted by the deadline — today before noon?"
+    cro "First of all, where are the official reports on your research for the last quarter, signed and submitted by the deadline of noon today?"
 
 # game/game-scripts/chapters/chapter1/4-meeting-start.rpy:205
 translate english_us chapter1_meeting_start_edcc53e4:
@@ -631,4 +631,494 @@ translate english_us chapter1_meeting_start_63c0a3e3:
 
     # narrator "Она снова почувствовала себя той девочкой. Маленькой, другой, неправильной."
     narrator "She felt like that little girl again. Small, different, wrong."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
+translate english_us chapter1_meeting_start_af41a0f8:
+
+    # narrator "Административный ярус встретил меня чужой, лощеной роскошью."
+    narrator "The administrative tier greeted me with an alien, polished luxury."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
+translate english_us chapter1_meeting_start_b3cad7b7:
+
+    # narrator "Здесь отсутствовал привычный запах машинного масла и кабельной изоляции. Вместо линолеума под ногами пружинили глухие ковровые дорожки, стены были обшиты полированным орехом."
+    narrator "The usual smell of machine oil and cable insulation was completely absent here. Instead of linoleum, thick carpet runners muffled my steps, and the walls were paneled in polished walnut."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
+translate english_us chapter1_meeting_start_81a7e520:
+
+    # narrator "Здесь царило густое, давящее безмолвие власти."
+    narrator "A heavy, oppressive silence of authority reigned over the hall."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
+translate english_us chapter1_meeting_start_0efddd7c:
+
+    # narrator "За тонированными стеклами мелькали таблички: \n 'Финансовый департамент' \n 'Дирекция стратегического развития' \n 'Служба правового контроля'"
+    narrator "Behind tinted glass, plaques flashed past: \n 'Finance Department' \n 'Strategic Development Directorate' \n 'Legal Compliance Office'"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:6
+translate english_us chapter1_meeting_start_9bc0bf24:
+
+    # narrator "Люди в безупречных двойках скользили мимо, не удостаивая меня взглядом. Для них я оставалась расходным персоналом в помятом халате."
+    narrator "People in tailored two-piece suits glided past without sparing me a glance. To them, I was just expendable lab staff in a wrinkled coat."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:23
+translate english_us chapter1_meeting_start_40997a90:
+
+    # narrator "Конференц-зал номер один."
+    narrator "Conference Room One."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:23
+translate english_us chapter1_meeting_start_ef479fef:
+
+    # narrator "Обычно здесь принимали правительственные делегации и зарубежных инвесторов. С какой стати рядовой ученый совет созвали в главном зале дирекции?"
+    narrator "Usually they hosted government delegations and foreign investors here. Why on earth had they called a routine scientific council in the main executive hall?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:23
+translate english_us chapter1_meeting_start_46b19d76:
+
+    # narrator "Тяжелая дубовая створка с медной гравировкой."
+    narrator "A heavy oak door with an engraved brass plaque."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:23
+translate english_us chapter1_meeting_start_8624148d:
+
+    # narrator "Я замерла на пороге, судорожно сжимая в пальцах рукописные черновики. В горле пересохло."
+    narrator "I froze at the threshold, my fingers tightening around my handwritten drafts. My throat went dry."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:23
+translate english_us chapter1_meeting_start_368a15cc:
+
+    # narrator "Решающий момент. Сейчас решится всё."
+    narrator "The moment of truth. Everything comes down to this."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:35
+translate english_us chapter1_meeting_start_db305d94:
+
+    # narrator "Я толкнула массивную дверь и шагнула внутрь."
+    narrator "I pushed open the massive door and stepped inside."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_51ac9306:
+
+    # narrator "Вместо привычной аудитории со скрипучими стульями передо мной предстал парадный зал заседаний."
+    narrator "Instead of the usual seminar room with creaking chairs, a grand boardroom opened up before me."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_feb1cb08:
+
+    # narrator "Огромный овальный стол темного дерева, кожаные кресла. Панорамные окна наглухо занавешены тяжелым бархатом, проекционный экран в торце пока темен."
+    narrator "An enormous oval dark-wood table, leather armchairs. The panoramic windows were sealed shut behind heavy plush drapes, and the projection screen at the far end was still dark."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_9ce8baf1:
+
+    # narrator "За столом уже сидели члены правления. Во главе — генеральный директор Эрих Бауманн, холодный прагматик с тяжелым взглядом хищника."
+    narrator "Board members were already seated around the table. At the head sat CEO Erich Baumann, a cold pragmatist with a heavy, calculating gaze."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_09ff03d9:
+
+    # narrator "Рядом с ним — мой прямой начальник, доктор Ульрих Грубенманн, насупленный и желчный, как старый коршун."
+    narrator "Beside him sat my direct superior, Dr. Ulrich Grubenmann, scowling and bilious as an old vulture."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_33e70569:
+
+    # narrator "Но больше всего меня ошарашило присутствие посторонних: лощеные господа с золотыми запонками, совет директоров в полном составе, и несколько статусных академиков, никогда не снисходивших до рядовых семинаров."
+    narrator "What floored me most, though, were the outsiders: impeccably groomed gentlemen in gold cufflinks, the entire board of directors, and several high-profile academics who never stooped to attend routine seminars."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_399e460f:
+
+    # narrator "Взгляд сам упал на мои мятые листки с каракулями от руки. Меня обдало ледяным потом: зачитывать наспех набросанные формулы перед этим ареопагом было равносильно публичной казни."
+    narrator "My eyes dropped to my crumpled pages of handwritten scribbles. A cold sweat washed over me. Reading hastily jotted formulas in front of this tribunal would be tantamount to a public execution."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:42
+translate english_us chapter1_meeting_start_d4a0fac5:
+
+    # narrator "Бауманн заметил меня и скупо, снисходительно кивнул."
+    narrator "Baumann noticed me and gave a terse, condescending nod."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:60
+translate english_us chapter1_meeting_start_96746cd9:
+
+    # ceo "А, доктор Неон. Проходите, присаживайтесь. Мы как раз собирались начинать."
+    ceo "Ah, Doctor Neon. Come in, have a seat. We were just about to begin."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:60
+translate english_us chapter1_meeting_start_d9c15f31:
+
+    # ceo "Господин Вютрих любезно оставил для вас место."
+    ceo "Mr. Wüthrich was kind enough to save you a seat."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:66
+translate english_us chapter1_meeting_start_e4485db5:
+
+    # narrator "Вютрих? Я на секунду растерялась, перебирая в памяти фамилии руководства."
+    narrator "Wüthrich? For a second I drew a blank, rifling through the executives' surnames in my head."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:66
+translate english_us chapter1_meeting_start_13b58421:
+
+    # narrator "И тут человек, сидевший спиной к двери, вальяжно обернулся."
+    narrator "Then a man sitting with his back to the door turned around with leisurely poise."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:66
+translate english_us chapter1_meeting_start_aeccd074:
+
+    # narrator "Маркус."
+    narrator "Marcus."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:76
+translate english_us chapter1_meeting_start_96803329:
+
+    # narrator "Вместо привычного халата на нем красовался дорогой костюм-тройка индиго, шелковый галстук и идеальная укладка."
+    narrator "Instead of his usual lab coat, he was decked out in an expensive indigo three-piece suit, a silk tie, and flawlessly styled hair."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:76
+translate english_us chapter1_meeting_start_7db4d342:
+
+    # narrator "На губах играла самодовольная, скользкая усмешка триумфатора."
+    narrator "A smug, oily smirk of triumph played across his lips."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:76
+translate english_us chapter1_meeting_start_f01c5d37:
+
+    # narrator "Он небрежно похлопал ладонью по кожаному сиденью рядом с собой, словно подзывая дворовую собаку."
+    narrator "He casually patted the leather chair beside him, as if calling over a stray dog."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:76
+translate english_us chapter1_meeting_start_7a24b3d1:
+
+    # narrator "Я на ватных ногах дошла до стола и опустилась на край кресла, прижимая черновики к груди."
+    narrator "On rubbery legs, I walked to the table and perched on the edge of the chair, clutching my drafts to my chest."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:89
+translate english_us chapter1_meeting_start_897f7fbb:
+
+    # cro "Кхм! Господа, объявляю внеочередное совместное заседание совета директоров и научного комитета открытым."
+    cro "Ahem! Gentlemen, I declare this extraordinary joint session of the board of directors and the scientific committee open."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:89
+translate english_us chapter1_meeting_start_0fb1f8c2:
+
+    # cro "На повестке дня — эпохальный фундаментальный прорыв в области радиоастрономии и поиска внеземных цивилизаций."
+    cro "On the agenda today is an epochal, fundamental breakthrough in radio astronomy and the search for extraterrestrial civilizations."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:97
+translate english_us chapter1_meeting_start_a436ef56:
+
+    # narrator "Маркус слегка склонился ко мне и вкрадчиво зашептал прямо в ухо, стараясь перекрыть сухой голос председателя:"
+    narrator "Marcus leaned slightly toward me and whispered smoothly right into my ear, talking softly over the chairman's dry voice:"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:99
+translate english_us chapter1_meeting_start_37e7c902:
+
+    # marcus "{=whisper}Доктор Неон, вы ведь не будете против, если я возьму слово первым?"
+    marcus "{=whisper}Doctor Neon, you wouldn't mind if I take the floor first, would you?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:99
+translate english_us chapter1_meeting_start_66707adb:
+
+    # marcus "{=whisper}У меня полностью упакованный материал, а после заседания ждут неотложные дела в министерстве."
+    marcus "{=whisper}My presentation is completely ready to go, and I have urgent matters waiting at the ministry right after the session."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:104
+translate english_us chapter1_meeting_start_2e1fb51f:
+
+    # narrator "В голове звенело. Его костюм, тон, это нелепое барство — пазл упорно отказывался складываться."
+    narrator "My head was ringing. His suit, his tone, this absurd air of grandeur: the pieces simply refused to fit together."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:106
+translate english_us chapter1_meeting_start_10e9b59d:
+
+    # neon shy "Твое выступление? Марк, с каких пор ты ведешь независимые разработки такого масштаба?"
+    neon shy "Your presentation? Mark, since when have you been running independent research on this scale?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:107
+translate english_us chapter1_meeting_start_fb71ae18:
+
+    # neon "Впрочем... говори, если готов. Я послушаю."
+    neon "Whatever... go ahead, if you're ready. I'll listen."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:109
+translate english_us chapter1_meeting_start_2ba28d11:
+
+    # neon neutral "Но почему Бауманн собрал совет? Это же не плановое обсуждение..."
+    neon neutral "Wait, why did Baumann convene the board? This isn't a scheduled review..."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:111
+translate english_us chapter1_meeting_start_7cec7223:
+
+    # cro "...слово для доклада предоставляется ведущему специалисту проекта, господину Маркусу Вютриху."
+    cro "...the floor is now granted to the project's lead specialist, Mr. Marcus Wüthrich."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:113
+translate english_us chapter1_meeting_start_3dc1e6c5:
+
+    # narrator "Маркус даже не дослушал мой вопрос. Он победоносно встал, расправил лацканы пиджака и вышел к трибуне."
+    narrator "Marcus didn't even wait to hear the end of my question. He stood up triumphantly, smoothed his lapels, and strode to the podium."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:117
+translate english_us chapter1_meeting_start_2b6e8f89:
+
+    # marcus suit_smug "Благодарю, господин председатель. Господа директора."
+    marcus suit_smug "Thank you, Mr. Chairman. Members of the board."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:121
+translate english_us chapter1_meeting_start_d598be13:
+
+    # narrator "В душе шевельнулась странная тревога."
+    narrator "A strange unease stirred inside me."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:121
+translate english_us chapter1_meeting_start_ce936d0f:
+
+    # narrator "Мой скромный лаборант внезапно выступает перед верхушкой концерна? Что он мог открыть в ночную смену за моей спиной?"
+    narrator "My quiet lab assistant was suddenly presenting before the top brass of the corporation? What could he possibly have discovered on the night shift behind my back?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:121
+translate english_us chapter1_meeting_start_b3a6a0a5:
+
+    # narrator "Но стоило щелкнуть пульту проектора, как свет в зале погас."
+    narrator "The projector remote clicked, and the lights in the room went out."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:131
+translate english_us chapter1_meeting_start_4ddf8e99:
+
+    # marcus "Уважаемые члены совета! Коллеги!"
+    marcus "Distinguished members of the board! Colleagues!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:131
+translate english_us chapter1_meeting_start_7fb97a56:
+
+    # marcus "Для меня величайшая честь представить вам результаты моей закрытой исследовательской программы."
+    marcus "It is my greatest honor to present to you the results of my classified research program."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:131
+translate english_us chapter1_meeting_start_8f6cc807:
+
+    # marcus "Мне удалось не только зафиксировать аномалию в секторе Дельта-4..."
+    marcus "I have managed not only to record an anomaly in Sector Delta-4..."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:131
+translate english_us chapter1_meeting_start_559ba1b2:
+
+    # marcus "...но и впервые в мировой истории полностью дешифровать когерентный сигнал внеземного происхождения!"
+    marcus "...but for the first time in human history, to fully decrypt a coherent signal of extraterrestrial origin!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:142
+translate english_us chapter1_meeting_start_96bfaa9b:
+
+    # narrator "Воздух мгновенно выбило из моих легких."
+    narrator "The air rushed straight out of my lungs."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:142
+translate english_us chapter1_meeting_start_053135e1:
+
+    # narrator "На гигантском экране развернулись мои графики. Мои спектрограммы. Мои дешифрованные матрицы."
+    narrator "Across the giant screen unfolded my graphs. My spectrograms. My decrypted matrices."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:142
+translate english_us chapter1_meeting_start_cfc25866:
+
+    # narrator "Каждая цифра, каждый интеграл, над которыми я корпела сорок восемь бессонных часов, сжигая остатки рассудка!"
+    narrator "Every digit, every integral I had slaved over for forty-eight sleepless hours, burning through the last of my sanity!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:142
+translate english_us chapter1_meeting_start_ffce6e7f:
+
+    # narrator "Он украл всё. До последнего байта."
+    narrator "He stole everything. Down to the very last byte."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:152
+translate english_us chapter1_meeting_start_002ab2be:
+
+    # neon "Но... постойте... это же..."
+    neon "Wait... hold on... that's..."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:154
+translate english_us chapter1_meeting_start_ae16d54b:
+
+    # narrator "Мой голос сорвался на хриплый шепот, но в гробовой тишине зала он прозвучал как выстрел. Все лица разом повернулись в мою сторону."
+    narrator "My voice broke into a raspy whisper, yet in the dead quiet of the room it rang out like a gunshot. Every face turned toward me at once."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:156
+translate english_us chapter1_meeting_start_f561d876:
+
+    # ceo "Доктор Неон? Вы хотите сделать ремарку?"
+    ceo "Doctor Neon? Do you have a remark to make?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:164
+translate english_us chapter1_meeting_start_1a2f38c8:
+
+    # narrator "Я подскочила на ноги; тяжелое кресло с визгом отлетело назад. Пальцы яростно ткнули в светящийся экран."
+    narrator "I shot to my feet, the heavy chair screeching backward. My finger jabbed furiously at the glowing screen."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:166
+translate english_us chapter1_meeting_start_c24ea4f2:
+
+    # neon frustration "Это моя работа! Это мой сигнал! Мои уравнения и мои спектры! Какого черта эти данные на его слайдах?!"
+    neon frustration "That's my work! That's my signal! My equations and my spectra! Why the hell is my data on his slides?!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:168
+translate english_us chapter1_meeting_start_adfce8cc:
+
+    # marcus "Доктор Неон, я понимаю ваш нервный срыв. Возможно, вы параллельно вели схожие расчеты..."
+    marcus "Doctor Neon, I understand your nervous breakdown. Perhaps you were running similar calculations in parallel..."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:168
+translate english_us chapter1_meeting_start_c6a17243:
+
+    # marcus "Однако представленные результаты — итог исключительно моих бессонных ночей и персонального алгоритма."
+    marcus "However, the results presented here are the product solely of my own sleepless nights and my personal algorithm."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:168
+translate english_us chapter1_meeting_start_32ac6bba:
+
+    # marcus "Сегодня утром я лично ознакомил доктора Грубенманна с исходными логами. Он проверил весь массив данных и полностью подтвердил мое авторство."
+    marcus "This morning, I personally walked Dr. Grubenmann through the raw logs. He verified the entire dataset and fully confirmed my authorship."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:168
+translate english_us chapter1_meeting_start_b59cc78d:
+
+    # marcus "Наука жестока, доктор. Но списывать собственную нерасторопность на чужой плагиат — просто недостойно."
+    marcus "Science is ruthless, Doctor. Blaming your own sluggishness on someone else's plagiarism is simply beneath you."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:180
+translate english_us chapter1_meeting_start_311df36d:
+
+    # neon shy "Я... я принесла доклад! Вот, я готова зачитать выкладки прямо сейчас!"
+    neon shy "I... I brought my report! Here, I can read out my calculations right now!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:182
+translate english_us chapter1_meeting_start_d84bb271:
+
+    # narrator "Я судорожно взмахнула рукописными листами, но в глазах директоров отразилась лишь брезгливая насмешка."
+    narrator "I waved my handwritten sheets frantically, only to see thinly veiled disgust and mockery in the directors' eyes."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:184
+translate english_us chapter1_meeting_start_7185afc3:
+
+    # neon "Формат изменили без предупреждения... Я рассчитывала на рабочий семинар..."
+    neon "They changed the format without warning... I was expecting a working seminar..."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:186
+translate english_us chapter1_meeting_start_000598aa:
+
+    # cro "Доктор Неон! Довольно позориться!"
+    cro "Doctor Neon! Stop making a fool of yourself!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:186
+translate english_us chapter1_meeting_start_8a2bcb66:
+
+    # cro "Где ваши квартальные отчеты, которые вы обязаны были сдать мне на подпись до полудня? Их нет! Официально вы не вели никакой полезной деятельности!"
+    cro "Where are the quarterly reports you were required to submit for my signature by noon? Nowhere! Officially, you haven't produced a shred of useful work!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:186
+translate english_us chapter1_meeting_start_e4f2bec1:
+
+    # cro "И вы смеете являться на высокое заседание правления с какими-то мятыми черновиками, устраивая истерику?! Вы отдаете себе отчет, где находитесь?!"
+    cro "And you dare barge into a high-level board meeting with crumpled scratch paper and throw a tantrum?! Do you have any idea where you are?!"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:194
+translate english_us chapter1_meeting_start_1c18a824:
+
+    # narrator "Кровь бросилась мне в лицо от невыносимого, жгучего стыда. Слова Грубенманна хлестали наотмашь, как мокрые плети."
+    narrator "Heat rushed to my face in an unbearable wave of shame. Grubenmann's words lashed across me like wet whips."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:196
+translate english_us chapter1_meeting_start_0d7fc8ac:
+
+    # ceo "Продолжайте презентацию, господин Вютрих."
+    ceo "Proceed with your presentation, Mr. Wüthrich."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_289466be:
+
+    # narrator "Всё встало на свои места."
+    narrator "Everything clicked into place."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_b11cbce3:
+
+    # narrator "Кофе. Снотворное. Утренняя спешка. Личные договоренности с верхушкой."
+    narrator "The coffee. The sedative. The morning rush. Private backroom deals with the brass."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_b4ba868d:
+
+    # narrator "Он хладнокровно вырезал мое имя из истории науки, а совет директоров с готовностью проглотил наживку."
+    narrator "He had coldly cut my name out of scientific history, and the board of directors had swallowed the bait whole."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_3357e1b2:
+
+    # narrator "Остальное выступление Маркуса доносилось до меня словно сквозь толщу мутной воды."
+    narrator "The rest of Marcus's presentation reached me as if through thick, murky water."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_1d6599fe:
+
+    # narrator "Слова, аплодисменты директоров, восторженный шепот — всё это превратилось в один удушающий, липкий шум."
+    narrator "The words, the directors' applause, the awed whispers, all of it blurred into one suffocating, clammy roar."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_27cd8053:
+
+    # narrator "Я не помню, как вышла из зала. Просто встала и побрела прочь, оставив свои бесполезные рукописи на столе."
+    narrator "I don't remember walking out of the room. I just stood up and drifted away, leaving my useless handwritten pages behind on the table."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_0879d160:
+
+    # narrator "Я рухнула на кожаный диван в пустом коридоре напротив дверей."
+    narrator "I collapsed onto the leather sofa in the empty hallway across from the doors."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_4a2d74ff:
+
+    # narrator "Ледяная, вымороженная пустота. Мои годы, мои бессонные ночи, моя мечта — всё обращено в пыль."
+    narrator "A freezing, hollowed-out void. My years of work, my sleepless nights, my dream, all reduced to dust."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_66782d39:
+
+    # narrator "И снова — этот ядовитый привкус унижения."
+    narrator "And once again, that bitter taste of humiliation."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:209
+translate english_us chapter1_meeting_start_1be64809:
+
+    # narrator "Шум в ушах начал сгущаться, возвращая меня в кошмар школьного класса, где каждый взгляд сверлил спину..."
+    narrator "The ringing in my ears began to thicken, dragging me back into the nightmare of a school classroom where every pair of eyes bored into my back..."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:53
+translate english_us chapter1_meeting_start_ab6713b8:
+
+    # narrator "Рядовых научных сотрудников в зале не было и в помине. Обстановка напоминала закрытый трибунал или правительственный прием."
+    narrator "There wasn't a single rank-and-file researcher in sight. The room felt more like a closed tribunal or a state reception."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:178
+translate english_us chapter1_meeting_start_2a9ec059:
+
+    # ceo "Доктор Неон, вы выдвигаете тягчайшие обвинения. У вас есть какие-либо доказательства, подтверждающие ваши слова?"
+    ceo "Doctor Neon, you are making grave accusations. Do you have any evidence to substantiate your claims?"
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:197
+translate english_us chapter1_meeting_start_1d124225:
+
+    # ceo "Ульрих, достаточно. Давайте не будем накалять обстановку."
+    ceo "Ulrich, that's enough. Let's not escalate things further."
+
+# game/game-scripts/chapters/chapter1/4-meeting-start.rpy:201
+translate english_us chapter1_meeting_start_e9320ac0:
+
+    # ceo "Господин Вютрих действительно уведомил меня сегодня на рассвете. Продемонстрированные им предварительные результаты настолько грандиозны, что я счел необходимым немедленно созвать этот совет."
+    ceo "Mr. Wüthrich did in fact brief me at dawn today. The preliminary results he showed me were so monumental that I deemed it necessary to convene this board immediately."
 

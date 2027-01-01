@@ -1,7 +1,8 @@
 label chapter_5_rpy:
 
     call screen chapter_screen(_("Глава 5"), _("Предложение, от которого нельзя отказаться"))
-    pause 2.0
+    if not book_consume_chapter_pause_skip():
+        pause 2.0
     
     call ch5_quest_init from _call_ch5_quest_init
     

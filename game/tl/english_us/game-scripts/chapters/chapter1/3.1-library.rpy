@@ -28,7 +28,7 @@ translate english_us chapter1_lab_noon_library_e5c090f4:
 translate english_us chapter1_lab_noon_library_c83aefa1:
 
     # narrator "Сделала глубокий вдох, пытаясь унять легкую дрожь в руках – смесь волнения и кофеина."
-    narrator "She took a deep breath, trying to still the slight tremor in her hands—a mix of nerves and caffeine."
+    narrator "She took a deep breath, trying to steady the slight tremor in her hands from nerves and caffeine."
 
 # game/game-scripts/chapters/chapter1/3.1-library.rpy:7
 translate english_us chapter1_lab_noon_library_564d907b:
@@ -102,7 +102,7 @@ translate english_us chapter1_lab_noon_library_7fd8a7bf:
 translate english_us chapter1_lab_noon_library_b7ecbbc1:
 
     # narrator "Храм тишины посреди вечного, низкочастотного гула комплекса — 'шума' как бы выразилась Неон, который Неон научилась ненавидеть."
-    narrator "A temple of silence amidst the complex's eternal, low-frequency hum — the 'noise,' as Neon would put it, which she had learned to hate."
+    narrator "A temple of silence amidst the complex's eternal, low-frequency hum, the 'noise,' as Neon would put it, which she had learned to hate."
 
 # game/game-scripts/chapters/chapter1/3.1-library.rpy:29
 translate english_us chapter1_lab_noon_library_e2ae7495:
@@ -151,4 +151,116 @@ translate english_us chapter1_lab_noon_library_8df8d8bf:
 
     # narrator "Запах дешевых чернил смешался с запахом мела и старых аудиторий."
     narrator "The smell of cheap ink mingled with the scent of chalk and old lecture halls."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:6
+translate english_us chapter1_lab_noon_library_1d85dc7a:
+
+    # narrator "Библиотека 'Гелиоса' встретила меня прохладой и глубокой, гулкой тишиной."
+    narrator "The Helios library greeted me with cool air and a deep, resonant hush."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:6
+translate english_us chapter1_lab_noon_library_c47a593d:
+
+    # narrator "Настоящий храм покоя посреди вечного, низкочастотного скрежета комплекса — того самого назойливого гула, который выкручивал мне нервы."
+    narrator "A true sanctuary of calm amid the facility's endless low-frequency grind, that nagging hum that constantly frayed my nerves."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:6
+translate english_us chapter1_lab_noon_library_677c9865:
+
+    # narrator "Я выбрала широкий дубовый стол в дальнем пролете."
+    narrator "I picked a wide oak table in the far aisle."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:6
+translate english_us chapter1_lab_noon_library_72a2deac:
+
+    # narrator "Глубокий вдох. Сердце всё еще колотилось от безумной смеси спешки и утреннего кофеина."
+    narrator "A deep breath. My heart was still racing from the morning rush and too much caffeine."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:6
+translate english_us chapter1_lab_noon_library_16fbec12:
+
+    # narrator "Чистый белый лист. Белый, как ледники на горных перевалах за панорамным стеклом. Белый, как безмолвная целина, которую мне предстояло засеять строгими символами."
+    narrator "A blank white sheet. White as the glaciers across the mountain passes beyond the panoramic glass. White as untouched ground waiting for me to seed it with precise symbols."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:25
+translate english_us chapter1_lab_noon_library_06e19716:
+
+    # narrator "Я сняла колпачок с ручки. Чернила на кончике блестели тускло."
+    narrator "I pulled the cap off the pen. The ink at the tip had a dull sheen."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:27
+translate english_us chapter1_lab_noon_library_4e245ec6:
+
+    # neon "{=thoughts}С чего начать? 'Доклад об обнаружении аномального сигнала...' Нет. Слишком сухо.{/thoughts}"
+    neon "{=thoughts}Where do I start? 'Report on the Detection of an Anomalous Signal...' No. Too dry.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_3e4a3b07:
+
+    # narrator "Я на секунду прикрыла веки, пытаясь вновь воскресить в памяти его структуру."
+    narrator "I closed my eyes for a second, calling its structure back to mind."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_3f1bb1a5:
+
+    # narrator "Этот сигнал не походил ни на один природный феномен. Вселенная говорит на языке мертвой статики: ледяной треск пульсаров, монотонный шорох реликтового фона, бессмысленное радиационное шипение. Предсказуемый, застывший хаос."
+    narrator "This signal resembled no natural phenomenon. The universe speaks in dead static: the icy crackle of pulsars, the flat whisper of the cosmic background, the mindless hiss of radiation. Predictable, frozen chaos."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_330e8e12:
+
+    # narrator "Но в этой записи пульсировала... жизнь. Мелодия, пробившаяся сквозь миллионы световых лет."
+    narrator "Yet inside this recording pulsed... life. A melody that had fought its way across millions of light-years."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_25b4429d:
+
+    # narrator "Словно кто-то отчаянно пытался заговорить со мной через бездну, оставляя в эфире четкие ритмические интервалы. Паузы, полные смысла."
+    narrator "As if someone were desperately trying to reach me across the abyss, leaving crisp rhythmic intervals in the static. Pauses packed with meaning."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_4e609970:
+
+    # narrator "Это перестало быть просто работой. Это превратилось в наваждение — в попытку вспомнить, почему при каждом повторении этой темы в груди щемит так, будто я слышала ее еще до своего рождения."
+    narrator "This had stopped being just work. It had become an obsession, a drive to remember why every repeat of that motif made my chest ache, as if I had heard it before I was even born."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_ab62e63d:
+
+    # narrator "Я тряхнула головой, отгоняя лишние эмоции. К черту поэзию. Совету директоров нужны сухие цифры."
+    narrator "I shook my head, clearing away the sentiment. To hell with poetry. The board of directors wanted hard numbers."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_a48ec5b4:
+
+    # narrator "Кончик пера коснулся бумаги, выводя первые формулы. Дешевый ребристый пластик ручки неприятно врезался в пальцы — точно такой же я грызла на парах в университете..."
+    narrator "The tip of the pen touched the page, tracing out the first formulas. The cheap ribbed plastic dug uncomfortably into my fingers, just like the ones I used to chew on during university lectures..."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:29
+translate english_us chapter1_lab_noon_library_59fd6756:
+
+    # narrator "Запах чернил мгновенно смешался с фантомным ароматом меловой пыли и старых цейлонских аудиторий."
+    narrator "The scent of cheap ink gave way to the phantom smell of chalk dust and old Zurich lecture halls."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:13
+translate english_us chapter1_lab_noon_library_efb0c544:
+
+    # narrator "На дальнем краю столешницы лежала чужая толстая книга без названия — в старом, потертом лавандовом переплете."
+    narrator "At the far edge of the tabletop lay someone else's thick, untitled book in a worn, faded lavender binding."
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:16
+translate english_us chapter1_lab_noon_library_958a5283:
+
+    # neon "{=thoughts}Кто-то забыл книгу... Надо будет вернуть ее на полку, после того как закончу.{/thoughts}"
+    neon "{=thoughts}Someone forgot their book... I should put it back on the shelf once I'm done.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/3.1-library.rpy:19
+translate english_us chapter1_lab_noon_library_473e7b7d:
+
+    # narrator "Я отодвинула ее чуть в сторону и положила перед собой пачку бумаги, личные заметки и копеечную ручку — сквозь тишину, как скромный арсенал против царящего вокруг энтропийного хаоса."
+    narrator "I nudged it slightly aside and set down my stack of paper, personal notes, and bargain-bin pen in front of me, a modest arsenal against the entropic chaos closing in around me."
 

@@ -64,7 +64,7 @@ translate english_us chapter1_lab_night_f93fa598:
 translate english_us chapter1_lab_night_6ddc78e4:
 
     # narrator "Она уставилась на монитор перед собой, где горит шкала прогресса дешифровки – почти сто процентов."
-    narrator "She peer her eyes at the monitor in front of her, where a decryption progress bar is glowing – almost one hundred percent."
+    narrator "She stared at the monitor in front of her, where a decryption progress bar glowed, almost at one hundred percent."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:35
 translate english_us chapter1_lab_night_c6244299:
@@ -100,7 +100,7 @@ translate english_us chapter1_lab_night_66fa8e77:
 translate english_us chapter1_lab_night_353c8f85:
 
     # narrator "Молодой человек, аккуратный до педантизма: идеально выглаженная рубашка, туго затянутый галстук под безупречно чистым лабораторным халатом – полная противоположность ее творческому беспорядку."
-    narrator "A young man, neat to the point of pedantry: a perfectly ironed shirt, a tightly knotted tie under an impeccably clean lab coat—the complete opposite of her creative chaos."
+    narrator "A young man, neat to the point of pedantry: a perfectly ironed shirt, a tightly knotted tie under an impeccably clean lab coat, the complete opposite of her creative chaos."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:44
 translate english_us chapter1_lab_night_e101e35a:
@@ -130,7 +130,7 @@ translate english_us chapter1_lab_night_7010a8ee:
 translate english_us chapter1_lab_night_4c95d3a0:
 
     # marcus "Я просто беспокоюсь. Может, вам стоит прерваться, хоть ненадолг- {nw}"
-    marcus "I'm just worried. Maybe you should take a break, even for a little wh—{nw}"
+    marcus "I'm just worried. Maybe you should take a break, even for a little wh...{nw}"
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:59
 translate english_us chapter1_lab_night_9e031a6d:
@@ -430,13 +430,13 @@ translate english_us chapter1_lab_night_23dd79dd:
 translate english_us chapter1_lab_night_98f4de2b:
 
     # narrator "Доказательство. Смысл всей ее жизни, всех бессонных ночей и споров с начальством. Нобелевская премия – это минимум! Она чувствовала это каждой клеткой – триумф близок."
-    narrator "The proof. The meaning of her entire life, of all the sleepless nights and arguments with management. A Nobel Prize was the bare minimum! She could feel it in every cell—triumph was near."
+    narrator "The proof. The meaning of her entire life, of all the sleepless nights and arguments with management. A Nobel Prize was the bare minimum! She could feel it in every cell. Triumph was near."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:172
 translate english_us chapter1_lab_night_335aae8b:
 
     # narrator "Именно сейчас ей нельзя было спать. Пропустить этот момент, не зафиксировать результат немедленно – немыслимо."
-    narrator "She couldn't possibly sleep now. To miss this moment, to fail to record the result immediately—it was unthinkable."
+    narrator "She couldn't possibly sleep now. To miss this moment, to fail to record the result immediately, was unthinkable."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:172
 translate english_us chapter1_lab_night_f220d64e:
@@ -529,7 +529,6 @@ translate english_us chapter1_lab_night_964f23ec:
 
     # neon "Марк. Я же сказала, что занята. Мне не нужна помощь с отчетами. Иди отдыхать."
     neon "Mark I told you I'm busy. I don't need help with the reports. Go get some rest."
-
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:55
 translate english_us chapter1_lab_night_09c848c8:
@@ -691,7 +690,7 @@ translate english_us chapter1_lab_night_bba1f669:
 translate english_us chapter1_lab_night_05480ec4:
 
     # narrator "Но гул... Этот проклятый гул вентиляции, шаги охранника в коридоре, шум машин за окном — всё это царапало мозг, мешая сосредоточиться."
-    narrator "But the hum... That damn ventilation hum, the guard's footsteps in the hall, the traffic outside—it all scratched at her brain, breaking her focus."
+    narrator "But the hum... That damn ventilation hum, the guard's footsteps in the hall, the traffic outside, all of it scratched at her brain, breaking her focus."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:185
 translate english_us chapter1_lab_night_e099f968:
@@ -703,7 +702,7 @@ translate english_us chapter1_lab_night_e099f968:
 translate english_us chapter1_lab_night_09d88d58:
 
     # narrator "Она достала маленькие, потертые беспроводные наушники — похожие на обычные беруши, но скрывающие в себе её личный космос."
-    narrator "She pulled out small, worn wireless earbuds—they looked like regular earplugs, but they held her own personal universe."
+    narrator "She pulled out small, worn wireless earbuds. They looked like regular earplugs, yet they held her own personal universe."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:185
 translate english_us chapter1_lab_night_ded91e8d:
@@ -1083,13 +1082,13 @@ translate english_us chapter1_lab_night_0be3bffa:
 translate english_us chapter1_lab_night_ceda4479:
 
     # narrator "Она даже забыла поставить плеер на паузу — из кармана доносилось едва слышное 'цыканье' ритма."
-    narrator "She even forgot to pause the player — a faintly audible rhythmic 'tss-tss' came from her pocket."
+    narrator "She even forgot to pause the player, and a faint rhythmic 'tss-tss' leaked from her pocket."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
 translate english_us chapter1_lab_night_ef2a5e47:
 
     # narrator "Её сердце бешено колотилось. Дыхание сбилось."
-    narrator "Her heart was pounding wildly. Her breath hitched."
+    narrator "Her heart pounded wildly, and her breathing came up short."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
 translate english_us chapter1_lab_night_c3dc1d19:
@@ -1125,7 +1124,7 @@ translate english_us chapter1_lab_night_63aa743a:
 translate english_us chapter1_lab_night_1a11ab01:
 
     # narrator "На его лице играла легкая, едва заметная ухмылка — он видел её уязвимость."
-    narrator "A faint, barely noticeable smirk played on his lips — he had seen her vulnerability."
+    narrator "A faint, barely noticeable smirk played on his lips. He had seen her vulnerability."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:86
 translate english_us chapter1_lab_night_fb25b351:
@@ -1347,7 +1346,7 @@ translate english_us chapter1_lab_night_9f502a68:
 translate english_us chapter1_lab_night_141da7b6:
 
     # narrator "Она снова достала их - маленькие, потертые, беспроводные. Похожие на обычные беруши, но скрывающие в себе её личный космос."
-    narrator "She pulled them out again - small, worn, wireless. Looking like ordinary earplugs, but concealing her personal cosmos within."
+    narrator "She pulled them out again: small, worn, wireless. Looking like ordinary earplugs, yet concealing her personal cosmos within."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:230
 translate english_us chapter1_lab_night_a16a4931:
@@ -1527,7 +1526,7 @@ translate english_us chapter1_lab_night_f04fab77:
 translate english_us chapter1_lab_night_df70af37:
 
     # narrator "Но теперь это была не просто тяжесть в мышцах. Это была тяжесть в груди — свинцовая, тягучая тоска по чему-то, что она не могла назвать."
-    narrator "But now it wasn't just a heaviness in her muscles. It was a heaviness in her chest — a leaden, viscous longing for something she couldn't name."
+    narrator "But now it wasn't just a heaviness in her muscles. It was a heaviness in her chest, a leaden, sticky longing for something she couldn't name."
 
 # game/game-scripts/chapters/chapter1/1-lab-night.rpy:320
 translate english_us chapter1_lab_night_4e25c9f5:
@@ -1644,4 +1643,626 @@ translate english_us chapter1_lab_night_1caf3da1:
 
     # narrator "Только эта безымянная мелодия давала мне иллюзию тишины."
     narrator "Only this nameless melody gave me the illusion of silence."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:6
+translate english_us chapter1_lab_night_c52d82ff:
+
+    # narrator "Глухая полночь. Мертвая тишина лабораторного крыла. За матовым стеклом двери суетится темный силуэт в белом халате, сжимая в пальцах служебный планшет."
+    narrator "Dead of midnight. The laboratory wing is completely still. Behind the frosted glass of the door, a dark silhouette in a white lab coat shifts impatiently, fingers gripping a company tablet."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:6
+translate english_us chapter1_lab_night_29b0dd4a:
+
+    # narrator "Лицо скрыто полумраком, но пальцы нервно бегают по сенсору."
+    narrator "His face is lost in dim shadow, though his fingers tap nervously across the touchscreen."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:6
+translate english_us chapter1_lab_night_c8fe7a5f:
+
+    # narrator "На губах мелькает короткая, хищная усмешка. Он убирает планшет, с показной вежливостью стучит в дверную панель — раз, другой, третий."
+    narrator "A brief, sharp smirk flickers across his lips. He tucks the tablet away and knocks on the door panel with showy politeness: once, twice, three times."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:6
+translate english_us chapter1_lab_night_db3cb6f7:
+
+    # narrator "Не дождавшись ответа, осторожно толкает створку и бесшумно проскальзывает внутрь."
+    narrator "Getting no answer, he eases the door open and slips silently inside."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:20
+translate english_us chapter1_lab_night_cb9bdf79:
+
+    # narrator "Я сидела в кресле, откинув голову на мягкий упор. Внешний мир растворился без остатка."
+    narrator "I leaned back in my chair, resting my head against the cushioned support. The outside world faded away completely."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:20
+translate english_us chapter1_lab_night_38372939:
+
+    # narrator "Музыка уносила меня в ледяной, кристально чистый вакуум."
+    narrator "The music carried me off into an icy, crystal-clear vacuum."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:20
+translate english_us chapter1_lab_night_9e8b5df7:
+
+    # narrator "Офисная суета, чужие голоса, назойливый гул бетонных перекрытий — всё исчезало, уступая место звенящей ясности."
+    narrator "Office chatter, other people's voices, the nagging drone of concrete ceilings, all of it vanished, giving way to ringing clarity."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:30
+translate english_us chapter1_lab_night_c41074e2:
+
+    # narrator "Моя персональная невесомость."
+    narrator "My own personal zero gravity."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:30
+translate english_us chapter1_lab_night_921e4db4:
+
+    # narrator "Я не слышала щелчка дверного замка."
+    narrator "I didn't hear the door latch click."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:30
+translate english_us chapter1_lab_night_036af3ad:
+
+    # narrator "Не слышала крадущихся шагов за своей спиной."
+    narrator "I didn't hear the soft footsteps creeping up behind me."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:41
+translate english_us chapter1_lab_night_aeed06ee:
+
+    # narrator "Плотная тень перекрыла холодное мерцание монитора."
+    narrator "A solid shadow fell across the cold glow of the monitor."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:45
+translate english_us chapter1_lab_night_ddbaae50:
+
+    # narrator "Чужая ладонь резко опустилась мне на плечо."
+    narrator "A hand dropped sharply onto my shoulder."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:45
+translate english_us chapter1_lab_night_46494a40:
+
+    # narrator "Меня прошило током — я вздрогнула всем телом, едва не выронив рабочий стилус. Стеклянный купол покоя разлетелся на тысячи осколков."
+    narrator "A jolt shot through me. My whole body flinched, nearly dropping my stylus as my glass dome of calm shattered into a thousand pieces."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_84230275:
+
+    # narrator "Я инстинктивно дернула плечом, срывая прикосновение, и оторвала ошалелый взгляд от экрана."
+    narrator "I jerked my shoulder away by reflex, shrugging off his hand, and tore my startled eyes from the screen."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_62a7931e:
+
+    # narrator "Пальцы в панике выдернули наушники и сжали их в кулаке на самом дне кармана халата, пряча от чужих глаз."
+    narrator "In a panic, my fingers ripped the earbuds out and clenched them deep inside my lab coat pocket, hiding them from sight."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_3202eba0:
+
+    # narrator "Плеер остался включен — из ткани доносилось сухое, едва различимое цыканье ритма."
+    narrator "The player was still running, a dry, barely audible rhythmic ticking leaking through the fabric."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_3538f2ba:
+
+    # narrator "Воздух застрял в легких, виски заломило."
+    narrator "Air stuck in my lungs, and my temples began to throb."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_33abe5c2:
+
+    # narrator "Комната оглушила меня: надсадный низкий гул серверов, сухое шипение вентиляции, дребезжание люминесцентных ламп..."
+    narrator "The room deafened me all at once: the strained low drone of servers, the dry hiss of ventilation, the buzz of fluorescent lamps..."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:58
+translate english_us chapter1_lab_night_e4929acc:
+
+    # narrator "А передо мной, склонив голову, стоял Маркус. Мой ассистент."
+    narrator "And standing right in front of me with his head tilted was Marcus. My assistant."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:76
+translate english_us chapter1_lab_night_350f2068:
+
+    # narrator "Он держал в руках два картонных стаканчика, над которыми вился тонкий пар. Плечи виновато опущены, взгляд кроткий."
+    narrator "He held two paper cups sending up thin curls of steam, shoulders sloped apologetically, eyes meek."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:76
+translate english_us chapter1_lab_night_d76c62bc:
+
+    # narrator "Аккуратист до тошноты: наглухо застегнутый воротник, туго затянутый галстук, идеально отутюженный халат."
+    narrator "Sickeningly tidy: collar buttoned to the throat, tie pulled taut, lab coat pressed without a single crease."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:76
+translate english_us chapter1_lab_night_b0a077c6:
+
+    # narrator "Но в уголках тонких губ сквозила еле заметная ухмылка — он упивался тем, что застал меня врасплох."
+    narrator "Yet the corners of his thin lips held the faintest smirk. He was savoring the fact that he had caught me off guard."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:90
+translate english_us chapter1_lab_night_3b38c0d1:
+
+    # narrator "Я поглубже вдавила наушники в карман, торопливо натягивая привычную маску сухого высокомерия. Но мерзкий холодок от этого бесцеремонного вторжения никуда не делся."
+    narrator "I shoved the earbuds deeper into my pocket and hurried to pull my usual mask of dry aloofness back on. Still, the nasty chill from his shameless intrusion refused to fade."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:90
+translate english_us chapter1_lab_night_63e30618:
+
+    # narrator "Он заглянул туда, куда посторонним вход был закрыт."
+    narrator "He had peered somewhere outsiders were never allowed."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:104
+translate english_us chapter1_lab_night_b5b5570f:
+
+    # narrator "Его цепкий, липкий взгляд мазнул по моему карману."
+    narrator "His sticky, probing gaze slid right down to my pocket."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:108
+translate english_us chapter1_lab_night_128e8081:
+
+    # marcus lab neutral "Пять минут передышки никому еще не вредили."
+    marcus lab neutral "Five minutes to catch your breath never hurt anyone."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:118
+translate english_us chapter1_lab_night_32f65188:
+
+    # narrator "Он протянул стаканчик. Густой, смолистый аромат крепкого кофе ударил по рецепторам."
+    narrator "He held out a cup. The dark, rich aroma of strong coffee hit me immediately."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:118
+translate english_us chapter1_lab_night_aea2bfdc:
+
+    # narrator "Тело, истощенное двумя бессонными сутками расчетов, предательски отозвалось на соблазн."
+    narrator "My body, wrung dry by forty-eight sleepless hours of calculations, gave in traitorously to the temptation."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:129
+translate english_us chapter1_lab_night_1af5660a:
+
+    # neon neutral "Марк, это, конечно, мило, но..."
+    neon neutral "Mark, that's thoughtful and all, but..."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:142
+translate english_us chapter1_lab_night_5085f319:
+
+    # narrator "Он посмотрел снизу вверх — само смирение, побитый щенок."
+    narrator "He looked up from beneath his lashes, the picture of humility, like a kicked puppy."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:142
+translate english_us chapter1_lab_night_1fd48152:
+
+    # narrator "Я устало выдохнула. Терпеть не могу, когда передо мной так стелются: сразу чувствуешь себя тираном на пустом месте."
+    narrator "I let out a tired sigh. I can't stand when someone grovels like that; it makes me feel like a tyrant for no reason."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:150
+translate english_us chapter1_lab_night_d62b9478:
+
+    # narrator "Я взяла стаканчик. Картон обжигал пальцы, даря приятное тепло."
+    narrator "I took the cup. The hot cardboard stung my fingertips with a welcome warmth."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:154
+translate english_us chapter1_lab_night_5f2f8a6a:
+
+    # narrator "Я поднесла кофе к губам и сделала маленький, обжигающий глоток."
+    narrator "I lifted the coffee to my lips and took a small, scalding sip."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:154
+translate english_us chapter1_lab_night_145a62a2:
+
+    # narrator "Бархатная горечь, плотная крепость. Волна тепла прокатилась по пищеводу, оживляя задеревеневшие нервы."
+    narrator "Smooth bitterness, heavy and dark. A wave of heat slid down my throat, waking my numbed nerves."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:164
+translate english_us chapter1_lab_night_a295bd8d:
+
+    # narrator "Я отпила еще, поставила стаканчик прямо у края клавиатуры и снова развернулась к терминалу."
+    narrator "I took another sip, set the cup right beside the edge of the keyboard, and turned back to the terminal."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:164
+translate english_us chapter1_lab_night_e7f34111:
+
+    # narrator "Спектральный анализ требовал последней проверки. Столбцы данных, бесконечная сетка матриц."
+    narrator "The spectral analysis needed one last pass. Columns of figures, an endless grid of matrices."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:172
+translate english_us chapter1_lab_night_e975d7ab:
+
+    # marcus "Хотите, я подежурю у монитора? Прослежу за дешифратором, пока вы восстановите силы."
+    marcus "Would you like me to keep watch at the monitor? I can babysit the decryptor while you recharge."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:174
+translate english_us chapter1_lab_night_b8b6299f:
+
+    # narrator "Я скользнула взглядом по шкале выполнения: девяносто восемь процентов."
+    narrator "My eyes flicked to the progress bar: ninety-eight percent."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:174
+translate english_us chapter1_lab_night_e48e0505:
+
+    # narrator "Внутри щелкнул сигнал тревоги. Я прищурилась."
+    narrator "An alarm bell tripped inside my head. I narrowed my eyes."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:180
+translate english_us chapter1_lab_night_fb40d45d:
+
+    # neon stunned "С каких это пор тебя так волнуют технические нюансы, Марк? Решил примерить на себя роль ведущего исследователя?"
+    neon stunned "Since when do you care so much about technical details, Mark? Trying on the lead researcher's coat for size?"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:182
+translate english_us chapter1_lab_night_653df369:
+
+    # narrator "Я усмехнулась — жестко, осаживая его на место."
+    narrator "I gave a sharp smirk, putting him firmly back in his place."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:186
+translate english_us chapter1_lab_night_a6032f07:
+
+    # neon irritated "Я закончу сама. Это мой проект от первого до последнего байта. Иди спать, Маркус."
+    neon irritated "I'll finish it myself. This project is mine from the first byte to the last. Go to bed, Marcus."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:190
+translate english_us chapter1_lab_night_d0ac2a72:
+
+    # narrator "Он отступил к выходу, но у самого порога еще раз мазнул глазами по карману моего халата."
+    narrator "He backed toward the door, pausing right at the threshold to flick his eyes down to my coat pocket one more time."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:202
+translate english_us chapter1_lab_night_5f8ab077:
+
+    # narrator "Его елейные намеки на музыку отдавали неприкрытым прощупыванием почвы. Стоило немедленно заблокировать консоль и сменить ключи шифрования."
+    narrator "His syrupy hints about the music reeked of testing my boundaries. I should have locked the console and rotated my encryption keys right then."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:202
+translate english_us chapter1_lab_night_cd6243bd:
+
+    # narrator "Но у меня не осталось сил на аппаратную паранойю."
+    narrator "Yet I had zero energy left for hardware paranoia."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:202
+translate english_us chapter1_lab_night_0d8714dc:
+
+    # narrator "Корпоративная возня казалась мне серым песком. Пусть бормочет что угодно, лишь бы оставил меня в покое."
+    narrator "Office politics felt like gray sand slipping through my fingers. He could mutter whatever he wanted, as long as he left me alone."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_40ce4b43:
+
+    # narrator "Тяжелая дверь встала на доводчик, отсекая коридор."
+    narrator "The heavy door swung shut on its closer, sealing off the hallway."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_50c5b6f0:
+
+    # narrator "Лаборатория вновь сомкнулась вокруг меня, но теперь ее тишина казалась отравленной. Серверы натужно выли, зеленый курсор на экране назойливо пульсировал, требуя финала."
+    narrator "The lab closed back in around me, only now its quiet felt poisoned. The servers whined under load, and the green cursor pulsed persistently on screen, demanding a finish."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_db66ad90:
+
+    # narrator "Мне нужно было вернуться в чистую гармонию."
+    narrator "I needed to get back into that pure harmony."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_269e94e2:
+
+    # narrator "Пальцы сами нырнули в глубь кармана, нащупав прохладный, истертый пластик. Маленькие беспроводные капли — моя единственная броня."
+    narrator "My fingers slipped into my pocket on their own, finding the cool, worn plastic. Two tiny wireless earbuds, my only armor."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_f7823741:
+
+    # narrator "Я вернула их в уши."
+    narrator "I put them back in."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:212
+translate english_us chapter1_lab_night_af377d78:
+
+    # narrator "Гул техники мгновенно провалился в вакуум, уступив место хрупкому перебору клавиш."
+    narrator "The hum of machinery instantly dropped into nothing, replaced by the fragile run of piano keys."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:230
+translate english_us chapter1_lab_night_3613366f:
+
+    # narrator "Медленное, меланхоличное фортепиано. Я не знала ни исполнителя, ни названия."
+    narrator "Slow, melancholic piano. I knew neither the performer nor the title."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:230
+translate english_us chapter1_lab_night_d190b89b:
+
+    # narrator "Я наткнулась на эту запись случайно, в пыльных недрах безымянного архива: цифровой призрак без тегов и дат."
+    narrator "I had stumbled across the recording by accident in the dusty depths of an unlabeled archive: a digital ghost with no tags and no dates."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:230
+translate english_us chapter1_lab_night_e840774f:
+
+    # narrator "Первые же аккорды заставляли окружающий хаос послушно отступать."
+    narrator "From the very first chords, all the surrounding chaos stepped obediently back."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:248
+translate english_us chapter1_lab_night_94e6ebd1:
+
+    # narrator "Запись захлебнулась помехами. Но на сетчатке глаз словно выжгло этот взгляд — взгляд человека, преданного в самый сокровенный миг жизни."
+    narrator "The recording drowned in static. Yet that look stayed seared onto my retinas: the eyes of someone betrayed at the most sacred moment of her life."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:248
+translate english_us chapter1_lab_night_6514f4c5:
+
+    # narrator "Взгляд, который я знала наизусть, хотя память упорно твердила, что мы никогда не встречались."
+    narrator "A look I knew by heart, even though my memory insisted we had never met."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:257
+translate english_us chapter1_lab_night_a92b06fc:
+
+    # narrator "Экран моргнул и ослеп."
+    narrator "The monitor blinked and went dark."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:257
+translate english_us chapter1_lab_night_a70ca5ae:
+
+    # narrator "Я отпрянула от стола, прижав ладонь к груди. Багровый огонь тех глаз стоял перед глазами, как след от фотовспышки."
+    narrator "I recoiled from the desk, pressing a palm to my chest. The crimson fire of those eyes stayed burned in my vision like the afterimage of a camera flash."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:265
+translate english_us chapter1_lab_night_327c2499:
+
+    # narrator "Сердце глухо колотилось о ребра. На экране ожило забытое прошлое — словно я наткнулась на кассету с записью собственной юности, которую вычеркнула из памяти."
+    narrator "My heart thudded dully against my ribs. A forgotten past had just come alive on that screen, as if I'd stumbled across a tape from my own youth that I had erased from memory."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:265
+translate english_us chapter1_lab_night_50a24a3a:
+
+    # narrator "От этого дежавю перехватило дыхание."
+    narrator "The rush of deja vu knocked the air right out of my lungs."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:271
+translate english_us chapter1_lab_night_9e990d4d:
+
+    # neon "{=thoughts}Кто же ты...?{/thoughts}"
+    neon "{=thoughts}Who are you...?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:289
+translate english_us chapter1_lab_night_948dd8c7:
+
+    # narrator "Я коснулась кончиками пальцев теплого стекла монитора — ровно там, где секунду назад мерцало лицо незнакомки."
+    narrator "My fingertips brushed the warm glass of the monitor, right where the stranger's face had flickered a second ago."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:289
+translate english_us chapter1_lab_night_a02c5a0a:
+
+    # narrator "Внутри разливалась щемящая тоска: будто я стояла на пустом перроне и смотрела вслед поезду, увозящему дорогого человека, не успев крикнуть 'постой'."
+    narrator "An aching sorrow spread through me, as if I stood on an empty platform watching a train carry away someone dear before I could call out 'wait.'"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:297
+translate english_us chapter1_lab_night_994b70d1:
+
+    # narrator "Шепот утонул в монотонном гудении кулеров."
+    narrator "The whisper sank into the steady hum of the cooling fans."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:297
+translate english_us chapter1_lab_night_ea158504:
+
+    # narrator "Адреналин открытия угас, сменившись чугунной тяжестью."
+    narrator "The adrenaline of discovery burned out, leaving a cast-iron heaviness behind."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:307
+translate english_us chapter1_lab_night_48a07852:
+
+    # narrator "Я попыталась дотянуться до клавиатуры, но руки налились ватной тяжестью."
+    narrator "I tried to reach for the keyboard, but my arms felt stuffed with lead and cotton."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:307
+translate english_us chapter1_lab_night_807d6f61:
+
+    # narrator "Голова сама опустилась на сложенные предплечья, прямо на твердый пластик клавиш."
+    narrator "My head sank onto my folded forearms on its own, pressing straight against the hard plastic keys."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:315
+translate english_us chapter1_lab_night_9ec65f04:
+
+    # neon "{=thoughts}Завтра... Я разберусь с этим завтра...{/thoughts}"
+    neon "{=thoughts}Tomorrow... I'll sort this out tomorrow...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:317
+translate english_us chapter1_lab_night_ea4a5520:
+
+    # neon "{=thoughts}Еще минуту... просто... побуду рядом...{/thoughts}"
+    neon "{=thoughts}Just one more minute... I'll just... stay here with you...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:326
+translate english_us chapter1_lab_night_2fa45856:
+
+    # narrator "Границы реальности истончились и поплыли."
+    narrator "The edges of reality thinned and drifted apart."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:326
+translate english_us chapter1_lab_night_1065d7cf:
+
+    # narrator "Графики спектров на экране изогнулись, превращаясь в призрачные нотные станы. Мигающий курсор стал далекой мерцающей звездой."
+    narrator "The spectral graphs on screen curved into ghostly musical staves. The blinking cursor shrank into a distant, shimmering star."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:326
+translate english_us chapter1_lab_night_a367c076:
+
+    # narrator "А в черном зеркале выключенного монитора силуэт девушки за роялем плавно слился с моим собственным отражением."
+    narrator "And in the black mirror of the darkened monitor, the silhouette of the girl at the grand piano smoothly merged with my own reflection."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:334
+translate english_us chapter1_lab_night_1742c20c:
+
+    # neon "{=whisper}Марк... этот кофе... он был... слишком горьким...{/whisper}"
+    neon "{=whisper}Mark... that coffee... it was... too bitter...{/whisper}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:336
+translate english_us chapter1_lab_night_87edd9d2:
+
+    # narrator "Язык заплетался. Сознание, спасаясь от перегрузки, с глухим щелчком выключило свет."
+    narrator "My tongue stumbled over the words. Fleeing overload, my mind flipped the lights off with a dull click."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:336
+translate english_us chapter1_lab_night_25d56ed3:
+
+    # narrator "Шея обмякла, веки сомкнулись, отрезая лабораторию."
+    narrator "My neck went limp, and my eyelids closed, shutting the laboratory out."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:348
+translate english_us chapter1_lab_night_db55e345:
+
+    # narrator "Последнее, что мелькнуло перед моим внутренним взором перед падением в небытие — белые шелковые пряди, сияющие в темноте огромного мертвого зала."
+    narrator "The last image to cross my mind before falling into blank sleep was pale silken hair shining in the gloom of a vast, silent hall."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:352
+translate english_us chapter1_lab_night_dee4c899:
+
+    # neon "{=thoughts}В пустоте...{/thoughts}"
+    neon "{=thoughts}In the void...{/thoughts}"
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:28
+translate english_us chapter1_lab_night_d9a6b04f:
+
+    # "Девушка" "{=thoughts}Ещё немного... Здесь, в этом такте... идеальная пауза.{/thoughts}"
+    "Girl" "{=thoughts}Just a little longer... Right here, in this measure... the perfect pause.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:56
+translate english_us chapter1_lab_night_ed3682cc:
+
+    # "Девушка" "{=yell}Эй!{/yell}"
+    "Girl" "{=yell}Hey!{/yell}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:109
+translate english_us chapter1_lab_night_2d265159:
+
+    # marcus lab neutral "Я знаю, знаю. Свет в щели увидел."
+    marcus lab neutral "I know, I know. I spotted light under the door."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:113
+translate english_us chapter1_lab_night_6622ef6c:
+
+    # marcus lab neutral "Подумал, вам не помешает 'заправка'. Как вы любите."
+    marcus lab neutral "I thought you could use a 'refuel.' Just the way you like it."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:127
+translate english_us chapter1_lab_night_7c4c87a9:
+
+    # neon "{=thoughts}Черт... Пахнет и правда божественно. А у меня во рту как в пустыне.{/thoughts}"
+    neon "{=thoughts}Damn... It really does smell incredible. And my mouth feels like a desert.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:135
+translate english_us chapter1_lab_night_3d4e639a:
+
+    # marcus "Послушайте, я прекрасно понимаю, что я для вас — обуза. Я путаюсь под ногами, лезу с неуместными вопросами..."
+    marcus "Listen, I fully understand that I'm a burden to you. I get underfoot, I ask intrusive questions..."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:137
+translate english_us chapter1_lab_night_62aa61db:
+
+    # marcus "Позвольте мне быть полезным хотя бы в чем-то? Принести кофе, делать отчёты. Чтобы вы не отвлекались."
+    marcus "Won't you let me be useful in at least some small way? Fetch coffee, handle reports. So you don't have to lose focus."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:146
+translate english_us chapter1_lab_night_88a3327c:
+
+    # neon shy "Ладно. Всё, поняла. Хватит прибедняться, Марк. Ты не бесполезен. Сейчас мой проект сейчас на финишной прямой"
+    neon shy "Alright, alright, I get it. Stop putting yourself down, Mark. You're not useless. My project is just on the home stretch right now."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:168
+translate english_us chapter1_lab_night_b4951b2a:
+
+    # marcus "На вас лица нет. Может, приляжете в комнате отдыха хоть на полчаса? Вы же тут без сна уже сорок восемь часов."
+    marcus "You look like a ghost. Maybe lie down in the break room for half an hour? You've been up for forty-eight hours straight."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:182
+translate english_us chapter1_lab_night_15b410a7:
+
+    # marcus "Что вы, доктор! Я же исключительно ради вашего дела..."
+    marcus "Not at all, Doctor! I'm only thinking of your work..."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:186
+translate english_us chapter1_lab_night_001cb936:
+
+    # marcus "Как скажете. Мое дело предложить..."
+    marcus "As you wish. I only meant to offer..."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:193
+translate english_us chapter1_lab_night_45f50b2c:
+
+    # marcus lab smug "Берегите уши, доктор."
+    marcus lab smug "Take care of your ears, Doctor."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:208
+translate english_us chapter1_lab_night_0f1dc488:
+
+    # neon "{=whisper}Идиот...{/whisper}"
+    neon "{=whisper}Idiot...{/whisper}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:236
+translate english_us chapter1_lab_night_2684b462:
+
+    # neon "{=thoughts}Пора. Дешифратор собрал черновой предпросмотр видеопотока до финального экспорта. Что там...?{/thoughts}"
+    neon "{=thoughts}Time to see. The decryptor built a rough video preview ahead of the final export. What's on it...?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:239
+translate english_us chapter1_lab_night_cb01ad20:
+
+    # narrator "Я ударила по клавише предпросмотра."
+    narrator "I tapped the preview key."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:241
+translate english_us chapter1_lab_night_c082d556:
+
+    # narrator "Сквозь цифровой снег и рябь на мониторе начало проступать четкое изображение, пока внизу окна мигала кнопка подтверждения итогового сохранения."
+    narrator "Through digital snow and scan-line static, a crisp image began to resolve on the monitor while the final-save confirmation button blinked at the bottom of the window."
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:270
+translate english_us chapter1_lab_night_28511951:
+
+    # neon "{=thoughts}Чье-то живое воспоминание... Но чье? Мое? Я никогда не была в том зале... никогда не открывала дверь...{/thoughts}"
+    neon "{=thoughts}Someone's living memory... But whose? Mine? I've never been in that hall... never opened that door...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:272
+translate english_us chapter1_lab_night_34051c53:
+
+    # neon "{=thoughts}Откуда эта сосущая пустота под ложечкой? Почему мне так больно?{/thoughts}"
+    neon "{=thoughts}Where is this hollow ache in my stomach coming from? Why does it hurt like this?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:274
+translate english_us chapter1_lab_night_f70da875:
+
+    # neon "{=thoughts}Кто она? Почему ее губы назвали меня обманщицей? Неужели я когда-то могла предать близкого человека?{/thoughts}"
+    neon "{=thoughts}Who is she? Why did her lips form the word 'liar'? Could I really have betrayed someone close to me?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:276
+translate english_us chapter1_lab_night_f0bd2c96:
+
+    # neon "{=thoughts}Бред. Немыслимо. Я помню каждый свой шаг, каждый экзамен...{/thoughts}"
+    neon "{=thoughts}Absurd. Impossible. I remember every step I've taken, every exam...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:278
+translate english_us chapter1_lab_night_a5cf90d6:
+
+    # neon "{=thoughts}Точно. Это галлюцинация от переутомления. Всё-таки, двое суток на кофеине вытворяют что-то страшное — нейроны просто выстраивают случайные ассоциации из каких-нибудь прочитанных книг...{/thoughts}"
+    neon "{=thoughts}Right. An exhaustion hallucination. Forty-eight hours running on caffeine will wreck anyone's head. My neurons are just stitching together stray scenes from books I've read...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:280
+translate english_us chapter1_lab_night_61832820:
+
+    # neon "{=thoughts}Но почему я услышала её голос так отчетливо, если звука не было?{/thoughts}"
+    neon "{=thoughts}Then why did I hear her voice so clearly when there was no audio?{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:292
+translate english_us chapter1_lab_night_150e57dc:
+
+    # neon "{=whisper}Постой...{/whisper}"
+    neon "{=whisper}Wait...{/whisper}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:302
+translate english_us chapter1_lab_night_283deee3:
+
+    # neon "{=thoughts}Нужно... будет подтвердить экспорт... прогнать через фильтры... вытянуть лицо... завтра...{/thoughts}"
+    neon "{=thoughts}Gotta... confirm the export... run it through the filters... pull up her face... tomorrow...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/1-lab-night.rpy:350
+translate english_us chapter1_lab_night_b1ab2794:
+
+    # neon "{=thoughts}Побуду с тобой... в тишине...{/thoughts}"
+    neon "{=thoughts}I'll stay with you... in the silence...{/thoughts}"
 

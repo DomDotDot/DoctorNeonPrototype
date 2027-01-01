@@ -413,9 +413,345 @@ translate english_us strings:
     new "Return to the hall"
 # TODO: Translation updated at 2026-07-08 01:40
 
-# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:157
-translate english_us ch5_station_chapel_menu_cbf78633:
+# TODO: Translation updated at 2026-12-26 03:11
 
-    # "Священник" "Ты смеешься над моими словами, считая их бредом?! Тогда найди в терминале библиотеки оцифрованный фольклор. Введи артикул: 'tears'!"
-    "Священник" ""
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:13
+translate english_us ch5_station_chapel_scene_8f14a5bb:
+
+    # narrator "Маленькая, глухая комната, отведённая под духовные нужды."
+    narrator "A small, windowless room set aside for spiritual needs."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:15
+translate english_us ch5_station_chapel_scene_22a5cdb2:
+
+    # narrator "Я машинально придержала створку и бросила взгляд на углы — привычка проверять пустые помещения осталась от Мэрил. Здесь не было икон или крестов. Только стёртый символ круга на стене и тихий гул вентиляции."
+    narrator "I automatically held the sliding door and checked the corners, a habit Meryl had left me with whenever walking into an empty room. There were no icons or crosses here, just a faded circle painted on the wall and the quiet hum of ventilation."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:19
+translate english_us ch5_station_chapel_scene_e511a35e:
+
+    # narrator "Скамья была пуста. Лишь блеклый свет настенного проектора с изображением Земли падал на серые панели."
+    narrator "The bench was empty. Only the pale light of a wall projector showing Earth fell across the gray panels."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:21
+translate english_us ch5_station_chapel_scene_583fa24d:
+
+    # narrator "На скамье сидел старик в тёмной рясе, демонстративно отвернувшись от входа."
+    narrator "An old man in a dark cassock sat on the bench, pointedly turned away from the entrance."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:23
+translate english_us ch5_station_chapel_scene_5e760670:
+
+    # narrator "На скамье сидел старик в тёмной рясе. Он смотрел на тусклую проекцию Земли, затянутой грязной жёлто-серой пеленой."
+    narrator "An old man in a dark cassock sat on the bench, watching a dim projection of Earth wrapped in a dirty yellow-gray shroud."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:33
+translate english_us ch5_station_chapel_menu_ee757709:
+
+    # narrator "Я вошла в Часовню. Тихое гудение вентиляции и блеклый свет настенного проектора — внутри никого не было."
+    narrator "I stepped into the Chapel. Just the quiet hum of the vents and the pale glow of the wall projector. Nobody was inside."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:41
+translate english_us ch5_station_chapel_menu_a6d3c8b6:
+
+    # narrator "В памяти всё ещё отдавались строчки, прочитанные в библиотеке. Легенда о Слезах Вселенной... Девочка с тёмно-синими волосами, Мать Ночных Звёзд..."
+    narrator "The lines I'd read in the library still echoed in my head. The Legend of the Universe's Tears... A girl with dark-blue hair, the Mother of Night Stars..."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:43
+translate english_us ch5_station_chapel_menu_ca949b3a:
+
+    # narrator "Это была не просто сказка беженца. Слишком многое совпадало — запах благовоний, гора, обрывки, которые я годами отталкивала от себя."
+    narrator "That wasn't just some refugee's folktale. Too many pieces lined up: the smell of incense, the mountain, all the fragments I'd spent years pushing away."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:45
+translate english_us ch5_station_chapel_menu_02e4e88a:
+
+    # narrator "Старик ведь сразу меня узнал. Увидел цвет волос, запнулся, потянулся к треснувшим очкам. Он знал мою мать."
+    narrator "The old man had recognized me immediately. He saw my hair color, stumbled over his words, reached for his cracked glasses. He knew my mother."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:47
+translate english_us ch5_station_chapel_menu_4dbeb2db:
+
+    # narrator "А я... отмахнулась от него. Назвала его слова бредом, давила сухими формулами, пока он сам не выгнал меня прочь."
+    narrator "And I... brushed him off. Called his words nonsense, hammered him with dry formulas until he told me to get out."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:51
+translate english_us ch5_station_chapel_menu_f2d57b51:
+
+    # narrator "Ответил лишь ровный гул вытяжки."
+    narrator "Only the steady drone of the exhaust fan answered."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:53
+translate english_us ch5_station_chapel_menu_6d5b628c:
+
+    # narrator "Скамья была холодной. Он ушёл, забрав с собой последние ответы, до которых я могла дотянуться."
+    narrator "The bench was cold. He was gone, taking with him the last answers within my reach."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:57
+translate english_us ch5_station_chapel_menu_f4b895b8:
+
+    # narrator "Я подошла к пустой скамье. Священник ушёл, как и говорил."
+    narrator "I walked up to the empty bench. The priest had left, just like he said he would."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:59
+translate english_us ch5_station_chapel_menu_6cc822d5:
+
+    # narrator "Но после «Легенды о Слезах Вселенной» всё это тесное помещение читалось совсем иначе."
+    narrator "Yet after reading the 'Legend of the Universe's Tears', this cramped little room read completely differently."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:61
+translate english_us ch5_station_chapel_menu_fe7458b7:
+
+    # narrator "Девочка с синими волосами... Обрывки, которые я годами пыталась не вспоминать, впервые сложились в один контур."
+    narrator "A girl with blue hair... For the first time, the fragments I'd spent years refusing to remember aligned into a single outline."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:63
+translate english_us ch5_station_chapel_menu_021d39ce:
+
+    # narrator "Тот старик узнал меня с первого взгляда. Он записал эту легенду — и ушёл, пока я ещё ничего не понимала."
+    narrator "That old man had recognized me at first glance. He was the one who wrote the legend down, and he left before I even understood."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:67
+translate english_us ch5_station_chapel_menu_62c8ee51:
+
+    # narrator "Скамья была пуста, но после «Легенды о Слезах Вселенной» тишина здесь давила сильнее прежнего."
+    narrator "The bench was empty, and after the 'Legend of the Universe's Tears', the quiet in here pressed down harder than before."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:69
+translate english_us ch5_station_chapel_menu_51f3a666:
+
+    # narrator "Девочка с синими волосами... Обрывки, которые я годами прятала поглубже, не давали покоя. Тот, кто оставил здесь эту историю, уже ушёл."
+    narrator "A girl with blue hair... The fragments I'd buried deep for years wouldn't let me go. Whoever left that story behind was already gone."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:77
+translate english_us ch5_station_chapel_menu_0f10d7ae:
+
+    # narrator "Рядом с Часовней находился технический шлюз утилизации и сброса тел. Мрачный, сырой отсек — суровое напоминание о том, как здесь хоронят тех, кто не дожил до смены."
+    narrator "Next to the Chapel sat the maintenance disposal and body-ejection airlock. A grim, damp bay, a stark reminder of how this station buries anyone who doesn't make it to the end of their shift."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:78
+translate english_us ch5_station_chapel_menu_5e7ae6af:
+
+    # narrator "Вдоль стены стояли тяжёлые промышленные индукционные катушки, питающие заслонку и выбросной механизм."
+    narrator "Heavy industrial induction coils lined the wall, powering the blast shutter and the ejection mechanism."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:85
+translate english_us ch5_station_chapel_menu_c55cd5db:
+
+    # narrator "Трансформатор тяжело загудел, корпус батареи заметно нагрелся, по пыльным клеммам пробежали короткие тусклые искры."
+    narrator "The transformer let out a heavy hum. The battery casing grew noticeably hot as short, dull sparks danced across its dusty terminals."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:86
+translate english_us ch5_station_chapel_menu_e03f0f8b:
+
+    # narrator "Через пару минут контрольная лампочка на ячейке переключилась на зелёный."
+    narrator "A couple of minutes later, the indicator light on the cell switched to green."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:92
+translate english_us ch5_station_chapel_menu_a76db951:
+
+    # narrator "Монотонный гул трансформаторов отдаётся в висках. Мощности здесь хватит на целый жилой блок, но мне пока нечего заряжать."
+    narrator "The dull hum of the transformers throbs against my temples. There's enough power here to run an entire housing block, though I have nothing to charge right now."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:99
+translate english_us ch5_station_chapel_menu_b2d249e3:
+
+    # narrator "Он отвернулся от меня, всем видом показывая, что разговор окончен."
+    narrator "He turned away from me, making it plain the conversation was over."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:103
+translate english_us ch5_station_chapel_menu_58784c46:
+
+    # narrator "Я тихо подошла к старцу. Он медленно обернулся, скользнул взглядом по моему лицу — и замер, увидев волосы."
+    narrator "I stepped quietly up to the old man. He turned slowly, glanced across my face, and froze the instant he saw my hair."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:107
+translate english_us ch5_station_chapel_menu_f2f9d5bc:
+
+    # narrator "Его сухие пальцы дрогнули; он машинально поправил старые очки с тонкой трещиной на стекле, не отрывая от меня растерянного взгляда."
+    narrator "His dry fingers twitched; he automatically adjusted his old glasses, a hairline crack running across one lens, never taking his bewildered eyes off me."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:111
+translate english_us ch5_station_chapel_menu_23e87bdb:
+
+    # "Священник" "Д-да... Прости меня, юная госпожа... то есть, дитя. Старые глаза, должно быть, подвели. Но этот оттенок... Я видел его лишь однажды, очень давно, в другой жизни."
+    "Chaplain" "Y-yes... Forgive me, young lady... I mean, child. These old eyes must be failing me. Yet that shade... I have seen it only once, long ago, in another life."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:112
+translate english_us ch5_station_chapel_menu_e97b4513:
+
+    # "Священник" "Прости мою нескромность. Присаживайся, если ищешь тишины. Что привело тебя сюда?"
+    "Chaplain" "Forgive my staring. Have a seat, if you are seeking quiet. What brings you here?"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:114
+translate english_us ch5_station_chapel_menu_71cfb899:
+
+    # neon "Решила осмотреться. Вы всё смотрите на проекцию Земли... на Туман."
+    neon "Just looking around. You've been staring at that projection of Earth... at the Fog."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:116
+translate english_us ch5_station_chapel_menu_99df870e:
+
+    # "Священник" "А, Туман... Посмотри на эту планету внизу. «Гелиос» строит свои кольца, думая, что сбежал от беды. Но Туман — это дыхание оскорблённого Духа, оплакивающего свою Мать. Он пришёл омыть Землю от скверны."
+    "Chaplain" "Ah, the Fog... Look at that world below. Helios builds its rings, believing it has outrun the storm. Yet the Fog is the breath of a wronged Spirit, mourning its Mother. It has come to wash the Earth clean of corruption."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:121
+translate english_us ch5_station_chapel_menu_57e44c22:
+
+    # "Священник" "Да... Истинно так, дитя. Шум — наш главный грех. Мы заглушили тишину земли своим прогрессом и теперь расплачиваемся за это."
+    "Chaplain" "Yes... Truly so, child. Noise is our greatest sin. We drowned out the stillness of the earth with our progress, and now we pay the price."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:124
+translate english_us ch5_station_chapel_menu_d636a9d0:
+
+    # "Священник" "Это старая легенда... её когда-то записал один старик-беженец с далёкого острова, переживший ту ночь. Дитя Вселенной и Мать Ночных Звёзд. Они жили высоко на горе, пока люди не принесли туда предательство и смерть."
+    "Chaplain" "It is an old legend... written down years ago by an elderly refugee from a distant island who survived that night. The Child of the Universe and the Mother of Night Stars. They lived high upon a mountain until mankind brought betrayal and death to their door."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:130
+translate english_us ch5_station_chapel_menu_0fa85cbd:
+
+    # "Священник" "Смертные забрали ту, что давала жизнь — Мать Ночных Звёзд. В жажде власти они уничтожили её. И её Дитя, оставшись одно, залило мир слезами горя и гнева. Разве спасёт железо «Гелиоса» от такой боли?"
+    "Chaplain" "Mortals took the one who gave life, the Mother of Night Stars. In their hunger for power, they destroyed her. Left alone, her Child drowned the world in tears of grief and wrath. Can Helios iron truly shield anyone from pain like that?"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:134
+translate english_us ch5_station_chapel_menu_88268ba2:
+
+    # "Священник" "Да... По глазам вижу, ты знаешь цену настоящей боли. Её не заглушить машинами, её можно только прожить."
+    "Chaplain" "Yes... I can see it in your eyes. You know the cost of true pain. Machines cannot silence it; you can only live through it."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:137
+translate english_us ch5_station_chapel_menu_42c114c4:
+
+    # "Священник" "Её слёзы стали Туманом, накрывшим мир. Говорят, она скрылась там, где её никто не найдёт, запертая в собственном плаче... Но её душа всё ещё ищет покоя."
+    "Chaplain" "Her tears became the Fog that buried the world. They say she withdrew where no one can find her, locked inside her own weeping... Yet her soul still searches for peace."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:141
+translate english_us ch5_station_chapel_menu_379e31b3:
+
+    # "Священник" "Бред...? Ты слепа, как и все инженеры этой проклятой станции! Видите одни шестерёнки и не замечаете руки, которая их крутит."
+    "Chaplain" "Delirium...? You are just as blind as every other engineer on this cursed station! You see only the gears and never notice the hand turning them."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:143
+translate english_us ch5_station_chapel_menu_5a6110c1:
+
+    # "Священник" "Скоро эта станция рухнет, как пали города внизу. В «Гелиосе» верят, что поднялись выше кары. А на деле лишь привязали себя к столбу под грозой. Ты тоже веришь, что твой прогресс спасёт тебя, дитя?"
+    "Chaplain" "Soon this station will fall, just like the cities below. Helios believes they climbed beyond reckoning, when all they did was tie themselves to a lightning rod in a storm. Do you believe your progress will save you too, child?"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:147
+translate english_us ch5_station_chapel_menu_89571695:
+
+    # "Священник" "Рад слышать. Железная клетка на краю обрыва... Ты умна, дитя. Твоя душа ещё не отравлена «Гелиосом» до конца."
+    "Chaplain" "I am glad to hear it. An iron cage perched on the edge of a cliff... You are sharp, child. Helios has not poisoned your soul completely."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:150
+translate english_us ch5_station_chapel_menu_71aa8843:
+
+    # "Священник" "Искупление... Очистить сердце и признать свои ошибки. Может, если кто-то с родной душой, разделяющей её боль, принесёт ей покой — и когда прольётся последняя слеза Дитя, Туман отступит. Но для этого придётся заглянуть в самые глубокие раны."
+    "Chaplain" "Atonement... Cleanse the heart and own up to our sins. Perhaps if a kindred soul who shares her pain brings her peace, the Child will shed her final tear and the Fog will recede. To reach that point, though, one must look straight into the deepest wounds."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:158
+translate english_us ch5_station_chapel_menu_efb8ad0c:
+
+    # "Священник" "Довольно! Я думал, в тебе есть искра понимания... Но ты ничего не слышишь! Слепо веришь «Гелиосу» и его железу, будто башня в небесах защитит от расплаты!"
+    "Chaplain" "Enough! I thought there was a spark of understanding in you... Yet you hear nothing! You cling blindly to Helios and its iron, as if a tower in the sky could keep judgment away!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:159
+translate english_us ch5_station_chapel_menu_a5854629:
+
+    # "Священник" "Смеёшься над моими словами, считаешь их бредом?! Тогда открой в терминале библиотеки оцифрованный фольклор. Введи артикул: 'tears'!"
+    "Chaplain" "You mock my words and call them delirium?! Then open the digitized folklore on the library terminal. Enter the catalog code: 'tears'!"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:160
+translate english_us ch5_station_chapel_menu_d83fad97:
+
+    # "Священник" "Прочти его, ослеплённая девка! Может, тогда собьёшь спесь. А теперь уходи. Я больше не желаю с тобой говорить."
+    "Chaplain" "Read it, you blind girl! Maybe that will knock the arrogance out of you. Now get out. I have nothing more to say to you."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:161
+translate english_us ch5_station_chapel_menu_c7d48d0d:
+
+    # "Священник" "Ты... ты лишь похожа на неё внешне. А внутри — пустая холодная машина. Не более."
+    "Chaplain" "You... you only resemble her on the outside. Inside, you are nothing more than a cold, hollow machine."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:162
+translate english_us ch5_station_chapel_menu_7c80d916:
+
+    # narrator "Он резко отвернулся к стене, тяжело дыша от злости. Разговор окончен."
+    narrator "He swung sharply toward the wall, breathing hard with anger. The conversation was over."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:165
+translate english_us ch5_station_chapel_menu_47211e83:
+
+    # "Священник" "Я рад, что мы поговорили, дитя. В твоём сердце ещё осталось место для правды. Может, однажды ты найдёшь то, что ищешь."
+    "Chaplain" "I am glad we spoke, child. There is still room for the truth inside your heart. Perhaps one day you will find what you are looking for."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:167
+translate english_us ch5_station_chapel_menu_cd1b09dc:
+
+    # narrator "Священник поправил треснувшие очки, медленно поднялся со скамьи, опираясь на деревянный посох, и тихими шагами вышел из Часовни."
+    narrator "The priest adjusted his cracked glasses, pushed himself slowly off the bench with his wooden staff, and walked quietly out of the Chapel."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:173
+translate english_us ch5_station_chapel_menu_8f8f5ce2:
+
+    # narrator "Я подошла к пустой скамье. Священник ушёл."
+    narrator "I walked over to the empty bench. The priest was gone."
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:175
+translate english_us ch5_station_chapel_menu_5ddb6667:
+
+    # neon "{=thoughts}Он ушёл в гневе, забрав с собой то, что знал о матери и о прошлом. Зря я так с ним...{/thoughts}"
+    neon "{=thoughts}He left angry, taking whatever he knew about my mother and my past with him. I shouldn't have talked to him like that...{/thoughts}"
+
+# game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:177
+translate english_us ch5_station_chapel_menu_34b73e27:
+
+    # neon "{=thoughts}Он ушёл с миром. Надеюсь, однажды я пойму, что он увидел в моих волосах...{/thoughts}"
+    neon "{=thoughts}He left in peace. I hope someday I figure out what he saw in my hair...{/thoughts}"
+
+translate english_us strings:
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:74
+    old "Осмотреть сектор утилизации"
+    new "Inspect the disposal sector"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:82
+    old "Поместить разряженную батарею в индукционный узел"
+    new "Place the drained battery into the induction unit"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:120
+    old "«Возможно... Мир действительно заслужил очищение, и мы слишком много шумели.»"
+    new "'Maybe... The world really did deserve a cleansing, and we made far too much noise.'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:123
+    old "«О каком Духе вы говорите? И кто его Мать?»"
+    new "'What Spirit are you talking about? And who is its Mother?'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:126
+    old "«Дух? Это атмосферная и химическая аномалия, физика газов. Вы верите в сказки.»"
+    new "'A Spirit? It's an atmospheric and chemical anomaly, plain gas physics. You're believing in fairy tales.'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:133
+    old "«Боль действительно способна разрушить всё вокруг. Я понимаю это...»"
+    new "'Pain really can tear down everything around it. I understand that...'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:136
+    old "«И что случилось с этим Дитя? Она всё ещё плачет?»"
+    new "'And what happened to this Child? Is she still crying?'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:139
+    old "«Люди сами довели планету своей индустрией, а не слезами. У вас просто бред от нехватки кислорода.»"
+    new "'Humans wrecked the planet with their own industry, not tears. You're just delirious from low oxygen.'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:146
+    old "«Нет, иллюзий я не питаю. Эта станция — просто железная клетка.»"
+    new "'No, I have no illusions. This station is just an iron cage.'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:149
+    old "«Если прогресс не спасёт, есть ли другой путь? Как искупить вину перед этим Дитя?»"
+    new "'If progress won't save us, is there another way? How do we atone to this Child?'"
+
+    # game/game-scripts/chapters/chapter5/level-2/3.2-chapel.rpy:152
+    old "«Прогресс — единственное, что держит нас в живых. Мы выживем благодаря технологиям, а не молитвам.»"
+    new "'Progress is the only thing keeping us alive. We'll survive through technology, not prayers.'"
 

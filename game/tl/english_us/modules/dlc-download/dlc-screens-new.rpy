@@ -65,3 +65,36 @@ translate english_us strings:
     old "Установка завершена. Выполняется перезапуск..."
     new "Installation complete. Restarting..."
 
+# TODO: Translation updated at 2026-12-26 03:11
+
+translate english_us strings:
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:44
+    old "Менеджер DLC и контента"
+    new "DLC & Content Manager"
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:48
+    old "Управление дополнительными пакетами и материалами."
+    new "Manage additional content packs and extras."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:177
+    old "Ошибка загрузки"
+    new "Download Error"
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:115
+    old "Требуется обновление"
+    new "Update Required"
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:175
+    old "Повторное подключение..."
+    new "Reconnecting..."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:181
+    old "Проверка целостности архива..."
+    new "Verifying archive integrity..."
+
+    # game/modules/dlc-download/dlc-screens-new.rpy:187
+    old "Отменено"
+    new "Canceled"
+
+

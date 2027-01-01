@@ -100,7 +100,7 @@ translate english_us chapter1_escape_sequence_start_2b6d6e00:
 translate english_us chapter1_escape_sequence_start_55576f4d:
 
     # narrator "Впереди, в конце короткого коридора, виднелась тяжелая металлическая дверь с красной надписью 'EXIT - P2'."
-    narrator "Ahead, at the end of the short corridor, stood a heavy metal door with a red 'EXIT - P2' sign."
+    narrator "Ahead, at the end of the short corridor, stood a heavy metal door with a red 'EXIT: P2' sign."
 
 # game/game-scripts/chapters/chapter1/9-escape.rpy:51
 translate english_us chapter1_escape_sequence_start_4f1e2aef:
@@ -136,7 +136,7 @@ translate english_us chapter1_escape_sequence_start_eba279b9:
 translate english_us chapter1_escape_sequence_start_bb1212c3:
 
     # narrator "Мы оказались зажаты в крошечном бетонном кармане. Охранники спереди, охранники сзади. А спасительная дверь на парковку — всего в трех метрах, сбоку от нас."
-    narrator "We were trapped in a tiny concrete pocket. Guards ahead, guards behind. The saving door to the parking lot — just three meters to our side."
+    narrator "We were trapped in a tiny concrete pocket. Guards ahead, guards behind. The saving door to the parking lot was just three meters to our side."
 
 # game/game-scripts/chapters/chapter1/9-escape.rpy:69
 translate english_us chapter1_escape_sequence_start_b0744166:
@@ -298,7 +298,7 @@ translate english_us chapter1_escape_sequence_start_82ae7789:
 translate english_us chapter1_escape_sequence_start_9983a6b2:
 
     # narrator "Чувство вины, черное и липкое, мгновенно затопило душу. Но животный инстинкт самосохранения заставил меня подчиниться её последней просьбе."
-    narrator "Guilt — dark, viscous — instantly flooded my soul. But an animalistic instinct for self-preservation made me yield to her final wish."
+    narrator "Dark, suffocating guilt instantly flooded my soul. Still, an animal instinct for self-preservation made me yield to her final wish."
 
 # game/game-scripts/chapters/chapter1/9-escape.rpy:148
 translate english_us chapter1_escape_sequence_start_751a3000:
@@ -424,7 +424,7 @@ translate english_us chapter1_escape_sequence_start_42b21bb7:
 translate english_us chapter1_escape_sequence_start_ee104e17:
 
     # narrator "А затем — тяжелый, зубодробительный удар."
-    narrator "And then — a heavy, bone-crushing impact."
+    narrator "And then, a heavy, bone-crushing impact."
 
 # game/game-scripts/chapters/chapter1/9-escape.rpy:231
 translate english_us chapter1_escape_sequence_start_a3edc4dd:
@@ -571,4 +571,584 @@ translate english_us chapter1_escape_sequence_start_974e4f80:
 
     # narrator "Моя машина вылетела из оврага и рухнула прямо на полотно нижнего скоростного шоссе."
     narrator "My car flew out of the ravine and clattered directly onto the pavement of a lower expressway."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:5
+translate english_us chapter1_escape_sequence_start_b85522eb:
+
+    # narrator "Я смотрела на распластанного на полу Маркуса, на свои сведенные судорогой пальцы. В ушах звенело, как после разрыва гранаты."
+    narrator "I stared down at Marcus sprawled across the floor, then at my cramped, trembling fingers. My ears rang as if a grenade had gone off."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:5
+translate english_us chapter1_escape_sequence_start_b723a860:
+
+    # narrator "Слепая ярость схлынула, оставив после себя лишь ледяной, тошнотворный кошмар."
+    narrator "The blind fury ebbed away, leaving behind nothing but an icy, sickening nightmare."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:5
+translate english_us chapter1_escape_sequence_start_3898c6c0:
+
+    # narrator "Яростные крики Ханса из-за поворота приближались с каждой секундой. Загремела связка ключей в тяжелом замке коридорного шлюза."
+    narrator "Hans's furious shouts from around the bend closed in by the second. A ring of keys jangled against the heavy lock of the hallway security door."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:45
+translate english_us chapter1_escape_sequence_start_bbf12943:
+
+    # narrator "Мы вывалились на технический горизонт. Холодный полумрак, запах машинного масла и надсадный вой магистральных труб."
+    narrator "We burst out onto the maintenance sublevel. Cold gloom, the smell of machine oil, and the straining drone of utility pipes."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:59
+translate english_us chapter1_escape_sequence_start_bac70286:
+
+    # narrator "Капкан."
+    narrator "A trap."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:95
+translate english_us chapter1_escape_sequence_start_f46beece:
+
+    # alex "{=whisper}Там, за шлюзом — твоя машина."
+    alex "{=whisper}Right past that airlock is your car."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:121
+translate english_us chapter1_escape_sequence_start_016929ce:
+
+    # alex "А ТЕПЕРЬ — ГОНИ!"
+    alex "NOW DRIVE!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:153
+translate english_us chapter1_escape_sequence_start_c5059334:
+
+    # narrator "Моя старенькая красная Mazda 323 сиротливо стояла в дальнем техническом кармане."
+    narrator "My beat-up old red Mazda 323 sat all alone in the far maintenance bay."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:153
+translate english_us chapter1_escape_sequence_start_10c129e7:
+
+    # narrator "Дрожащие, окровавленные пальцы с трудом нащупали брелок."
+    narrator "My shaking, bloodied fingers fumbled for the key fob."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:164
+translate english_us chapter1_escape_sequence_start_9d33cf75:
+
+    # narrator "Я ввалилась на продавленное сиденье. Знакомый запах старых книг и лавандового освежителя — мой крошечный островок безопасности."
+    narrator "I threw myself onto the worn driver's seat. The familiar scent of old books and lavender air freshener wrapped around me, my tiny island of safety."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:164
+translate english_us chapter1_escape_sequence_start_4479f8f2:
+
+    # narrator "Но со стороны шлюза уже загремели выстрелы по замку. Они пробивались на парковку."
+    narrator "Then gunshots cracked against the lock back at the airlock. They were breaching into the garage."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:172
+translate english_us chapter1_escape_sequence_start_10c734b9:
+
+    # narrator "Ключ в замок зажигания. Стартер надсадно взвизгнул, и старый двигатель отозвался глухим рокотом."
+    narrator "Key in the ignition. The starter whined hard, and the old engine answered with a low rumble."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:178
+translate english_us chapter1_escape_sequence_start_866ea18a:
+
+    # narrator "Педаль газа вжалась в пол. Резина с визгом взвыла по гладкому бетону, и машина сорвалась с места."
+    narrator "I floored the gas pedal. Tires shrieked over the smooth concrete as the car tore forward."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:178
+translate english_us chapter1_escape_sequence_start_ac3fae0a:
+
+    # narrator "Я вихрем взлетела по винтовому серпантину на поверхность."
+    narrator "I rocketed up the spiral ramp toward the surface."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:187
+translate english_us chapter1_escape_sequence_start_56946226:
+
+    # narrator "Главный контрольно-пропускной пункт комплекса 'Гелиос' вырос впереди белой стеной. Шлагбаум наглухо опущен."
+    narrator "The main security gate of the Helios Complex loomed ahead like a white wall, the barrier arm locked down."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:187
+translate english_us chapter1_escape_sequence_start_1e1d0537:
+
+    # narrator "Я даже не коснулась тормоза. Лишь намертво вцепилась в руль, пригнув голову."
+    narrator "I didn't even touch the brake. I just gripped the steering wheel for dear life and ducked my head."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:195
+translate english_us chapter1_escape_sequence_start_ecc3b859:
+
+    # narrator "Сокрушительный удар! Треск разлетающегося стеклопластика и скрежет металла."
+    narrator "A bone-rattling crash! Fiberglass snapped apart and metal screeched."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:195
+translate english_us chapter1_escape_sequence_start_f7d44cd9:
+
+    # narrator "Снеся заграждение, Mazda вылетела на крутой ночной серпантин, петляющий над бездонной пропастью."
+    narrator "Smashing straight through the gate, the Mazda hurtled onto the steep mountain switchbacks winding above a bottomless drop."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:195
+translate english_us chapter1_escape_sequence_start_6d85c2d6:
+
+    # narrator "Но погоня висела на хвосте: в зеркале заднего вида вспыхнули слепящие ксеноновые прожекторы тяжелого ведомственного джипа."
+    narrator "Pursuit was right on my tail: blinding xenon high beams from a heavy corporate SUV flared in the rearview mirror."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:205
+translate english_us chapter1_escape_sequence_start_3e39d7d2:
+
+    # narrator "Сухие, резкие щелчки. Они вели прицельный огонь по колесам."
+    narrator "Sharp, dry cracks echoed through the night. They were aiming straight for my tires."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:207
+translate english_us chapter1_escape_sequence_start_aeeb912b:
+
+    # narrator "Асфальт был мокрым от ледяной мороси. Скорость зашкаливала за сотню."
+    narrator "The asphalt gleamed wet with freezing drizzle. The needle was well past a hundred."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:207
+translate english_us chapter1_escape_sequence_start_f396c5de:
+
+    # narrator "Очередная шпилька поворота. Корму резко сорвало в занос. Руль мгновенно стал невесомым и пустым."
+    narrator "Another hairpin curve. The rear swung wildly into a skid. The steering wheel went weightless and dead in my hands."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:217
+translate english_us chapter1_escape_sequence_start_942e6af4:
+
+    # narrator "Машина протаранила хлипкий металлический отбойник."
+    narrator "The car plowed straight through the flimsy metal guardrail."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:217
+translate english_us chapter1_escape_sequence_start_adce2974:
+
+    # narrator "Секунда жуткой, невесомой тишины свободного падения — и Mazda рухнула вниз по крутому скальному склону, с треском ломая сосны и сбивая валуны."
+    narrator "One dreadful, weightless second of free fall, and the Mazda plunged down the steep rocky mountainside, snapping pines and sending boulders tumbling."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:228
+translate english_us chapter1_escape_sequence_start_649c61fc:
+
+    # narrator "Грохот сминаемого железа. Взрыв триплекса. Мир закружился в бешеной, кровавой центрифуге."
+    narrator "The roar of crumpling steel. Shattering safety glass. The world spun into a violent, bloody centrifuge."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:228
+translate english_us chapter1_escape_sequence_start_985b1938:
+
+    # narrator "А затем — чудовищный, зубодробительный удар оземь."
+    narrator "And then came a monstrous, bone-jarring slam against the earth."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:228
+translate english_us chapter1_escape_sequence_start_7571c639:
+
+    # narrator "Искореженный остов машины пробил кустарник и боком вылетел на мокрый асфальт нижнего скоростного шоссе."
+    narrator "The mangled wreck tore through the brush and skidded sideways onto the wet asphalt of the lower highway."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:244
+translate english_us chapter1_escape_sequence_start_c98504be:
+
+    # narrator "Я повисла на ремнях безопасности, оглушенная и разбитая. Горячая кровь заливала веки."
+    narrator "I hung limp against my seat belt, stunned and battered. Hot blood trickled over my eyelids."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:244
+translate english_us chapter1_escape_sequence_start_bc5bb31a:
+
+    # narrator "Сквозь треснутое лобовое стекло я с трудом подняла взгляд."
+    narrator "Through the spiderwebbed windshield, I forced my eyes up."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:244
+translate english_us chapter1_escape_sequence_start_382a4fdd:
+
+    # narrator "Прямо на меня из ночной тьмы на полной скорости летела многотонная фура."
+    narrator "Straight out of the night, a massive semi-truck barreled right at me at full speed."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:252
+translate english_us chapter1_escape_sequence_start_2a96debd:
+
+    # narrator "Пневматический гудок грузовика взревел, разрывая барабанные перепонки. Слишком поздно для торможения."
+    narrator "The truck's air horn blasted, tearing at my eardrums. Too late to brake."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:252
+translate english_us chapter1_escape_sequence_start_52cc8266:
+
+    # narrator "Два слепящих, безжалостных прожектора в упор выжигали сетчатку, сковывая тело параличом."
+    narrator "Two blinding, merciless headlights seared straight into my retinas at point-blank range, freezing my body in place."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:258
+translate english_us chapter1_escape_sequence_start_326df6aa:
+
+    # neon "{=thoughts}Ослепительно яркие... как ее золотые кудри...{/thoughts}"
+    neon "{=thoughts}Blindingly bright... just like her golden curls...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:267
+translate english_us chapter1_escape_sequence_start_d2ec7b85:
+
+    # narrator "Время сгустилось в неподвижную, вязкую смолу."
+    narrator "Time thickened into motionless, heavy tar."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:267
+translate english_us chapter1_escape_sequence_start_c25954fc:
+
+    # narrator "Глядя на надвигающуюся стену стали, меня затопило ледяное, фундаментальное отторжение этой реальности."
+    narrator "Staring into the oncoming wall of steel, I was flooded by a cold, absolute rejection of this reality."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:276
+translate english_us chapter1_escape_sequence_start_6591c4ae:
+
+    # neon "{=thoughts}Я хочу повернуть стрелки назад...{/thoughts}"
+    neon "{=thoughts}I want to turn the clock back...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:276
+translate english_us chapter1_escape_sequence_start_b1af695c:
+
+    # neon "{=thoughts}Я не хочу, чтобы этот проклятый день существовал.{/thoughts}"
+    neon "{=thoughts}I don't want this cursed day to exist.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:276
+translate english_us chapter1_escape_sequence_start_a8c84462:
+
+    # neon "Я хочу... его... стереть..."
+    neon "I want... to erase... it..."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:306
+translate english_us chapter1_escape_sequence_start_5d7d35f2:
+
+    # narrator "И мгновенная, неестественная, вакуумная тишина. Ревущий гудок фуры просто стерло из мироздания."
+    narrator "And then instant, unnatural, airless silence. The roaring truck horn was simply wiped from existence."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:315
+translate english_us chapter1_escape_sequence_start_5388b7fa:
+
+    # narrator "А в следующее мгновение..."
+    narrator "And the very next instant..."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:315
+translate english_us chapter1_escape_sequence_start_ab7090fc:
+
+    # narrator "Раздался титанический грохот сминаемой стали — будто многотонный левиафан на полном ходу налетел на монолитную гранитную скалу. Земля содрогнулась от колоссальной инерции."
+    narrator "A titanic thunder of crumpling steel erupted, as if the multi-ton leviathan had slammed headlong into a solid wall of granite. The ground shook beneath the sheer force of the impact."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:315
+translate english_us chapter1_escape_sequence_start_085aa65d:
+
+    # narrator "Грузовик прямо передо мной смяло в гармошку, осыпая асфальт градом искр и осколков."
+    narrator "Right in front of me, the truck folded like an accordion, showering the pavement in a hail of sparks and debris."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:315
+translate english_us chapter1_escape_sequence_start_9585bed2:
+
+    # narrator "Но мою машину не задело ни единой щепкой."
+    narrator "Yet not a single splinter touched my car."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:315
+translate english_us chapter1_escape_sequence_start_42c83f68:
+
+    # narrator "А затем сознание, не выдержав чудовищного парадокса, милосердно провалилось в спасительную бездну."
+    narrator "And then my mind, unable to hold up under the monstrous paradox, mercifully fell into a dark, forgiving void."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:14
+translate english_us chapter1_escape_sequence_start_8ef1d648:
+
+    # narrator "Алекс отлепилась от стены и бросилась ко мне. В ее распахнутых глазах больше не было ни обиды, ни страха — только бешеная, отчаянная решимость."
+    narrator "Alex pushed off the wall and rushed to my side. Neither hurt nor fear remained in her wide eyes, only fierce, desperate resolve."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:16
+translate english_us chapter1_escape_sequence_start_bef867a6:
+
+    # alex "Неон! Очнись! Нам нужно уходить отсюда! Сию же секунду!"
+    alex "Neon! Snap out of it! We have to get out of here! Right this second!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:18
+translate english_us chapter1_escape_sequence_start_7c52f028:
+
+    # narrator "Ее крик с трудом пробивал плотную вату контузии. Уходить? Почему она вообще тянет меня за собой после всего, что я ей сегодня устроила?!"
+    narrator "Her shout barely cut through the thick haze in my head. Leave? Why was she even pulling me along after everything I put her through today?!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:20
+translate english_us chapter1_escape_sequence_start_2ccb79eb:
+
+    # neon surprised "Алекс... зачем ты... после всего, что я наговорила, спасибо, прост—{nw}"
+    neon surprised "Alex... why are you... after everything I said, thank you, I'm sorr...{nw}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:22
+translate english_us chapter1_escape_sequence_start_092b5c75:
+
+    # alex "Потом! Всё скажешь потом! Если тебя здесь скрутят — живой из подвалов не выпустят! Живо!"
+    alex "Later! Tell me everything later! If they grab you here, you won't walk out of their basement cells alive! Move!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:24
+translate english_us chapter1_escape_sequence_start_891c789d:
+
+    # narrator "Ее горячая, все еще покрасневшая от ожога ладонь без малейшего колебания вцепилась в мои заледеневшие пальцы, рывком выдергивая меня с места. Я побежала за ней."
+    narrator "Without a second's hesitation, her warm palm, still red from the burn, locked around my freezing fingers and yanked me forward. I ran after her."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:27
+translate english_us chapter1_escape_sequence_start_90508e7a:
+
+    # hans "Что здесь происходит?! Группу захвата на верхний ярус! Врача к лифтам! Живо!"
+    hans "What's going on here?! Tactical response team to the upper tier! Medic to the elevators! Move it!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:29
+translate english_us chapter1_escape_sequence_start_843e0b0e:
+
+    # narrator "Громовой рык Ханса за нашими спинами хлестнул по нервам сильнее выстрела. Алекс рванула на себя тяжелую створку пожарной лестницы, увлекая меня вниз."
+    narrator "Hans's thunderous roar behind us lashed my nerves harder than a gunshot. Alex wrenched open the heavy fire-escape door and pulled me down the stairs."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:35
+translate english_us chapter1_escape_sequence_start_ae06e7b2:
+
+    # narrator "Узкая, сырая шахта аварийного спуска."
+    narrator "A narrow, damp emergency stairwell."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:37
+translate english_us chapter1_escape_sequence_start_9eebb285:
+
+    # narrator "Сверху гулким эхом уже катился дробный грохот кованых сапог службы безопасности. Нас обкладывали по этажам."
+    narrator "From above, the rapid thunder of security boots already echoed down the shaft. They were boxing us in floor by floor."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:39
+translate english_us chapter1_escape_sequence_start_34e66af0:
+
+    # narrator "Мы летели вниз через пролеты, перепрыгивая по три ступени, сдирая ладони о шершавые перила. Алекс мчалась на полшага впереди, буквально протаскивая меня за собой на чистом упрямстве."
+    narrator "We flew down flight after flight, taking three steps at a time and scraping our palms raw on the rough handrails. Alex raced half a step ahead, practically hauling me along on pure stubborn will."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:42
+translate english_us chapter1_escape_sequence_start_04ee2e27:
+
+    # alex "В подземку! К сектору Р2! Мой архивный допуск еще не заблокировали — открою нижний грузовой шлюз!"
+    alex "Down to the basement! Sector P2! They haven't revoked my archive clearance yet, so I can unlock the lower cargo airlock!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:43
+translate english_us chapter1_escape_sequence_start_0fca097e:
+
+    # neon "Моя машина... там, на нижнем кармане..."
+    neon "My car... it's down in the lower bay..."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:48
+translate english_us chapter1_escape_sequence_start_fceae2e5:
+
+    # narrator "В конце бетонного тупика горела рубиновая табличка над массивной гермодверью: 'ВЫХОД — Р2'."
+    narrator "At the end of the concrete dead end, a ruby-lit sign glowed above a massive blast door: 'EXIT: P2'."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:50
+translate english_us chapter1_escape_sequence_start_742fd3ea:
+
+    # narrator "Легкие раздирало огнем, но мысль о том, что я так и не повинилась перед ней, жгла еще сильнее."
+    narrator "My lungs felt torn apart by fire, yet the thought that I still hadn't apologized to her burned even worse."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:53
+translate english_us chapter1_escape_sequence_start_0f5a796a:
+
+    # neon "Алекс, постой хоть на вдох, услышь меня! За утро в лаборатории... и в коридоре... прости меня, я была такой дур—{nw}"
+    neon "Alex, hold on for one breath, listen to me! About this morning in the lab... and in the hallway... I'm sorry, I was such an idi...{nw}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:55
+translate english_us chapter1_escape_sequence_start_7a24b5bc:
+
+    # alex "Дыхание береги, слышишь?! Потом доругаемся, вот уже шлюз—{nw}"
+    alex "Save your breath, you hear me?! We'll fight it out later, the airlock's right...{nw}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:59
+translate english_us chapter1_escape_sequence_start_934a3cb8:
+
+    # narrator "Она не договорила: стоило нам выскочить на финишную прямую, как из бокового перехода наперерез вылетели двое бойцов в бронежилетах."
+    narrator "She never got to finish: the moment we hit the final stretch, two guards in body armor burst out of a side corridor to cut us off."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:63
+translate english_us chapter1_escape_sequence_start_b4a0ad01:
+
+    # "Охранник" "Стоять на месте! Руки за голову, лицом к стене!"
+    "Security Officer" "Hold it right there! Hands behind your head, face the wall!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:66
+translate english_us chapter1_escape_sequence_start_8b1b5ea4:
+
+    # narrator "Они наглухо перекрыли подступ к считывателю."
+    narrator "They completely cut off access to the card reader."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:68
+translate english_us chapter1_escape_sequence_start_18e1aff3:
+
+    # narrator "Я в панике оглянулась: с лестничной клетки позади уже высыпали еще трое оперативников со спецсредствами и электрошокерами наготове."
+    narrator "I whipped my head around in panic: three more security officers were already pouring out of the stairwell behind us, tactical gear and stun batons at the ready."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:72
+translate english_us chapter1_escape_sequence_start_59da9c57:
+
+    # narrator "Бетонный мешок без окон. Охрана спереди, охрана сзади. А спасительная гермодверь на парковку — всего в двух шагах, под красным глазом электронного замка."
+    narrator "A windowless concrete box. Security in front, security behind. And the blast door to the parking garage sat just two steps away beneath the red eye of its electronic lock."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:75
+translate english_us chapter1_escape_sequence_start_dfef87fa:
+
+    # neon "{=thoughts}Всё. Конец. Из-за меня сейчас скрутят и ее.{/thoughts}"
+    neon "{=thoughts}That's it. It's over. Because of me, they're going to drag her down too.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:78
+translate english_us chapter1_escape_sequence_start_b0e1601f:
+
+    # narrator "Я прижалась лопатками к ледяной трубе, готовая шагнуть вперед и сдаться сама, лишь бы ее не трогали."
+    narrator "I pressed my shoulder blades against an icy pipe, ready to step forward and turn myself in if it meant they left her alone."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:80
+translate english_us chapter1_escape_sequence_start_036771a5:
+
+    # narrator "Но Алекс не позволила мне сделать и полшага."
+    narrator "Alex didn't let me take even half a step."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:82
+translate english_us chapter1_escape_sequence_start_8b1c81ad:
+
+    # narrator "Она рывком впечатала меня в узкую нишу за своей спиной, заслоняя от нацеленных шокеров. Ее лицо оказалось в считанных миллиметрах от моего."
+    narrator "With one sharp shove, she pinned me into the narrow alcove behind her back, shielding me from the raised stunners. Her face hovered mere millimeters from mine."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:88
+translate english_us chapter1_escape_sequence_start_69af99fb:
+
+    # narrator "Она тяжело дышала, золотистые кудри прилипли к взмокшему лбу. И посреди этого воющего кошмара она вдруг... улыбнулась. Той самой своей ясной, бесстрашной, солнечной улыбкой, от которой у меня разорвалось сердце."
+    narrator "She was panting hard, golden curls plastered to her damp forehead. And right in the middle of this screaming nightmare, she suddenly... smiled. That bright, fearless, sunlit smile of hers that broke my heart in two."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:91
+translate english_us chapter1_escape_sequence_start_2a1bcba4:
+
+    # alex "{=whisper}Слушай меня внимательно и не перебивай.{/whisper}"
+    alex "{=whisper}Listen to me carefully, and don't interrupt.{/whisper}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:93
+translate english_us chapter1_escape_sequence_start_b10cf34f:
+
+    # neon "{=whisper}Алекс, нет... их слишком много... отойди от меня, скажи им, что я сама тебя заставила—{nw}{/whisper}"
+    neon "{=whisper}Alex, no... there are too many of them... step away from me, tell them I forced you to...{nw}{/whisper}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:96
+translate english_us chapter1_escape_sequence_start_1a10129f:
+
+    # narrator "Она накрыла мои ледяные щеки своими обжигающе горячими ладонями, заставляя замолчать."
+    narrator "She cupped my freezing cheeks in her burning-hot palms, silencing me."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:98
+translate english_us chapter1_escape_sequence_start_2c617eb3:
+
+    # narrator "Ее зеленый взгляд прожег меня насквозь, отсекая и рев сирен, и крики охраны."
+    narrator "Her green eyes burned straight through me, shutting out the wailing sirens and the guards' shouts."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:104
+translate english_us chapter1_escape_sequence_start_aab04ad6:
+
+    # alex "{=whisper}Ты не имеешь права сгнить в их подвалах, слышишь меня? Тебя ждут твои звезды. Помнишь?"
+    alex "{=whisper}You have no right to rot in their basement cells, you hear me? Your stars are waiting for you. Remember?"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:107
+translate english_us chapter1_escape_sequence_start_a52047f2:
+
+    # neon "{=whisper}О чем ты говоришь?! Я не уйду без тебя! Ты спасла меня у лифта, я даже не успела сказать тебе спасибо, не успела попросить прощен—{nw}{/whisper}"
+    neon "{=whisper}What are you talking about?! I'm not leaving without you! You saved me by the elevator, I haven't even thanked you yet, I haven't even asked for your forgiv...{nw}{/whisper}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:109
+translate english_us chapter1_escape_sequence_start_3e667be8:
+
+    # narrator "Ее губы едва заметно дрогнули, в уголках глаз блеснули слезы, но она лишь мягко прижала большой палец к моей щеке и упрямо качнула головой."
+    narrator "Her lips trembled ever so slightly, tears welling in the corners of her eyes, yet she only pressed her thumb gently against my cheek and shook her head stubbornly."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:114
+translate english_us chapter1_escape_sequence_start_11e55bc3:
+
+    # alex "{=whisper}Тише. Не трать секунды. Поэтому я и прощаюсь первой."
+    alex "{=whisper}Shh. Don't waste seconds. That's why I'm saying goodbye first."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:116
+translate english_us chapter1_escape_sequence_start_0b803540:
+
+    # alex "{=whisper}Я люблю тебя, Неон."
+    alex "{=whisper}I love you, Neon."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:118
+translate english_us chapter1_escape_sequence_start_ba4fe630:
+
+    # alex "{=whisper}Найди свой сигнал... И, пожалуйста, хоть теперь — верь мне, ладно?"
+    alex "{=whisper}Find your signal... And please, even if it's only now, trust me, okay?"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:121
+translate english_us chapter1_escape_sequence_start_8baec131:
+
+    # narrator "Прежде чем я успела вдохнуть для ответа, она с размаху ударила своим служебным бейджем по магнитному считывателю."
+    narrator "Before I could even draw a breath to answer, she slammed her staff badge hard against the magnetic reader."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:125
+translate english_us chapter1_escape_sequence_start_38d03991:
+
+    # narrator "Гермозамок лязгнул, и многотонная бронированная створка со скрежетом поползла вбок."
+    narrator "The seal clanged open, and the multi-ton armored door ground slowly to the side."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:132
+translate english_us chapter1_escape_sequence_start_83f5ff64:
+
+    # narrator "Вложив в толчок весь вес тела, она швырнула меня спиной вперед в узкий проем шлюза. Я кубарем влетела в полумрак подземного паркинга, в кровь сдирая ладони и колени о бетон."
+    narrator "Throwing her whole body weight into the push, she shoved me backward through the narrow airlock gap. I tumbled headlong into the dim underground garage, scraping my palms and knees bloody against the concrete."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:134
+translate english_us chapter1_escape_sequence_start_648c6333:
+
+    # narrator "Вскинув голову, я увидела в сужающейся щели, как Алекс с яростным криком кинулась грудью прямо наперерез первому охраннику, сбивая его с ног и блокируя внутренний рычаг привода своим телом!"
+    narrator "Snapping my head up, I saw through the narrowing gap as Alex let out a fierce battle cry and hurled herself straight into the lead guard, knocking him off his feet and jamming the inner override lever with her own body!"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:137
+translate english_us chapter1_escape_sequence_start_80bdf6cf:
+
+    # neon "{=yell}АЛЕКС, СТОЙ! ПРОСТИ МЕН—{nw}{/yell}"
+    neon "{=yell}ALEX, STOP! FORGIVE M...{nw}{/yell}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:143
+translate english_us chapter1_escape_sequence_start_4f32b724:
+
+    # narrator "Глухой, похоронный лязг многотонной стали на полуслове разрубил мой крик пополам. Гермозамок встал на мертвую защелку, отрезая ее от меня навсегда."
+    narrator "The heavy, funeral clang of multi-ton steel sliced my scream in half mid-word. The lock bolted dead shut, cutting her off from me forever."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:149
+translate english_us chapter1_escape_sequence_start_edcd31b3:
+
+    # narrator "Я на четвереньках бросилась обратно и с размаху ударила ободранными ладонями в толстое армированное окошко."
+    narrator "I scrambled back on hands and knees and slammed my scraped palms hard against the thick reinforced viewport."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:152
+translate english_us chapter1_escape_sequence_start_e8d9549a:
+
+    # neon "{=yell}ОТКРОЙ! АЛЕКС, СПАСИБО ТЕБЕ! ПРОСТИ МЕНЯ, СЛЫШИШЬ?!{/yell}"
+    neon "{=yell}OPEN IT! ALEX, THANK YOU! FORGIVE ME, DO YOU HEAR ME?!{/yell}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:155
+translate english_us chapter1_escape_sequence_start_980b7e29:
+
+    # narrator "Но герметичный стальной монолит не пропускал на ту сторону ни единого звука. Все мои запоздалые слова разбивались о бронестекло в пустоту."
+    narrator "Not a single sound made it through the sealed steel monolith. Every one of my overdue words shattered uselessly against the armored glass."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:157
+translate english_us chapter1_escape_sequence_start_2f064a18:
+
+    # narrator "По ту сторону двое оперативников уже заламывали ей руки, силой отдирая от запорного ворота. Она отчаянно брыкалась, вцепляясь пальцами в кожух замка и выгрызая для меня последние драгоценные секунды."
+    narrator "On the other side, two officers were already wrenching her arms behind her back, prying her off the locking mechanism. She kicked and fought wildly, clawing onto the lock housing to buy me a few last precious seconds."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:159
+translate english_us chapter1_escape_sequence_start_54236aca:
+
+    # narrator "На миг она вскинула заплаканное лицо. Встретилась со мной взглядом сквозь толщу стекла. И одними губами беззвучно приказала: 'Гони'."
+    narrator "For one fleeting second, she lifted her tear-streaked face. Her eyes met mine through the thick glass. Silently, she mouthed a single order: 'Drive'."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:162
+translate english_us chapter1_escape_sequence_start_e492514d:
+
+    # neon "{=thoughts}Я так и не успела ей сказать... Я предала ее...{/thoughts}"
+    neon "{=thoughts}I never even got to tell her... I betrayed her...{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:165
+translate english_us chapter1_escape_sequence_start_3b9d69e0:
+
+    # narrator "Черный, удушающий пепел вины захлестнул горло. Но слепой ужас за то, что ее жертва окажется напрасной, погнал меня прочь от двери — в гулкую темноту подземных рядов."
+    narrator "Dark, choking ash of guilt rose in my throat. Yet the sheer terror that her sacrifice might be for nothing drove me away from the door, into the echoing dark of the underground rows."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:191
+translate english_us chapter1_escape_sequence_start_bd1ed257:
+
+    # neon "Прости меня, Алекс... умоляю, только живи..."
+    neon "Forgive me, Alex... please, just stay alive..."
+
+# game/game-scripts/chapters/chapter1/9-escape.rpy:296
+translate english_us chapter1_escape_sequence_start_29a7ae7c:
+
+    # neon "{=thoughts}Сказать ей всё, что не успела... увидеть ее живой и смеющейся...{/thoughts}"
+    neon "{=thoughts}Tell her everything I never got to say... see her alive and laughing...{/thoughts}"
 

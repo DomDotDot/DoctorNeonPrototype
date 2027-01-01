@@ -1,11 +1,17 @@
 # Системные файлы
 .vscode/
+.idea/
 .DS_Store
 Thumbs.db
+desktop.ini
 .agents
 ORIGINAL_REQUEST.md
 PROJECT_AUDIT_REPORT.md
 PROJECT.md
+GEMINI.md
+AGENTS.md
+*.txt
+*.lock
 
 # Логи и ошибки Ren'Py
 log.txt
@@ -13,6 +19,7 @@ errors.txt
 traceback.txt
 files.txt
 progressive-download.txt
+progressive_download.txt
 audio_errors.txt
 image_errors.txt
 
@@ -20,8 +27,16 @@ image_errors.txt
 *.rpyc
 *.rpymc
 *.rpyb
+*.rpa
 *.pyc
+*.pyo
+*.pyd
 __pycache__/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 *.disabled
 
 # Папки кэша и сохранений
@@ -34,25 +49,56 @@ saves/
 #Disabled папка (director cut)
 disabled/
 
-# Бэкапы
+# Бэкапы и архивы
 *.bak
 *.rpyc.bak
 *.rpy.bak
 *.rpym.bak
 *.rpymc.bak
 *.new
+*.pdn
+*.7z
 *.zip
+*.tar.bz2
+*.tar.gz
+*.tgz
+*.rar
+*.save
 backups/
+unused/
+old-game/
+**/.vscode/
 
 # devtools
 game/dlc_manifest.json
+stats.json
+tools/output/
 
 # Билды и дистрибутивы (сборки игры)
 *-dists/
 *-market/
 *-dest/
 release/
+installer/Output/
+*.exe
+*.msi
+*.dmg
+*.apk
+*.aab
 
-# Ключи и сертификаты (безопасность)
+# Секреты, токены, ключи и сертификаты (безопасность)
+.env
+.env.*
+!.env.example
+*.env
+.github_token
 android.keystore
 bundle.keystore
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*secret*.json

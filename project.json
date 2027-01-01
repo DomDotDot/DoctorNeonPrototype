@@ -1,9 +1,10 @@
 {
+  "version": "0.8.8-early",
   "build_update": false,
   "packages": [
     "win",
-    "linux",
-    "mac"
+    "mac",
+    "linux"
   ],
   "add_from": true,
   "force_recompile": true,

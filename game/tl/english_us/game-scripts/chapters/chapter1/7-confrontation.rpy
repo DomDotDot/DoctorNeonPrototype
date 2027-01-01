@@ -250,7 +250,7 @@ translate english_us confrontation_path_9caf7e6f:
 translate english_us confrontation_path_825bceaa:
 
     # narrator "Голос завуча. Голос опекунши. Голос тех, кто всегда говорил ей, что она 'не такая'"
-    narrator "The voice of the vice principal. The voice of her trustee. The voices of everyone who had ever told her she was 'not normal'."
+    narrator "The voice of the head teacher. The voice of her trustee. The voices of everyone who had ever told her she was 'not normal'."
 
 # game/game-scripts/chapters/chapter1/7-confrontation.rpy:122
 translate english_us confrontation_path_f5f64e39:
@@ -410,7 +410,6 @@ translate english_us confrontation_path_5a6154c6:
     # narrator "Она сделала шаг вперед, намереваясь пройти мимо. Алекс последовала за ней"
     narrator "She took a step forward, intending to walk past him. Alex followed."
 
-
 # game/game-scripts/chapters/chapter1/7-confrontation.rpy:41
 translate english_us confrontation_path_5f75eb74:
 
@@ -499,7 +498,7 @@ translate english_us confrontation_path_26fc9794:
 translate english_us confrontation_path_c6518499:
 
     # alex "Я сказала — отошел от нее!"
-    alex "I said—back off!"
+    alex "I said, back off!"
 
 # game/game-scripts/chapters/chapter1/7-confrontation.rpy:85
 translate english_us confrontation_path_313ce9dd:
@@ -899,7 +898,7 @@ translate english_us chapter1_confrontation_path_be18a6ea:
 translate english_us chapter1_confrontation_path_3528ffa0:
 
     # neon "Знаешь... ты мне очень напоминаешь ту девушку... из одного виде—{nw}"
-    neon "You know... you really remind me of that girl... from a vide—{nw}"
+    neon "You know... you really remind me of that girl... from a vide...{nw}"
 
 # game/game-scripts/chapters/chapter1/7-confrontation.rpy:91
 translate english_us chapter1_confrontation_path_54e4be83:
@@ -1109,7 +1108,7 @@ translate english_us chapter1_confrontation_path_26fc9794:
 translate english_us chapter1_confrontation_path_c6518499:
 
     # alex "Я сказала — отошел от нее!"
-    alex "I said — step away from her!"
+    alex "I said, step away from her!"
 
 # game/game-scripts/chapters/chapter1/7-confrontation.rpy:201
 translate english_us chapter1_confrontation_path_313ce9dd:
@@ -1534,4 +1533,590 @@ translate english_us chapter1_confrontation_path_cb9c4324:
 
     # narrator "Я посмотрела на свою руку. Искры были... синими. Обычно статика желтая или белая. Но рядом с Алекс она меняла цвет."
     narrator "I looked at my hand. The sparks were... blue. Usually static is yellow or white. But next to Alex it changed color."
+
+# TODO: Translation updated at 2026-10-21 01:27
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:95
+translate english_us chapter1_confrontation_path_efd2b47c:
+
+    # narrator "Стальные двери лифта плавно поползли в стороны."
+    narrator "The steel elevator doors slid smoothly apart."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:121
+translate english_us chapter1_confrontation_path_f7ccf771:
+
+    # narrator "Кабина не была пуста."
+    narrator "The car wasn't empty."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:121
+translate english_us chapter1_confrontation_path_9400b4ca:
+
+    # narrator "Из нее неторопливо выходил человек, небрежно поправляя шелковый галстук."
+    narrator "A man strolled out of it, casually adjusting his silk tie."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:121
+translate english_us chapter1_confrontation_path_aeccd074:
+
+    # narrator "Маркус."
+    narrator "Marcus."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:135
+translate english_us chapter1_confrontation_path_a9cef676:
+
+    # narrator "Я молчала. В моих глазах не осталось ни растерянности, ни страха — лишь застывший, вымороженный лед."
+    narrator "I didn't say a word. Not a shred of confusion or fear remained in my eyes, only frozen, dead-cold ice."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:147
+translate english_us chapter1_confrontation_path_f723abe2:
+
+    # marcus suit_smug "Тише, тише, доктор. Куда такая спешка? Опять жаловаться папочке Бауманну побежала?"
+    marcus suit_smug "Easy, easy, Doctor. What's the big hurry? Running off to tattle to Daddy Baumann again?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:149
+translate english_us chapter1_confrontation_path_72e9e58b:
+
+    # neon irritated "Не твое дело. Проваливай в министерство, куда ты там так рвался."
+    neon irritated "None of your business. Get lost and head to the ministry, or wherever you were so eager to rush off to."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:170
+translate english_us chapter1_confrontation_path_e7b3e78a:
+
+    # alex "{=yell}Руки убрал от моей Неон, мразь!{/yell}" with vpunch
+    alex "{=yell}Get your hands off my Neon, you bastard!{/yell}" with vpunch
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:174
+translate english_us chapter1_confrontation_path_100ecbf3:
+
+    # alex determined "Еще хоть пальцем тронешь ее — я тебе обе руки переломаю, понял?!"
+    alex determined "Lay one more finger on her and I'll break both your arms, got it?!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:208
+translate english_us chapter1_confrontation_path_ae7201fa:
+
+    # narrator "Удар пришелся точно под дых."
+    narrator "The blow landed straight in my gut."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:208
+translate english_us chapter1_confrontation_path_29366750:
+
+    # narrator "Я мягко, но непреклонно отвела руку подруги в сторону."
+    narrator "Gently but firmly, I pushed my friend's arm aside."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:228
+translate english_us chapter1_confrontation_path_6ebcb90f:
+
+    # neon "{=whisper}Алекс... отойди назад.{/whisper}"
+    neon "{=whisper}Alex... step back.{/whisper}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:244
+translate english_us chapter1_confrontation_path_b5dee350:
+
+    # narrator "Он неторопливо запустил пальцы в карман брюк и извлек пару белых беспроводных капель. Мои наушники."
+    narrator "Unbothered, he slipped his fingers into his trouser pocket and pulled out a pair of white wireless buds. My earbuds."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:259
+translate english_us chapter1_confrontation_path_79f674c6:
+
+    # narrator "Его пальцы небрежно разжались."
+    narrator "His fingers opened carelessly."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:274
+translate english_us chapter1_confrontation_path_761548eb:
+
+    # narrator "Сухой хруст раздавленного пластика прогремел в моей голове пушечным выстрелом."
+    narrator "The dry crunch of shattered plastic went off in my skull like a cannon blast."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:274
+translate english_us chapter1_confrontation_path_6bd31ae4:
+
+    # narrator "Мелодия умерла. Броня разлетелась в пыль."
+    narrator "The melody died. My armor turned to dust."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:274
+translate english_us chapter1_confrontation_path_e4b97d61:
+
+    # narrator "И в распахнутое, обнаженное сознание с чудовищной силой хлынул весь первобытный ад комплекса: надсадный рев вентиляционных шахт, треск ламп, скрежет металла, стук крови в висках..."
+    narrator "And into my laid-bare, defenseless mind crashed the full primal hell of the complex: the straining roar of the ventilation shafts, the crackle of fluorescent lamps, scraping metal, blood hammering in my temples..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:283
+translate english_us chapter1_confrontation_path_74f49ada:
+
+    # marcus "Какая досада. Раздавил. Впрочем, туда и дорога — как и всей твоей никчемной карьере, Синяя ворона."
+    marcus "What a shame. Crushed them. Then again, good riddance, just like your whole pathetic career, Blue Sheep."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_0af4a84b:
+
+    # narrator "Это клеймо. Этот мерзкий, надменный оскал."
+    narrator "That brand. That vile, arrogant sneer."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_d6bd8438:
+
+    # narrator "Слова Маркуса прозвучали приговором всему моему существованию."
+    narrator "Marcus's words landed like a verdict on my entire existence."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_9bc6c518:
+
+    # narrator "Голос директора школы. Голос опекунши. Голоса всех тех, кто годами втаптывал меня в грязь за то, что я не умею быть серой массой."
+    narrator "The voice of the school principal. The voice of my trustee. The voices of everyone who had spent years grinding me into the dirt just because I couldn't blend into the gray crowd."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_1f6964ae:
+
+    # narrator "Вся моя выдержка, вся ледяная броня рассыпалась в прах. Из глубин естества вырвалось первобытное, раскаленное пламя абсолютной, всесокрушающей ярости."
+    narrator "All my restraint, all my icy armor crumbled to ash. From deep inside my core erupted a primal, white-hot flame of all-consuming rage."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_b83f96af:
+
+    # narrator "Зрение залило багровой пеленой. В ушах бешено колотил набат."
+    narrator "A crimson haze drowned my vision. An alarm bell pounded wildly in my ears."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_1329e582:
+
+    # narrator "Передо мной стоял враг, воплотивший в себе всю боль моей жизни."
+    narrator "Standing right in front of me was the enemy, the living embodiment of every bit of pain in my life."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:295
+translate english_us chapter1_confrontation_path_c7f0e9e7:
+
+    # narrator "Мой взгляд скользнул по ряду тяжелых стульев из литого железа, намертво прикрученных болтами к бетонному полу вдоль стены."
+    narrator "My eyes swept across the row of heavy cast-iron chairs bolted solid into the concrete floor along the wall."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:311
+translate english_us chapter1_confrontation_path_e8752c6c:
+
+    # neon "{=whisper}Заткнись...{/whisper}"
+    neon "{=whisper}Shut up...{/whisper}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:316
+translate english_us chapter1_confrontation_path_5e7cdc3c:
+
+    # neon "Заткнись... ЗАТКНИСЬ! ПРОСТО ЗАТКНИСЬ НАВЕКИ!"
+    neon "Shut up... SHUT UP! JUST SHUT UP FOREVER!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:317
+translate english_us chapter1_confrontation_path_76843c31:
+
+    # neon "Я СЫТА ПО ГОРЛО! СЫТА ВАШЕЙ ГРЯЗЬЮ!"
+    neon "I'M SICK TO DEATH OF IT! SICK OF ALL YOUR FILTH!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:318
+translate english_us chapter1_confrontation_path_147a6206:
+
+    # neon "НИКТО... НИКТО БОЛЬШЕ НЕ СМЕЕТ УКАЗЫВАТЬ, КАК МНЕ ЖИТЬ!"
+    neon "NO ONE... NO ONE GETS TO TELL ME HOW TO LIVE EVER AGAIN!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:320
+translate english_us chapter1_confrontation_path_9c8bfaaf:
+
+    # narrator "Алекс, увидев нечеловеческое пламя в моих глазах, в ужасе бросилась ко мне наперерез."
+    narrator "Seeing the inhuman fire in my eyes, Alex lunged across my path in terror."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:324
+translate english_us chapter1_confrontation_path_75c84906:
+
+    # narrator "Она вцепилась мне в запястье, пытаясь удержать руку..."
+    narrator "She seized my wrist, trying to hold my arm back..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:337
+translate english_us chapter1_confrontation_path_f7bae7f0:
+
+    # narrator "Ослепительный дуговой разряд лазурного цвета взорвался между нашими телами."
+    narrator "A blinding arc of azure electricity exploded between us."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:337
+translate english_us chapter1_confrontation_path_fb42fb6a:
+
+    # narrator "Алекс вскрикнула от боли — ее пальцы разжались сами собой, и ее отшвырнуло назад на пару шагов. Она прижала обожженную ладонь к груди, глядя на меня с ужасом."
+    narrator "Alex cried out in pain as her fingers sprang open on their own, throwing her a couple of steps back. She pressed her scorched palm to her chest, staring at me in horror."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:345
+translate english_us chapter1_confrontation_path_ff4a1625:
+
+    # narrator "Я даже не почувствовала отдачи. Бешеная энергия внутри меня нашла свою мишень."
+    narrator "I didn't even feel the recoil. The wild surge of energy inside me had locked onto its target."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:345
+translate english_us chapter1_confrontation_path_f92e50d1:
+
+    # narrator "И этой мишенью был Маркус."
+    narrator "And that target was Marcus."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:365
+translate english_us chapter1_confrontation_path_ea042d83:
+
+    # narrator "Мои пальцы мертвой хваткой впились в спинку литого стула."
+    narrator "My fingers locked onto the back of the cast-iron chair in an iron grip."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:365
+translate english_us chapter1_confrontation_path_da68d71c:
+
+    # narrator "Он весил под тридцать килограммов, но в состоянии слепого аффекта гравитация для меня перестала существовать."
+    narrator "It must have weighed nearly seventy pounds, yet in that blind fury gravity ceased to exist for me."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:365
+translate english_us chapter1_confrontation_path_b493897f:
+
+    # narrator "С диким криком, вырвавшимся из самого нутра, я рванула металл на себя — анкерные болты с оглушительным скрежетом вырвало из раскрошившегося бетона!"
+    narrator "With a raw scream torn straight from my chest, I yanked the iron toward me, ripping the anchor bolts out of the crumbling concrete with a deafening shriek of metal!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:379
+translate english_us chapter1_confrontation_path_a8ca52ca:
+
+    # marcus suit_panic "Ты... Ты что творишь, психопатка?! Брось его! Слышишь?!"
+    marcus suit_panic "Wh... What the hell are you doing, you psycho?! Drop it! Do you hear me?!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:381
+translate english_us chapter1_confrontation_path_35b840ed:
+
+    # narrator "Я вскинула тяжеленный металлический остов над головой. Мои синие волосы озарились пляшущими искрами статики..."
+    narrator "I hoisted the massive iron frame over my head. My blue hair lit up with dancing sparks of static..."
+
+# TODO: Translation updated at 2026-12-27 01:22
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:8
+translate english_us chapter1_confrontation_path_2a8db075:
+
+    # narrator "Я выскочила из дежурки в полупустую галерею первого яруса."
+    narrator "I darted out of the security booth into the half-empty Level One gallery."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:10
+translate english_us chapter1_confrontation_path_9ac868d4:
+
+    # narrator "Пальцы в кармане халата мертвой хваткой сжимали смартфон. Неопровержимая видеозапись с таймкодом ночного взлома жгла ладонь, словно взведенный детонатор."
+    narrator "Inside my lab coat pocket, my fingers gripped the smartphone tight. The irrefutable video with the break-in timecode burned against my palm like a primed detonator."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:12
+translate english_us chapter1_confrontation_path_f3832fd0:
+
+    # narrator "Под высокими бетонными сводами сухо и гулко стучали только мои собственные каблуки. Косые лучи предзакатного солнца резали пол длинными холодными полосами."
+    narrator "Beneath the high concrete vaults, only the sharp, hollow tap of my own heels echoed. Slanted rays of late afternoon sun sliced across the floor in long, cold bands."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:18
+translate english_us chapter1_confrontation_path_063810ef:
+
+    # neon "{=thoughts}Сначала наверх — в административный блок. Пока секретариат не закрыл протокол совета, я положу эту запись прямо перед Бауманном и академиками.{/thoughts}"
+    neon "{=thoughts}Upstairs first, straight to the executive wing. Before the secretariat seals the council minutes, I'll put this video right in front of Baumann and the academics.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:24
+translate english_us chapter1_confrontation_path_d182622a:
+
+    # narrator "Но стоило подумать об этаже дирекции, как под ребрами снова тупо и горячо кольнуло."
+    narrator "Yet the instant I thought of the executive floor, a dull, hot pang stabbed under my ribs."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:26
+translate english_us chapter1_confrontation_path_6407922c:
+
+    # narrator "Перед глазами стояло побелевшее, каменное лицо Алекс, когда она молча поднялась с колен и ушла, не обернувшись. И то утреннее отчаяние в ее голосе, от которого я так высокомерно отмахнулась."
+    narrator "All I could see was Alex's pale, stony face as she rose silently from her knees and walked away without looking back. And the desperation in her voice that morning, the one I had brushed off so arrogantly."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:30
+translate english_us chapter1_confrontation_path_4a780032:
+
+    # neon "{=thoughts}Я вела себя с ней отвратительно. Сорвала злость на единственном человеке, который пришел проверить, жива ли я вообще..."
+    neon "{=thoughts}I treated her horribly. Took all my rage out on the only person who even bothered to check if I was still breathing..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:32
+translate english_us chapter1_confrontation_path_93206d2b:
+
+    # neon "{=thoughts}Ничего. Как только покончу с Вютрихом — из-под земли ее достану. Побегу хоть в архив, хоть к проходной и вымолю прощение за каждое брошенное слово.{/thoughts}"
+    neon "{=thoughts}It's okay. The second I'm done with Wüthrich, I'll track her down if I have to turn this place upside down. I'll run to the archives, to the main gate, anywhere, and beg her forgiveness for every single word I threw at her.{/thoughts}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:39
+translate english_us chapter1_confrontation_path_66f5c523:
+
+    # narrator "Я свернула в пустынный лифтовый холл административного крыла и резко вдавила холодную кнопку вызова."
+    narrator "I turned into the deserted elevator lobby of the executive wing and jammed my thumb into the cold call button."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:46
+translate english_us chapter1_confrontation_path_231895a5:
+
+    # narrator "В полированных стальных створках отражалась лишь моя собственная одинокая фигура в измятом лабораторном халате. Я перевела сбившееся дыхание, собирая волю в кулак."
+    narrator "The polished steel doors reflected only my own solitary figure in a rumpled lab coat. I steadied my ragged breathing and steeled my nerve."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:56
+translate english_us chapter1_confrontation_path_549f5e1a:
+
+    # narrator "Мелодичный, резкий трезвон разорвал тишину холла."
+    narrator "A sharp, chiming ding cut through the quiet lobby."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:62
+translate english_us chapter1_confrontation_path_e29f632e:
+
+    # narrator "Воздух в легких мгновенно заледенел, а сердце ухнуло в пустоту."
+    narrator "The air in my lungs turned to ice, and my stomach dropped straight out from under me."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:64
+translate english_us chapter1_confrontation_path_a35e8e7b:
+
+    # narrator "Мой остекленевший взгляд приковало к распахнувшемуся проему кабины."
+    narrator "My frozen gaze locked onto the open elevator doorway."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:76
+translate english_us chapter1_confrontation_path_fdd1c3e3:
+
+    # narrator "Увидев меня одну перед порогом, он на долю секунды удивленно вскинул бровь, но тут же растянул тонкие губы в ленивой, глумливой ухмылке хозяина жизни."
+    narrator "Spotting me standing alone at the threshold, he raised an eyebrow in brief surprise, then immediately stretched his thin lips into a lazy, mocking smirk of absolute ownership."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:83
+translate english_us chapter1_confrontation_path_96a83c93:
+
+    # marcus "Надо же, доктор Неон. Совсем одна? Решила напоследок подышать воздухом дирекции перед приказом об увольнении?"
+    marcus "Well, well, Doctor Neon. All alone? Decided to take one last breath of executive-floor air before your termination notice lands?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:92
+translate english_us chapter1_confrontation_path_724ec49d:
+
+    # narrator "Я шагнула вперед, намереваясь обойти его и войти в кабину."
+    narrator "I stepped forward, intending to walk past him into the elevator."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:94
+translate english_us chapter1_confrontation_path_da7faf95:
+
+    # narrator "Но он сделал широкий шаг вбок, наглухо перекрывая проход своим телом. Он был выше, массивнее, и с откровенным наслаждением нависал надо мной."
+    narrator "He took a wide sidestep, blocking the doorway completely with his body. He was taller, broader, and loomed over me with obvious relish."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:102
+translate english_us chapter1_confrontation_path_5123596b:
+
+    # narrator "Его рука метнулась вперед и цепко впилась мне в плечо. Пальцы сжались на ткани халата с унизительной, собственнической силой — будто он держал пойманного за руку вора."
+    narrator "His hand shot out and clamped onto my shoulder. His fingers dug into the fabric of my lab coat with humiliating, possessive force, as if holding a thief caught red-handed."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:105
+translate english_us chapter1_confrontation_path_af66a530:
+
+    # marcus "Думаешь, тебя там хоть одна живая душа слушать станет после твоей жалкой истерики на совете?"
+    marcus "You really think a single soul up there is going to listen to you after that pathetic tantrum you threw in the boardroom?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:108
+translate english_us chapter1_confrontation_path_681aebaa:
+
+    # narrator "Я оцепенела от этой неприкрытой наглости, пытаясь вырвать плечо..."
+    narrator "Stunned by his sheer gall, I tried to wrench my shoulder free..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:110
+translate english_us chapter1_confrontation_path_c85709bb:
+
+    # narrator "Как вдруг из глубины бокового коридора за моей спиной ворвался частый, бешеный топот бегущих ног!"
+    narrator "Suddenly, frantic, pounding footsteps echoed out of the side corridor behind me!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:119
+translate english_us chapter1_confrontation_path_e6b2a81b:
+
+    # narrator "Прежде чем кто-либо из нас успел моргнуть, из-за поворота вихрем вылетела Алекс!"
+    narrator "Before either of us could blink, Alex came tearing around the corner like a whirlwind!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:121
+translate english_us chapter1_confrontation_path_966e1b88:
+
+    # narrator "Не сбавляя разбега, она коршуном врезалась между нами — со всего маха сбила его кисть с моего плеча и обеими руками что было сил толкнула Маркуса в грудь!"
+    narrator "Without breaking stride, she slammed between us like a hawk, swatting his hand off my shoulder and shoving Marcus squarely in the chest with everything she had!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:130
+translate english_us chapter1_confrontation_path_e70a4e04:
+
+    # narrator "Глухой металлический удар эхом прокатился по холлу — потерявший равновесие Маркус на полном ходу влетел спиной в закрывшиеся створки лифта, больно приложившись о сталь затылком!"
+    narrator "A dull metallic thud echoed across the lobby as Marcus lost his footing and crashed back-first into the closed elevator doors, slamming the back of his head hard against the steel!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:136
+translate english_us chapter1_confrontation_path_e72260ec:
+
+    # narrator "Алекс тяжело дышала, расставив руки и намертво заслоняя меня собственной спиной."
+    narrator "Alex stood breathing hard, arms spread wide, shielding me completely with her own body."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:138
+translate english_us chapter1_confrontation_path_2d8b6db1:
+
+    # narrator "У меня перехватило горло. Даже после двух безобразных ссор, после всей обиды и ярости она не смогла бросить меня одну — вернулась искать меня и без секунды раздумий встала живым щитом."
+    narrator "My throat tightened. Even after two ugly fights, after all the hurt and anger, she couldn't bring herself to leave me alone. She had come back looking for me and stepped in as a human shield without a second's hesitation."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:141
+translate english_us chapter1_confrontation_path_7e20c1c1:
+
+    # neon "{=whisper}Алекс?.. Ты вернулась... Прости меня, я—{nw}{/whisper}"
+    neon "{=whisper}Alex?.. You came back... I'm sorry, I...{nw}{/whisper}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:145
+translate english_us chapter1_confrontation_path_6cea86d0:
+
+    # marcus suit_irritated "Кхх... тварь!.. Больная психопатка!.."
+    marcus suit_irritated "Ghhk... you bitch!.. Crazy psycho!.."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:148
+translate english_us chapter1_confrontation_path_a14d44e3:
+
+    # narrator "Сдавленный, звериный хрип Маркуса оборвал меня на полуслове."
+    narrator "Marcus's choked, feral rasp cut me off mid-sentence."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:150
+translate english_us chapter1_confrontation_path_c8c29c87:
+
+    # narrator "Он оторвался от стальной двери, болезненно кривясь и прижимая ладонь к ушибленному затылку. От этого грубого удара и унижения весь его холеный аристократический лоск слетел в одну секунду, как дешевая позолота."
+    narrator "He pushed himself off the steel door, wincing and pressing a palm to the back of his bruised skull. From that rough blow and humiliation, all his polished aristocratic veneer flaked off in an instant like cheap gold leaf."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:152
+translate english_us chapter1_confrontation_path_a3f9cace:
+
+    # narrator "Лицо перекосило от мелкой, неприкрытой злобы; глаза за стеклами налились бешенством. Маска сорвалась окончательно."
+    narrator "His face twisted with petty, raw malice, his eyes behind his glasses blazing with fury. The mask was off for good."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:157
+translate english_us chapter1_confrontation_path_6423f934:
+
+    # marcus "Какого черта ты вообще здесь забыла, списанная обслуга?! Забейся обратно в свою архивную пыль, пока охрану не спустил!"
+    marcus "What the hell are you even doing up here, deadweight support staff?! Crawl back into your archive dust before I sick security on you!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:159
+translate english_us chapter1_confrontation_path_03164f4d:
+
+    # alex "Заткни пасть и пошел вон от нее, я сказала!"
+    alex "Shut your trap and get the hell away from her, I said!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:161
+translate english_us chapter1_confrontation_path_3814fa57:
+
+    # narrator "Поморщившись от пульсирующей боли в затылке, Маркус перевел тяжелый, ядовитый взгляд поверх плеча Алекс прямо в мои зрачки."
+    narrator "Wincing from the throbbing pain in the back of his head, Marcus leveled a heavy, venomous stare over Alex's shoulder, boring straight into my eyes."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:166
+translate english_us chapter1_confrontation_path_aad43060:
+
+    # marcus suit_sinister "Полюбуйся на себя, Неон! Пустое, ничтожное место! Сама за себя даже пикнуть не способна — вечно прячешься за чужую спину!"
+    marcus suit_sinister "Take a good look at yourself, Neon! A worthless nobody! Can't even open your mouth to defend yourself, always hiding behind someone else's back!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:168
+translate english_us chapter1_confrontation_path_d18c0848:
+
+    # marcus suit_sinister "Сначала за юбку своей чокнутой тетки-опекунши... теперь вот за эту убогую неудачницу под сокращением!"
+    marcus suit_sinister "First behind your crazy trustee aunt's skirts... and now behind this pathetic washout on the chopping block!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:170
+translate english_us chapter1_confrontation_path_bb59f766:
+
+    # marcus suit_sinister "Какое же жалкое зрелище."
+    marcus suit_sinister "What a miserable sight."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:173
+translate english_us chapter1_confrontation_path_20af0d0d:
+
+    # neon "{=whisper}Откуда... откуда ты знаешь про тетю...?{/whisper}"
+    neon "{=whisper}How... how do you know about my aunt...?{/whisper}"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:178
+translate english_us chapter1_confrontation_path_c0f0ae06:
+
+    # narrator "Алекс уже набрала воздух, чтобы снова броситься на него с кулаками..."
+    narrator "Alex was already drawing a breath to lunge at him swinging again..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:180
+translate english_us chapter1_confrontation_path_eedfb0f9:
+
+    # narrator "Но внутри меня лопнула последняя струна. Удушающий, едкий стыд за то, что человек, которого я сегодня сама же ранила до глубины души, снова принимает за меня всю грязь."
+    narrator "Inside me, though, the last string snapped. A suffocating, corrosive shame hit me, watching the person I had hurt to the core today take all this filth for my sake all over again."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:186
+translate english_us chapter1_confrontation_path_5bc16e2e:
+
+    # marcus "Про твою драгоценную опекуншу? Да брось, в твоем закрытом досье бездна прелестного! Яблоко от яблони недалеко падает, верно?! Точно такая же дефектная, бесчувственная кукла!"
+    marcus "Your precious trustee? Oh, please, your restricted file is packed with juicy little gems! The apple really doesn't fall far from the tree, huh?! The exact same defective, unfeeling doll!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:188
+translate english_us chapter1_confrontation_path_67901399:
+
+    # marcus "И ты всерьез за нее цепляешься?"
+    marcus "And you seriously cling to her?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:190
+translate english_us chapter1_confrontation_path_4d514c3b:
+
+    # marcus "Она держала тебя на передержке, как лабораторного зверька в клетке! Ты же генетический брак для нормального общества, Неон — никому на этом свете не нужная вещь."
+    marcus "She only kept you on hold like a lab rat in a cage! You're a genetic defect to normal society, Neon, a broken thing nobody in this world has any use for."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:193
+translate english_us chapter1_confrontation_path_04fd4117:
+
+    # narrator "Забыв про ушибленный затылок, он подался вперед к самому моему лицу, обдавая запахом дорогого парфюма и неприкрытого, садистского торжества."
+    narrator "Forgetting his bruised head, he leaned right into my face, radiating expensive cologne and open, sadistic glee."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:197
+translate english_us chapter1_confrontation_path_68bc4f77:
+
+    # alex pleading "Неон! Не смей слушать эту падаль, он же специально тебя ломает!"
+    alex pleading "Neon! Don't you dare listen to this scum, he's just trying to break you!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:202
+translate english_us chapter1_confrontation_path_a7c54899:
+
+    # narrator "Мой голос прозвучал тихо, но в нем зазвенел такой могильный холод, что Алекс невольно отступила на полшага, не сводя с меня тревожных глаз."
+    narrator "My voice came out low, yet it carried such a grave-cold edge that Alex involuntarily took half a step back, keeping worried eyes locked on me."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:204
+translate english_us chapter1_confrontation_path_096b67f2:
+
+    # narrator "Маркус хищно осклабился, упиваясь тем, что нащупал открытый нерв."
+    narrator "Marcus bared his teeth in a cruel grin, reveling in the fact that he had struck an exposed nerve."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:207
+translate english_us chapter1_confrontation_path_6bf39b1e:
+
+    # marcus suit_smug "Ах да, чуть не вылетело из головы. Ты ведь ночью оставила на столе одну трогательную безделушку?"
+    marcus suit_smug "Oh, right, almost slipped my mind. You left a touching little trinket on your desk last night, didn't you?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:216
+translate english_us chapter1_confrontation_path_1f3a68ac:
+
+    # marcus "Любопытный костыль. Я послушал твой трек, пока ты пускала слюни на клавиатуру. Заунывная, кладбищенская муть. И под этот вой ты строила из себя великого ученого?"
+    marcus "An amusing crutch. I listened to your track while you were drooling on your keyboard. Dreary graveyard garbage. You actually played grand scientist listening to that wailing?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:218
+translate english_us chapter1_confrontation_path_e5c6d27a:
+
+    # neon frustration "Не смей к ним прикасаться! Это единственное, что глушит ваш проклятый шум!"
+    neon frustration "Don't you dare touch them! They're the only thing that drowns out all your damned noise!"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:220
+translate english_us chapter1_confrontation_path_6bba83d8:
+
+    # narrator "Я рванулась вперед, пытаясь вырвать их из его руки, но он с издевательской легкостью поднял кисть вверх, дразня меня, как беспомощного ребенка."
+    narrator "I lunged forward, trying to snatch them from his grip, but he raised his hand effortlessly out of reach, taunting me like a helpless child."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:222
+translate english_us chapter1_confrontation_path_189c5216:
+
+    # marcus suit_sinister "Спасает от шума? Бережет твою хрупкую душевную организацию?"
+    marcus suit_sinister "Keeps the noise away? Protects your fragile little state of mind?"
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:224
+translate english_us chapter1_confrontation_path_e608a8c8:
+
+    # marcus "Привыкай к реальности, дорогая доктор... Твой сигнал отныне принадлежит мне. Твое имя вычищено отовсюду. А значит..."
+    marcus "Time to face reality, dear Doctor... Your signal belongs to me now. Your name has been scrubbed from everything. Which means..."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:228
+translate english_us chapter1_confrontation_path_0e7d2ca8:
+
+    # marcus "...этот мусор тебе больше ни к чему."
+    marcus "...you have no use for this junk anymore."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:234
+translate english_us chapter1_confrontation_path_f32876e2:
+
+    # narrator "Маленькие белые корпуса с сухим стуком ударились о плиты пола. Маркус, не сводя с меня глумливых глаз, поставил тяжелый кожаный каблук прямо на пластик и с наслаждением провернул ногу."
+    narrator "The small white shells clacked dryly against the floor tiles. Never taking his mocking eyes off me, Marcus planted his heavy leather heel straight onto the plastic and ground his foot down with relish."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:279
+translate english_us chapter1_confrontation_path_f7ba7f89:
+
+    # marcus "Что ты там мямлишь? Громче."
+    marcus "What are you mumbling? Speak up."
+
+# game/game-scripts/chapters/chapter1/7-confrontation.rpy:289
+translate english_us chapter1_confrontation_path_7c2ce059:
+
+    # alex "Неон!.. Стой! Ради всего святого, остановись!"
+    alex "Neon!.. Stop! For God's sake, stop!"
 
